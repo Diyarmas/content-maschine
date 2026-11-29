@@ -218,3 +218,4 @@ Takt: ab Sa 28.11. 2–3 pro Tag in die RT-Slots, parallel ES (1/Tag). Damit sin
 5. Profile: Diyar pinnt Top-3 (TT/IG); ich baue YT-Playlists + Shorts→Langvideo-Verlinkung.
 6. Stitches mit großen Rätselkanälen (Diyar, optional).
 Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
+- 29.11. 21:20 Diyar-Screenshot IG (iPhone): Reel wird seitlich beschnitten (Vollbild auf hohen Displays) → Bridge: Gefängnis/Wächter/Labels an den Rändern abgeschnitten, Sonne unter IG-Icons. NEUE LAYOUT-REGEL: alles Wichtige (Figuren, Tags, Gebäude) nur in x 140–940, y 260–1400; Ränder nur Deko. Contact-Sheet mit eingezeichneter Safe-Zone prüfen.
