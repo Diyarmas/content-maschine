@@ -1,12 +1,14 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,eio,PB,P,FONT,CAST,sents,cards,countdown,stamp,qb,tag,fig,cam,flash,vign,bubble} from './kit';
-import WD from './w_pferde_de.json'; import WE from './w_pferde_en.json'; import WS from './w_pferde_es.json';
+import WD from './w_pferde_de.json'; import WE from './w_pferde_en.json'; import WS from './w_pferde_es.json'; import WP from './w_pferde_pt.json';
 const L={
  de:{W:WD,dad:'BAUER HUBERT',a:'LUKAS',b:'FELIX',sol:'LÖSUNG',done:'TAUSCHT PFERDE!',day:'TAG',goal:'ZIEL',rule:['LETZTES PFERD','ERBT DEN HOF'],swap:['TAUSCHT','PFERDE!'],
   cards:{0:['WER VERLIERT,','GEWINNT DEN HOF'],1:['ZWEI SÖHNE,','EIN HOF'],2:['JEDER BEKOMMT','EIN PFERD'],5:['BEIDE REITEN','SUPER LANGSAM'],6:['TAGELANG','STILLSTAND'],7:['NUR','ZWEI WORTE…'],8:['PLÖTZLICH','RASEN BEIDE!'],9:['WELCHE ZWEI','WORTE?'],15:['„TAUSCHT','PFERDE!"'],16:['JEDER REITET DAS','PFERD DES ANDEREN'],17:['ERSTER IM ZIEL =','EIGENES PFERD LETZTES']}},
  en:{W:WE,dad:'FARMER RAJESH',a:'ARJUN',b:'ROHAN',sol:'ANSWER',done:'SWAP HORSES!',day:'DAY',goal:'FINISH',rule:['LAST HORSE','INHERITS THE FARM'],swap:['SWAP','HORSES!'],
   cards:{0:['WHOEVER LOSES','WINS THE FARM'],1:['TWO SONS,','ONE FARM'],2:['EACH GETS','A HORSE'],5:['BOTH RIDE','SUPER SLOWLY'],6:['DAYS OF','STANDSTILL'],7:['JUST','TWO WORDS…'],8:['SUDDENLY','BOTH RACE!'],9:['WHICH TWO','WORDS?'],15:['"SWAP','HORSES!"'],16:['EACH RIDES THE','OTHER\'S HORSE'],17:['FIRST TO FINISH =','OWN HORSE LAST']}},
+ pt:{W:WP,dad:'SEU ANTÔNIO',a:'PEDRO',b:'LUCAS',sol:'SOLUÇÃO',done:'TROQUEM!',day:'DIA',goal:'CHEGADA',rule:['ÚLTIMO CAVALO','HERDA A FAZENDA'],swap:['TROQUEM DE','CAVALO!'],
+  cards:{0:['QUEM PERDE,','GANHA A FAZENDA'],1:['DOIS FILHOS,','UMA FAZENDA'],2:['CADA UM GANHA','UM CAVALO'],5:['OS DOIS VÃO','SUPER DEVAGAR'],6:['DIAS SEM','SAIR DO LUGAR'],7:['SÓ','DUAS PALAVRAS…'],8:['DE REPENTE','OS DOIS DISPARAM!'],9:['QUAIS DUAS','PALAVRAS?'],15:['"TROQUEM DE','CAVALO!"'],16:['CADA UM MONTA','O DO OUTRO'],17:['QUEM CHEGA ANTES =','SEU CAVALO É ÚLTIMO']}},
  es:{W:WS,dad:'DON RAMÓN',a:'DIEGO',b:'ANDRÉS',sol:'SOLUCIÓN',done:'¡CAMBIAD!',day:'DÍA',goal:'META',rule:['ÚLTIMO CABALLO','HEREDA LA GRANJA'],swap:['¡CAMBIAD DE','CABALLO!'],
   cards:{0:['QUIEN PIERDE,','GANA LA GRANJA'],1:['DOS HIJOS,','UNA GRANJA'],2:['CADA UNO','RECIBE UN CABALLO'],5:['LOS DOS VAN','SÚPER DESPACIO'],6:['DÍAS SIN','MOVERSE'],7:['SOLO','DOS PALABRAS…'],8:['¡DE REPENTE','CORREN LOS DOS!'],9:['¿QUÉ DOS','PALABRAS?'],15:['«CAMBIAD DE','CABALLO»'],16:['CADA UNO MONTA','EL DEL OTRO'],17:['PRIMERO EN META =','SU CABALLO ÚLTIMO']}},
 };
@@ -24,7 +26,7 @@ const horse=(x:number,y:number,body:string,saddle:string,t:number,speed:number)=
   <rect x={-40} y={-92} width={90} height={40} rx={12} fill={saddle} stroke={N} strokeWidth={6}/>
 </g>;};
 const rider=(x:number,y:number,col:string,skin:string,hair:string)=><g transform={`translate(${x} ${y})`}><path d="M-30 0 L-36 -100 L36 -100 L30 0Z" fill={col} stroke={N} strokeWidth={7}/><circle cy={-140} r={44} fill={skin} stroke={N} strokeWidth={7}/><path d="M-44 -150 Q-40 -196 0 -192 Q40 -196 44 -150 Q20 -170 -44 -150Z" fill={hair} stroke={N} strokeWidth={5}/><circle cx={14} cy={-144} r={6} fill={N}/><line x1={-20} y1={0} x2={-40} y2={60} stroke="#2b3150" strokeWidth={20} strokeLinecap="round"/></g>;
-const Pferde:React.FC<{lang:'de'|'en'|'es'}>=({lang})=>{
+const Pferde:React.FC<{lang:'de'|'en'|'es'|'pt'}>=({lang})=>{
   const f=useCurrentFrame(),t=f/30,X=L[lang],S=sents(X.W),s=(k:number)=>S[k].a,e=(k:number)=>S[k].b;const dur=(X.W as any).duration;
   const sol=s(14);
   const slow=t>=s(5)&&t<s(8)?(t-s(5))*6:0;
@@ -74,3 +76,4 @@ const Pferde:React.FC<{lang:'de'|'en'|'es'}>=({lang})=>{
 export const PferdeDE:React.FC=()=><Pferde lang="de"/>;
 export const PferdeEN:React.FC=()=><Pferde lang="en"/>;
 export const PferdeES:React.FC=()=><Pferde lang="es"/>;
+export const PferdePT:React.FC=()=><Pferde lang="pt"/>;
