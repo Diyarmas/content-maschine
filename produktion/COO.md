@@ -196,3 +196,9 @@ Takt: ab Sa 28.11. 2–3 pro Tag in die RT-Slots, parallel ES (1/Tag). Damit sin
 - Facebook: Diyar legt 3 Seiten an (KZ, RT, ES), verknüpft mit IG und Metricool → danach jedes Reel auch auf Facebook.
 - 2 freie Metricool-Slots: (1) Portugiesisch/Brasilien (Remakes, 1/Tag), (2) neuer DE-Kanal „Mit KI eine Firma neben dem Job bauen“ (Journey ab Tag 1, echte Zahlen, Diyars geklonte Stimme). Verkauf erst später (Vorlagen/Paket via Gumroad).
 - Buch-Launch 1.12. evtl. später, kein Druck.
+
+## 29.11. Abend
+- Neue Marke Hora da Charada (PT, Metricool 8441257: IG hora.dacharada, TT horadacharada, YT UCCctgOtXXBTIGp6KVO4RSDw). Stimme Matheus PT (36rVQA1AOIPwpA3Hg1tC, pt-BR, aus Voice Library), tts_pt.py. Takt 1/Tag, Slot 23:00 Berlin (= 19:00 Brasília).
+- PT 001 Cavalos (Pferde-Remake, mit Folge-Satz vor Countdown) → So 29.11. 23:00 alle 3 Netzwerke.
+- Kommentare 16:55: KZ 6 (Schließfächer-Erklärung mariuskai_lo, 5× Zahnrad), RT 4 (3× Gears, 1× Knock), ES 1 (Loro). PT noch keine.
+- Inbox-Tipp: Hintergrund-Tab lädt nicht ("Loading") → Tab kurz fronten; Filter-Menü: "Comments" anklicken (Menü zeigt DMs/Comments als Toggle).
