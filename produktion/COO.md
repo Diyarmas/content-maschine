@@ -202,3 +202,4 @@ Takt: ab Sa 28.11. 2–3 pro Tag in die RT-Slots, parallel ES (1/Tag). Damit sin
 - PT 001 Cavalos (Pferde-Remake, mit Folge-Satz vor Countdown) → So 29.11. 23:00 alle 3 Netzwerke.
 - Kommentare 16:55: KZ 6 (Schließfächer-Erklärung mariuskai_lo, 5× Zahnrad), RT 4 (3× Gears, 1× Knock), ES 1 (Loro). PT noch keine.
 - Inbox-Tipp: Hintergrund-Tab lädt nicht ("Loading") → Tab kurz fronten; Filter-Menü: "Comments" anklicken (Menü zeigt DMs/Comments als Toggle).
+- 29.11. 17:50: Facebook-Seiten KZ + RT in Metricool verbunden. Ab jetzt jeder KZ/RT-Post mit provider facebook + facebookData {type: REEL} (Facebook hat in Metricool kein KI-Flag-Feld). Alle offenen KZ/RT-Posts bis Di 1.12. nachgerüstet. FB-Seiten ES/PT noch offen (Facebook-Sperre nach 2 Neuanlagen).
