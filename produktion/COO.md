@@ -209,3 +209,12 @@ Takt: ab Sa 28.11. 2–3 pro Tag in die RT-Slots, parallel ES (1/Tag). Damit sin
 ## Übersichten für Diyar (Diyar 29.11.: "du musst mir übersichten geben, strukturiert")
 - Jede Tagesrunde endet mit fester Struktur: 1) Zahlen (Gesamt + je Marke/Plattform, Δ Vortag) 2) Heute live 3) Eingeplant nächste 2 Tage 4) Was ich gemacht habe 5) Was bei Diyar offen ist 6) Probleme/Entscheidungen.
 - Sonntags zusätzlich Wochenbilanz: Top-3/Flop-3 Videos, Follower-Entwicklung je Kanal, Experimente + Ergebnis, Plan nächste Woche, ElevenLabs-Stand vs. Budgetlinie.
+
+## Push-Plan ab 30.11. (Diyar: "Klingt super")
+1. Gewinner-Muster: wöchentlich 2–3 Rätsel nach Top-Mustern (Bild-Hinweis-Krimi, Wer lügt, Kisten); Mechaniken < Median nach 48 h streichen.
+2. Serie "Kommissar Brandt – Fall #N" (gleiche Figur, Intro, Outro "Folge für Fall #N+1"), DE + EN-Pendant.
+3. Kommentare: Zweiteiler-Test (Di 1.12.), erster Kommentar mit Frage unter jedem Post (firstCommentText).
+4. Hook sofort (Frage in Sek. 0–2, groß), Ziel 30–40 s statt 50 s.
+5. Profile: Diyar pinnt Top-3 (TT/IG); ich baue YT-Playlists + Shorts→Langvideo-Verlinkung.
+6. Stitches mit großen Rätselkanälen (Diyar, optional).
+Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
