@@ -1,4 +1,33 @@
-# Knobelzeit / Riddle Time: Wochenauswertung (Stand 22.11.2026, Snapshots Metricool)
+# Knobelzeit / Riddle Time: Wochenauswertung (Stand 29.11.2026, Snapshots Metricool)
+
+Basis: 207 Video-Plattform-Paare der Videos 15.-26.11., Views jeweils beim Snapshot 3 Tage nach Upload (Median, n = Videos). Merkmale aus videos.csv bzw. Titel, nur teilweise gepflegt und per Zeit zugeordnet: alles Hinweis, kein Beweis.
+
+## Wichtigste Hinweise
+- **Konto/Verteilung schlägt Inhalt:** Gleiche Rätsel, 72 h: TikTok RT 732 (n=34) vs KZ 296 (n=40); Instagram RT 1.841 (n=34) vs KZ 1.247 (n=48); YouTube RT 610 (n=24) vs KZ 297 (n=27). KZ TikTok liegt seit 17.11. flach bei 230-320 pro Tag, egal welches Merkmal.
+- **Absturz RT TikTok seit 27.11. 05:00:** 7 von 12 Videos bei 4-30 Views (Bus 4, Goldkette 5, Kerzen 7, Ballon 13, Hitze 13, Fackel 20, Fliege 30), nur Portrait 1.624 und Kuchen-Pie 1.582 normal. Üblich ca. 700. Zweiteilung wie bei IG/YT vor einer Woche.
+- **KZ Instagram:** 27.11. wieder 1.300-1.900 nach 1 Tag (6 von 8 Videos), aber alle 3 Videos vom 28.11. bei 143-157 (Einschränkung wieder da?). 22.-25.11. war ebenfalls ca. 165 (n=12).
+- **KZ YouTube bimodal:** 12 von 27 Videos unter 30 Views, Abend-Slots (>=18 Uhr) Median 11 (n=7), 9-14 Uhr 870 (n=6). Wiederholungen Kuchen v2 (2) und Obstkisten v2 (4) praktisch unsichtbar.
+
+## Merkmalsvergleiche (Median Views bei 72 h, Fallzahl; alle Gruppen mit n<8 = Hinweis)
+- **"90 %"-Hook (Titel/videos.csv):** KZ IG 1.617 (n=7) vs 866 (n=41); KZ TT 252 (n=7) vs 305 (n=33); RT TT 1.244 (n=8) vs 722 (n=26); RT IG 1.394 (n=8) vs 1.864 (n=26). Keine einheitliche Richtung -> kein Effekt erkennbar. Verzerrt, weil die 90-%-Serie 19.-21.11. lief, also vor den Einbrüchen.
+- **Länge (<45 / 45-54 / >=55 s):** KZ TT 423 (n=12) / 238 (n=9) / 293 (n=19); RT TT 1.251 (n=14) / 715 (n=6) / 551 (n=14); RT IG 1.038 (n=14) / 1.936 (n=6) / 2.138 (n=14). TikTok: eher kurz vorn, IG RT: eher lang vorn. KZ IG >=55 s nur 173 (n=17), aber das sind die 96-98-s-Videos vom 22.-25.11. in der IG-Einschränkung -> nicht auswertbar.
+- **Typ H vs A:** KZ IG H 1.857 (n=11) vs A 224 (n=5); KZ TT 255 (n=11) vs 274 (n=5); RT TT 1.199 (n=4) vs 1.140 (n=2). Nur IG-KZ-Unterschied, dort Datum-verzerrt.
+- **Auffälliger Name:** KZ TT ja 254 (n=10) vs nein 272 (n=8), Kommentare 1 vs 2 (Median): kein Signal. KZ YT ja 845 (n=9) vs nein 20 (n=8) hängt an Datum/Slot.
+- **Erstes Bild:** Figur zuerst vs Bild zuerst je n=2-3, nicht auswertbar.
+- **Uhrzeit:** TikTok KZ 279-320 in allen Slots (n=6-13), RT TT 611-871: kein Unterschied. KZ IG 14-18 Uhr 280 (n=9) vs <=9 Uhr 1.871 (n=13): Datum-verzerrt.
+- **Rätselart "Wer lügt"/Täter:** RT TT 1.716 (n=8) vs 722 (n=26) Hinweis auf Vorteil, KZ TT 254 (n=8) vs 310 (n=32) nicht.
+- **Kommentare:** insgesamt gering (Median 0-3). Spitzen RT IG 18 (Hotel Wer lügt, 17.11.), KZ TT 12 (Schornstein, 15.11.). Name-Effekt auf Kommentare nicht erkennbar (RT TT Namen-Videos 1-3 Kommentare).
+
+## Vorschläge für nächste Woche (nur Vorschlag, Diyar entscheidet)
+1. RT TikTok Absturz klären: 2 Tage nur 3 Videos statt 6 (Abstand >=4 h) und vergleichen, ob die 4-30-View-Videos Verteilungs-Test oder Überposten sind.
+2. KZ TikTok Konto-Test: 1 Rätsel, das bei RT >1.500 lief (Portrait, Pie), identisch auf KZ morgens und abends -> trennt Rätsel von Konto.
+3. KZ Instagram: 28.11.-Videos nach 72 h prüfen; wenn weiter ca. 150, 3 Tage ausschließlich <45-s-Videos (Länge als Variable, ohne Datumsverzerrung).
+
+(Merkmale in videos.csv sind für ca. 60 % der Videos leer: Typ H/A, Hook-Art, erstes Bild bitte bei Gelegenheit nachtragen, damit sonntags n>=8 je Gruppe erreicht wird.)
+
+---
+
+## Vorherige Auswertung (Stand 22.11.2026, Snapshots Metricool)
 
 ## Wichtigste Hinweise (Zahlen = Median Views, n = Videos; Altersunterschiede nicht ausgeglichen -> Hinweis, kein Beweis)
 - **Knobelzeit TikTok sinkt:** 08.-12.11. 908 (n=10) · 13.-16.11. 864 (n=14) · 17.-19.11. 338 (n=12) · 20.-21.11. 227 (n=8). Die Videos vom 17.11. waren nach 1 Tag bei ca. 260-390 und liegen jetzt kaum höher: kein reiner Alterseffekt.
