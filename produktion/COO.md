@@ -188,3 +188,11 @@ Takt: ab Sa 28.11. 2–3 pro Tag in die RT-Slots, parallel ES (1/Tag). Damit sin
 - Offen für Di 1.12.: KZ 14:00 und RT 12:00 (neues Rätsel DE/EN) → Runde 30.11.
 - Kommentare: Browser-Tools nicht verbunden (Desktop-App offline) → Runde nachholen, sobald verbunden.
 - ElevenLabs 58.843 + 700 / Linie 04.12. ≤ 94.000.
+
+## 29.11. Entscheidungen (Telefonat Diyar)
+- TikTok = Kanal für Deutschland (Konten zeigen nur deutschem Publikum). RT/ES wachsen über YouTube + Instagram. Kein TikTok Promote, keine VPN-Tricks.
+- RT 3 Posts/Tag: 3. Post = EN-Backlog-Remake, nur YouTube + Instagram (TikTok drosselt ab 3/Tag). Start 29.11. 21:00 mit RT 055 Bridge (Backlog #2). Alte Quellen fehlen → jedes Remake ist ein Neubau.
+- Folge-Satz kurz VOR dem Countdown in jedes neue Video: DE „Folg uns, wenn du das schaffst.“ / EN „Follow if you're smart enough to solve this.“ / ES entsprechend.
+- Facebook: Diyar legt 3 Seiten an (KZ, RT, ES), verknüpft mit IG und Metricool → danach jedes Reel auch auf Facebook.
+- 2 freie Metricool-Slots: (1) Portugiesisch/Brasilien (Remakes, 1/Tag), (2) neuer DE-Kanal „Mit KI eine Firma neben dem Job bauen“ (Journey ab Tag 1, echte Zahlen, Diyars geklonte Stimme). Verkauf erst später (Vorlagen/Paket via Gumroad).
+- Buch-Launch 1.12. evtl. später, kein Druck.
