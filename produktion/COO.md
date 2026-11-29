@@ -180,3 +180,11 @@ Takt: ab Sa 28.11. 2–3 pro Tag in die RT-Slots, parallel ES (1/Tag). Damit sin
 - Jede Runde ALLE neuen IG/YT-Kommentare in Metricool beantworten, alle 3 Brands.
 - Achtung Inbox-Filter: Der Filter-Button schaltet zwischen DMs und Kommentaren. Nur zählen, wenn die Liste wirklich Kommentare zeigt (bei KZ steht dann nicht "jayantcreates", bei RT nicht nur "stealth.mode.savings"). Am 27.11. um 15 Uhr hatte ich bei RT fälschlich "nichts Neues" gemeldet, weil die Liste noch nicht geladen war → 5 Kommentare erst um 21 Uhr beantwortet.
 - 28.11. Tagesscan-Befunde: (1) Tresor DE/EN (KZ #068, RT Safe_v2, live seit 27.11.) – Audio nennt in der Lösung zuerst falsch "drei, eins, eins, zwei, zwei, eins" (311221), dann richtig "drei eins, zwei zwei, eins eins"; Bild zeigt korrekt 312211. Gepostet, nicht mehr editierbar → vor jedem Repost Lösungssatz neu vertonen. Regel: Ziffernfolgen im Skript immer paarweise/als Ziffern gegenprüfen. (2) ES TikTok: 2 Posts, 0 Views nach 12+ h → Konto-Status in TikTok Studio prüfen (Einschränkung/Prüfung?). (3) Trend-Ideen: "Zweiten überholt = Platz 2", "10 Kerzen, 3 ausgeblasen".
+
+## 29.11. Tagesrunde (Spar-Modus wegen Claude-Kontingent)
+- Puls 29.11.: Gesamt 340,7K (+36,6K), DE 193,6K, EN 142,9K, ES 4,2K. ES-TikTok weiter 0 Plays → Diyar prüft TikTok Studio.
+- ES 006 Caballos (Pferde-Remake, 700 Zeichen) gebaut, geprüft, eingeplant Di 1.12. 20:30.
+- RT Horses von Mo 18:00 auf Di 06:00 verschoben (Mo RT jetzt 2 Posts).
+- Offen für Di 1.12.: KZ 14:00 und RT 12:00 (neues Rätsel DE/EN) → Runde 30.11.
+- Kommentare: Browser-Tools nicht verbunden (Desktop-App offline) → Runde nachholen, sobald verbunden.
+- ElevenLabs 58.843 + 700 / Linie 04.12. ≤ 94.000.
