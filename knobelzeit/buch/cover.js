@@ -13,7 +13,7 @@ let html=`<!doctype html><html><head><meta charset="utf-8"><style>${fonts}
 .spine{position:absolute;left:${173.2}mm;top:0;width:${spine}mm;height:${H}mm;background:#1E1E1E}
 .front{position:absolute;left:${173.2+spine}mm;top:0;width:${173.2}mm;height:${H}mm}
 .front svg{width:100%;height:100%;display:block}
-.sp{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(90deg);white-space:nowrap;font:700 ${Math.min(5.2,spine*0.62).toFixed(2)}mm Poppins;color:#fff;letter-spacing:.5mm}
+.sp{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(90deg);white-space:nowrap;font:700 ${Math.min(5.2,spine-3.6).toFixed(2)}mm Poppins;color:#fff;letter-spacing:.5mm}
 .sp b{color:#F6C431;font-weight:700}
 .back h2{font:700 8.4mm/1.15 Poppins;color:#1E1E1E;margin-bottom:5mm}.fin{font-style:normal!important;font-weight:700!important;font-family:Poppins!important;font-size:4.2mm!important}
 .back p{font:italic 500 4.7mm/1.42 Lora;color:#1E1E1E;margin-bottom:4mm}
@@ -29,7 +29,7 @@ ${VAR==='B'?'<div class="mini"><div class="ml">PROBIER ES AUS</div><div class="m
 <p>Mit zwei Tipps pro Fall, ausführlichen Lösungen, einem Punktesystem und deiner eigenen Ermittlerakte wird jede Seite zu einer neuen Herausforderung. Und am Ende wartet der große Meisterfall.</p>
 <p class="fin">Für clevere Köpfe, neugierige Kinder und die ganze Familie. Schlag Herrn Brandts Notizbuch auf. Das nächste Rätsel wartet bereits!</p>
 <div class="soc">Mehr Rätsel jeden Tag: <b>Knobelzeit</b> auf TikTok, YouTube und Instagram</div></div>
-<div class="logo">KNOBEL<b>ZEIT</b></div><div class="age">Für die ganze Familie · ab 10 Jahren</div><div class="bar"></div>
+<div class="logo">KNOBEL<b>ZEIT</b></div><div class="age">Für die ganze Familie · ab 10 Jahren</div>
 <div class="spine"><div class="sp">KNOBEL<b>ZEIT</b> &nbsp;·&nbsp; 67 Krimi- und Logikrätsel</div></div>
 <div class="front" id="front"></div></div>
 <script>window.BW=${bw}</script><script>${S('figs2.js')}</script><script>${S('bg.js')}</script><script>${S('scenes.js')}</script>
