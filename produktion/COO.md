@@ -229,3 +229,5 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Pferde v3 (06:35) statt Neubau-Budget; PT 002 Retrato (Portrait-PT, 619 Zeichen) → heute 23:00.
 - Offen Di 1.12.: KZ 14:00 + RT 12:00 (Detektiv-Zweiteiler-Test), PT 1/Tag; Mi 2.12. komplett → Runde 1.12.
 - ElevenLabs 59.805/197.197 (Linie 04.12. ≤ 94k).
+
+- 30.11. Kommentar-Regel: Jede Runde pro Marke die Liste "All" komplett prüfen (nicht nur Unread/Unresolved – Unread verliert Einträge, sobald geöffnet). Ziel: in jedem Gespräch ist unsere Antwort die letzte. Alles beantworten, auch Witze/Politik (neutral, mit Humor zurück zum Rätsel). Nur Beleidigungen/Rassismus ignorieren.
