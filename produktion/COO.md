@@ -222,3 +222,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 
 ## Claude-Kontingent (Diyar 29.11.)
 - Wochenreset Sa 05:00. Stand So 29.11. 21:47: 29 %. Budget ~13 %/Tag: Morgenrunde 8–10 % (Zahlen, Kommentare nur Text/JS ohne Screenshots, 1–2 Videos, bevorzugt Übertragungen), ~3 % Puffer. Große Projekte (Langvideo, EN-Neubauten, Screening) nach Reset.
+- 30.11. 06:00 Diyar: Pferde-Grafik (PT live) sehr schlecht (Vater auf Pferdekopf, Reiter/Namensschilder überlappen). Layout neu: Bahnen 490 px getrennt, Vater rechts neben Bahn, Namensschilder über Reitern, Sprechblase über Vater, Zieleinlauf vor Pfosten. DE/EN/ES v2 gerendert, geprüft, Metricool-Posts Di 1.12. getauscht. PRÜFREGEL: Contact-Sheet zusätzlich auf Überlappungen Figur/Figur/Schild prüfen. Großprojekt nach Reset: gezeichnetes Asset-Set (Menschen, Tiere, Fahrzeuge).
