@@ -224,3 +224,8 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Wochenreset Sa 05:00. Stand So 29.11. 21:47: 29 %. Budget ~13 %/Tag: Morgenrunde 8–10 % (Zahlen, Kommentare nur Text/JS ohne Screenshots, 1–2 Videos, bevorzugt Übertragungen), ~3 % Puffer. Große Projekte (Langvideo, EN-Neubauten, Screening) nach Reset.
 - 30.11. 06:00 Diyar: Pferde-Grafik (PT live) sehr schlecht (Vater auf Pferdekopf, Reiter/Namensschilder überlappen). Layout neu: Bahnen 490 px getrennt, Vater rechts neben Bahn, Namensschilder über Reitern, Sprechblase über Vater, Zieleinlauf vor Pfosten. DE/EN/ES v2 gerendert, geprüft, Metricool-Posts Di 1.12. getauscht. PRÜFREGEL: Contact-Sheet zusätzlich auf Überlappungen Figur/Figur/Schild prüfen. Großprojekt nach Reset: gezeichnetes Asset-Set (Menschen, Tiere, Fahrzeuge).
 - 30.11. 06:35 Pferde v3: Reiter = Stamm-Figuren (CAST tom/lars, Vater = hans, Freund = peter) per fig(), unten am Sattel abgeschnitten + Bein über Pferdeflanke; Pferde neu gezeichnet (Körperform, Hals, Kopf mit Auge/Nüstern/Ohr, Mähne, Schweif, Hufe, Sattel+Steigbügel). REGEL: NIE eigene Primitiv-Menschen zeichnen, immer CAST über fig(); Tiere/Objekte im Stil der CAST (Kontur 7–8, zwei Töne).
+
+## 30.11. Tagesrunde (Spar-Modus)
+- Pferde v3 (06:35) statt Neubau-Budget; PT 002 Retrato (Portrait-PT, 619 Zeichen) → heute 23:00.
+- Offen Di 1.12.: KZ 14:00 + RT 12:00 (Detektiv-Zweiteiler-Test), PT 1/Tag; Mi 2.12. komplett → Runde 1.12.
+- ElevenLabs 59.805/197.197 (Linie 04.12. ≤ 94k).
