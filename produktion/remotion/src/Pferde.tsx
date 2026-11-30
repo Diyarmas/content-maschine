@@ -33,10 +33,10 @@ const Pferde:React.FC<{lang:'de'|'en'|'es'|'pt'}>=({lang})=>{
   const race1=t>=s(8)?eio(cl((t-s(8))/(e(8)-s(8)+.3))):0;
   const race2=t>=s(17)?eio(cl((t-s(17))/(e(18)-s(17)))):0;
   const reset=t>=s(14);
-  const hx=reset?230+520*race2:230+slow+race1*480*(t<s(9)?1:0);
-  const hx2=reset?230+490*race2:230+slow*.9+race1*460*(t<s(9)?1:0);
+  const hx=reset?300+380*race2:300+slow+race1*400*(t<s(9)?1:0);
+  const hx2=reset?300+360*race2:300+slow*.9+race1*380*(t<s(9)?1:0);
   const swap=t>=s(15)+.3?eio(cl((t-s(15)-.3)/.9)):0;
-  const LA=1180,LB=1560;
+  const LA=1150,LB=1640;
   const ra=LA+(LB-LA)*swap, rb=LB+(LA-LB)*swap;
   const sp=(t>=s(8)&&t<s(9))||(t>=s(17)&&t<e(18))?1:t>=s(5)&&t<s(8)?.15:0;
   const dayN=t>=s(5)&&t<s(8)?Math.min(30,1+Math.floor((t-s(5))*4)):0;
@@ -48,18 +48,18 @@ const Pferde:React.FC<{lang:'de'|'en'|'es'|'pt'}>=({lang})=>{
     <path d="M0 760 Q270 640 540 740 Q810 640 1080 760 L1080 900 L0 900Z" fill="#7fbf6a" stroke={N} strokeWidth={6}/>
     <g transform="translate(160 640)"><rect x={-90} y={-60} width={180} height={150} fill="#c0392b" stroke={N} strokeWidth={7}/><path d="M-110 -60 L0 -150 L110 -60Z" fill="#8a2a20" stroke={N} strokeWidth={7}/><rect x={-30} y={20} width={60} height={70} fill="#fff" stroke={N} strokeWidth={5}/></g>
     <rect y={880} width={1080} height={1040} fill="#9fd07a"/>
-    <rect y={1240} width={1080} height={20} fill="#fff" opacity={.7}/><rect y={1620} width={1080} height={20} fill="#fff" opacity={.7}/>
-    <rect x={930} y={950} width={26} height={800} fill="#fff" stroke={N} strokeWidth={5}/>
-    {[...Array(10)].map((_,i)=><rect key={i} x={930} y={950+i*80} width={26} height={40} fill={N}/>)}
+    <rect y={1372} width={1080} height={18} fill="#fff" opacity={.7}/><rect y={1862} width={1080} height={18} fill="#fff" opacity={.7}/>
+    <rect x={930} y={950} width={26} height={910} fill="#fff" stroke={N} strokeWidth={5}/>
+    {[...Array(10)].map((_,i)=><rect key={i} x={930} y={950+i*91} width={26} height={45} fill={N}/>)}
     {tag(943,920,X.goal,Y,N,40)}
-    {t<s(5)&&fig(360,1100,'dad_'+lang,DAD,X.dad,1.15,{look:6})}
+    {t<s(5)&&fig(720,1100,'dad_'+lang,DAD,X.dad,1.15,{look:-6})}
     {t>=s(7)&&t<s(8)+.4&&fig(620,1090,'fr_'+lang,FR,'',1.0,{look:-6})}
     {t>=s(7)&&t<s(8)&&bubble(620,470,['…'],PB(t,s(7),.3),90)}
-    {t>=s(3)&&t<e(4)+.5&&bubble(560,560,X.rule,PB(t,s(3),.3),66,-200)}
+    {t>=s(3)&&t<e(4)+.5&&bubble(600,420,X.rule,PB(t,s(3),.3),66,-120)}
     {horse(hx,LA+80,'#8a5a32','#3d7ea6',t,sp)}{horse(hx2,LB+80,'#f2efe8','#e63946',t,sp)}
     {rider((reset?hx:hx)-10+(reset?(hx2-hx)*swap:0),ra-10,'#3d7ea6','#f1c7a3','#3b2a20')}
     {rider((reset?hx2:hx2)-10+(reset?(hx-hx2)*swap:0),rb-10,'#e63946','#e0a77f','#1a1a1a')}
-    {tag(hx-10+(reset?(hx2-hx)*swap:0),ra+180,X.a,'#3d7ea6','#fff',34)}{tag(hx2-10+(reset?(hx-hx2)*swap:0),rb+180,X.b,'#e63946','#fff',34)}
+    {tag(hx-10+(reset?(hx2-hx)*swap:0),ra-250,X.a,'#3d7ea6','#fff',34)}{tag(hx2-10+(reset?(hx-hx2)*swap:0),rb-250,X.b,'#e63946','#fff',34)}
     {dayN>0&&tag(800,1120,X.day+' '+dayN,'#fff',N,48)}
     </g>
     {t>=s(9)&&t<s(14)&&qb(t,540,800,1.2)}
