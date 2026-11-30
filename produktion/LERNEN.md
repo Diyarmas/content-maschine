@@ -10,3 +10,9 @@
 - Ursache-Verdacht: KI-Kennzeichnung fehlte (isAigc/isAiGenerated/isAiGeneratedContent standen bei allen Posts auf false, Standardwert). Seit 23.11. 09:00 alle geplanten Posts auf true, Pflicht in ROLLEN.md. Widerspruch muss Diyar in der App einlegen.
 - Instagram DE stark: Rätsel 21.11. 1.4K-2.0K, 20.11. bis 2.2K; IG EN: 22.11. Hüte 2.8K, 88 Uhren 2.6K. Instagram ist aktuell der Haupttreiber (52% der Views).
 - Link-mal-rechts-Videos: DE IG ~145, EN IG 2.4K-2.8K -> sprachabhängig. DE YT 20.11. 19:05 nur 11 Views.
+
+## 30.11. IG-Reels-Auswertung (Metricool Nov 1–29)
+- Kommentar-Treiber: Wer-lügt mit „1, 2 oder 3“ (Mias Handy 25 K, Papagei, Hotel-RT 18 K) und Entweder-oder (Zahnrad).
+- Höchste Durchschau-Rate (ViewRate) bei Story mit Einsatz/Wette im Hook: RT Mönch 79,6 %, Goldkette 78,7 %, Hüte 76,9 %, Schornstein 76,6 %; KZ Goldkette 75,4 %, 30 Grad 73,9 %.
+- Schwach auf IG: reine Querdenk-„Was ist passiert?“-Rätsel (Auto/Hotel, Goldfische, Ballon, Fliege): oft nur 140–300 Views, Ø-Watch 0:08–0:12, kaum Kommentare.
+- ENTSCHEIDUNG: Mix ab 1.12.: ~50 % Wer-lügt (1/2/3), ~30 % Entweder-oder visuell, ~20 % Story-Klassiker mit Wette; Querdenk-„Was ist passiert?“ höchstens 1×/Woche.
