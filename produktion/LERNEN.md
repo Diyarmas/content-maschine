@@ -16,3 +16,10 @@
 - Höchste Durchschau-Rate (ViewRate) bei Story mit Einsatz/Wette im Hook: RT Mönch 79,6 %, Goldkette 78,7 %, Hüte 76,9 %, Schornstein 76,6 %; KZ Goldkette 75,4 %, 30 Grad 73,9 %.
 - Schwach auf IG: reine Querdenk-„Was ist passiert?“-Rätsel (Auto/Hotel, Goldfische, Ballon, Fliege): oft nur 140–300 Views, Ø-Watch 0:08–0:12, kaum Kommentare.
 - ENTSCHEIDUNG: Mix ab 1.12.: ~50 % Wer-lügt (1/2/3), ~30 % Entweder-oder visuell, ~20 % Story-Klassiker mit Wette; Querdenk-„Was ist passiert?“ höchstens 1×/Woche.
+
+## 01.12. Tagesscan (IG/FB Metricool Nov 1-30)
+- ES wächst auf IG (10,7K, ~doppelt zum Vortag) und FB (2.715 Views) -> FB ist für ES der stärkste neue Hebel: ES-Archiv konsequent auf FB nachziehen.
+- RT IG sehr konstant (fast alle Reels 1-2,8K), KZ IG zweigeteilt (seit 22.11. ca. die Hälfte der Reels bei 120-200 Views, Rest 1-2K) – kein Uhrzeit-Muster erkennbar; beobachten.
+- Laterale „Was ist passiert?“-Rätsel weiter schwach (Goldfisch 126/276, Ballon 201/278) -> Regel max. 1/Woche bestätigt.
+- Starke IG-Kommentartreiber: Wer-lügt mit 1/2/3, klare Zahl-/Entweder-oder-Fragen (Hilbert 89 K., Fluss 82, Papagei 78, Hüte 73, Löffel 71, Monster-See 50).
+- Wettbewerber zeigen Lösung im Video (wie wir); Folgen-Köder-Quiz ohne Lösung erreicht viel (rtselwissen 46K) – unser Quiz-Test „3 Fangfragen“ mit Lösung passt.
