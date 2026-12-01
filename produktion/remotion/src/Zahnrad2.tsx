@@ -1,13 +1,17 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,cl,eio,PB,FONT,sents,cards,countdown,stamp,qb,tag,fig,cam,flash,vign} from './kit';
-import WD from './w_zahnrad2_de.json'; import WE from './w_zahnrad2_en.json';
+import WD from './w_zahnrad2_de.json'; import WE from './w_zahnrad2_en.json'; import WS from './w_zahnrad2_es.json'; import WP from './w_zahnrad2_pt.json';
 // Zahnrad Teil 2: Räder 1-3 greifen ineinander, offener Riemen 3->4 (keine Umkehr), 4-5 greifen. Rad 1 CW -> Rad 5 CCW -> Eimer HOCH.
 const L:any={
  de:{W:WD,name:'OPA OTTO',sol:'LÖSUNG',done:'HOCH!',cw:'IM UHRZEIGERSINN',belt:'RIEMEN',
   cards:{0:['TEIL 2 –','MIT HAKEN!'],1:['3 ZAHNRÄDER','GREIFEN INEINANDER'],2:['RAD 3 → RIEMEN','→ RAD 4 → RAD 5'],3:['EIMER RECHTS','AN RAD 5'],4:['RAD 1 DREHT','IM UHRZEIGERSINN'],5:['HOCH ODER','RUNTER?'],12:['ACHTUNG:','DER RIEMEN!'],13:['RIEMEN DREHT','NICHT UM'],15:['SEIL WIRD','AUFGEWICKELT']}},
  en:{W:WE,name:'GRANDPA FRANK',sol:'ANSWER',done:'UP!',cw:'CLOCKWISE',belt:'BELT',
   cards:{0:['PART 2 –','WITH A CATCH!'],1:['3 GEARS','LOCKED TOGETHER'],2:['GEAR 3 → BELT','→ GEAR 4 → GEAR 5'],3:['BUCKET ON THE','RIGHT OF GEAR 5'],4:['GEAR 1 TURNS','CLOCKWISE'],5:['UP OR','DOWN?'],12:['WATCH OUT:','THE BELT!'],13:['A BELT DOES','NOT REVERSE'],15:['THE ROPE','WINDS UP']}},
+ es:{W:WS,name:'ABUELO RAMÓN',sol:'SOLUCIÓN',done:'¡SUBE!',cw:'SENTIDO DEL RELOJ',belt:'CORREA',
+  cards:{0:['2ª PARTE –','¡CON TRAMPA!'],1:['3 ENGRANAJES','ENCAJADOS'],2:['3 → CORREA','→ 4 → 5'],3:['CUBO A LA','DERECHA DEL 5'],4:['EL 1 GIRA EN','SENTIDO DEL RELOJ'],5:['¿SUBE O','BAJA?'],12:['¡OJO:','LA CORREA!'],13:['LA CORREA','NO INVIERTE'],15:['LA CUERDA','SE ENROLLA']}},
+ pt:{W:WP,name:'VÔ ZÉ',sol:'SOLUÇÃO',done:'SOBE!',cw:'SENTIDO HORÁRIO',belt:'CORREIA',
+  cards:{0:['PARTE 2 –','COM PEGADINHA!'],1:['3 ENGRENAGENS','ENCAIXADAS'],2:['3 → CORREIA','→ 4 → 5'],3:['BALDE À DIREITA','DA ENGRENAGEM 5'],4:['A 1 GIRA NO','SENTIDO HORÁRIO'],5:['SOBE OU','DESCE?'],12:['ATENÇÃO:','A CORREIA!'],13:['CORREIA NÃO','INVERTE O GIRO'],15:['A CORDA','SE ENROLA']}},
 };
 const OPA={n:'',c:'#6a4c93',hair:'bald',hc:'#ddd',skin:'#f1c7a3',h:500,beard:'#ddd',glasses:1};
 // Mittenabstand 180 = Außenradius 100 + Fußkreis 80 -> Zähne greifen sichtbar
@@ -15,7 +19,7 @@ const GX=[280,446,612,612,778],GY=[640,710,640,1060,1130],GR=100,TE=12,DIR=[1,-1
 const COL=['#e76f51','#2a9d8f','#e9c46a','#3d7ea6','#e63946'];
 const gearPath=()=>{let d='';for(let i=0;i<TE*2;i++){const a0=i/(TE*2)*Math.PI*2,a1=(i+1)/(TE*2)*Math.PI*2,r=i%2?GR*.8:GR;d+=(i?'L':'M')+(Math.cos(a0)*r).toFixed(1)+' '+(Math.sin(a0)*r).toFixed(1)+'L'+(Math.cos(a1)*r).toFixed(1)+' '+(Math.sin(a1)*r).toFixed(1);}return d+'Z';};
 const GP=gearPath();
-const Zahnrad2:React.FC<{lang:'de'|'en'}>=({lang})=>{
+const Zahnrad2:React.FC<{lang:'de'|'en'|'es'|'pt'}>=({lang})=>{
   const f=useCurrentFrame(),t=f/30,X=L[lang],S=sents(X.W),s=(k:number)=>S[k].a,e=(k:number)=>S[k].b;const dur=(X.W as any).duration;
   const sol=s(10),solved=t>=s(11);
   const spin1=t>=s(4)&&t<s(5)+.5?(t-s(4))*40:0;
@@ -64,3 +68,5 @@ const Zahnrad2:React.FC<{lang:'de'|'en'}>=({lang})=>{
 };
 export const Zahnrad2DE:React.FC=()=><Zahnrad2 lang="de"/>;
 export const Zahnrad2EN:React.FC=()=><Zahnrad2 lang="en"/>;
+export const Zahnrad2ES:React.FC=()=><Zahnrad2 lang="es"/>;
+export const Zahnrad2PT:React.FC=()=><Zahnrad2 lang="pt"/>;
