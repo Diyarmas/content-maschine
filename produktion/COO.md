@@ -235,3 +235,5 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 01.12. Runde: ES Caballos v4 (Lösung „¡Intercambiad caballos!“ = 2 Wörter, Hook verspricht 2 Wörter – bei Übersetzungen Zahlen im Hook gegen Übersetzung prüfen). PT 003 Domingo (Sonntag-Template pt). Kommissar Brandt Fall #1 „Schnee“ Zweiteiler DE/EN: Teil 1 1.12. (RT 12:00, KZ 14:00), Teil 2 2.12. gleiche Zeiten. Schnee.tsx: Figuren ab Start sichtbar (keine leeren Szenen), Rollen-Text dunkel auf Schnee. Tagesrunden 2.–8.12. 08:47 als send_later gesetzt.
 
 - 01.12. REGEL (Diyar): Keine Zweiteiler mehr – jedes Rätsel wird IM SELBEN Video aufgelöst (die meisten sehen nur ein Video). Schnee/Regen zu je einem Video zusammengeschnitten (Teil 1 bis vor „Auflösung morgen“ + Teil 2).
+
+- 01.12 15:40: Alle Brandt-Zweiteiler zu Einzelvideos (Auflösung am Ende) zusammengeschnitten + in Metricool getauscht (Schnee DE/EN, Regen DE/EN/ES/PT). Fr 4.12 voll: Ei+Parkplatz in allen 4 Sprachen. Offen: Fr 20:00 KZ/RT, Sa.
