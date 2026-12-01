@@ -231,3 +231,5 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - ElevenLabs 59.805/197.197 (Linie 04.12. ≤ 94k).
 
 - 30.11. Kommentar-Regel: Jede Runde pro Marke die Liste "All" komplett prüfen (nicht nur Unread/Unresolved – Unread verliert Einträge, sobald geöffnet). Ziel: in jedem Gespräch ist unsere Antwort die letzte. Alles beantworten, auch Witze/Politik (neutral, mit Humor zurück zum Rätsel). Nur Beleidigungen/Rassismus ignorieren.
+
+- 01.12. Runde: ES Caballos v4 (Lösung „¡Intercambiad caballos!“ = 2 Wörter, Hook verspricht 2 Wörter – bei Übersetzungen Zahlen im Hook gegen Übersetzung prüfen). PT 003 Domingo (Sonntag-Template pt). Kommissar Brandt Fall #1 „Schnee“ Zweiteiler DE/EN: Teil 1 1.12. (RT 12:00, KZ 14:00), Teil 2 2.12. gleiche Zeiten. Schnee.tsx: Figuren ab Start sichtbar (keine leeren Szenen), Rollen-Text dunkel auf Schnee. Tagesrunden 2.–8.12. 08:47 als send_later gesetzt.
