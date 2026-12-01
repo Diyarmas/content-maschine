@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,eio,PB,P,FONT,CAST,sents,cards,countdown,stamp,qb,num,tag,fig,cam,flash,vign,bubble} from './kit';
-import WD from './w_sonntag_de.json'; import WE from './w_sonntag_en.json';
+import WD from './w_sonntag_de.json'; import WE from './w_sonntag_en.json'; import WP from './w_sonntag_pt.json';
 const L={
  de:{W:WD,names:['GRETA','HANS','ANNA','FRIEDRICH'],roles:['KÖCHIN','GÄRTNER','ZIMMERMÄDCHEN','BUTLER'],cal:'SONNTAG',sol:'LÖSUNG',done:'SONNTAG = KEINE POST!',nopost:'SONNTAGS KEINE POST',
   say:{5:['FRÜHSTÜCK','GEMACHT'],7:['ROSEN','GEGOSSEN'],9:['BETTEN','GEMACHT'],11:['POST AUS DEM','BRIEFKASTEN GEHOLT']},
@@ -9,10 +9,13 @@ const L={
  en:{W:WE,names:['MARGARET','GEORGE','LUCY','CHARLES'],roles:['COOK','GARDENER','MAID','BUTLER'],cal:'SUNDAY',sol:'ANSWER',done:'SUNDAY = NO POST!',nopost:'NO POST ON SUNDAYS',
   say:{5:['MAKING','BREAKFAST'],7:['WATERING','THE ROSES'],9:['MAKING','THE BEDS'],11:['FETCHING','THE POST']},
   cards:{0:['ONE IS LYING –','THE DAY GIVES IT AWAY'],1:['SUNDAY,','8 A.M.'],2:['DIAMOND','STOLEN!'],3:['DETECTIVE','MILLER ASKS'],12:['WHO IS','LYING?'],18:['CHARLES,','THE BUTLER!'],19:['IT IS','SUNDAY'],20:['NO POST','ON SUNDAYS'],21:['HE WAS IN','THE STUDY']}},
+ pt:{W:WP,names:['DONA ROSA','SEU ZÉ','ANA','AUGUSTO'],roles:['COZINHEIRA','JARDINEIRO','ARRUMADEIRA','MORDOMO'],cal:'DOMINGO',sol:'SOLUÇÃO',done:'DOMINGO = SEM CARTAS!',nopost:'DOMINGO SEM CORREIO',
+  say:{5:['FAZENDO O','CAFÉ'],7:['REGANDO','AS ROSAS'],9:['ARRUMANDO','AS CAMAS'],11:['PEGANDO AS','CARTAS']},
+  cards:{0:['UM ESTÁ MENTINDO –','O DIA ENTREGA'],1:['DOMINGO,','8 DA MANHÃ'],2:['DIAMANTE','ROUBADO!'],3:['O DELEGADO','PERGUNTA'],12:['QUEM ESTÁ','MENTINDO?'],18:['AUGUSTO,','O MORDOMO!'],19:['É','DOMINGO'],20:['DOMINGO','SEM CORREIO'],21:['ELE ESTAVA NO','ESCRITÓRIO']}},
 };
 const B=[{n:'',c:'#ffffff',hair:'bun',hc:'#b5651d',skin:'#f1c7a3',h:480},{n:'',c:'#6a994e',hair:'short',hc:'#6b4226',skin:'#e0a77f',h:510,cap:'#386641'},{n:'',c:'#1d2540',hair:'ponytail',hc:'#e8c25a',skin:'#f6d2b5',h:470},{n:'',c:'#222',hair:'bald',hc:'#888',skin:'#f1c7a3',h:520}];
 const XS=[135,405,675,945];
-const Sonntag:React.FC<{lang:'de'|'en'}>=({lang})=>{
+const Sonntag:React.FC<{lang:'de'|'en'|'pt'}>=({lang})=>{
   const f=useCurrentFrame(),t=f/30,X=L[lang],S=sents(X.W),s=(k:number)=>S[k].a,e=(k:number)=>S[k].b;const dur=(X.W as any).duration;
   const sol=s(17),solved=t>=s(18),q=t>=s(12)&&t<s(18);
   const talk=Object.entries(X.say).find(([k])=>t>=s(+k)-.1&&t<e(+k)+.4);
@@ -35,7 +38,7 @@ const Sonntag:React.FC<{lang:'de'|'en'}>=({lang})=>{
        {i===3&&<g opacity={op} transform={`translate(${XS[3]} ${1580+bob}) scale(1.28)`}><rect x={50} y={-230} width={70} height={46} fill="#fff" stroke={N} strokeWidth={5}/><path d="M50 -230 l35 24 l35 -24" stroke={N} strokeWidth={4} fill="none"/></g>}
       </g>;})}
     </g>
-    {[0,1,2,3].map(i=>show(i)&&<g key={'n'+i}>{num(XS[i],1650,i+1,solved&&i===3,44)}{tag(XS[i],1755,X.names[i],solved&&i!==3?'#bbb':'#fff',N,lang==='en'&&i===0?32:38)}<text x={XS[i]} y={1840} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={lang==='de'&&i===2?26:32} fill="#fff">{X.roles[i]}</text></g>)}
+    {[0,1,2,3].map(i=>show(i)&&<g key={'n'+i}>{num(XS[i],1650,i+1,solved&&i===3,44)}{tag(XS[i],1755,X.names[i],solved&&i!==3?'#bbb':'#fff',N,(lang==='en'||lang==='pt')&&i===0?32:38)}<text x={XS[i]} y={1840} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={(lang==='de'||lang==='pt')&&i===2?26:32} fill="#fff">{X.roles[i]}</text></g>)}
     {q&&<g>{XS.map((x,i)=><g key={'q'+i}>{qb(t,x,860,.9)}</g>)}</g>}
     {talk&&bubble(Math.min(Math.max(XS[(+talk[0]-5)/2],250),830),780,talk[1],PB(t,s(+talk[0])-.1,.3),58)}
     {t>=s(20)&&t<e(21)+.3&&tag(540,1000,X.nopost,R,'#fff',56)}
@@ -50,3 +53,4 @@ const Sonntag:React.FC<{lang:'de'|'en'}>=({lang})=>{
 };
 export const SonntagDE:React.FC=()=><Sonntag lang="de"/>;
 export const SonntagEN:React.FC=()=><Sonntag lang="en"/>;
+export const SonntagPT:React.FC=()=><Sonntag lang="pt"/>;
