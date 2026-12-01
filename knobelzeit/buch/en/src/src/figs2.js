@@ -188,7 +188,7 @@ function person(o){
   s+='';
   return s+'</g>'}
 
-// Hund (Dackel / Bello)
+// Hund (Dackel / Buddy)
 function dog(x,y,sc,o){o=o||{};let s=`<g transform="translate(${x} ${y}) scale(${(o.flip?-1:1)*sc} ${sc})">`;
   const c=o.c||G4;
   if(o.kind==='bello'){ // zottelig
@@ -281,3 +281,4 @@ if(!window.BW){const W='#F6F0E0',K='#2A2420',CC={
 function fig(k,x,y,extra){return person(Object.assign({},F[k],{x:x,y:y},extra||{}))}
 function avatar(k){const o=F[k];const v=o.av||[-64,-308,128,128];
   return `<svg viewBox="${v.join(' ')}" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">${person(Object.assign({},o,{x:0,y:0,h:300,armL:'down',armR:'down',items:[],look:0,tilt:0,mood:o.mood==='laugh'?'laugh':(o.mood==='grumpy'?'grumpy':'happy')}))}</svg>`}
+;F.raj=F.kemal;F.dev=F.can;F.holly=F.zeynep;F.george=F.mehmet;F.edith=F.hilde;F.maggie=F.greta;F.liam=F.lars;F.bill=F.hans;F.priya=Object.assign({},F.ayse,{skin:'c'});F.anika=Object.assign({},F.defne,{skin:'c'});F.jack=F.emre;F.oscar=F.igor;F.victor=F.dragan;F.sarah=F.elif;F.lily=F.lea;F.sam=F.ali;F.josh=F.jonas;F.summers=F.sommer;F.cashier=F.kassierer;F.kay=F.kuno;F.bors=F.bodo;F.host=F.moderator;

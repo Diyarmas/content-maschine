@@ -13,7 +13,7 @@ WS['55']=()=>{const N={k:[170,150,'Kiosk'],m:[830,150,'Market'],b:[420,360,'Bake
   E2.forEach(([a,b,m])=>{const A=N[a],B=N[b];s+=(a==='k'&&b==='h')?L(`M${A[0]} ${A[1]} Q150 640 ${B[0]} ${B[1]}`,6,G3):L(`M${A[0]} ${A[1]} L${B[0]} ${B[1]}`,6,G3)});
   E2.forEach(([a,b,m])=>{const A=N[a],B=N[b],x=(a==='k'&&b==='h')?255:(A[0]+B[0])/2,y=(a==='k'&&b==='h')?446:(A[1]+B[1])/2;s+=`<rect x="${x-52}" y="${y-22}" width="104" height="44" rx="10" fill="#fff" stroke="${INK}" stroke-width="3"/>`+T(x,y+9,m+' Min.',{s:23,w:700,font:'Poppins'})});
   Object.values(N).forEach(([x,y,t])=>{s+=`<g transform="translate(${x} ${y})"><circle r="54" fill="${YEL}" stroke="${INK}" stroke-width="4"/>`+T(0,10,{Kiosk:'K',Market:'M',Bakery:'B',Station:'S'}[t],{s:30,w:700,font:'Poppins'})+`</g>`+T(x,y+88,t,{s:26,w:700,font:'Poppins'})});
-  let tl='';const x0=260,x1=950,rows=['Heike','Luigi','Dieter','Anna'];
+  let tl='';const x0=260,x1=950,rows=['Holly','Luigi','Raj','Anna'];
   for(let m=0;m<=30;m++){const x=x0+(x1-x0)*m/30;tl+=L(`M${x} 66 v${m%5?10:22}`,m%5?1.8:3)+(m%5===0?T(x,50,'9:45 9:50 9:55 10:00 10:05 10:10 10:15'.split(' ')[m/5],{s:17,w:700,font:'Poppins'}):'')}
   rows.forEach((r,i)=>{const y=110+i*66;tl+=T(x0-20,y+22,r,{s:24,w:700,font:'Poppins',a:'end'})+`<rect x="${x0}" y="${y}" width="${x1-x0}" height="44" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`});
   const xk=x0+(x1-x0)*15/30;tl+=L(`M${xk} 70 V378`,4,INK)+`<rect x="${xk-78}" y="382" width="156" height="34" rx="8" fill="${INK}"/>`+T(xk,406,'10:00 kiosk',{s:20,w:700,font:'Poppins',c:'#fff'});
@@ -24,7 +24,7 @@ WS['58']=()=>{let s='';for(let i=0;i<3;i++){const y=30+i*210;s+=`<rect x="10" y=
    +['left heavier','right heavier','level'].map((t,j)=>`<rect x="${420+j*185}" y="${y+138}" width="22" height="22" fill="#fff" stroke="${INK}" stroke-width="3"/>`+T(448+j*185,y+156,t,{s:19,a:'start'})).join('')}
   let balls='';for(let i=0;i<12;i++)balls+=C(80+i*76,60,28,G2,3.6)+T(80+i*76,70,String(i+1),{s:24,w:700,font:'Poppins'});
   return `<div class="h2 sm">Your Weighing Log</div><div class="sub">Three weighings, then you must know.</div>`+wsv(1000,120,balls)+wsv(1000,650,s)+notesBox(48,'WHAT FOLLOWS?')};
-WS['59']=()=>{const names=['Mr Sommer','Grandma Greta','Heike','Dragan'],stands=['Stall 1','Stall 2','Stall 3','Stall 4'],waren=['Clock','Lamp','Teddy','Records'],preise=['€5','€10','€15','€20'];
+WS['59']=()=>{const names=['Mr Summers','Grandma Maggie','Holly','Victor'],stands=['Stall 1','Stall 2','Stall 3','Stall 4'],waren=['Clock','Lamp','Teddy','Records'],preise=['€5','€10','€15','€20'];
   let s='';[0,1,2,3].forEach(i=>{const x=30+i*240;s+=stall(x+110,330,1.18,{c:[G3,G5,G4,G2][i]})+`<rect x="${x+20}" y="120" width="180" height="70" rx="6" fill="#fff" stroke="${INK}" stroke-width="3.2"/>`+L(`M${x+36} 146 h148 M${x+36} 168 h148`,2.4,G3)+T(x+110,60,'Stall '+(i+1),{s:28,w:700,font:'Poppins'})});
   const cols=[].concat(stands,waren,preise);const groups=[[names,0],[stands,4],[waren,8]];
   let t=`<table class="lg2"><tr><th class="e"></th>${cols.map((c,i)=>`<th class="cv${i===3||i===7?' gr':''}"><div>${c}</div></th>`).join('')}</tr>`;
@@ -41,12 +41,12 @@ WS['67']=()=>{let h=`<rect width="1000" height="540" fill="${G0}"/>`;
    +L('M930 330 v-70 M974 330 v-70',7,G5)+T(952,382,'Garden gate',{s:16,font:'Poppins',w:700,c:G5})
    +car(330,500,.78,{c:G3})+T(330,528,'Car (in front of house)',{s:17,font:'Poppins',w:700,c:G5});
   const ph=(x,y,t,cap,inner)=>`<g transform="translate(${x} ${y}) rotate(${(x%3)-1.2})"><rect x="6" y="8" width="190" height="220" fill="${INK}" opacity=".15"/><rect width="190" height="220" fill="#fff" stroke="${INK}" stroke-width="3.2"/><rect x="12" y="12" width="166" height="150" fill="${G1}" stroke="${INK}" stroke-width="2.4"/>${inner}`+T(95,196,t,{s:26,w:700,font:'Poppins'})+T(95,216,cap,{s:12,c:G5,font:'Poppins',w:700})+`</g>`;
-  const ph1=ph(30,20,'15:10','Emre · cake',`<g transform="translate(95 130)">${cakeP(0,0,.9,{})}</g>`);
-  const ph2=ph(260,20,'15:25','Emre · garden',`<g transform="translate(60 150)"><g transform="scale(.3)">${grill(60,0,1)}</g></g>`+`<g transform="translate(120 160) scale(.2)">${fig('luigi',0,0,{h:300})}</g>`);
-  const ph3=ph(490,20,'15:35','Emre · garden gate',`<g transform="translate(95 160) scale(.2)">${fig('kemal',0,0,{h:320})}</g>`+`<g transform="translate(40 160)">${bag(0,0,.8)}</g>`);
-  const ph4=ph(720,20,'15:50','Emre · garden',`<g transform="translate(55 160) scale(.15)">${fig('kemal',0,0,{h:320})}</g><g transform="translate(90 160) scale(.15)">${fig('luigi',0,0,{h:320})}</g><g transform="translate(125 160) scale(.15)">${fig('zeynep',0,0,{h:320})}</g>`);
+  const ph1=ph(30,20,'15:10','Jack · cake',`<g transform="translate(95 130)">${cakeP(0,0,.9,{})}</g>`);
+  const ph2=ph(260,20,'15:25','Jack · garden',`<g transform="translate(60 150)"><g transform="scale(.3)">${grill(60,0,1)}</g></g>`+`<g transform="translate(120 160) scale(.2)">${fig('luigi',0,0,{h:300})}</g>`);
+  const ph3=ph(490,20,'15:35','Jack · garden gate',`<g transform="translate(95 160) scale(.2)">${fig('kemal',0,0,{h:320})}</g>`+`<g transform="translate(40 160)">${bag(0,0,.8)}</g>`);
+  const ph4=ph(720,20,'15:50','Jack · garden',`<g transform="translate(55 160) scale(.15)">${fig('kemal',0,0,{h:320})}</g><g transform="translate(90 160) scale(.15)">${fig('luigi',0,0,{h:320})}</g><g transform="translate(125 160) scale(.15)">${fig('zeynep',0,0,{h:320})}</g>`);
   let tl='';const x0=240,x1=960;for(let m=0;m<=60;m+=5){const x=x0+(x1-x0)*m/60;tl+=L(`M${x} 70 v14`,2.6)+T(x,52,m===60?'16:00':'15:'+String(m).padStart(2,'0'),{s:15,w:700,font:'Poppins'})}
-  ['Dieter','Luigi','Heike','Emre'].forEach((r,i)=>{const y=100+i*58;tl+=T(x0-16,y+30,r,{s:23,w:700,font:'Poppins',a:'end'})+`<rect x="${x0}" y="${y}" width="${x1-x0}" height="40" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`});
+  ['Raj','Luigi','Holly','Jack'].forEach((r,i)=>{const y=100+i*58;tl+=T(x0-16,y+30,r,{s:23,w:700,font:'Poppins',a:'end'})+`<rect x="${x0}" y="${y}" width="${x1-x0}" height="40" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`});
   [10,25,35,50].forEach(m=>{const x=x0+(x1-x0)*m/60;tl+=`<rect x="${x-26}" y="280" width="52" height="28" rx="7" fill="#F6C431" stroke="${INK}" stroke-width="2.4"/>`+T(x,300,'Photo',{s:15,w:700,font:'Poppins'})});
   [20,40].forEach(m=>{const x=x0+(x1-x0)*m/60;tl+=L(`M${x} 78 V330`,4,INK)+`<rect x="${x-80}" y="336" width="160" height="34" rx="8" fill="${INK}"/>`+T(x,360,'Stairs creak',{s:19,w:700,font:'Poppins',c:'#fff'})});
   return `<div class="h2 sm">House, Photos and Timeline</div><div style="width:62%;margin:0 auto">${wsv(1000,540,h)}</div>`+`<div style=\"width:88%;margin:0 auto\">${wsv(1000,250,ph1+ph2+ph3+ph4)}</div>`+`<div style="width:70%;margin:0 auto">${wsv(1000,390,tl)}</div>`};

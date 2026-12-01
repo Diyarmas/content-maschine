@@ -14,7 +14,7 @@
    "ANNA",
    "BEN",
    "CARLA",
-   "OMA HILDE"
+   "OMA EDITH"
   ],
   "task": "Wer hat das Stück gegessen?",
   "tip1": "161",
@@ -23,7 +23,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Oma Hilde hat einen Schokoladenkuchen zum Abkühlen auf die Fensterbank gestellt. Zehn Minuten später fehlt ein großes Stück. In der Küche waren nur Anna, Ben und Carla."
+    "text": "Oma Edith hat einen Schokoladenkuchen zum Abkühlen auf die Fensterbank gestellt. Zehn Minuten später fehlt ein großes Stück. In der Küche waren nur Anna, Ben und Carla."
    },
    {
     "t": "stmts",
@@ -58,10 +58,10 @@
   "hint": false,
   "title": "Scherben im Wohnzimmer",
   "bet": [
-   "LEA",
+   "LILY",
    "TOM",
    "MAX",
-   "MAMA ELIF"
+   "MAMA SARAH"
   ],
   "task": "Wer hat die Vase zerbrochen, und woran erkennst du das?",
   "tip1": "358",
@@ -70,13 +70,13 @@
   "body": [
    {
     "t": "p",
-    "text": "Im Wohnzimmer von Familie Yılmaz stehen drei Vasen: eine rote, eine grüne und eine blaue. Als Mama Elif nach Hause kommt, liegt eine davon in Scherben auf dem Boden. Sie fegt alles zusammen, wirft die Scherben weg und stellt die beiden heilen Vasen sicherheitshalber in den Schrank. Dann ruft sie die Kinder in die Küche und fragt nur: „Wer von euch hat die Vase kaputt gemacht?\""
+    "text": "Im Wohnzimmer von Familie Walker stehen drei Vasen: eine rote, eine grüne und eine blaue. Als Mama Sarah nach Hause kommt, liegt eine davon in Scherben auf dem Boden. Sie fegt alles zusammen, wirft die Scherben weg und stellt die beiden heilen Vasen sicherheitshalber in den Schrank. Dann ruft sie die Kinder in die Küche und fragt nur: „Wer von euch hat die Vase kaputt gemacht?\""
    },
    {
     "t": "stmts",
     "rows": [
      [
-      "Lea",
+      "Lily",
       "„Ich war den ganzen Nachmittag in meinem Zimmer und hab Hausaufgaben gemacht.\""
      ],
      [
@@ -101,9 +101,9 @@
   "hint": false,
   "title": "Wer hat den Döner nicht bezahlt?",
   "bet": [
-   "DIETER",
-   "JAN",
-   "ALI",
+   "RAJ",
+   "DEV",
+   "SAM",
    "PETER",
    "LUIGI"
   ],
@@ -114,18 +114,18 @@
   "body": [
    {
     "t": "p",
-    "text": "Freitagabend, Dieters Dönerladen ist rappelvoll. Dieter steht am Grill, an der Kasse steht heute sein Neffe Jan. Als Jan kurz in den Keller geht, um Ayran zu holen, ist an Tisch 4 ein Döner gegessen und nicht bezahlt. An Tisch 4 saßen Ali, Peter und Luigi. Luigi, der Pizzabäcker von gegenüber, springt gerade auf und rennt hinaus. Herr Brandt hört sich um:"
+    "text": "Freitagabend, Dieters Dönerladen ist rappelvoll. Raj steht am Grill, an der Kasse steht heute sein Neffe Dev. Als Dev kurz in den Keller geht, um Lassi zu holen, ist an Tisch 4 ein Döner gegessen und nicht bezahlt. An Tisch 4 saßen Sam, Peter und Luigi. Luigi, der Pizzabäcker von gegenüber, springt gerade auf und rennt hinaus. Herr Brandt hört sich um:"
    },
    {
     "t": "stmts",
     "rows": [
      [
-      "Ali",
+      "Sam",
       "„Ich hab bar bezahlt. Hier ist mein Kassenbon.\""
      ],
      [
       "Peter",
-      "„Ich hab vorhin bei Jan ganz normal mit Karte gezahlt.\""
+      "„Ich hab vorhin bei Dev ganz normal mit Karte gezahlt.\""
      ],
      [
       "Luigi (ruft von draußen)",
@@ -154,17 +154,17 @@
   "hint": false,
   "title": "Stromausfall in der Lindenstraße",
   "bet": [
-   "HANS",
+   "BILL",
    "HERR BRANDT"
   ],
-  "task": "Warum glaubt Herr Brandt Hans nicht?",
+  "task": "Warum glaubt Herr Brandt Bill nicht?",
   "tip1": "385",
   "tip2": "316",
   "classic": false,
   "body": [
    {
     "t": "p",
-    "text": "An jeder Haustür in der Lindenstraße hängt ein Zettel der Stadtwerke: „Mittwoch von 19 bis 21 Uhr kein Strom in der ganzen Lindenstraße.\" Am Mittwoch um 20 Uhr wird im Hinterhof ein Moped gestohlen. Hans wohnt in der Lindenstraße und sagt: „Um acht saß ich zu Hause vorm Fernseher und hab Fußball geguckt. 2:1 ist es ausgegangen, ein Wahnsinnsspiel!\""
+    "text": "An jeder Haustür in der Lindenstraße hängt ein Zettel der Stadtwerke: „Mittwoch von 19 bis 21 Uhr kein Strom in der ganzen Lindenstraße.\" Am Mittwoch um 20 Uhr wird im Hinterhof ein Moped gestohlen. Bill wohnt in der Lindenstraße und sagt: „Um acht saß ich zu Hause vorm Fernseher und hab Fußball geguckt. 2:1 ist es ausgegangen, ein Wahnsinnsspiel!\""
    }
   ]
  },
@@ -178,7 +178,7 @@
   "hint": false,
   "title": "Omas Fahrradschloss",
   "bet": [
-   "OMA HILDE",
+   "OMA EDITH",
    "ANNA"
   ],
   "task": "Wie lautet die Zahl?",
@@ -188,7 +188,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Oma Hilde hat die Zahl für ihr Fahrradschloss vergessen. Zum Glück hat sie einen Zettel, so geschrieben, dass ein Dieb die Zahl nicht sofort erkennt:"
+    "text": "Oma Edith hat die Zahl für ihr Fahrradschloss vergessen. Zum Glück hat sie einen Zettel, so geschrieben, dass ein Dieb die Zahl nicht sofort erkennt:"
    },
    {
     "t": "p",
@@ -207,9 +207,9 @@
   "title": "Dunkelheit im Tunnel",
   "bet": [
    "CARLA",
-   "LARS",
+   "LIAM",
    "PETER",
-   "EMRE"
+   "JACK"
   ],
   "task": "Wer lügt?",
   "tip1": "326",
@@ -224,7 +224,7 @@
     "t": "stmts",
     "rows": [
      [
-      "Lars",
+      "Liam",
       "„Ich hab geschlafen, wie die ganze Fahrt schon.\""
      ],
      [
@@ -232,7 +232,7 @@
       "„Ich war auf der Toilette, gleich am Ende des Wagens.\""
      ],
      [
-      "Emre",
+      "Jack",
       "„Ich hab die ganze Zeit aus dem Fenster geschaut. Die Berge waren traumhaft!\""
      ]
     ]
@@ -293,8 +293,8 @@
   "hint": false,
   "title": "Eis in der Hitze",
   "bet": [
-   "OMA HILDE",
-   "MEHMET",
+   "OMA EDITH",
+   "GEORGE",
    "CARLA",
    "HERR BRANDT"
   ],
@@ -305,13 +305,13 @@
   "body": [
    {
     "t": "p",
-    "text": "Sommerfest in Oma Hildes Garten, 34 Grad im Schatten. Um 15 Uhr verschwindet Omas Geldbörse vom Gartentisch. Um 15:20 Uhr kommt Mehmet, der im Haus nebenan wohnt, durchs Gartentor und stellt eine Eispackung aus Pappe auf den Tisch."
+    "text": "Sommerfest in Oma Hildes Garten, 34 Grad im Schatten. Um 15 Uhr verschwindet Omas Geldbörse vom Gartentisch. Um 15:20 Uhr kommt George, der im Haus nebenan wohnt, durchs Gartentor und stellt eine Eispackung aus Pappe auf den Tisch."
    },
    {
     "t": "stmts",
     "rows": [
      [
-      "Mehmet",
+      "George",
       "„Ich komme direkt von der Eisdiele am Bahnhof. Zwanzig Minuten zu Fuß, in der prallen Sonne!\""
      ],
      [
@@ -368,8 +368,8 @@
   "hint": false,
   "title": "Der nasse Regenschirm",
   "bet": [
-   "IGOR",
-   "LARS",
+   "OSCAR",
+   "LIAM",
    "HERR BRANDT"
   ],
   "task": "Wer sagt nicht die Wahrheit?",
@@ -385,11 +385,11 @@
     "t": "stmts",
     "rows": [
      [
-      "Igor (sitzt am Lesetisch, neben ihm lehnt sein Schirm in einer Pfütze)",
+      "Oscar (sitzt am Lesetisch, neben ihm lehnt sein Schirm in einer Pfütze)",
       "„Ich sitze seit ein Uhr hier und lese. Ich war keine Minute draußen.\""
      ],
      [
-      "Lars (tropfnass, ohne Schirm)",
+      "Liam (tropfnass, ohne Schirm)",
       "„Ich bin eben erst aus dem Bus gestiegen und hier reingerannt.\""
      ]
     ]
@@ -408,23 +408,23 @@
   "hint": true,
   "title": "Grüße aus Mallorca",
   "bet": [
-   "DRAGAN",
-   "MEHMET",
+   "VICTOR",
+   "GEORGE",
    "HERR BRANDT"
   ],
-  "task": "Warum glaubt Herr Brandt Dragan nicht?",
+  "task": "Warum glaubt Herr Brandt Victor nicht?",
   "tip1": "261",
   "tip2": "208",
   "classic": false,
   "body": [
    {
     "t": "p",
-    "text": "Am Mittwoch wird in München Mehmets Lieferfahrrad gestohlen. Dragan, sein Nachbar, war schon öfter verdächtig. „Ich war die ganze Woche auf Mallorca\", sagt Dragan. „Am Mittwoch hab ich dir sogar eine Karte geschickt!\" Mehmet holt die Postkarte und dreht sie um."
+    "text": "Am Mittwoch wird in München Mehmets Lieferfahrrad gestohlen. Victor, sein Nachbar, war schon öfter verdächtig. „Ich war die ganze Woche auf Mallorca\", sagt Victor. „Am Mittwoch hab ich dir sogar eine Karte geschickt!\" George holt die Postkarte und dreht sie um."
    },
    {
     "t": "ill",
     "kind": "hint",
-    "text": "Vorderseite: Strandfoto „Grüße aus Palma\". Rückseite: „Grüße aus Palma! Dein Dragan\", oben rechts eine Briefmarke der Deutschen Post, Stempel „Briefzentrum 80 · Mittwoch\"."
+    "text": "Vorderseite: Strandfoto „Grüße aus Palma\". Rückseite: „Grüße aus Palma! Dein Victor\", oben rechts eine Briefmarke der Deutschen Post, Stempel „Briefzentrum 80 · Mittwoch\"."
    }
   ]
  },
@@ -440,7 +440,7 @@
   "bet": [
    "LUIGI",
    "BEN",
-   "LEA",
+   "LILY",
    "TOM"
   ],
   "task": "Wie viele Stücke hatte Ben wirklich?",
@@ -450,7 +450,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Luigi schneidet eine Pizza in 8 Stücke für Ben, Lea und Tom. Am Ende ist kein Stück übrig. Luigi hat zugeschaut und weiß zwei Dinge sicher: Lea hat genau 2 Stücke gegessen. Und Ben hat doppelt so viele genommen wie Tom."
+    "text": "Luigi schneidet eine Pizza in 8 Stücke für Ben, Lily und Tom. Am Ende ist kein Stück übrig. Luigi hat zugeschaut und weiß zwei Dinge sicher: Lily hat genau 2 Stücke gegessen. Und Ben hat doppelt so viele genommen wie Tom."
    },
    {
     "t": "stmts",
@@ -475,9 +475,9 @@
   "hint": false,
   "title": "Der Hund, der nicht bellte",
   "bet": [
-   "OMA GRETA",
+   "OMA MAGGIE",
    "BRUNO (DACKEL)",
-   "LARS",
+   "LIAM",
    "MIA",
    "FRANK"
   ],
@@ -488,13 +488,13 @@
   "body": [
    {
     "t": "p",
-    "text": "Bruno, Oma Gretas Dackel, bellt jeden an, der nicht zur Familie gehört. Sogar Lars, den Paketboten, der seit fünf Jahren jeden Tag kommt. Heute Nacht um zwei wird Gretas Gießkanne aus Kupfer aus dem Garten geklaut. Greta lag wach und sagt: „Bruno hat keinen Mucks gemacht.\" Drei Leute waren in der Nacht in der Straße unterwegs:"
+    "text": "Bruno, Oma Gretas Dackel, bellt jeden an, der nicht zur Familie gehört. Sogar Liam, den Paketboten, der seit fünf Jahren jeden Tag kommt. Heute Nacht um zwei wird Gretas Gießkanne aus Kupfer aus dem Garten geklaut. Maggie lag wach und sagt: „Bruno hat keinen Mucks gemacht.\" Drei Leute waren in der Nacht in der Straße unterwegs:"
    },
    {
     "t": "list",
     "kind": "bul",
     "items": [
-     "Lars, der Paketbote, auf dem Heimweg vom Nachtdienst.",
+     "Liam, der Paketbote, auf dem Heimweg vom Nachtdienst.",
      "Mia, die neue Nachbarin, die Bruno noch nie getroffen hat.",
      "Frank, Gretas Sohn, der jedes Wochenende zu Besuch kommt."
     ]
@@ -513,17 +513,17 @@
   "hint": true,
   "title": "Scherben auf dem Rasen",
   "bet": [
-   "HANS",
+   "BILL",
    "HERR BRANDT"
   ],
-  "task": "Was stimmt an Hans' Geschichte nicht?",
+  "task": "Was stimmt an Bill' Geschichte nicht?",
   "tip1": "293",
   "tip2": "396",
   "classic": false,
   "body": [
    {
     "t": "p",
-    "text": "Hausmeister Hans ruft aufgeregt an: „Einbruch im Vereinsheim! Ein Dieb hat von draußen das Fenster eingeschlagen, ist eingestiegen und hat die neue Bohrmaschine geklaut!\" Herr Brandt schaut sich um. Im Fensterrahmen stecken noch ein paar Zacken. Herr Brandt sieht sich drinnen und draußen genau um."
+    "text": "Hausmeister Bill ruft aufgeregt an: „Einbruch im Vereinsheim! Ein Dieb hat von draußen das Fenster eingeschlagen, ist eingestiegen und hat die neue Bohrmaschine geklaut!\" Herr Brandt schaut sich um. Im Fensterrahmen stecken noch ein paar Zacken. Herr Brandt sieht sich drinnen und draußen genau um."
    },
    {
     "t": "ill",
@@ -542,7 +542,7 @@
   "hint": false,
   "title": "Das Busticket",
   "bet": [
-   "HEIKE",
+   "HOLLY",
    "HERR BRANDT"
   ],
   "task": "Was verrät das Ticket?",
@@ -552,7 +552,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Um 10:20 Uhr verschwindet am Rathaus eine Spendendose. Heike sagt: „Ich bin schon um zehn am Rathaus in die Linie 3 gestiegen und bis zur Endhaltestelle gefahren. Hier, mein Ticket!\" Auf dem Ticket ist ein Stempel vom Entwerter im Bus: „Linie 3 · Rathaus · 10:42\"."
+    "text": "Um 10:20 Uhr verschwindet am Rathaus eine Spendendose. Holly sagt: „Ich bin schon um zehn am Rathaus in die Linie 3 gestiegen und bis zur Endhaltestelle gefahren. Hier, mein Ticket!\" Auf dem Ticket ist ein Stempel vom Entwerter im Bus: „Linie 3 · Rathaus · 10:42\"."
    },
    {
     "t": "ill",
@@ -626,9 +626,9 @@
   "hint": false,
   "title": "Das Wechselgeld",
   "bet": [
-   "JAN",
+   "DEV",
    "BEN",
-   "DIETER"
+   "RAJ"
   ],
   "task": "Wie viel Wechselgeld bekommt Ben, und wer hat recht?",
   "tip1": "173",
@@ -637,7 +637,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Ben bestellt bei Jan einen Döner für 7,50 € und einen Ayran für 1,80 €. Er zahlt mit einem 20-Euro-Schein. Jan gibt ihm 9,70 € zurück. Ben protestiert. Jan sagt: „Stimmt doch genau!\" Dieter ruft vom Grill: „Rechnet doch mal nach!\""
+    "text": "Ben bestellt bei Dev einen Döner für 7,50 € und einen Lassi für 1,80 €. Er zahlt mit einem 20-Euro-Schein. Dev gibt ihm 9,70 € zurück. Ben protestiert. Dev sagt: „Stimmt doch genau!\" Raj ruft vom Grill: „Rechnet doch mal nach!\""
    }
   ]
  },
@@ -686,7 +686,7 @@
   "hint": false,
   "title": "Ein Brötchen zu wenig",
   "bet": [
-   "MEHMET",
+   "GEORGE",
    "BEN"
   ],
   "task": "Wie viele Brötchen fehlen?",
@@ -696,7 +696,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Bäcker Mehmet packt 12 Brötchen in eine Papiertüte. Jedes wiegt 60 Gramm, die leere Tüte 10 Gramm. Ben trägt die Tüte allein zum Sportverein. Dort stellt sie der Trainer auf die Waage: 670 Gramm. „Ich hab nichts angerührt!\", sagt Ben mit vollen Backen."
+    "text": "Bäcker George packt 12 Brötchen in eine Papiertüte. Jedes wiegt 60 Gramm, die leere Tüte 10 Gramm. Ben trägt die Tüte allein zum Sportverein. Dort stellt sie der Trainer auf die Waage: 670 Gramm. „Ich hab nichts angerührt!\", sagt Ben mit vollen Backen."
    }
   ]
  },
@@ -710,17 +710,17 @@
   "hint": false,
   "title": "Drei volle Milchflaschen",
   "bet": [
-   "IGOR",
+   "OSCAR",
    "HERR BRANDT"
   ],
-  "task": "Warum glaubt Herr Brandt Igor nicht?",
+  "task": "Warum glaubt Herr Brandt Oscar nicht?",
   "tip1": "317",
   "tip2": "147",
   "classic": false,
   "body": [
    {
     "t": "p",
-    "text": "Auf dem Land bringt der Milchbauer jeden Morgen um sechs eine Flasche Milch vor jede Haustür. Igor holt seine immer gleich beim Aufstehen rein. Am Mittwoch wird beim Nachbarn das Fahrrad gestohlen. Am Freitag um zehn sagt Igor: „Ich bin die ganze Woche zu Hause. Am Mittwoch hab ich vom Fenster aus einen Mann mit blauer Jacke gesehen.\" Vor Igors Tür stehen drei volle Milchflaschen."
+    "text": "Auf dem Land bringt der Milchbauer jeden Morgen um sechs eine Flasche Milch vor jede Haustür. Oscar holt seine immer gleich beim Aufstehen rein. Am Mittwoch wird beim Nachbarn das Fahrrad gestohlen. Am Freitag um zehn sagt Oscar: „Ich bin die ganze Woche zu Hause. Am Mittwoch hab ich vom Fenster aus einen Mann mit blauer Jacke gesehen.\" Vor Igors Tür stehen drei volle Milchflaschen."
    }
   ]
  },
@@ -738,7 +738,7 @@
    "BEN",
    "CARLA",
    "TOM",
-   "OMA HILDE"
+   "OMA EDITH"
   ],
   "task": "Wer hat die Erdbeeren gegessen?",
   "tip1": "305",
@@ -747,7 +747,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Oma Hilde hat eine Schale Erdbeeren auf den Tisch gestellt. Ihre vier Gäste kommen nacheinander an. Als der zweite Gast kommt, ist die Schale schon leer. Wer als Erster da war, hat also alle Erdbeeren gegessen. Oma weiß nur noch:"
+    "text": "Oma Edith hat eine Schale Erdbeeren auf den Tisch gestellt. Ihre vier Gäste kommen nacheinander an. Als der zweite Gast kommt, ist die Schale schon leer. Wer als Erster da war, hat also alle Erdbeeren gegessen. Oma weiß nur noch:"
    },
    {
     "t": "list",
@@ -770,9 +770,9 @@
   "hint": false,
   "title": "Der Samstagsbus",
   "bet": [
-   "EMRE",
+   "JACK",
    "LUIGI",
-   "HEIKE"
+   "HOLLY"
   ],
   "task": "Wessen Alibi platzt?",
   "tip1": "323",
@@ -787,7 +787,7 @@
     "t": "stmts",
     "rows": [
      [
-      "Emre",
+      "Jack",
       "„Ich hab um 17:40 Uhr am Marktplatz den Bus Linie 7 genommen. Um 17:55 Uhr war ich am Bahnhof.\""
      ],
      [
@@ -795,7 +795,7 @@
       "„Ich stand ab 17 Uhr in meiner Pizzeria. Fragen Sie meine Gäste.\""
      ],
      [
-      "Heike",
+      "Holly",
       "„Samstags bin ich von 17 bis 18 Uhr mit meiner Tochter beim Kinderturnen.\""
      ]
     ]
@@ -874,9 +874,9 @@
   "min": 5,
   "double": false,
   "hint": false,
-  "title": "Kassensturz bei Dieter",
+  "title": "Kassensturz bei Raj",
   "bet": [
-   "DIETER"
+   "RAJ"
   ],
   "task": "Wie viele 2-Euro-Münzen lagen morgens im Fach, wie viele abends, und was hat der Dieb gemacht?",
   "tip1": "306",
@@ -885,7 +885,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Montag ist Ruhetag. Morgens zählt Dieter sein Münzfach: genau 20 Münzen, nur 1-Euro- und 2-Euro-Münzen, zusammen 31 Euro. Er schließt ab und geht. Abends zählt er noch einmal: wieder genau 20 Münzen, aber nur noch 27 Euro. Verkauft hat an diesem Tag niemand etwas."
+    "text": "Montag ist Ruhetag. Morgens zählt Raj sein Münzfach: genau 20 Münzen, nur 1-Euro- und 2-Euro-Münzen, zusammen 31 Euro. Er schließt ab und geht. Abends zählt er noch einmal: wieder genau 20 Münzen, aber nur noch 27 Euro. Verkauft hat an diesem Tag niemand etwas."
    }
   ]
  },
@@ -899,11 +899,11 @@
   "hint": false,
   "title": "Vier Bestellungen an Tisch 4",
   "bet": [
-   "ALI",
+   "SAM",
    "BEN",
    "CARLA",
-   "EMRE",
-   "DIETER"
+   "JACK",
+   "RAJ"
   ],
   "task": "Wer hat was bestellt, und wer ist ohne Bezahlen gegangen?",
   "tip1": "322",
@@ -912,7 +912,7 @@
   "body": [
    {
     "t": "p",
-    "text": "An Tisch 4 sitzen Ali, Ben, Carla und Emre. Jeder bestellt ein anderes Essen (Döner, Lahmacun, Falafel, Pide) und ein anderes Getränk (Ayran, Cola, Wasser, Tee). Einer ist gegangen, ohne zu bezahlen. Emre ist als Erster aufgesprungen, er hatte es auffällig eilig. Dieter weiß nur: „Es war der mit dem Wasser.\" Die Aushilfe erinnert sich:"
+    "text": "An Tisch 4 sitzen Sam, Ben, Carla und Jack. Jeder bestellt ein anderes Essen (Döner, Lahmacun, Falafel, Pide) und ein anderes Getränk (Lassi, Cola, Wasser, Tee). Einer ist gegangen, ohne zu bezahlen. Jack ist als Erster aufgesprungen, er hatte es auffällig eilig. Raj weiß nur: „Es war der mit dem Wasser.\" Die Aushilfe erinnert sich:"
    },
    {
     "t": "list",
@@ -920,9 +920,9 @@
     "items": [
      "Wer Falafel isst, trinkt Wasser.",
      "Ben isst weder Döner noch Falafel.",
-     "Carla trinkt Ayran.",
+     "Carla trinkt Lassi.",
      "Zur Pide gab es Tee.",
-     "Emre isst keine Pide und trinkt kein Wasser.",
+     "Jack isst keine Pide und trinkt kein Wasser.",
      "Zum Lahmacun gab es Cola."
     ]
    }
@@ -938,10 +938,10 @@
   "hint": false,
   "title": "Wer hat den Roller genommen?",
   "bet": [
-   "ALI",
+   "SAM",
    "MIA",
    "PETER",
-   "HEIKE"
+   "HOLLY"
   ],
   "task": "Wer hat den Roller genommen?",
   "tip1": "325",
@@ -956,19 +956,19 @@
     "t": "stmts",
     "rows": [
      [
-      "Ali",
+      "Sam",
       "„Mia war's.\""
      ],
      [
       "Mia",
-      "„Ali war's.\""
+      "„Sam war's.\""
      ],
      [
       "Peter",
       "„Mia war's.\""
      ],
      [
-      "Heike",
+      "Holly",
       "„Peter war's nicht.\""
      ]
     ]
@@ -987,7 +987,7 @@
   "hint": false,
   "title": "Die verflixten Gewürzdosen",
   "bet": [
-   "DIETER",
+   "RAJ",
    "HERR BRANDT"
   ],
   "task": "Aus welcher Dose probiert Herr Brandt, und wie geht es weiter?",
@@ -997,7 +997,7 @@
   "body": [
    {
     "t": "p",
-    "text": "In Dieters Küche stehen drei geschlossene Dosen. Auf der ersten steht „Chili\", auf der zweiten „Pfeffer\", auf der dritten „Chili & Pfeffer gemischt\". Dieter grinst: „Alle drei Schilder sind falsch. Du darfst aus genau einer Dose genau eine Prise nehmen und probieren. Dann sag mir, was in jeder Dose wirklich ist.\""
+    "text": "In Dieters Küche stehen drei geschlossene Dosen. Auf der ersten steht „Chili\", auf der zweiten „Pfeffer\", auf der dritten „Chili & Pfeffer gemischt\". Raj grinst: „Alle drei Schilder sind falsch. Du darfst aus genau einer Dose genau eine Prise nehmen und probieren. Dann sag mir, was in jeder Dose wirklich ist.\""
    }
   ]
  },
@@ -1012,16 +1012,16 @@
   "title": "Die alte SMS",
   "bet": [
    "BEN",
-   "OMA HILDE"
+   "OMA EDITH"
   ],
-  "task": "Wo will Oma Hilde Ben treffen?",
+  "task": "Wo will Oma Edith Ben treffen?",
   "tip1": "235",
   "tip2": "167",
   "classic": false,
   "body": [
    {
     "t": "p",
-    "text": "Oma Hilde hat noch ein Tastenhandy. Sie schickt Ben eine Nachricht, aber das Display ist kaputt. Ben sieht nur, welche Tasten sie gedrückt hat:"
+    "text": "Oma Edith hat noch ein Tastenhandy. Sie schickt Ben eine Nachricht, aber das Display ist kaputt. Ben sieht nur, welche Tasten sie gedrückt hat:"
    },
    {
     "t": "p",
@@ -1043,18 +1043,18 @@
   "hint": false,
   "title": "Kinokasse",
   "bet": [
-   "AYŞE",
-   "DEFNE",
+   "PRIYA",
+   "ANIKA",
    "KASSIERER"
   ],
-  "task": "Wie alt ist Defne? Dürfen die beiden rein?",
+  "task": "Wie alt ist Anika? Dürfen die beiden rein?",
   "tip1": "359",
   "tip2": "378",
   "classic": false,
   "body": [
    {
     "t": "p",
-    "text": "Ayşe will mit ihrer Tochter Defne einen Film ab 16 Jahren sehen. Der Kassierer zweifelt: „Ist sie überhaupt schon 16?\" Ayşe lacht: „Ich bin dreimal so alt wie sie. Und in sechzehn Jahren bin ich nur noch doppelt so alt.\""
+    "text": "Priya will mit ihrer Tochter Anika einen Film ab 16 Jahren sehen. Der Kassierer zweifelt: „Ist sie überhaupt schon 16?\" Priya lacht: „Ich bin dreimal so alt wie sie. Und in sechzehn Jahren bin ich nur noch doppelt so alt.\""
    }
   ]
  },
@@ -1068,7 +1068,7 @@
   "hint": false,
   "title": "Anruf nach New York",
   "bet": [
-   "DRAGAN",
+   "VICTOR",
    "HERR BRANDT"
   ],
   "task": "Was stimmt an Dragans Geschichte nicht?",
@@ -1078,7 +1078,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Ende November, ein Dienstag. Um 9 Uhr morgens wird in München Hans' Werkzeugkiste aus dem Keller geklaut. Dragan sagt: „Um neun hab ich mit meinem Cousin in New York telefoniert, eine Stunde lang. Er saß gerade beim Mittagessen in seiner Firma, das hat man gehört.\" Herr Brandt weiß: New York liegt im November sechs Stunden hinter München."
+    "text": "Ende November, ein Dienstag. Um 9 Uhr morgens wird in München Bill' Werkzeugkiste aus dem Keller geklaut. Victor sagt: „Um neun hab ich mit meinem Cousin in New York telefoniert, eine Stunde lang. Er saß gerade beim Mittagessen in seiner Firma, das hat man gehört.\" Herr Brandt weiß: New York liegt im November sechs Stunden hinter München."
    }
   ]
  },
@@ -1094,22 +1094,22 @@
   "hint": true,
   "title": "Die Uhr im Spiegel",
   "bet": [
-   "JAN",
+   "DEV",
    "HERR BRANDT"
   ],
-  "task": "Warum ist das Foto für Jan kein Alibi?",
+  "task": "Warum ist das Foto für Dev kein Alibi?",
   "tip1": "388",
   "tip2": "232",
   "classic": false,
   "body": [
    {
     "t": "p",
-    "text": "Um 9:40 Uhr wird im Fitnessstudio ein Spind aufgebrochen. Jan zeigt ein Foto: „Um 9:40 Uhr stand ich zu Hause vorm Badezimmerspiegel. Schau, die Uhr hinter mir zeigt genau 9:40!\" Auf dem Foto sieht man Jan im Spiegel. Hinter ihm hängt eine Uhr ohne Ziffern, nur mit Strichen."
+    "text": "Um 9:40 Uhr wird im Fitnessstudio ein Spind aufgebrochen. Dev zeigt ein Foto: „Um 9:40 Uhr stand ich zu Hause vorm Badezimmerspiegel. Schau, die Uhr hinter mir zeigt genau 9:40!\" Auf dem Foto sieht man Dev im Spiegel. Hinter ihm hängt eine Uhr ohne Ziffern, nur mit Strichen."
    },
    {
     "t": "ill",
     "kind": "hint",
-    "text": "Spiegelselfie. Hinter Jan im Spiegel die Uhr ohne Ziffern: kleiner Zeiger kurz vor der 10, großer Zeiger auf der 8, so wie man es im Spiegel sieht."
+    "text": "Spiegelselfie. Hinter Dev im Spiegel die Uhr ohne Ziffern: kleiner Zeiger kurz vor der 10, großer Zeiger auf der 8, so wie man es im Spiegel sieht."
    }
   ]
  },
@@ -1123,7 +1123,7 @@
   "hint": false,
   "title": "Das Zahlenschloss im Vereinsheim",
   "bet": [
-   "HANS",
+   "BILL",
    "ANNA"
   ],
   "task": "Wie lautet die Zahl?",
@@ -1133,7 +1133,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Das Zahlenschloss am Getränkeschrank hat drei verschiedene Ziffern. Hans hat die Zahl vergessen, aber Anna findet seinen Spickzettel:"
+    "text": "Das Zahlenschloss am Getränkeschrank hat drei verschiedene Ziffern. Bill hat die Zahl vergessen, aber Anna findet seinen Spickzettel:"
    },
    {
     "t": "stmts",
@@ -1170,7 +1170,7 @@
   "hint": false,
   "title": "Dieters Spieße",
   "bet": [
-   "DIETER",
+   "RAJ",
    "LUIGI"
   ],
   "task": "Hat Luigi recht? Wie geht das?",
@@ -1180,7 +1180,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Dieter will drei Spieße grillen. Auf seinen kleinen Grill passen nur zwei auf einmal. Jeder Spieß braucht auf jeder Seite 5 Minuten. Dieter: „Unter 20 Minuten geht das nicht.\" Luigi: „Wetten, dass ich es in 15 schaffe?\""
+    "text": "Raj will drei Spieße grillen. Auf seinen kleinen Grill passen nur zwei auf einmal. Jeder Spieß braucht auf jeder Seite 5 Minuten. Raj: „Unter 20 Minuten geht das nicht.\" Luigi: „Wetten, dass ich es in 15 schaffe?\""
    }
   ]
  },
@@ -1194,11 +1194,11 @@
   "hint": false,
   "title": "Der Wasserfleck",
   "bet": [
-   "GRETA",
+   "MAGGIE",
    "PETER",
-   "IGOR",
+   "OSCAR",
    "MIA",
-   "HANS"
+   "BILL"
   ],
   "task": "Wer hat den Wasserschaden verursacht?",
   "tip1": "158",
@@ -1207,16 +1207,16 @@
   "body": [
    {
     "t": "p",
-    "text": "In einem Haus mit fünf Stockwerken wohnt in jedem Stock genau eine Person. Bei Mia tropft Wasser von der Decke. Schuld ist also, wer direkt über ihr wohnt. Hans, der Hausmeister, weiß:"
+    "text": "In einem Haus mit fünf Stockwerken wohnt in jedem Stock genau eine Person. Bei Mia tropft Wasser von der Decke. Schuld ist also, wer direkt über ihr wohnt. Bill, der Hausmeister, weiß:"
    },
    {
     "t": "list",
     "kind": "num",
     "items": [
-     "Hans selbst wohnt im 1. Stock.",
-     "Greta wohnt zwei Stockwerke über Mia.",
+     "Bill selbst wohnt im 1. Stock.",
+     "Maggie wohnt zwei Stockwerke über Mia.",
      "Peter wohnt direkt über oder direkt unter Mia.",
-     "Peter wohnt weiter oben als Igor."
+     "Peter wohnt weiter oben als Oscar."
     ]
    }
   ]
@@ -1257,10 +1257,10 @@
   "hint": false,
   "title": "Wem gehört der Hund?",
   "bet": [
-   "HEIKE",
-   "JAN",
+   "HOLLY",
+   "DEV",
    "LUIGI",
-   "AYŞE"
+   "PRIYA"
   ],
   "task": "Wem gehört der Hund?",
   "tip1": "372",
@@ -1269,17 +1269,17 @@
   "body": [
    {
     "t": "p",
-    "text": "In einem anderen Haus mit vier Stockwerken wohnt in jedem Stock eine Person mit einem anderen Haustier: Hund, Katze, Papagei, Hamster. Im Treppenhaus ist Hans' neue Fußmatte zerkaut. Das kann nur der Hund gewesen sein."
+    "text": "In einem anderen Haus mit vier Stockwerken wohnt in jedem Stock eine Person mit einem anderen Haustier: Hund, Katze, Papagei, Hamster. Im Treppenhaus ist Bill' neue Fußmatte zerkaut. Das kann nur der Hund gewesen sein."
    },
    {
     "t": "list",
     "kind": "num",
     "items": [
-     "Heike hat eine Katze.",
-     "Heike wohnt im 4. Stock.",
+     "Holly hat eine Katze.",
+     "Holly wohnt im 4. Stock.",
      "Der Papagei wohnt im 1. Stock.",
-     "Luigi wohnt direkt über Jan.",
-     "Ayşe wohnt nicht im 1. Stock.",
+     "Luigi wohnt direkt über Dev.",
+     "Priya wohnt nicht im 1. Stock.",
      "Der Hamster wohnt direkt unter der Katze."
     ]
    }
@@ -1319,17 +1319,17 @@
   "hint": false,
   "title": "Sonnenuntergang auf der Zugspitze",
   "bet": [
-   "LARS",
+   "LIAM",
    "HERR BRANDT"
   ],
-  "task": "Was stimmt an Lars' Geschichte nicht?",
+  "task": "Was stimmt an Liam' Geschichte nicht?",
   "tip1": "127",
   "tip2": "284",
   "classic": false,
   "body": [
    {
     "t": "p",
-    "text": "An einem Sonntag Mitte Dezember wird am Abend in Lars' Nachbarschaft eingebrochen. Lars sagt: „Ich war den ganzen Sonntag auf der Zugspitze. Um sieben Uhr abends hab ich noch den Sonnenuntergang fotografiert, wunderschön! Danach bin ich erst runter.\""
+    "text": "An einem Sonntag Mitte Dezember wird am Abend in Liam' Nachbarschaft eingebrochen. Liam sagt: „Ich war den ganzen Sonntag auf der Zugspitze. Um sieben Uhr abends hab ich noch den Sonnenuntergang fotografiert, wunderschön! Danach bin ich erst runter.\""
    }
   ]
  },
@@ -1343,10 +1343,10 @@
   "hint": false,
   "title": "Die angebrannte Torte",
   "bet": [
-   "AYŞE",
+   "PRIYA",
    "LUIGI",
-   "MEHMET",
-   "OMA HILDE"
+   "GEORGE",
+   "OMA EDITH"
   ],
   "task": "Wer hat die angebrannte Torte mitgebracht? Und wer kam womit und brachte was?",
   "tip1": "260",
@@ -1361,9 +1361,9 @@
     "t": "list",
     "kind": "num",
     "items": [
-     "Mehmet bringt ausnahmsweise kein Brot mit.",
+     "George bringt ausnahmsweise kein Brot mit.",
      "Der Salat kam mit dem Fahrrad.",
-     "Ayşe kam mit dem Auto.",
+     "Priya kam mit dem Auto.",
      "Die Torte kam nicht mit dem Bus."
     ]
    }
@@ -1379,11 +1379,11 @@
   "hint": false,
   "title": "Das letzte Stück Käsesahne",
   "bet": [
-   "AYŞE",
-   "DEFNE",
-   "EMRE",
-   "MEHMET",
-   "OMA HILDE"
+   "PRIYA",
+   "ANIKA",
+   "JACK",
+   "GEORGE",
+   "OMA EDITH"
   ],
   "task": "Wer hat das Stück gegessen, und wer schwindelt?",
   "tip1": "221",
@@ -1398,26 +1398,26 @@
     "t": "stmts",
     "rows": [
      [
-      "Ayşe",
-      "„Mehmet war's nicht.\""
+      "Priya",
+      "„George war's nicht.\""
      ],
      [
-      "Emre",
-      "„Mehmet sagt die Wahrheit.\""
+      "Jack",
+      "„George sagt die Wahrheit.\""
      ],
      [
-      "Defne",
+      "Anika",
       "„Mama war's nicht.\""
      ],
      [
-      "Mehmet",
+      "George",
       "„Ich war's nicht.\""
      ]
     ]
    },
    {
     "t": "p",
-    "text": "Oma Hilde hat das Buffet aus der Küche beobachtet. Wer es war, hat sie nicht gesehen. Aber sie ist sich sicher: Genau einer von den vieren schwindelt."
+    "text": "Oma Edith hat das Buffet aus der Küche beobachtet. Wer es war, hat sie nicht gesehen. Aber sie ist sich sicher: Genau einer von den vieren schwindelt."
    }
   ]
  },
@@ -1484,7 +1484,7 @@
   "hint": false,
   "title": "Die Torte in acht Stücken",
   "bet": [
-   "OMA HILDE",
+   "OMA EDITH",
    "ANNA"
   ],
   "task": "Wie geht das?",
@@ -1494,7 +1494,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Oma Hilde will eine runde Torte mit nur drei geraden Schnitten in acht gleich große Stücke teilen. Die Stücke dürfen beim Schneiden nicht verschoben werden."
+    "text": "Oma Edith will eine runde Torte mit nur drei geraden Schnitten in acht gleich große Stücke teilen. Die Stücke dürfen beim Schneiden nicht verschoben werden."
    }
   ]
  },
@@ -1508,7 +1508,7 @@
   "hint": false,
   "title": "Die Kurtaxe",
   "bet": [
-   "MEHMET",
+   "GEORGE",
    "HERR BRANDT"
   ],
   "task": "Kann Mehmets Geschichte stimmen?",
@@ -1518,14 +1518,14 @@
   "body": [
    {
     "t": "p",
-    "text": "Am Samstagabend verschwindet aus dem Vereinsheim die Kasse des Kegelclubs. Mehmet ist sofort zur Stelle: „Ich war von Freitag bis Sonntag mit meiner Frau in Garmisch. Hier, die Hotelrechnung!\""
+    "text": "Am Samstagabend verschwindet aus dem Vereinsheim die Kasse des Kegelclubs. George ist sofort zur Stelle: „Ich war von Freitag bis Sonntag mit meiner Frau in Garmisch. Hier, die Hotelrechnung!\""
    },
    {
     "t": "box",
     "lines": [
      "<b>BEWEISSTÜCK</b>",
      "Hotel Alpenblick · Garmisch-Partenkirchen",
-     "Gast: Mehmet K. · 2 Personen · Anreise: Freitag",
+     "Gast: George K. · 2 Personen · Anreise: Freitag",
      "Doppelzimmer mit Frühstück ........ 118,00 €",
      "Kurbeitrag ........................... 7,00 €",
      "Summe ............................. 125,00 €",
@@ -1544,7 +1544,7 @@
      ],
      [
       "line",
-      "Gast: Mehmet K. · 2 Personen · Anreise: Freitag",
+      "Gast: George K. · 2 Personen · Anreise: Freitag",
       ""
      ],
      [
@@ -1583,8 +1583,8 @@
   "hint": true,
   "title": "Das Abreißkalenderblatt",
   "bet": [
-   "GRETA",
-   "JONAS",
+   "MAGGIE",
+   "JOSH",
    "HERR BRANDT"
   ],
   "task": "Was verrät der Kalender?",
@@ -1594,7 +1594,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Oma Greta war von Freitag bis Dienstag im Kurzurlaub. Ihren Wohnungsschlüssel hat nur ihr Enkel Jonas. Als sie am Dienstag zurückkommt, fehlen 50 Euro aus der Keksdose. Jonas: „Ich war die ganze Zeit nicht in deiner Wohnung.\" An Gretas Küchenwand hängt ein Abreißkalender. Greta reißt jeden Morgen das alte Blatt ab. Am Freitagmorgen hat sie das Blatt vom Donnerstag abgerissen und ist abgefahren. Herr Brandt sieht sich in der Küche um."
+    "text": "Oma Maggie war von Freitag bis Dienstag im Kurzurlaub. Ihren Wohnungsschlüssel hat nur ihr Enkel Josh. Als sie am Dienstag zurückkommt, fehlen 50 Euro aus der Keksdose. Josh: „Ich war die ganze Zeit nicht in deiner Wohnung.\" An Gretas Küchenwand hängt ein Abreißkalender. Maggie reißt jeden Morgen das alte Blatt ab. Am Freitagmorgen hat sie das Blatt vom Donnerstag abgerissen und ist abgefahren. Herr Brandt sieht sich in der Küche um."
    },
    {
     "t": "ill",
@@ -1613,8 +1613,8 @@
   "hint": false,
   "title": "Das Scanner-Protokoll",
   "bet": [
-   "LARS",
-   "GRETA",
+   "LIAM",
+   "MAGGIE",
    "HERR BRANDT"
   ],
   "task": "Was stimmt nicht?",
@@ -1624,7 +1624,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Greta wartet auf ein Paket. Laut Sendungsverfolgung wurde es um 10:05 Uhr „vor die Haustür gelegt\", aber da ist nichts. Paketbote Lars schwört: „Ich hab's um 10:05 Uhr selbst hingelegt.\" Herr Brandt lässt sich Lars' Scanner-Protokoll zeigen:"
+    "text": "Maggie wartet auf ein Paket. Laut Sendungsverfolgung wurde es um 10:05 Uhr „vor die Haustür gelegt\", aber da ist nichts. Paketbote Liam schwört: „Ich hab's um 10:05 Uhr selbst hingelegt.\" Herr Brandt lässt sich Liam' Scanner-Protokoll zeigen:"
    },
    {
     "t": "paper",
@@ -1632,7 +1632,7 @@
     "lines": [
      "10:00 Uhr · Bahnhofstraße 4 · zugestellt",
      "10:03 Uhr · Bahnhofstraße 9 · zugestellt",
-     "10:05 Uhr · Rosenweg 2 (Greta) · vor die Haustür gelegt",
+     "10:05 Uhr · Rosenweg 2 (Maggie) · vor die Haustür gelegt",
      "10:07 Uhr · Bahnhofstraße 11 · zugestellt"
     ]
    },
@@ -1660,9 +1660,9 @@
    "HERR BRANDT",
    "ANNA",
    "BEN",
-   "RITTER KUNO",
-   "RITTER BODO",
-   "RITTER GERO"
+   "RITTER KAY",
+   "RITTER BORS",
+   "RITTER GARETH"
   ],
   "task": "Durch welche Tür müssen die drei gehen?",
   "tip1": "203",
@@ -1681,15 +1681,15 @@
     "t": "stmts",
     "rows": [
      [
-      "Kuno",
-      "„Bodo lügt.\""
+      "Kay",
+      "„Bors lügt.\""
      ],
      [
-      "Bodo",
-      "„Gero und Kuno sind von derselben Sorte: Entweder lügen beide, oder beide sagen die Wahrheit.\""
+      "Bors",
+      "„Gareth und Kay sind von derselben Sorte: Entweder lügen beide, oder beide sagen die Wahrheit.\""
      ],
      [
-      "Gero",
+      "Gareth",
       "„Hinter Tür 1 warten die Löwen.\""
      ]
     ]
@@ -1745,26 +1745,26 @@
   "hint": true,
   "title": "Der Schatten auf dem Foto",
   "bet": [
-   "EMRE",
+   "JACK",
    "HERR BRANDT"
   ],
-  "task": "Wann ist das Foto wirklich entstanden, und hat Emre ein Alibi?",
+  "task": "Wann ist das Foto wirklich entstanden, und hat Jack ein Alibi?",
   "tip1": "266",
   "tip2": "376",
   "classic": false,
   "body": [
    {
     "t": "p",
-    "text": "Ein Samstag im Juli. Um 12 Uhr mittags verschwindet am Badesee die Kasse vom Kiosk. Emre zeigt Herrn Brandt ein Foto: „Das hab ich um Punkt zwölf am Aussichtspunkt im Wald gemacht, 30 Kilometer von hier. Die Uhrzeit hab ich in der Kamera ausgeschaltet, aber glauben Sie mir.\""
+    "text": "Ein Samstag im Juli. Um 12 Uhr mittags verschwindet am Badesee die Kasse vom Kiosk. Jack zeigt Herrn Brandt ein Foto: „Das hab ich um Punkt zwölf am Aussichtspunkt im Wald gemacht, 30 Kilometer von hier. Die Uhrzeit hab ich in der Kamera ausgeschaltet, aber glauben Sie mir.\""
    },
    {
     "t": "p",
-    "text": "Am Aussichtspunkt ist eine große Windrose aus Stein in den Boden eingelassen: Norden, Osten, Süden, Westen. Emre steht genau in der Mitte. Mit dem Auto braucht man vom Aussichtspunkt zum Badesee eine halbe Stunde."
+    "text": "Am Aussichtspunkt ist eine große Windrose aus Stein in den Boden eingelassen: Norden, Osten, Süden, Westen. Jack steht genau in der Mitte. Mit dem Auto braucht man vom Aussichtspunkt zum Badesee eine halbe Stunde."
    },
    {
     "t": "ill",
     "kind": "hint",
-    "text": "Emre in der Mitte der Windrose. Sein Schatten ist lang, fast doppelt so lang wie er selbst, und fällt genau auf das W für Westen."
+    "text": "Jack in der Mitte der Windrose. Sein Schatten ist lang, fast doppelt so lang wie er selbst, und fällt genau auf das W für Westen."
    }
   ]
  },
@@ -1783,7 +1783,7 @@
    "ANNA",
    "BEN",
    "CARLA",
-   "LEA",
+   "LILY",
    "MAX",
    "TOM"
   ],
@@ -1812,7 +1812,7 @@
      "Tom saß direkt neben Anna.",
      "Zwischen Anna und Max saßen genau zwei Personen.",
      "Tom saß irgendwo links von Carla.",
-     "Ben saß direkt rechts neben Lea."
+     "Ben saß direkt rechts neben Lily."
     ]
    },
    {
@@ -1834,17 +1834,17 @@
   "hint": false,
   "title": "Dieters Ayrankannen",
   "bet": [
-   "DIETER",
-   "JAN"
+   "RAJ",
+   "DEV"
   ],
-  "task": "Wie kommt Dieter auf genau 4 Liter?",
+  "task": "Wie kommt Raj auf genau 4 Liter?",
   "tip1": "357",
   "tip2": "211",
   "classic": true,
   "body": [
    {
     "t": "p",
-    "text": "Für sein Spezialrezept braucht Dieter genau 4 Liter Ayran. Er hat einen großen Kanister voll Ayran, aber nur zwei Kannen ohne Striche: Die eine fasst genau 5 Liter, die andere genau 3 Liter. Jan lacht: „Ohne Messbecher? Unmöglich!\""
+    "text": "Für sein Spezialrezept braucht Raj genau 4 Liter Lassi. Er hat einen großen Kanister voll Lassi, aber nur zwei Kannen ohne Striche: Die eine fasst genau 5 Liter, die andere genau 3 Liter. Dev lacht: „Ohne Messbecher? Unmöglich!\""
    }
   ]
  },
@@ -1858,11 +1858,11 @@
   "hint": false,
   "title": "Blitz und Donner",
   "bet": [
-   "HANS",
-   "IGOR",
+   "BILL",
+   "OSCAR",
    "HERR BRANDT"
   ],
-  "task": "Warum glaubt Herr Brandt Hans nicht?",
+  "task": "Warum glaubt Herr Brandt Bill nicht?",
   "tip1": "152",
   "tip2": "176",
   "classic": false,
@@ -1873,11 +1873,11 @@
    },
    {
     "t": "p",
-    "text": "Hans sagt: „Um 21:03 Uhr war ich zu Hause, drei Kilometer von der Kirche weg. Ich stand am Fenster und hab gesehen, wie der Blitz in den Kirchturm geschlagen ist. Im selben Moment hat es fürchterlich gekracht.\""
+    "text": "Bill sagt: „Um 21:03 Uhr war ich zu Hause, drei Kilometer von der Kirche weg. Ich stand am Fenster und hab gesehen, wie der Blitz in den Kirchturm geschlagen ist. Im selben Moment hat es fürchterlich gekracht.\""
    },
    {
     "t": "p",
-    "text": "Igor, der Taxifahrer, stand um diese Zeit am Bahnhof, ebenfalls genau drei Kilometer von der Kirche entfernt. „Ich hab den Blitz in den Turm einschlagen sehen und gezählt, wie ich es als Kind gelernt habe: Neun Sekunden, dann kam der Donner.\""
+    "text": "Oscar, der Taxifahrer, stand um diese Zeit am Bahnhof, ebenfalls genau drei Kilometer von der Kirche entfernt. „Ich hab den Blitz in den Turm einschlagen sehen und gezählt, wie ich es als Kind gelernt habe: Neun Sekunden, dann kam der Donner.\""
    }
   ]
  },
@@ -1891,10 +1891,10 @@
   "hint": false,
   "title": "Ein wahrer und ein falscher Satz",
   "bet": [
-   "JAN",
+   "DEV",
    "MIA",
-   "IGOR",
-   "HEIKE",
+   "OSCAR",
+   "HOLLY",
    "HERR BRANDT"
   ],
   "task": "Wer hat die Krone versteckt, und wo ist sie?",
@@ -1904,29 +1904,29 @@
   "body": [
    {
     "t": "p",
-    "text": "Einen Tag vor der Premiere des Schultheaters ist die goldene Krone des Königs verschwunden. Vier Helfer hatten einen Schlüssel: Jan, Mia, Igor und Heike. Einer von ihnen hat die Krone versteckt, im Keller, auf dem Dachboden oder im Schulgarten."
+    "text": "Einen Tag vor der Premiere des Schultheaters ist die goldene Krone des Königs verschwunden. Vier Helfer hatten einen Schlüssel: Dev, Mia, Oscar und Holly. Einer von ihnen hat die Krone versteckt, im Keller, auf dem Dachboden oder im Schulgarten."
    },
    {
     "t": "p",
-    "text": "Jan grinst: „Wir machen es Ihnen nicht zu leicht, Herr Brandt. Jeder von uns sagt einen wahren und einen falschen Satz. Welcher welcher ist, müssen Sie selbst herausfinden.\""
+    "text": "Dev grinst: „Wir machen es Ihnen nicht zu leicht, Herr Brandt. Jeder von uns sagt einen wahren und einen falschen Satz. Welcher welcher ist, müssen Sie selbst herausfinden.\""
    },
    {
     "t": "stmts",
     "rows": [
      [
-      "Jan",
+      "Dev",
       "„Mia war's nicht. Ich war's nicht.\""
      ],
      [
       "Mia",
-      "„Ich war's nicht. Igor war's.\""
+      "„Ich war's nicht. Oscar war's.\""
      ],
      [
-      "Igor",
+      "Oscar",
       "„Ich war's nicht. Die Krone ist im Keller.\""
      ],
      [
-      "Heike",
+      "Holly",
       "„Die Krone ist nicht im Garten. Ich war's.\""
      ]
     ]
@@ -1945,9 +1945,9 @@
   "hint": false,
   "title": "Der Weg durch die Stadt",
   "bet": [
-   "HEIKE",
+   "HOLLY",
    "LUIGI",
-   "DIETER",
+   "RAJ",
    "ANNA"
   ],
   "task": "Wer kann um 10:00 Uhr am Kiosk gewesen sein?",
@@ -2005,7 +2005,7 @@
     ],
     "rows": [
      [
-      "Heike",
+      "Holly",
       "bis 9:52 Uhr am Markt (Kundin bestätigt)",
       "ab 10:08 Uhr wieder am Markt"
      ],
@@ -2015,7 +2015,7 @@
       "10:12 Uhr Fahrkarte am Bahnhof"
      ],
      [
-      "Dieter",
+      "Raj",
       "9:50 Uhr am Bahnhof gesehen",
       "10:05 Uhr in der Bäckerei"
      ],
@@ -2085,8 +2085,8 @@
   "bet": [
    "MIA",
    "PETER",
-   "LARS",
-   "OMA GRETA",
+   "LIAM",
+   "OMA MAGGIE",
    "HERR BRANDT"
   ],
   "task": "Wer saß wirklich am Steuer?",
@@ -2100,7 +2100,7 @@
    },
    {
     "t": "p",
-    "text": "Am Abend waren außer Mia nur zwei Leute mit dem Auto unterwegs: ihr großer Bruder Peter und ihr Kollege Lars. Herr Brandt notiert: Mia ist 1,58 Meter groß und trägt Schuhgröße 37. Peter ist 1,92 Meter groß, Schuhgröße 46. Lars ist 1,74 Meter groß, Schuhgröße 41. Dann öffnet er die Fahrertür."
+    "text": "Am Abend waren außer Mia nur zwei Leute mit dem Auto unterwegs: ihr großer Bruder Peter und ihr Kollege Liam. Herr Brandt notiert: Mia ist 1,58 Meter groß und trägt Schuhgröße 37. Peter ist 1,92 Meter groß, Schuhgröße 46. Liam ist 1,74 Meter groß, Schuhgröße 41. Dann öffnet er die Fahrertür."
    },
    {
     "t": "ill",
@@ -2122,8 +2122,8 @@
   "hint": false,
   "title": "Die zwölf Kugeln",
   "bet": [
-   "DIETER",
-   "JAN",
+   "RAJ",
+   "DEV",
    "HERR BRANDT"
   ],
   "task": "Wie findet man mit drei Wägungen die falsche Kugel und weiß danach auch, ob sie schwerer oder leichter ist?",
@@ -2133,11 +2133,11 @@
   "body": [
    {
     "t": "p",
-    "text": "Dieter hat zwölf Metallkugeln, die alle genau gleich aussehen. Eine davon ist falsch: ein kleines bisschen schwerer oder leichter als die anderen. Ob schwerer oder leichter, weiß niemand. Dieter hat eine Balkenwaage ohne Gewichte."
+    "text": "Raj hat zwölf Metallkugeln, die alle genau gleich aussehen. Eine davon ist falsch: ein kleines bisschen schwerer oder leichter als die anderen. Ob schwerer oder leichter, weiß niemand. Raj hat eine Balkenwaage ohne Gewichte."
    },
    {
     "t": "p",
-    "text": "Jan: „Das schafft keiner mit nur drei Wägungen.\" Herr Brandt: „Doch. Und am Ende weiß man sogar, ob die Kugel schwerer oder leichter ist.\""
+    "text": "Dev: „Das schafft keiner mit nur drei Wägungen.\" Herr Brandt: „Doch. Und am Ende weiß man sogar, ob die Kugel schwerer oder leichter ist.\""
    }
   ]
  },
@@ -2153,11 +2153,11 @@
   "hint": false,
   "title": "Der Flohmarkt",
   "bet": [
-   "OMA HILDE",
-   "HERR SOMMER",
-   "OMA GRETA",
-   "HEIKE",
-   "DRAGAN",
+   "OMA EDITH",
+   "HERR SUMMERS",
+   "OMA MAGGIE",
+   "HOLLY",
+   "VICTOR",
    "HERR BRANDT"
   ],
   "task": "Wer verkauft Oma Hildes Kuckucksuhr?",
@@ -2167,11 +2167,11 @@
   "body": [
    {
     "t": "p",
-    "text": "Oma Hildes alte Kuckucksuhr ist aus ihrem Gartenhäuschen verschwunden. Am Sonntag auf dem Flohmarkt glaubt sie, ihren Kuckuck rufen zu hören. Vier Stände stehen nebeneinander, Stand 1 ganz links bis Stand 4 ganz rechts. An jedem Stand verkauft eine andere Person: Herr Sommer, Oma Greta, Heike und Dragan. Jeder bietet ein Stück an, die Kuckucksuhr, eine Lampe, einen Teddy oder Schallplatten, und jeder verlangt einen anderen Preis: 5, 10, 15 oder 20 Euro."
+    "text": "Oma Hildes alte Kuckucksuhr ist aus ihrem Gartenhäuschen verschwunden. Am Sonntag auf dem Flohmarkt glaubt sie, ihren Kuckuck rufen zu hören. Vier Stände stehen nebeneinander, Stand 1 ganz links bis Stand 4 ganz rechts. An jedem Stand verkauft eine andere Person: Herr Summers, Oma Maggie, Holly und Victor. Jeder bietet ein Stück an, die Kuckucksuhr, eine Lampe, einen Teddy oder Schallplatten, und jeder verlangt einen anderen Preis: 5, 10, 15 oder 20 Euro."
    },
    {
     "t": "p",
-    "text": "Dragan, der jeden Händler auf dem Markt kennt, hilft Herrn Brandt mit diesen Hinweisen:"
+    "text": "Victor, der jeden Händler auf dem Markt kennt, hilft Herrn Brandt mit diesen Hinweisen:"
    },
    {
     "t": "list",
@@ -2180,9 +2180,9 @@
      "Die Kuckucksuhr ist das teuerste Stück.",
      "Ich selbst stehe ganz rechts.",
      "Der Teddy kostet 5 Euro und liegt direkt links neben der Uhr.",
-     "Heike verkauft keine Lampe und steht nicht am Rand.",
+     "Holly verkauft keine Lampe und steht nicht am Rand.",
      "Am Stand 3 kostet alles 10 Euro.",
-     "Heike ist billiger als Herr Sommer."
+     "Holly ist billiger als Herr Summers."
     ]
    },
    {
@@ -2203,12 +2203,12 @@
   "title": "Die falschen Uhren",
   "bet": [
    "LUIGI",
-   "DIETER",
-   "MEHMET",
+   "RAJ",
+   "GEORGE",
    "MIA",
-   "HEIKE",
-   "IGOR",
-   "DRAGAN"
+   "HOLLY",
+   "OSCAR",
+   "VICTOR"
   ],
   "task": "Wer hat die Glocke abgeschraubt?",
   "tip1": "278",
@@ -2227,11 +2227,11 @@
     "t": "stmts",
     "rows": [
      [
-      "Dieter",
-      "Heike hat ihn auf dem Markt gesehen. Ihre Armbanduhr zeigte da 18:15 Uhr."
+      "Raj",
+      "Holly hat ihn auf dem Markt gesehen. Ihre Armbanduhr zeigte da 18:15 Uhr."
      ],
      [
-      "Mehmet",
+      "George",
       "Er hat in seiner Bäckerei einen Kassenbon gedruckt. Darauf steht 18:12 Uhr."
      ],
      [
@@ -2246,7 +2246,7 @@
    },
    {
     "t": "p",
-    "text": "Dragan, der Uhrmacher, hatte letzte Woche alle Uhren in seiner Werkstatt: „Luigis Küchenuhr geht 10 Minuten vor. Heikes Armbanduhr geht 15 Minuten nach. Mehmets Kassenuhr geht 4 Minuten vor. Igors Taxameter geht auf die Sekunde genau.\""
+    "text": "Victor, der Uhrmacher, hatte letzte Woche alle Uhren in seiner Werkstatt: „Luigis Küchenuhr geht 10 Minuten vor. Heikes Armbanduhr geht 15 Minuten nach. Mehmets Kassenuhr geht 4 Minuten vor. Igors Taxameter geht auf die Sekunde genau.\""
    }
   ]
  },
@@ -2262,22 +2262,22 @@
   "hint": true,
   "title": "Der Schrittzähler",
   "bet": [
-   "LARS",
-   "BELLO (HUND)",
+   "LIAM",
+   "BUDDY (HUND)",
    "HERR BRANDT"
   ],
-  "task": "Kann Lars' Geschichte stimmen?",
+  "task": "Kann Liam' Geschichte stimmen?",
   "tip1": "220",
   "tip2": "231",
   "classic": false,
   "body": [
    {
     "t": "p",
-    "text": "Um 20:20 Uhr verschwindet aus dem Schaufenster des Spielwarenladens am Marktplatz ein großes Modellschiff. Lars sagt: „Ich war von acht bis Viertel vor neun nur mit Bello draußen. Drei Runden um unseren Block, mehr nicht. Eine Runde ist 300 Meter.\""
+    "text": "Um 20:20 Uhr verschwindet aus dem Schaufenster des Spielwarenladens am Marktplatz ein großes Modellschiff. Liam sagt: „Ich war von acht bis Viertel vor neun nur mit Buddy draußen. Drei Runden um unseren Block, mehr nicht. Eine Runde ist 300 Meter.\""
    },
    {
     "t": "p",
-    "text": "Herr Brandt weiß: Von Lars' Haustür bis zum Marktplatz sind es genau 1,5 Kilometer. Lars trägt eine Sportuhr, die jeden Schritt zählt. Er zeigt sie bereitwillig her."
+    "text": "Herr Brandt weiß: Von Liam' Haustür bis zum Marktplatz sind es genau 1,5 Kilometer. Liam trägt eine Sportuhr, die jeden Schritt zählt. Er zeigt sie bereitwillig her."
    },
    {
     "t": "ill",
@@ -2298,17 +2298,17 @@
   "hint": false,
   "title": "Die drei Schließfächer",
   "bet": [
-   "MEHMET",
+   "GEORGE",
    "DER MODERATOR"
   ],
-  "task": "Sollte Mehmet wechseln, oder ist es egal?",
+  "task": "Sollte George wechseln, oder ist es egal?",
   "tip1": "228",
   "tip2": "212",
   "classic": true,
   "body": [
    {
     "t": "p",
-    "text": "Bei einem Gewinnspiel stehen drei Schließfächer. In einem liegt ein Goldbarren, in den anderen beiden je ein alter Turnschuh. Mehmet wählt Fach 1."
+    "text": "Bei einem Gewinnspiel stehen drei Schließfächer. In einem liegt ein Goldbarren, in den anderen beiden je ein alter Turnschuh. George wählt Fach 1."
    },
    {
     "t": "p",
@@ -2328,10 +2328,10 @@
   "hint": true,
   "title": "Der verschmierte Zettel",
   "bet": [
-   "AYŞE",
-   "MEHMET",
+   "PRIYA",
+   "GEORGE",
    "MIA",
-   "HANS",
+   "BILL",
    "HERR BRANDT"
   ],
   "task": "Wer hat den Zettel geschrieben?",
@@ -2345,12 +2345,12 @@
    },
    {
     "t": "p",
-    "text": "Einen Schlüssel haben nur vier Leute: Ayşe, Mehmet, Mia und Hausmeister Hans. Herr Brandt lässt alle vier das Protokoll unterschreiben und schaut genau zu."
+    "text": "Einen Schlüssel haben nur vier Leute: Priya, George, Mia und Hausmeister Bill. Herr Brandt lässt alle vier das Protokoll unterschreiben und schaut genau zu."
    },
    {
     "t": "ill",
     "kind": "hint",
-    "text": "Links der Zettel in Nahaufnahme: Die frische Tinte ist an vielen Stellen nach rechts verschmiert, quer über die Wörter. Rechts vier Hände beim Unterschreiben, mit Namensschildern. Ayşe schreibt mit links, Mehmet, Mia und Hans mit rechts."
+    "text": "Links der Zettel in Nahaufnahme: Die frische Tinte ist an vielen Stellen nach rechts verschmiert, quer über die Wörter. Rechts vier Hände beim Unterschreiben, mit Namensschildern. Priya schreibt mit links, George, Mia und Bill mit rechts."
    }
   ]
  },
@@ -2364,11 +2364,11 @@
   "hint": false,
   "title": "Die Tombola",
   "bet": [
-   "ELIF",
-   "OMA GRETA",
-   "DIETER",
+   "SARAH",
+   "OMA MAGGIE",
+   "RAJ",
    "LUIGI",
-   "MEHMET",
+   "GEORGE",
    "ANNA"
   ],
   "task": "Wer hat das Los genommen, und wer schwindelt?",
@@ -2384,23 +2384,23 @@
     "t": "stmts",
     "rows": [
      [
-      "Elif",
-      "„Greta war's.\""
+      "Sarah",
+      "„Maggie war's.\""
      ],
      [
-      "Oma Greta",
-      "„Dieter war's.\""
+      "Oma Maggie",
+      "„Raj war's.\""
      ],
      [
-      "Dieter",
-      "„Greta lügt.\""
+      "Raj",
+      "„Maggie lügt.\""
      ],
      [
       "Luigi",
-      "„Elif lügt.\""
+      "„Sarah lügt.\""
      ],
      [
-      "Mehmet",
+      "George",
       "„Luigi lügt.\""
      ]
     ]
@@ -2421,8 +2421,8 @@
   "hint": false,
   "title": "Der Tresor",
   "bet": [
-   "DIETER",
-   "JAN"
+   "RAJ",
+   "DEV"
   ],
   "task": "Wie lautet der Code?",
   "tip1": "182",
@@ -2431,11 +2431,11 @@
   "body": [
    {
     "t": "p",
-    "text": "Dieter ist im Urlaub. Jan soll den Tresor im Laden öffnen, hat den Code aber vergessen. Der Code hat vier verschiedene Ziffern. Bei jedem falschen Versuch leuchten Lämpchen: Grün heißt richtige Ziffer an der richtigen Stelle. Gelb heißt richtige Ziffer an der falschen Stelle. Welche Ziffer gemeint ist, verraten die Lämpchen nicht."
+    "text": "Raj ist im Urlaub. Dev soll den Tresor im Laden öffnen, hat den Code aber vergessen. Der Code hat vier verschiedene Ziffern. Bei jedem falschen Versuch leuchten Lämpchen: Grün heißt richtige Ziffer an der richtigen Stelle. Gelb heißt richtige Ziffer an der falschen Stelle. Welche Ziffer gemeint ist, verraten die Lämpchen nicht."
    },
    {
     "t": "p",
-    "text": "Jan hat gestern fünf Versuche aufgeschrieben:"
+    "text": "Dev hat gestern fünf Versuche aufgeschrieben:"
    },
    {
     "t": "table",
@@ -2488,7 +2488,7 @@
   "bet": [
    "ANNA",
    "BEN",
-   "OMA HILDE",
+   "OMA EDITH",
    "HERR BRANDT"
   ],
   "task": "Wie kommen alle vier in 17 Minuten hinüber?",
@@ -2502,7 +2502,7 @@
    },
    {
     "t": "p",
-    "text": "Anna braucht für die Brücke 1 Minute, Ben 2 Minuten, Oma Hilde 5 Minuten und Herr Brandt 10 Minuten."
+    "text": "Anna braucht für die Brücke 1 Minute, Ben 2 Minuten, Oma Edith 5 Minuten und Herr Brandt 10 Minuten."
    }
   ]
  },
@@ -2516,13 +2516,13 @@
   "min": 12,
   "double": true,
   "hint": false,
-  "title": "Die Brosche von Oma Hilde",
+  "title": "Die Brosche von Oma Edith",
   "bet": [
-   "OMA HILDE",
-   "DIETER",
+   "OMA EDITH",
+   "RAJ",
    "LUIGI",
-   "HEIKE",
-   "EMRE"
+   "HOLLY",
+   "JACK"
   ],
   "task": "Wer hat die Brosche genommen?",
   "tip1": "336",
@@ -2531,7 +2531,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Oma Hilde feiert ihren 80. Geburtstag. Außer ihr sind nur vier Gäste da: Dieter, Luigi, Heike und Emre."
+    "text": "Oma Edith feiert ihren 80. Geburtstag. Außer ihr sind nur vier Gäste da: Raj, Luigi, Holly und Jack."
    },
    {
     "t": "p",
@@ -2549,23 +2549,23 @@
     "t": "stmts",
     "rows": [
      [
-      "Dieter",
+      "Raj",
       "„Ich stand die ganze Zeit mit Luigi am Grill im Garten.\""
      ],
      [
       "Luigi",
-      "„Fast die ganze Zeit. Dieter war mal kurz weg.\""
+      "„Fast die ganze Zeit. Raj war mal kurz weg.\""
      ],
      [
-      "Dieter",
+      "Raj",
       "„Stimmt, ich hab Grillkohle aus dem Auto geholt. Das steht vor dem Haus.\""
      ],
      [
-      "Heike",
+      "Holly",
       "„Ich war um halb vier oben im Bad, aber wirklich nur zwei Minuten.\""
      ],
      [
-      "Emre",
+      "Jack",
       "„Ich hab den ganzen Nachmittag fotografiert. Hier, mein Handy.\""
      ]
     ]
@@ -2591,7 +2591,7 @@
      ],
      [
       "15:35",
-      "Dieter kommt mit einem Sack Kohle durchs Gartentor"
+      "Raj kommt mit einem Sack Kohle durchs Gartentor"
      ],
      [
       "15:50",
@@ -2628,7 +2628,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Herr Brandt wird 70. Dieter hat seinen Laden für den Abend geschlossen, und alle sind gekommen: Oma Hilde, Oma Greta, Anna, Ben, Carla, Lea, Tom, Max, Luigi, Heike, Mehmet, Ayşe, Defne, Emre, Hans, Lars, Mia, Igor, Dragan und Jan."
+    "text": "Herr Brandt wird 70. Raj hat seinen Laden für den Abend geschlossen, und alle sind gekommen: Oma Edith, Oma Maggie, Anna, Ben, Carla, Lily, Tom, Max, Luigi, Holly, George, Priya, Anika, Jack, Bill, Liam, Mia, Oscar, Victor und Dev."
    },
    {
     "t": "p",
@@ -2636,7 +2636,7 @@
    },
    {
     "t": "p",
-    "text": "Jan hat an diesem Abend die Garderobe betreut. Für jeden, der hineinging, hat er die Uhrzeit von seinem Handy aufgeschrieben:"
+    "text": "Dev hat an diesem Abend die Garderobe betreut. Für jeden, der hineinging, hat er die Uhrzeit von seinem Handy aufgeschrieben:"
    },
    {
     "t": "table",
@@ -2648,12 +2648,12 @@
     "rows": [
      [
       "20:02",
-      "Lars",
+      "Liam",
       "holt sein Handy aus der Jacke"
      ],
      [
       "20:06",
-      "Heike",
+      "Holly",
       "holt ihren Schal"
      ],
      [
@@ -2668,12 +2668,12 @@
      ],
      [
       "20:15",
-      "Oma Hilde",
+      "Oma Edith",
       "holt ihre Lesebrille"
      ],
      [
       "20:21",
-      "Hans",
+      "Bill",
       "holt seinen Autoschlüssel"
      ],
      [
@@ -2685,7 +2685,7 @@
    },
    {
     "t": "p",
-    "text": "Herr Brandt erinnert sich an noch etwas. Beim Unterschreiben im Gästebuch hat er genau hingeschaut, alte Gewohnheit: Lars, Ayşe und Oma Hilde schreiben mit links, alle anderen mit rechts. Hans trägt seinen linken Arm in Gips. Unterschrieben hat er trotzdem, mit rechts."
+    "text": "Herr Brandt erinnert sich an noch etwas. Beim Unterschreiben im Gästebuch hat er genau hingeschaut, alte Gewohnheit: Liam, Priya und Oma Edith schreiben mit links, alle anderen mit rechts. Bill trägt seinen linken Arm in Gips. Unterschrieben hat er trotzdem, mit rechts."
    },
    {
     "t": "p",

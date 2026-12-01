@@ -5,7 +5,7 @@
 "k": 1
 },
 "103": {
-"text": "Then check Heike: if she did it, how many of Jan's statements would be true?",
+"text": "Then check Holly: if she did it, how many of Dev's statements would be true?",
 "fall": "54",
 "k": 2
 },
@@ -55,7 +55,7 @@
 "k": 1
 },
 "137": {
-"text": "So Mehmet and Emre are both telling the truth. Now check Ayşe.",
+"text": "So George and Jack are both telling the truth. Now check Priya.",
 "fall": "41",
 "k": 2
 },
@@ -105,7 +105,7 @@
 "k": 1
 },
 "158": {
-"text": "Where can Mia live if Greta lives two floors higher and floor 1 is already taken?",
+"text": "Where can Mia live if Maggie lives two floors higher and floor 1 is already taken?",
 "fall": "35",
 "k": 1
 },
@@ -120,7 +120,7 @@
 "k": 1
 },
 "165": {
-"text": "Where was Lars at 10:03, and where at 10:07?",
+"text": "Where was Liam at 10:03, and where at 10:07?",
 "fall": "47",
 "k": 1
 },
@@ -130,7 +130,7 @@
 "k": 2
 },
 "169": {
-"text": "Start with Mia. What if Igor did it?",
+"text": "Start with Mia. What if Oscar did it?",
 "fall": "54",
 "k": 1
 },
@@ -140,12 +140,12 @@
 "k": 1
 },
 "175": {
-"text": "Elif and Greta accuse different people. So at least one of them is fibbing. What does that mean for Dieter?",
+"text": "Sarah and Maggie accuse different people. So at least one of them is fibbing. What does that mean for Raj?",
 "fall": "64",
 "k": 2
 },
 "176": {
-"text": "Igor was just as far away as Hans supposedly was. How long should Hans have waited for the thunder?",
+"text": "Oscar was just as far away as Bill supposedly was. How long should Bill have waited for the thunder?",
 "fall": "53",
 "k": 2
 },
@@ -170,7 +170,7 @@
 "k": 1
 },
 "203": {
-"text": "You don't need to work out who Kuno and Bodo are. Just play through both possibilities for Kuno.",
+"text": "You don't need to work out who Kay and Bors are. Just play through both possibilities for Kay.",
 "fall": "48",
 "k": 1
 },
@@ -205,7 +205,7 @@
 "k": 2
 },
 "215": {
-"text": "How could you pay at Dieter's this week?",
+"text": "How could you pay at Raj's this week?",
 "fall": "03",
 "k": 2
 },
@@ -225,12 +225,12 @@
 "k": 1
 },
 "220": {
-"text": "How far did Lars walk according to the watch?",
+"text": "How far did Liam walk according to the watch?",
 "fall": "61",
 "k": 1
 },
 "221": {
-"text": "What happens if Mehmet is lying? How many would be fibbing then?",
+"text": "What happens if George is lying? How many would be fibbing then?",
 "fall": "41",
 "k": 1
 },
@@ -255,7 +255,7 @@
 "k": 2
 },
 "228": {
-"text": "How likely was it that Mehmet's very first choice was already right?",
+"text": "How likely was it that George's very first choice was already right?",
 "fall": "62",
 "k": 1
 },
@@ -310,7 +310,7 @@
 "k": 1
 },
 "244": {
-"text": "How long would he need to get to Greta's and back?",
+"text": "How long would he need to get to Maggie's and back?",
 "fall": "47",
 "k": 2
 },
@@ -335,7 +335,7 @@
 "k": 2
 },
 "254": {
-"text": "That leaves ayran for the kebab, so Carla eats the kebab. Now check Emre.",
+"text": "That leaves lassi for the kebab, so Carla eats the kebab. Now check Jack.",
 "fall": "26",
 "k": 2
 },
@@ -385,7 +385,7 @@
 "k": 1
 },
 "275": {
-"text": "Compare the time on the stamp with Heike's story.",
+"text": "Compare the time on the stamp with Holly's story.",
 "fall": "15",
 "k": 2
 },
@@ -405,7 +405,7 @@
 "k": 1
 },
 "281": {
-"text": "Luigi and Jan live directly above each other. Which two floors are left for that?",
+"text": "Luigi and Dev live directly above each other. Which two floors are left for that?",
 "fall": "37",
 "k": 2
 },
@@ -435,7 +435,7 @@
 "k": 2
 },
 "291": {
-"text": "Luigi and Mehmet can't both be telling the truth, and they can't both be lying. Why?",
+"text": "Luigi and George can't both be telling the truth, and they can't both be lying. Why?",
 "fall": "64",
 "k": 1
 },
@@ -485,12 +485,12 @@
 "k": 2
 },
 "317": {
-"text": "How many bottles would be outside the door if Igor had been there every morning?",
+"text": "How many bottles would be outside the door if Oscar had been there every morning?",
 "fall": "21",
 "k": 1
 },
 "319": {
-"text": "How much tourist tax would Mehmet have had to pay for two people and two nights?",
+"text": "How much tourist tax would George have had to pay for two people and two nights?",
 "fall": "45",
 "k": 2
 },
@@ -505,12 +505,12 @@
 "k": 1
 },
 "324": {
-"text": "What follows for Gero in both cases?",
+"text": "What follows for Gareth in both cases?",
 "fall": "48",
 "k": 2
 },
 "325": {
-"text": "Ali and Peter say the same thing. What does that mean for the number of true statements if Mia did it?",
+"text": "Sam and Peter say the same thing. What does that mean for the number of true statements if Mia did it?",
 "fall": "27",
 "k": 1
 },
@@ -545,7 +545,7 @@
 "k": 2
 },
 "342": {
-"text": "The clock is at stall 2. Where can Heike be now, if she has to be cheaper than Mr Sommer?",
+"text": "The clock is at stall 2. Where can Holly be now, if she has to be cheaper than Mr Summers?",
 "fall": "59",
 "k": 2
 },
@@ -570,7 +570,7 @@
 "k": 2
 },
 "357": {
-"text": "Dieter may fill jugs, empty them (back into the canister) and pour from one jug into the other.",
+"text": "Raj may fill jugs, empty them (back into the canister) and pour from one jug into the other.",
 "fall": "52",
 "k": 1
 },
@@ -580,7 +580,7 @@
 "k": 1
 },
 "359": {
-"text": "Call Defne's age x. Then Ayşe is 3x.",
+"text": "Call Anika's age x. Then Priya is 3x.",
 "fall": "30",
 "k": 1
 },
@@ -655,7 +655,7 @@
 "k": 1
 },
 "385": {
-"text": "What does Hans need to watch football on TV at home?",
+"text": "What does Bill need to watch football on TV at home?",
 "fall": "04",
 "k": 1
 },

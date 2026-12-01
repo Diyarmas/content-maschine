@@ -6,7 +6,7 @@ SC['68c0']=()=>{const coat=(x,c,w)=>P(`M${x} 160 l-14 20 h0 q-22 18 -26 70 v150 
   s+=tableP(700,380,260,100,{})+R(740,350,40,30,'#fff',4,3)+`<g transform="rotate(-6 860 360)">`+R(820,340,100,60,'#fff',3,3.4)+L('M830 358 h78 M830 372 h58 M830 386 h70',2.6,G3)+`</g>`+f('can',820,{y:560,items:[['phone','R']],armR:'phone',look:-1,h:300});
   return SVGS(s)};
 SC['68c']=()=>SC['68c0']().replace(/(<svg[^>]*>)/,'$1<g transform="translate(0 80)">').replace('</svg>','</g></svg>');
-SC['68d']=()=>{const nm=[['Lars',1],['Heike',0],['Anna',0],['Luigi',0],['Grandma Hilde',1],['Hans',0],['Ayşe',1],['Mia',0]];
+SC['68d']=()=>{const nm=[['Liam',1],['Holly',0],['Anna',0],['Luigi',0],['Grandma Edith',1],['Bill',0],['Priya',1],['Mia',0]];
   let s=`<rect width="1000" height="620" fill="${G1}"/>`+hatch(0,0,1000,620,.05)+P('M60 80 Q280 50 500 90 Q720 50 940 80 V560 Q720 530 500 570 Q280 530 60 560Z','#fff',5)+L('M500 90 V570',4);
   nm.forEach(([n,l],i)=>{const col=i%2,row=Math.floor(i/2);const x=110+col*440,y=210+row*92;s+=L(`M${x} ${y+16} h330`,2.4,G3)+`<text transform="translate(${x+14} ${y}) skewX(${l?18:-12})" font-family="Lora" font-style="italic" font-size="40" fill="${INK}">${n}</text>`});
   s+=`<g><rect x="40" y="48" width="250" height="52" rx="10" fill="${YEL}" stroke="${INK}" stroke-width="4"/></g>`+T(165,82,'EVIDENCE',{s:28,w:700,font:'Poppins'})+T(280,150,'Guest Book',{s:46,w:700,font:'Poppins'})+T(720,150,'70th birthday',{s:32,italic:1})+`<g transform="rotate(-24 930 520)"><rect x="880" y="490" width="140" height="14" rx="6" fill="${YEL}" stroke="${INK}" stroke-width="3"/></g>`;
