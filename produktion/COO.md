@@ -238,3 +238,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 
 - 01.12 15:40: Alle Brandt-Zweiteiler zu Einzelvideos (Auflösung am Ende) zusammengeschnitten + in Metricool getauscht (Schnee DE/EN, Regen DE/EN/ES/PT). Fr 4.12 voll: Ei+Parkplatz in allen 4 Sprachen. Offen: Fr 20:00 KZ/RT, Sa.
 - 01.12 16:10: Zahnrad 3 (Dreieck blockiert) in 4 Sprachen geplant (KZ Fr 20:00, RT Fr 19:00, ES Fr 08:00, PT Mi 13:00). Sa 05:10 Wecker (trig_01K2kN2yfLsksipxiLqmqihP): Sa+So produzieren. Nächste 1-2 Wochen weihnachtlich (Nikolaus, Schnee).
+- 01.12 17:45: Riddle Time EN eBook als KDP-Entwurf A2BJ4XZGICEAO6 (6,99 $/€, 70%, weltweit, Kategorien Kinderbuecher>Spielebuecher>Raetsel/Fragen&Antworten + Detektiv). Wartet auf Diyars OK zum Veroeffentlichen. Taschenbuch EN: KDP-Wochenlimit Print erreicht -> ab So 6.12 (0 Uhr UTC) anlegen, Dateien in knobelzeit/buch/en/kdp/.
