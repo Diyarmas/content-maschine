@@ -2,6 +2,7 @@ import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,PB,FONT,sents,countdown,stamp,fig,flash,vign} from './kit';
 import Q1D from './w_quiz1_de.json'; import Q1E from './w_quiz1_en.json'; import Q1S from './w_quiz1_es.json'; import Q1P from './w_quiz1_pt.json';
+import Q2D from './w_quiz2_de.json'; import Q2E from './w_quiz2_en.json'; import Q2S from './w_quiz2_es.json'; import Q2P from './w_quiz2_pt.json';
 // „3 Fangfragen“: pro Frage Satzindizes {s:Start(„Frage 1“), q:[Fragesätze], cd:[3,2,1], a:Antwort, x:Erklärung}; Outro o:[...]
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
 type Q={s:number;q:number[];cd:number[];a:number;x:number;txt:string;ans:string;exp:string};
@@ -22,6 +23,14 @@ const EP:any={
   Q:[{s:1,q:[2,3,4],cd:[5,6,7],a:8,x:9,txt:'Um fazendeiro tem 17 ovelhas. Todas morrem, menos 9. Quantas sobraram?',ans:'9 OVELHAS',exp:'„Todas menos 9": 9 continuam vivas.'},
      {s:10,q:[11],cd:[12,13,14],a:15,x:16,txt:'Quantos animais de cada espécie Moisés levou na arca?',ans:'NENHUM',exp:'Quem estava na arca era Noé, não Moisés.'},
      {s:17,q:[18,19],cd:[20,21,22],a:23,x:24,txt:'Numa corrida, você ultrapassa o segundo colocado. Em que posição você está?',ans:'SEGUNDO LUGAR',exp:'Você passou o segundo, não o primeiro.'}],o:25},
+ '2de':{W:Q2D,title:'3 NEUE FANGFRAGEN',sub:'SCHAFFST DU ALLE?',lbl:'FRAGE',sol:'RICHTIG:',end:['WIE VIELE','HATTEST DU?'],endS:'0 · 1 · 2 · 3 👇',name:'KOMMISSAR BRANDT',
+  Q:[{s:1,q:[2,3],cd:[4,5,6],a:7,x:8,txt:'Ein Flugzeug stürzt genau auf der Grenze zwischen Deutschland und Österreich ab. Wo werden die Überlebenden begraben?',ans:'GAR NICHT',exp:'Überlebende begräbt man nicht.'},{s:9,q:[10],cd:[11,12,13],a:14,x:15,txt:'Was ist schwerer: ein Kilo Federn oder ein Kilo Eisen?',ans:'BEIDE GLEICH',exp:'Ein Kilo ist ein Kilo.'},{s:16,q:[17],cd:[18,19,20],a:21,x:22,txt:'Wie oft kannst du 10 von 100 abziehen?',ans:'NUR EINMAL',exp:'Danach ziehst du sie von 90 ab.'}],o:23},
+ '2en':{W:Q2E,title:'3 NEW TRICK QUESTIONS',sub:'CAN YOU GET ALL 3?',lbl:'QUESTION',sol:'ANSWER:',end:['HOW MANY','DID YOU GET?'],endS:'0 · 1 · 2 · 3 👇',name:'INSPECTOR BRANDT',
+  Q:[{s:1,q:[2,3],cd:[4,5,6],a:7,x:8,txt:'A plane crashes exactly on the border between the USA and Canada. Where do they bury the survivors?',ans:'NOWHERE',exp:'You don\'t bury survivors.'},{s:9,q:[10],cd:[11,12,13],a:14,x:15,txt:'What is heavier: a kilo of feathers or a kilo of iron?',ans:'THE SAME',exp:'A kilo is a kilo.'},{s:16,q:[17],cd:[18,19,20],a:21,x:22,txt:'How many times can you subtract 10 from 100?',ans:'ONLY ONCE',exp:'After that, you subtract it from 90.'}],o:23},
+ '2es':{W:Q2S,title:'3 NUEVAS PREGUNTAS TRAMPA',sub:'¿LAS ACIERTAS TODAS?',lbl:'PREGUNTA',sol:'RESPUESTA:',end:['¿CUÁNTAS','ACERTASTE?'],endS:'0 · 1 · 2 · 3 👇',name:'INSPECTOR BRANDT',
+  Q:[{s:1,q:[2,3],cd:[4,5,6],a:7,x:8,txt:'Un avión se estrella justo en la frontera entre España y Francia. ¿Dónde entierran a los supervivientes?',ans:'EN NINGÚN SITIO',exp:'A los supervivientes no se les entierra.'},{s:9,q:[10],cd:[11,12,13],a:14,x:15,txt:'¿Qué pesa más: un kilo de plumas o un kilo de hierro?',ans:'LO MISMO',exp:'Un kilo es un kilo.'},{s:16,q:[17],cd:[18,19,20],a:21,x:22,txt:'¿Cuántas veces puedes restar 10 a 100?',ans:'SOLO UNA VEZ',exp:'Después se lo restas a 90.'}],o:23},
+ '2pt':{W:Q2P,title:'3 NOVAS PEGADINHAS',sub:'VOCÊ ACERTA TODAS?',lbl:'PERGUNTA',sol:'RESPOSTA:',end:['QUANTAS VOCÊ','ACERTOU?'],endS:'0 · 1 · 2 · 3 👇',name:'DELEGADO BRANDT',
+  Q:[{s:1,q:[2,3],cd:[4,5,6],a:7,x:8,txt:'Um avião cai bem na fronteira entre o Brasil e a Argentina. Onde enterram os sobreviventes?',ans:'EM LUGAR NENHUM',exp:'Sobrevivente não se enterra.'},{s:9,q:[10],cd:[11,12,13],a:14,x:15,txt:'O que pesa mais: um quilo de penas ou um quilo de ferro?',ans:'PESAM IGUAL',exp:'Um quilo é um quilo.'},{s:16,q:[17],cd:[18,19,20],a:21,x:22,txt:'Quantas vezes você pode tirar 10 de 100?',ans:'SÓ UMA VEZ',exp:'Depois você já tira de 90.'}],o:23},
 };
 const Quiz:React.FC<{ep:string}>=({ep})=>{
   const f=useCurrentFrame(),t=f/30,X=EP[ep],S=sents(X.W),s=(k:number)=>S[k].a;
@@ -63,3 +72,7 @@ export const Quiz1DE:React.FC=()=><Quiz ep="1de"/>;
 export const Quiz1EN:React.FC=()=><Quiz ep="1en"/>;
 export const Quiz1ES:React.FC=()=><Quiz ep="1es"/>;
 export const Quiz1PT:React.FC=()=><Quiz ep="1pt"/>;
+export const Quiz2DE:React.FC=()=><Quiz ep="2de"/>;
+export const Quiz2EN:React.FC=()=><Quiz ep="2en"/>;
+export const Quiz2ES:React.FC=()=><Quiz ep="2es"/>;
+export const Quiz2PT:React.FC=()=><Quiz ep="2pt"/>;

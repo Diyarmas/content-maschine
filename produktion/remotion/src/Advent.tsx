@@ -55,7 +55,7 @@ const Advent:React.FC<{lang:'de'|'en'|'es'|'pt'}>=({lang})=>{
     </g>
     {[0,1,2].map(i=>show(i)&&<g key={'n'+i}>{num(XS[i],1640,i+1,solved&&i===2,44)}{tag(XS[i],1745,X.names[i],solved&&i!==2?'#bbb':'#fff',N,40)}</g>)}
     {q&&<g>{XS.map((x,i)=><g key={'q'+i}>{qb(t,x,1010,.8)}</g>)}</g>}
-    {talk&&bubble(Math.min(Math.max(XS[(+talk[0]-5)/2],300),780),640,talk[1],PB(t,s(+talk[0])-.1,.3),lang==='es'||lang==='pt'?44:52)}
+    {talk&&bubble(540,640,talk[1],PB(t,s(+talk[0])-.1,.3),lang==='es'||lang==='pt'?44:52)}
     {vign}
     {cards(t,S,X.cards,[10])}
     {countdown(t,S,[12,13,14])}
