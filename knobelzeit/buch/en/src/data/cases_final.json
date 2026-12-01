@@ -1,0 +1,2692 @@
+[
+{
+"n": "01",
+"cat": "Interrogation",
+"tags": [
+"Brandt's Classic"
+],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": false,
+"title": "The Cake Thief",
+"bet": [
+"ANNA",
+"BEN",
+"CARLA",
+"GRANDMA HILDE"
+],
+"task": "Who ate the slice?",
+"tip1": "161",
+"tip2": "264",
+"classic": true,
+"body": [
+{
+"t": "p",
+"text": "Grandma Hilde has put a chocolate cake on the windowsill to cool. Ten minutes later, a big slice is missing. Only Anna, Ben and Carla were in the kitchen."
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Anna",
+"\"Ben did it.\""
+],
+[
+"Ben",
+"\"I didn't do it.\""
+],
+[
+"Carla",
+"\"I didn't do it.\""
+]
+]
+},
+{
+"t": "p",
+"text": "Inspector Brandt knows: exactly one of the three is telling the truth."
+}
+]
+},
+{
+"n": "02",
+"cat": "Lateral Thinking",
+"tags": [],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": false,
+"title": "Broken Glass in the Living Room",
+"bet": [
+"LEA",
+"TOM",
+"MAX",
+"MOM ELIF"
+],
+"task": "Who broke the vase, and how can you tell?",
+"tip1": "358",
+"tip2": "363",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "In the Yılmaz family's living room there are three vases: a red one, a green one and a blue one. When Mom Elif comes home, one of them lies in pieces on the floor. She sweeps everything up, throws the pieces away and puts the two unbroken vases in the cupboard to be safe. None of the kids saw the pieces, and Mom doesn't say which vase it was. Then she calls the kids into the kitchen and only asks: \"Which of you broke the vase?\""
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Lea",
+"\"I was in my room all afternoon doing homework.\""
+],
+[
+"Tom",
+"\"I wasn't even near the blue vase!\""
+],
+[
+"Max",
+"\"I was outside playing football with the neighbours.\""
+]
+]
+}
+]
+},
+{
+"n": "03",
+"cat": "Evidence",
+"tags": [],
+"stars": 1,
+"min": 3,
+"double": false,
+"hint": false,
+"title": "Who Didn't Pay for the Kebab?",
+"bet": [
+"DIETER",
+"JAN",
+"ALI",
+"PETER",
+"LUIGI"
+],
+"task": "Who didn't pay for their kebab?",
+"tip1": "153",
+"tip2": "215",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Friday evening, Dieter's kebab shop is packed. Dieter is at the grill, and today his nephew Jan is at the till. While Jan pops down to the cellar to fetch ayran, a kebab at table 4 gets eaten and not paid for. Ali, Peter and Luigi were sitting at table 4. Luigi, the pizza maker from across the street, jumps up and runs out. Inspector Brandt asks around:"
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Ali",
+"\"I paid cash. Here's my receipt.\""
+],
+[
+"Peter",
+"\"I paid Jan earlier, by card, like normal.\""
+],
+[
+"Luigi (calling from outside)",
+"\"My oven is burning! My money is under the plate!\""
+]
+]
+},
+{
+"t": "p",
+"text": "Under Luigi's plate there are 8 euros, exactly the price of a kebab and a drink. Since Monday a note has been hanging at the till: \"Card machine broken – cash only!\""
+}
+]
+},
+{
+"n": "04",
+"cat": "Lateral Thinking",
+"tags": [],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": false,
+"title": "Power Cut on Linden Street",
+"bet": [
+"HANS",
+"INSPECTOR BRANDT"
+],
+"task": "Why doesn't Inspector Brandt believe Hans?",
+"tip1": "385",
+"tip2": "316",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "On every front door on Linden Street there is a notice from the power company: \"Wednesday from 19:00 to 21:00 no electricity on the whole of Linden Street.\" On Wednesday at 20:00 a moped is stolen from the back yard. Hans lives on Linden Street and says: \"At eight I was at home in front of the TV watching football. It ended 2–1, what a game!\""
+}
+]
+},
+{
+"n": "05",
+"cat": "Maths",
+"tags": [],
+"stars": 1,
+"min": 3,
+"double": false,
+"hint": false,
+"title": "Grandma's Bike Lock",
+"bet": [
+"GRANDMA HILDE",
+"ANNA"
+],
+"task": "What is the number?",
+"tip1": "381",
+"tip2": "352",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Grandma Hilde has forgotten the number for her bike lock. Luckily she has a note, written so that a thief wouldn't spot the number right away:"
+},
+{
+"t": "p",
+"text": "\"Three different digits. The first is twice as big as the last. The middle one is the sum of the other two. All three together add up to 12.\""
+}
+]
+},
+{
+"n": "06",
+"cat": "Interrogation",
+"tags": [],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": false,
+"title": "Darkness in the Tunnel",
+"bet": [
+"CARLA",
+"LARS",
+"PETER",
+"EMRE"
+],
+"task": "Who is lying?",
+"tip1": "326",
+"tip2": "223",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "The train from Zurich to Milan enters the Gotthard Base Tunnel. For almost twenty minutes everything outside is black. During that time Carla is in the dining car, her phone left at her seat. When she comes back, it's gone. Inspector Brandt asks the three passengers at Carla's table of four what they did during those twenty minutes:"
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Lars",
+"\"I was asleep, like the whole trip.\""
+],
+[
+"Peter",
+"\"I was in the toilet, right at the end of the carriage.\""
+],
+[
+"Emre",
+"\"I looked out of the window the whole time. The mountains were stunning!\""
+]
+]
+}
+]
+},
+{
+"n": "07",
+"cat": "Crime Scene",
+"tags": [
+"PICTURE CLUE"
+],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": true,
+"title": "Snow Under the Car",
+"bet": [
+"PETER",
+"INSPECTOR BRANDT"
+],
+"task": "How does Inspector Brandt know Peter is lying?",
+"tip1": "102",
+"tip2": "142",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "It snowed early this morning, from five to eight o'clock. At half past seven the animal-shelter donation box disappears from the school kiosk. At nine o'clock Inspector Brandt questions the neighbours. Peter is sweeping the snow off the roof of his red car."
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Peter",
+"\"I haven't been anywhere today. My car has been standing right here since last night.\""
+]
+]
+},
+{
+"t": "p",
+"text": "Inspector Brandt bends down and looks under the car."
+},
+{
+"t": "ill",
+"kind": "hint",
+"text": "Peter's red car from the side. Deep snow on the street, only a thin layer under the car. Some snow on the roof, Peter with a broom."
+}
+]
+},
+{
+"n": "08",
+"cat": "Lateral Thinking",
+"tags": [],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": false,
+"title": "Ice Cream in the Heat",
+"bet": [
+"GRANDMA HILDE",
+"MEHMET",
+"CARLA",
+"INSPECTOR BRANDT"
+],
+"task": "Whose story doesn't add up?",
+"tip1": "157",
+"tip2": "248",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Summer party in Grandma Hilde's garden, 38 degrees in the shade, the sun is blazing. At 15:00 Grandma's purse disappears from the garden table. At 15:20 Mehmet, who lives in the house next door, comes through the garden gate and puts a tub of ice cream in a thin cardboard box on the table. He has no cool bag with him."
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Mehmet",
+"\"I've come straight from the ice-cream parlour at the station. Twenty minutes' walk in the blazing sun, and I had the box in my hand the whole time!\""
+],
+[
+"Carla (with wet hair in the paddling pool)",
+"\"I was here in the water the whole time.\""
+]
+]
+},
+{
+"t": "p",
+"text": "Inspector Brandt presses on the box. The ice cream is rock hard, and there is still frost on the cardboard."
+}
+]
+},
+{
+"n": "09",
+"cat": "Secret Code",
+"tags": [],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": false,
+"title": "The Note on the Mirror",
+"bet": [
+"ANNA",
+"BEN"
+],
+"task": "What does the note say?",
+"tip1": "151",
+"tip2": "331",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Anna and Ben are staying the night at Grandma Hilde's. In the morning they want to brush their teeth in the bathroom, and there is a note stuck to the bathroom mirror. Inspector Brandt left it there at the crack of dawn:"
+},
+{
+"t": "p",
+"text": "RALLEC EHT NI SI ERUSAERT EHT"
+},
+{
+"t": "p",
+"text": "Ben: \"That's just gibberish.\" Anna: \"No. Inspector Brandt never writes anything simply from front to back.\""
+}
+]
+},
+{
+"n": "10",
+"cat": "Lateral Thinking",
+"tags": [],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": false,
+"title": "The Wet Umbrella",
+"bet": [
+"IGOR",
+"LARS",
+"INSPECTOR BRANDT"
+],
+"task": "Who is not telling the truth?",
+"tip1": "106",
+"tip2": "390",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "It has been pouring with rain since exactly 14:00. At 14:15 the tip jar disappears from the bakery next to the town library. At 14:30 Inspector Brandt finds two men in the library."
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Igor (sitting at the reading table, his umbrella leaning next to him in a puddle)",
+"\"I've been sitting here reading since one o'clock. I haven't been outside for a single minute.\""
+],
+[
+"Lars (dripping wet, no umbrella)",
+"\"I just got off the bus and ran in here.\""
+]
+]
+}
+]
+},
+{
+"n": "11",
+"cat": "Evidence",
+"tags": [
+"PICTURE CLUE"
+],
+"stars": 1,
+"min": 3,
+"double": false,
+"hint": true,
+"title": "Greetings from Mallorca",
+"bet": [
+"DRAGAN",
+"MEHMET",
+"INSPECTOR BRANDT"
+],
+"task": "Why doesn't Inspector Brandt believe Dragan?",
+"tip1": "261",
+"tip2": "208",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "On Wednesday, Mehmet's delivery bike is stolen in Munich. Dragan, his neighbour, has been a suspect before. \"I was in Mallorca all week,\" says Dragan. \"On Wednesday I even sent you a postcard!\" Mehmet fetches the postcard and turns it over."
+},
+{
+"t": "ill",
+"kind": "hint",
+"text": "Front: beach photo \"Greetings from Palma\". Back: \"Greetings from Palma! Yours, Dragan\", top right a German Deutsche Post stamp, postmark \"Mail Centre 80 · Wednesday\"."
+}
+]
+},
+{
+"n": "12",
+"cat": "Maths",
+"tags": [],
+"stars": 1,
+"min": 3,
+"double": false,
+"hint": false,
+"title": "Pizza at Luigi's",
+"bet": [
+"LUIGI",
+"BEN",
+"LEA",
+"TOM"
+],
+"task": "How many slices did Ben really have?",
+"tip1": "304",
+"tip2": "229",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Luigi cuts a pizza into 8 slices for Ben, Lea and Tom. At the end there are no slices left. Luigi was watching and knows two things for sure: Lea ate exactly 2 slices. And Ben took twice as many as Tom."
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Ben",
+"\"I only had 3 slices, honestly!\""
+]
+]
+}
+]
+},
+{
+"n": "13",
+"cat": "Lateral Thinking",
+"tags": [
+"Brandt's Classic"
+],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": false,
+"title": "The Dog That Didn't Bark",
+"bet": [
+"GRANDMA GRETA",
+"BRUNO (DACHSHUND)",
+"LARS",
+"MIA",
+"FRANK"
+],
+"task": "Who took the watering can?",
+"tip1": "279",
+"tip2": "283",
+"classic": true,
+"body": [
+{
+"t": "p",
+"text": "Bruno, Grandma Greta's dachshund, barks at anyone who isn't family. Even at Lars, the delivery driver, who has come by every day for five years. Tonight at two o'clock, Greta's copper watering can is stolen from the garden. Greta was lying awake and says: \"Bruno didn't make a sound.\" Three people were out on the street that night:"
+},
+{
+"t": "list",
+"kind": "bul",
+"items": [
+"Lars, the delivery driver, on his way home from the night shift.",
+"Mia, the new neighbour, who has never met Bruno.",
+"Frank, Greta's son, who visits every weekend."
+]
+}
+]
+},
+{
+"n": "14",
+"cat": "Crime Scene",
+"tags": [
+"PICTURE CLUE"
+],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": true,
+"title": "Broken Glass on the Lawn",
+"bet": [
+"HANS",
+"INSPECTOR BRANDT"
+],
+"task": "What's wrong with Hans's story?",
+"tip1": "293",
+"tip2": "396",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Hans the caretaker phones in a panic: \"Break-in at the clubhouse! A thief smashed the window from outside, climbed in and stole the new drill!\" A few jagged pieces are still stuck in the window frame. Inspector Brandt takes a close look inside and outside."
+},
+{
+"t": "ill",
+"kind": "hint",
+"text": "Split picture. Left: the window from outside, lots of broken glass on the lawn. Right: the room from inside, the floor under the window is clean."
+}
+]
+},
+{
+"n": "15",
+"cat": "Evidence",
+"tags": [],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": false,
+"title": "The Bus Ticket",
+"bet": [
+"HEIKE",
+"INSPECTOR BRANDT"
+],
+"task": "What does the ticket give away?",
+"tip1": "140",
+"tip2": "275",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "At 10:20 a donation box disappears outside the town hall. Heike says: \"I got on the number 3 bus at the town hall at ten o'clock and rode it to the last stop. Here's my ticket!\" On the ticket is a stamp from the validator on the bus: \"Line 3 · Town Hall · 10:42\"."
+},
+{
+"t": "ill",
+"kind": "ill",
+"text": "The bus ticket with the stamp \"Line 3 · Town Hall · 10:42\"."
+}
+]
+},
+{
+"n": "16",
+"cat": "Maths",
+"tags": [],
+"stars": 1,
+"min": 3,
+"double": false,
+"hint": false,
+"title": "The New Candle",
+"bet": [
+"LUIGI",
+"INSPECTOR BRANDT"
+],
+"task": "Since when has the candle really been burning?",
+"tip1": "146",
+"tip2": "250",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "At 19:00 a parcel disappears from the stairwell. At 21:00 Inspector Brandt rings Luigi's doorbell. \"The pizzeria is closed on Mondays. I've been sitting here reading since six,\" says Luigi. \"That's when I lit a new candle.\" A candle is burning on the table, an open book next to it. The packet beside it says: \"Length 20 cm. Burns 2 cm per hour.\" Inspector Brandt measures: the candle is still 18 cm long."
+}
+]
+},
+{
+"n": "17",
+"cat": "Evidence",
+"tags": [
+"PICTURE CLUE"
+],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": true,
+"title": "The Selfie with the Clock Tower",
+"bet": [
+"MIA",
+"INSPECTOR BRANDT"
+],
+"task": "Why doesn't Mia's selfie help her?",
+"tip1": "384",
+"tip2": "335",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "At exactly 12:00 a basket full of honey jars disappears from the weekly market. Mia says: \"At twelve I was sitting in the café on Town Hall Square. Look, my selfie!\" In the photo, Mia is laughing with a cappuccino. Behind her you can see the town hall. The town hall clock is radio-controlled and is accurate to the minute."
+},
+{
+"t": "ill",
+"kind": "hint",
+"text": "Mia's selfie with cappuccino, town hall in the background. The clock clearly shows quarter past four."
+}
+]
+},
+{
+"n": "18",
+"cat": "Maths",
+"tags": [],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": false,
+"title": "The Change",
+"bet": [
+"JAN",
+"BEN",
+"DIETER"
+],
+"task": "How much change does Ben get, and who is right?",
+"tip1": "173",
+"tip2": "259",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Ben orders a kebab for €7.50 and an ayran for €1.80 from Jan. He pays with a 20-euro note. Jan gives him €9.70 back. Ben protests. Jan says: \"That's exactly right!\" Dieter calls from the grill: \"Do the maths!\""
+}
+]
+},
+{
+"n": "19",
+"cat": "Secret Code",
+"tags": [],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": false,
+"title": "Brandt's Shopping List",
+"bet": [
+"ANNA",
+"INSPECTOR BRANDT"
+],
+"task": "Where are the two of them meeting?",
+"tip1": "113",
+"tip2": "289",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Inspector Brandt presses a shopping list into Anna's hand and whispers: \"It says where we'll meet later. But don't tell anyone.\""
+},
+{
+"t": "paper",
+"kind": "einkauf",
+"lines": [
+"Kiwis",
+"Ice cream",
+"Oranges",
+"Salt",
+"Kale"
+]
+}
+]
+},
+{
+"n": "20",
+"cat": "Maths",
+"tags": [],
+"stars": 1,
+"min": 2,
+"double": false,
+"hint": false,
+"title": "One Roll Short",
+"bet": [
+"MEHMET",
+"BEN"
+],
+"task": "How many rolls are missing?",
+"tip1": "287",
+"tip2": "337",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Mehmet the baker packs 12 bread rolls into a paper bag. Each one weighs 60 grams, the empty bag 10 grams. Ben carries the bag on his own to the sports club. There the coach puts it on the scales: 670 grams. \"I didn't touch anything!\" says Ben with his mouth full."
+}
+]
+},
+{
+"n": "21",
+"cat": "Lateral Thinking",
+"tags": [],
+"stars": 1,
+"min": 3,
+"double": false,
+"hint": false,
+"title": "Three Full Milk Bottles",
+"bet": [
+"IGOR",
+"INSPECTOR BRANDT"
+],
+"task": "Why doesn't Inspector Brandt believe Igor?",
+"tip1": "317",
+"tip2": "147",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "In the countryside, the dairy farmer leaves a bottle of milk at every front door at six every morning. Igor always brings his in as soon as he gets up. On Wednesday the neighbour's bike is stolen. On Friday at ten Igor says: \"I've been at home all week. On Wednesday I saw a man in a blue jacket from my window.\" Three full milk bottles are standing outside Igor's door."
+}
+]
+},
+{
+"n": "22",
+"cat": "Logic",
+"tags": [],
+"stars": 1,
+"min": 3,
+"double": false,
+"hint": false,
+"title": "Who Came First?",
+"bet": [
+"ANNA",
+"BEN",
+"CARLA",
+"TOM",
+"GRANDMA HILDE"
+],
+"task": "Who ate the strawberries?",
+"tip1": "305",
+"tip2": "356",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Grandma Hilde has put a bowl of strawberries on the table. Her four guests arrive one after the other. When the second guest arrives, the bowl is already empty. So whoever was there first ate all the strawberries. Grandma only remembers:"
+},
+{
+"t": "list",
+"kind": "num",
+"items": [
+"Carla arrived right after Ben.",
+"Tom arrived some time after Anna.",
+"Tom wasn't the last to arrive."
+]
+}
+]
+},
+{
+"n": "23",
+"cat": "Evidence",
+"tags": [],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "The Saturday Bus",
+"bet": [
+"EMRE",
+"LUIGI",
+"HEIKE"
+],
+"task": "Whose alibi falls apart?",
+"tip1": "323",
+"tip2": "130",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Saturday, 17:45. At the kiosk next to the market square, someone reaches into the open till and disappears. Luigi's pizzeria is right next door."
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Emre",
+"\"I took the number 7 bus at the market square at 17:40. At 17:55 I was at the station.\""
+],
+[
+"Luigi",
+"\"I was in my pizzeria from 17:00. Ask my customers.\""
+],
+[
+"Heike",
+"\"On Saturdays I'm at kids' gymnastics with my daughter from 17:00 to 18:00.\""
+]
+]
+},
+{
+"t": "box",
+"lines": [
+"<b>TIMETABLE AT THE STOP · LINE 7 · MARKET SQUARE → STATION · JOURNEY TIME 15 MIN.</b>",
+"Monday to Friday 17:10 · 17:25 · 17:40 · 17:55",
+"Saturday 17:20 · 17:50",
+"Sundays and public holidays 17:30"
+],
+"rows": [
+[
+"line",
+"<b>TIMETABLE AT THE STOP · LINE 7 · MARKET SQUARE → STATION · JOURNEY TIME 15 MIN.</b>",
+""
+],
+[
+"line",
+"Monday to Friday 17:10 · 17:25 · 17:40 · 17:55",
+""
+],
+[
+"line",
+"Saturday 17:20 · 17:50",
+""
+],
+[
+"line",
+"Sundays and public holidays 17:30",
+""
+]
+]
+}
+]
+},
+{
+"n": "24",
+"cat": "Secret Code",
+"tags": [],
+"stars": 2,
+"min": 5,
+"double": false,
+"hint": false,
+"title": "Brandt's Postcard",
+"bet": [
+"ANNA",
+"BEN",
+"INSPECTOR BRANDT"
+],
+"task": "What does the card say?",
+"tip1": "209",
+"tip2": "230",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Anna and Ben find a postcard with no sender:"
+},
+{
+"t": "p",
+"text": "WKH NHB LV XQGHU WKH UHG IORZHUSRW"
+},
+{
+"t": "p",
+"text": "It is signed with just one letter: E. Anna grins: \"It's from Inspector Brandt. And the signature is the key.\""
+}
+]
+},
+{
+"n": "25",
+"cat": "Maths",
+"tags": [],
+"stars": 2,
+"min": 5,
+"double": false,
+"hint": false,
+"title": "Counting the Cash at Dieter's",
+"bet": [
+"DIETER"
+],
+"task": "How many 2-euro coins were in the tray in the morning, how many in the evening, and what did the thief do?",
+"tip1": "306",
+"tip2": "373",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Monday is Dieter's day off. In the morning he counts his coin tray: exactly 20 coins, only 1-euro and 2-euro coins, 31 euros in total. He locks up and leaves. In the evening he counts again: exactly 20 coins again, but only 27 euros. Nobody sold anything that day."
+}
+]
+},
+{
+"n": "26",
+"cat": "Logic",
+"tags": [],
+"stars": 2,
+"min": 6,
+"double": false,
+"hint": false,
+"title": "Four Orders at Table 4",
+"bet": [
+"ALI",
+"BEN",
+"CARLA",
+"EMRE",
+"DIETER"
+],
+"task": "Who ordered what, and who left without paying?",
+"tip1": "322",
+"tip2": "254",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Ali, Ben, Carla and Emre are sitting at table 4. Each orders a different dish (kebab, lahmacun, falafel, pide) and a different drink (ayran, cola, water, tea). One of them left without paying. Emre was the first to jump up, he was in a suspicious hurry. Dieter only knows: \"It was the one with the water.\" The waitress remembers:"
+},
+{
+"t": "list",
+"kind": "num",
+"items": [
+"Whoever eats falafel drinks water.",
+"Ben eats neither kebab nor falafel.",
+"Carla drinks ayran.",
+"The pide came with tea.",
+"Emre eats no pide and drinks no water.",
+"The lahmacun came with cola."
+]
+}
+]
+},
+{
+"n": "27",
+"cat": "Interrogation",
+"tags": [],
+"stars": 2,
+"min": 5,
+"double": false,
+"hint": false,
+"title": "Who Took the Scooter?",
+"bet": [
+"ALI",
+"MIA",
+"PETER",
+"HEIKE"
+],
+"task": "Who took the scooter?",
+"tip1": "325",
+"tip2": "226",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "An e-scooter has disappeared outside the school. Inspector Brandt has four suspects. One of them did it. Exactly two of them are telling the truth, two are lying."
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Ali",
+"\"Mia did it.\""
+],
+[
+"Mia",
+"\"Ali did it.\""
+],
+[
+"Peter",
+"\"Mia did it.\""
+],
+[
+"Heike",
+"\"Peter didn't do it.\""
+]
+]
+}
+]
+},
+{
+"n": "28",
+"cat": "Logic",
+"tags": [
+"Brandt's Classic"
+],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "The Tricky Spice Jars",
+"bet": [
+"DIETER",
+"INSPECTOR BRANDT"
+],
+"task": "Which jar does Inspector Brandt taste from, and what happens next?",
+"tip1": "202",
+"tip2": "366",
+"classic": true,
+"body": [
+{
+"t": "p",
+"text": "In Dieter's kitchen there are three closed jars. The first is labelled \"Chilli\", the second \"Pepper\", the third \"Chilli & pepper mixed\". Dieter grins: \"All three labels are wrong. You may take exactly one pinch from exactly one jar and taste it. Then tell me what's really in each jar.\""
+}
+]
+},
+{
+"n": "29",
+"cat": "Secret Code",
+"tags": [],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "The Old Text Message",
+"bet": [
+"BEN",
+"GRANDMA HILDE"
+],
+"task": "Where does Grandma Hilde want to meet Ben?",
+"tip1": "235",
+"tip2": "167",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Grandma Hilde still has an old phone with buttons. She sends Ben a message, but the display is broken. Ben can only see which keys she pressed:"
+},
+{
+"t": "p",
+"text": "22 · 777 · 444 · 3 · 4 · 33"
+},
+{
+"t": "p",
+"text": "Each key has three or four letters on it: 2 = ABC, 3 = DEF, 4 = GHI, 5 = JKL, 6 = MNO, 7 = PQRS, 8 = TUV, 9 = WXYZ. Pressing once gives the first letter, twice the second, and so on."
+}
+]
+},
+{
+"n": "30",
+"cat": "Maths",
+"tags": [],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "At the Cinema Box Office",
+"bet": [
+"AYŞE",
+"DEFNE",
+"CASHIER"
+],
+"task": "How old is Defne? Are the two allowed in?",
+"tip1": "359",
+"tip2": "378",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Ayşe wants to see a film rated 16 with her daughter Defne. The cashier has his doubts: \"Is she even 16 yet?\" Ayşe laughs: \"I'm three times as old as she is. And in sixteen years I'll only be twice as old.\""
+}
+]
+},
+{
+"n": "31",
+"cat": "Timeline",
+"tags": [],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "A Call to New York",
+"bet": [
+"DRAGAN",
+"INSPECTOR BRANDT"
+],
+"task": "What's wrong with Dragan's story?",
+"tip1": "245",
+"tip2": "338",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Late November, a Tuesday. At 9 in the morning, Hans's toolbox is stolen from a cellar in Munich. Dragan says: \"At nine I was on the phone to my cousin in New York, for an hour. He was having lunch at his office, you could hear it.\" Inspector Brandt knows: in November, New York is six hours behind Munich."
+}
+]
+},
+{
+"n": "32",
+"cat": "Crime Scene",
+"tags": [
+"PICTURE CLUE"
+],
+"stars": 2,
+"min": 5,
+"double": false,
+"hint": true,
+"title": "The Clock in the Mirror",
+"bet": [
+"JAN",
+"INSPECTOR BRANDT"
+],
+"task": "Why is the photo no alibi for Jan?",
+"tip1": "388",
+"tip2": "232",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "At 9:40 a locker is broken into at the gym. Jan shows a photo: \"At 9:40 I was at home in front of the bathroom mirror. Look, the clock behind me shows exactly 9:40!\" In the photo you can see Jan in the mirror. Behind him hangs a clock with no numbers, only marks."
+},
+{
+"t": "ill",
+"kind": "hint",
+"text": "Mirror selfie. Behind Jan in the mirror, the clock without numbers: hour hand just before 10, minute hand on the 8, as seen in the mirror."
+}
+]
+},
+{
+"n": "33",
+"cat": "Logic",
+"tags": [],
+"stars": 2,
+"min": 6,
+"double": false,
+"hint": false,
+"title": "The Combination Lock at the Clubhouse",
+"bet": [
+"HANS",
+"ANNA"
+],
+"task": "What is the number?",
+"tip1": "233",
+"tip2": "307",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "The combination lock on the drinks cupboard has three different digits. Hans has forgotten the number, but Anna finds his crib sheet:"
+},
+{
+"t": "stmts",
+"rows": [
+[
+"147",
+"One digit is correct and in the right place."
+],
+[
+"189",
+"One digit is correct, but in the wrong place."
+],
+[
+"964",
+"Two digits are correct, but both in the wrong place."
+],
+[
+"286",
+"One digit is correct, but in the wrong place."
+]
+]
+}
+]
+},
+{
+"n": "34",
+"cat": "Maths",
+"tags": [
+"Brandt's Classic"
+],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "Dieter's Skewers",
+"bet": [
+"DIETER",
+"LUIGI"
+],
+"task": "Is Luigi right? How does it work?",
+"tip1": "107",
+"tip2": "367",
+"classic": true,
+"body": [
+{
+"t": "p",
+"text": "Dieter wants to grill three skewers. Only two fit on his little grill at a time. Each skewer needs 5 minutes on each side. Dieter: \"It can't be done in under 20 minutes.\" Luigi: \"Bet I can do it in 15?\""
+}
+]
+},
+{
+"n": "35",
+"cat": "Logic",
+"tags": [],
+"stars": 2,
+"min": 5,
+"double": false,
+"hint": false,
+"title": "The Water Stain",
+"bet": [
+"GRETA",
+"PETER",
+"IGOR",
+"MIA",
+"HANS"
+],
+"task": "Who caused the water damage?",
+"tip1": "158",
+"tip2": "297",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "In a building with five floors, exactly one person lives on each floor. Water is dripping from Mia's ceiling. So the culprit is whoever lives directly above her. Hans, the caretaker, knows:"
+},
+{
+"t": "list",
+"kind": "num",
+"items": [
+"Hans himself lives on floor 1.",
+"Greta lives two floors above Mia.",
+"Peter lives directly above or directly below Mia.",
+"Peter lives higher up than Igor."
+]
+}
+]
+},
+{
+"n": "36",
+"cat": "Lateral Thinking",
+"tags": [
+"Brandt's Classic"
+],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "The New Year's Eve Birthday",
+"bet": [
+"TOM",
+"ANNA"
+],
+"task": "Can Tom be telling the truth? When is his birthday?",
+"tip1": "134",
+"tip2": "310",
+"classic": true,
+"body": [
+{
+"t": "p",
+"text": "On New Year's Day, Tom says: \"The day before yesterday I was still 9. And next year I'll turn 12.\" Anna: \"You're lying. That's impossible!\""
+}
+]
+},
+{
+"n": "37",
+"cat": "Logic",
+"tags": [],
+"stars": 2,
+"min": 6,
+"double": false,
+"hint": false,
+"title": "Whose Dog Is It?",
+"bet": [
+"HEIKE",
+"JAN",
+"LUIGI",
+"AYŞE"
+],
+"task": "Whose dog is it?",
+"tip1": "372",
+"tip2": "281",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "In another building with four floors, one person lives on each floor, each with a different pet: dog, cat, parrot, hamster. Hans's new doormat in the stairwell has been chewed to bits. That can only have been the dog."
+},
+{
+"t": "list",
+"kind": "num",
+"items": [
+"Heike has a cat.",
+"Heike lives on floor 4.",
+"The parrot lives on floor 1.",
+"Luigi lives directly above Jan.",
+"Ayşe doesn't live on floor 1.",
+"The hamster lives directly below the cat."
+]
+}
+]
+},
+{
+"n": "38",
+"cat": "Timeline",
+"tags": [],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "Until the Credits Roll",
+"bet": [
+"MIA",
+"INSPECTOR BRANDT"
+],
+"task": "Can Mia's story be true?",
+"tip1": "234",
+"tip2": "272",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "At 22:10 a bike is stolen outside Mia's house. Mia says: \"I was at the cinema, at the 20:15 showing. I watched the whole film, right to the end. At 22:10 I was already home, the cinema is only 5 minutes away.\" The cinema poster says: \"Showing 20:15 · 20 minutes of adverts first, then the film · Running time 1 hr 50 min\"."
+}
+]
+},
+{
+"n": "39",
+"cat": "Lateral Thinking",
+"tags": [],
+"stars": 2,
+"min": 3,
+"double": false,
+"hint": false,
+"title": "Sunset on the Zugspitze",
+"bet": [
+"LARS",
+"INSPECTOR BRANDT"
+],
+"task": "What's wrong with Lars's story?",
+"tip1": "127",
+"tip2": "284",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "On a Sunday in mid-December, there is a break-in in Lars's neighbourhood in the evening. Lars says: \"I spent the whole Sunday on the Zugspitze, Germany's highest mountain. At seven in the evening I was still taking photos of the sunset, beautiful! Only then did I come down.\""
+}
+]
+},
+{
+"n": "40",
+"cat": "Logic",
+"tags": [],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "The Burnt Cake",
+"bet": [
+"AYŞE",
+"LUIGI",
+"MEHMET",
+"GRANDMA HILDE"
+],
+"task": "Who brought the burnt cake? And who came how and brought what?",
+"tip1": "260",
+"tip2": "210",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Three guests come to Grandma Hilde's party: Mehmet, Ayşe and Luigi. Each brings something: a cake, a salad or a loaf of bread. Each arrives differently: by bike, by bus or by car. Sadly, the cake is burnt. Who brought it?"
+},
+{
+"t": "list",
+"kind": "num",
+"items": [
+"For once, Mehmet isn't bringing bread.",
+"The salad came by bike.",
+"Ayşe came by car.",
+"The cake didn't come by bus."
+]
+}
+]
+},
+{
+"n": "41",
+"cat": "Interrogation",
+"tags": [],
+"stars": 2,
+"min": 5,
+"double": false,
+"hint": false,
+"title": "The Last Slice of Cheesecake",
+"bet": [
+"AYŞE",
+"DEFNE",
+"EMRE",
+"MEHMET",
+"GRANDMA HILDE"
+],
+"task": "Who ate the slice, and who is fibbing?",
+"tip1": "221",
+"tip2": "137",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Club party in the community hall. On the cake buffet there was exactly one slice left of Grandma Hilde's famous cheesecake. Grandma had put it aside for Inspector Brandt. Now the plate is empty, with just a few crumbs next to it. Four guests were standing near the buffet: Ayşe with her daughter Defne, Emre and Mehmet. Inspector Brandt asks each of them on their own:"
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Ayşe",
+"\"Mehmet didn't do it.\""
+],
+[
+"Emre",
+"\"Mehmet is telling the truth.\""
+],
+[
+"Defne",
+"\"Mum didn't do it.\""
+],
+[
+"Mehmet",
+"\"I didn't do it.\""
+]
+]
+},
+{
+"t": "p",
+"text": "Grandma Hilde was watching the buffet from the kitchen. She didn't see who did it. But she is sure of one thing: exactly one of the four is fibbing."
+}
+]
+},
+{
+"n": "42",
+"cat": "Maths",
+"tags": [
+"Brandt's Classic"
+],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "The Walk to the Bakery",
+"bet": [
+"BEN",
+"ANNA"
+],
+"task": "Is Ben right?",
+"tip1": "224",
+"tip2": "159",
+"classic": true,
+"body": [
+{
+"t": "p",
+"text": "Every morning Ben walks to the bakery. On the way there he walks at 6 km/h, on the way back with full bags only at 3 km/h. The way there and back is the same length. Anna asks: \"What's your average speed?\" Ben: \"4.5 km/h, of course!\""
+}
+]
+},
+{
+"n": "43",
+"cat": "Lateral Thinking",
+"tags": [
+"Brandt's Classic"
+],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "Three Switches, One Lamp",
+"bet": [
+"INSPECTOR BRANDT"
+],
+"task": "How does he find the right switch?",
+"tip1": "132",
+"tip2": "379",
+"classic": true,
+"body": [
+{
+"t": "p",
+"text": "In the cellar of Inspector Brandt's old building there are three switches. Only one of them belongs to the light bulb in the attic, four floors up. From the cellar you can't see a thing. Inspector Brandt may flip the switches as often as he likes, but he may only go upstairs once."
+}
+]
+},
+{
+"n": "44",
+"cat": "Maths",
+"tags": [
+"Brandt's Classic"
+],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "The Cake in Eight Pieces",
+"bet": [
+"GRANDMA HILDE",
+"ANNA"
+],
+"task": "How does it work?",
+"tip1": "280",
+"tip2": "217",
+"classic": true,
+"body": [
+{
+"t": "p",
+"text": "Grandma Hilde wants to divide a round cake into eight equal pieces with only three straight cuts. The pieces must not be moved while cutting."
+}
+]
+},
+{
+"n": "45",
+"cat": "Evidence",
+"tags": [],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "The Tourist Tax",
+"bet": [
+"MEHMET",
+"INSPECTOR BRANDT"
+],
+"task": "Can Mehmet's story be true?",
+"tip1": "273",
+"tip2": "319",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "On Saturday evening the bowling club's cash box disappears from the clubhouse. Mehmet is right there: \"I was in Garmisch with my wife from Friday to Sunday. Here's the hotel bill!\""
+},
+{
+"t": "box",
+"lines": [
+"<b>EVIDENCE</b>",
+"Hotel Alpenblick · Garmisch-Partenkirchen",
+"Guest: Mehmet K. · 2 persons · Arrival: Friday",
+"Double room with breakfast ........ €118.00",
+"Tourist tax ........................... €7.00",
+"Total ............................. €125.00",
+"Small print: \"The tourist tax is €3.50 per person per night.\""
+],
+"rows": [
+[
+"line",
+"<b>EVIDENCE</b>",
+""
+],
+[
+"line",
+"Hotel Alpenblick · Garmisch-Partenkirchen",
+""
+],
+[
+"line",
+"Guest: Mehmet K. · 2 persons · Arrival: Friday",
+""
+],
+[
+"lead",
+"Double room with breakfast",
+"€118.00"
+],
+[
+"lead",
+"Tourist tax",
+"€7.00"
+],
+[
+"lead",
+"Total",
+"€125.00"
+],
+[
+"line",
+"Small print: \"The tourist tax is €3.50 per person per night.\"",
+""
+]
+]
+}
+]
+},
+{
+"n": "46",
+"cat": "Crime Scene",
+"tags": [
+"PICTURE CLUE"
+],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": true,
+"title": "The Tear-Off Calendar",
+"bet": [
+"GRETA",
+"JONAS",
+"INSPECTOR BRANDT"
+],
+"task": "What does the calendar give away?",
+"tip1": "374",
+"tip2": "240",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Grandma Greta was away on a short holiday from Friday to Tuesday. Only her grandson Jonas has a key to her flat. When she gets back on Tuesday, 50 euros are missing from the biscuit tin. Jonas: \"I wasn't in your flat the whole time.\" A tear-off calendar hangs on Greta's kitchen wall. Every morning Greta tears off the old page. On Friday morning she tore off Thursday's page and left. Inspector Brandt looks around the kitchen."
+},
+{
+"t": "ill",
+"kind": "hint",
+"text": "Greta's kitchen. The biscuit tin is open, on the wall the tear-off calendar, top page: Monday."
+}
+]
+},
+{
+"n": "47",
+"cat": "Timeline",
+"tags": [],
+"stars": 2,
+"min": 4,
+"double": false,
+"hint": false,
+"title": "The Scanner Log",
+"bet": [
+"LARS",
+"GRETA",
+"INSPECTOR BRANDT"
+],
+"task": "What doesn't add up?",
+"tip1": "165",
+"tip2": "244",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Greta is waiting for a parcel. According to the tracking, it was \"left at the front door\" at 10:05, but there's nothing there. Lars the delivery driver swears: \"I put it there myself at 10:05.\" Inspector Brandt asks to see Lars's scanner log:"
+},
+{
+"t": "paper",
+"kind": "scanner",
+"lines": [
+"10:00 · 4 Station Road · delivered",
+"10:03 · 9 Station Road · delivered",
+"10:05 · 2 Rose Lane (Greta) · left at front door",
+"10:07 · 11 Station Road · delivered"
+]
+},
+{
+"t": "ill",
+"kind": "ill",
+"text": "The scanner log as a printout."
+},
+{
+"t": "p",
+"text": "From Station Road to Rose Lane it's a 15-minute drive in the delivery van."
+}
+]
+},
+{
+"n": "48",
+"cat": "Interrogation",
+"tags": [],
+"stars": 3,
+"min": 6,
+"double": false,
+"hint": false,
+"title": "The Castle Dungeon",
+"bet": [
+"INSPECTOR BRANDT",
+"ANNA",
+"BEN",
+"SIR KUNO",
+"SIR BODO",
+"SIR GERO"
+],
+"task": "Which door must the three go through?",
+"tip1": "203",
+"tip2": "324",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "The castle museum has an escape room. Inspector Brandt, Anna and Ben are \"trapped\" in it and have to find the way out. In front of them are three doors. Behind exactly one is the exit; behind the other two, hungry cardboard lions are waiting, and whoever wakes them loses."
+},
+{
+"t": "p",
+"text": "In front of the doors stand three actors dressed as knights. Each knight either always tells the truth or always lies. The museum won't say who is which."
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Kuno",
+"\"Bodo is lying.\""
+],
+[
+"Bodo",
+"\"Gero and Kuno are the same kind: either both lie, or both tell the truth.\""
+],
+[
+"Gero",
+"\"The lions are waiting behind door 1.\""
+]
+]
+}
+]
+},
+{
+"n": "49",
+"cat": "Secret Code",
+"tags": [],
+"stars": 3,
+"min": 6,
+"double": false,
+"hint": false,
+"title": "The Secret Writing by the Garden Fence",
+"bet": [
+"ANNA",
+"INSPECTOR BRANDT"
+],
+"task": "Where is the thief hiding the gnomes?",
+"tip1": "179",
+"tip2": "241",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "For weeks, garden gnomes have been disappearing from the allotment gardens. Behind the compost heap, Anna finds a note the thief has lost:"
+},
+{
+"t": "p",
+"text": "ITEOTOSNHBAHUE"
+},
+{
+"t": "p",
+"text": "At the bottom of the note, a little fence has been scribbled: one slat up, one down, one up, one down."
+},
+{
+"t": "ill",
+"kind": "ill",
+"text": "The note with the row of letters and the scribbled zigzag fence."
+}
+]
+},
+{
+"n": "50",
+"cat": "Evidence",
+"tags": [
+"PICTURE CLUE"
+],
+"stars": 3,
+"min": 7,
+"double": false,
+"hint": true,
+"title": "The Shadow in the Photo",
+"bet": [
+"EMRE",
+"INSPECTOR BRANDT"
+],
+"task": "When was the photo really taken, and does Emre have an alibi?",
+"tip1": "266",
+"tip2": "376",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "A Saturday in July. At 12 noon the till disappears from the kiosk at the swimming lake. Emre shows Inspector Brandt a photo: \"I took this at exactly twelve at the lookout point in the forest, 30 kilometres from here. I turned off the time stamp on my camera, but believe me.\""
+},
+{
+"t": "p",
+"text": "At the lookout point, a large stone compass rose is set into the ground: north, east, south, west. Emre is standing right in the middle. By car it takes half an hour to get from the lookout point to the lake."
+},
+{
+"t": "ill",
+"kind": "hint",
+"text": "Emre in the middle of the compass rose. His shadow is long, almost twice as long as he is, and falls exactly on the W for west."
+}
+]
+},
+{
+"n": "51",
+"cat": "Logic",
+"tags": [
+"Double Page"
+],
+"stars": 3,
+"min": 8,
+"double": true,
+"hint": false,
+"title": "Popcorn at the Cinema",
+"bet": [
+"ANNA",
+"BEN",
+"CARLA",
+"LEA",
+"MAX",
+"TOM"
+],
+"task": "Who ate Carla's popcorn?",
+"tip1": "375",
+"tip2": "360",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Six friends are sitting next to each other at the cinema in seats 1 to 6. Seat 1 is on the far left when you face the screen."
+},
+{
+"t": "p",
+"text": "Carla had her popcorn bucket on the armrest to her right the whole time. When the lights come on, it's empty, and Carla has hardly eaten any. Only whoever sat directly to Carla's right could reach the bucket."
+},
+{
+"t": "p",
+"text": "Inspector Brandt only arrives after the film. Nobody remembers exactly who sat where. These are the clues he puts together:"
+},
+{
+"t": "list",
+"kind": "num",
+"items": [
+"Anna sat in one of the two seats at the very ends.",
+"Tom sat directly next to Anna.",
+"There were exactly two people between Anna and Max.",
+"Tom sat somewhere to the left of Carla.",
+"Ben sat directly to the right of Lea."
+]
+},
+{
+"t": "ill",
+"kind": "ill",
+"text": "Six cinema seats from behind, numbered, with empty name boxes to fill in."
+}
+]
+},
+{
+"n": "52",
+"cat": "Maths",
+"tags": [
+"Brandt's Classic"
+],
+"stars": 3,
+"min": 6,
+"double": false,
+"hint": false,
+"title": "Dieter's Ayran Jugs",
+"bet": [
+"DIETER",
+"JAN"
+],
+"task": "How does Dieter get exactly 4 litres?",
+"tip1": "357",
+"tip2": "211",
+"classic": true,
+"body": [
+{
+"t": "p",
+"text": "For his special recipe, Dieter needs exactly 4 litres of ayran. He has a big canister full of ayran, but only two jugs without any markings: one holds exactly 5 litres, the other exactly 3 litres. Jan laughs: \"Without a measuring cup? Impossible!\""
+}
+]
+},
+{
+"n": "53",
+"cat": "Lateral Thinking",
+"tags": [],
+"stars": 3,
+"min": 6,
+"double": false,
+"hint": false,
+"title": "Thunder and Lightning",
+"bet": [
+"HANS",
+"IGOR",
+"INSPECTOR BRANDT"
+],
+"task": "Why doesn't Inspector Brandt believe Hans?",
+"tip1": "152",
+"tip2": "176",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Friday evening, town festival, a violent thunderstorm. At exactly 21:03 lightning strikes the church tower. The lights go out all over the church square, and in the darkness the cash box disappears from the raffle stall right next to the church."
+},
+{
+"t": "p",
+"text": "Hans says: \"At 21:03 I was at home, three kilometres from the church. I was standing at the window and saw the lightning strike the church tower. At the very same moment there was a terrible crash.\""
+},
+{
+"t": "p",
+"text": "Igor, the taxi driver, was at the station at that time, also exactly three kilometres from the church. \"I saw the lightning hit the tower and counted, like I learned as a kid: nine seconds, then came the thunder.\""
+}
+]
+},
+{
+"n": "54",
+"cat": "Interrogation",
+"tags": [],
+"stars": 3,
+"min": 8,
+"double": false,
+"hint": false,
+"title": "One True and One False Statement",
+"bet": [
+"JAN",
+"MIA",
+"IGOR",
+"HEIKE",
+"INSPECTOR BRANDT"
+],
+"task": "Who hid the crown, and where is it?",
+"tip1": "169",
+"tip2": "103",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "One day before the premiere of the school play, the king's golden crown is missing. Four helpers had a key: Jan, Mia, Igor and Heike. One of them hid it: in the cellar, in the attic or in the school garden."
+},
+{
+"t": "p",
+"text": "Jan grins: \"Each of us says one true and one false statement, Inspector Brandt. You'll have to work out which is which yourself.\""
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Jan",
+"\"Mia didn't do it. I didn't do it.\""
+],
+[
+"Mia",
+"\"I didn't do it. Igor did it.\""
+],
+[
+"Igor",
+"\"I didn't do it. The crown is in the cellar.\""
+],
+[
+"Heike",
+"\"The crown isn't in the garden. I did it.\""
+]
+]
+}
+]
+},
+{
+"n": "55",
+"cat": "Timeline",
+"tags": [
+"Double Page"
+],
+"stars": 3,
+"min": 10,
+"double": true,
+"hint": false,
+"title": "The Way Through Town",
+"bet": [
+"HEIKE",
+"LUIGI",
+"DIETER",
+"ANNA"
+],
+"task": "Who can have been at the kiosk at 10:00?",
+"tip1": "109",
+"tip2": "139",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Saturday morning. The camera at the kiosk shows: at exactly 10:00, someone in a hood reaches into the till and runs off immediately. Four people were nearby that morning. They are all on foot, and nobody is faster than the walking times on the map."
+},
+{
+"t": "table",
+"head": [
+"Route",
+"Walking time"
+],
+"rows": [
+[
+"Kiosk and market",
+"10 min"
+],
+[
+"Kiosk and bakery",
+"4 min"
+],
+[
+"Kiosk and station",
+"12 min"
+],
+[
+"Market and bakery",
+"8 min"
+],
+[
+"Bakery and station",
+"9 min"
+],
+[
+"Market and station",
+"15 min"
+]
+]
+},
+{
+"t": "p",
+"text": "What is proven for sure:"
+},
+{
+"t": "table",
+"head": [
+"Person",
+"First proof",
+"Second proof"
+],
+"rows": [
+[
+"Heike",
+"at the market until 9:52 (customer confirms)",
+"back at the market from 10:08"
+],
+[
+"Luigi",
+"9:55 bakery receipt",
+"10:12 ticket at the station"
+],
+[
+"Dieter",
+"seen at the station at 9:50",
+"10:05 at the bakery"
+],
+[
+"Anna",
+"9:49 at the market",
+"10:03 at the bakery"
+]
+]
+},
+{
+"t": "ill",
+"kind": "ill",
+"text": "Illustrated town map with the four places and routes with minutes. Next to it a timeline from 9:45 to 10:15 to fill in."
+}
+]
+},
+{
+"n": "56",
+"cat": "Secret Code",
+"tags": [],
+"stars": 3,
+"min": 7,
+"double": false,
+"hint": false,
+"title": "The Number Grid",
+"bet": [
+"ANNA",
+"BEN",
+"INSPECTOR BRANDT"
+],
+"task": "Where and when do Anna and Ben want to meet?",
+"tip1": "268",
+"tip2": "253",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "In class, Anna slides Ben a note that the teacher isn't supposed to read:"
+},
+{
+"t": "p",
+"text": "11 54 · 21 31 23 · 24 41 45 14 21 13 32 14 · 13 21 · 24 41 45 12"
+},
+{
+"t": "p",
+"text": "On the back: an empty grid of 5 by 5 boxes, rows and columns numbered 1 to 5. Underneath: \"Key: BRANDT. No J, the I will have to do.\""
+},
+{
+"t": "ill",
+"kind": "ill",
+"text": "The note and the empty 5 by 5 grid with the numbers 1 to 5 along the edge."
+}
+]
+},
+{
+"n": "57",
+"cat": "Crime Scene",
+"tags": [
+"PICTURE CLUE"
+],
+"stars": 3,
+"min": 6,
+"double": false,
+"hint": true,
+"title": "The Adjusted Driver's Seat",
+"bet": [
+"MIA",
+"PETER",
+"LARS",
+"GRANDMA GRETA",
+"INSPECTOR BRANDT"
+],
+"task": "Who was really at the wheel?",
+"tip1": "218",
+"tip2": "347",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Shortly before midnight, a small blue car knocks down Grandma Greta's garden fence while pulling out of a parking space and simply drives off. The next morning the car is parked outside Mia's house, dented at the front. Mia says straight away: \"I was driving. I'm sorry.\""
+},
+{
+"t": "p",
+"text": "That evening, apart from Mia, only two people used the car: her big brother Peter and her colleague Lars. Inspector Brandt notes: Mia is 1.58 metres tall and wears shoe size 37 (UK 4). Peter is 1.92 metres tall, shoe size 46 (UK 11). Lars is 1.74 metres tall, shoe size 41 (UK 7). Then he opens the driver's door."
+},
+{
+"t": "ill",
+"kind": "hint",
+"text": "View into the car. The driver's seat is pushed all the way back, the headrest pulled all the way up. On the driver's mat a big, muddy shoe print. Inspector Brandt has put Mia's shoe next to it: the print is much longer. Mia's seat cushion is on the back seat."
+}
+]
+},
+{
+"n": "58",
+"cat": "Maths",
+"tags": [
+"Brandt's Classic",
+"Double Page"
+],
+"stars": 3,
+"min": 12,
+"double": true,
+"hint": false,
+"title": "The Twelve Balls",
+"bet": [
+"DIETER",
+"JAN",
+"INSPECTOR BRANDT"
+],
+"task": "How do you find the fake ball with three weighings, and also know whether it is heavier or lighter?",
+"tip1": "346",
+"tip2": "193",
+"classic": true,
+"body": [
+{
+"t": "p",
+"text": "Dieter has twelve metal balls that all look exactly the same. One of them is a fake: a tiny bit heavier or lighter than the others. Nobody knows whether it's heavier or lighter. Dieter has a balance scale without weights."
+},
+{
+"t": "p",
+"text": "Jan: \"Nobody can do that with only three weighings.\" Inspector Brandt: \"Oh yes. And at the end you even know whether the ball is heavier or lighter.\""
+}
+]
+},
+{
+"n": "59",
+"cat": "Logic",
+"tags": [
+"Double Page"
+],
+"stars": 3,
+"min": 10,
+"double": true,
+"hint": false,
+"title": "The Flea Market",
+"bet": [
+"GRANDMA HILDE",
+"MR SOMMER",
+"GRANDMA GRETA",
+"HEIKE",
+"DRAGAN",
+"INSPECTOR BRANDT"
+],
+"task": "Who is selling Grandma Hilde's cuckoo clock?",
+"tip1": "295",
+"tip2": "342",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Grandma Hilde's old cuckoo clock has disappeared from her garden shed. On Sunday she thinks she hears it calling at the flea market. Four stalls stand side by side, stall 1 on the far left to stall 4 on the far right. At each one a different person is selling: Mr Sommer, Grandma Greta, Heike and Dragan. Each offers a different item (cuckoo clock, lamp, teddy bear or records) and asks a different price: 5, 10, 15 or 20 euros."
+},
+{
+"t": "p",
+"text": "Dragan, who knows every trader at the market, helps Inspector Brandt with these clues:"
+},
+{
+"t": "list",
+"kind": "num",
+"items": [
+"The cuckoo clock is the most expensive item.",
+"I myself am on the far right.",
+"The teddy costs 5 euros and is directly to the left of the clock.",
+"Heike isn't selling a lamp and isn't at either end.",
+"At stall 3 everything costs 10 euros.",
+"Heike is cheaper than Mr Sommer."
+]
+},
+{
+"t": "ill",
+"kind": "ill",
+"text": "Four flea market stalls from the front, with empty signs for name, item and price. Next to them a logic grid to fill in."
+}
+]
+},
+{
+"n": "60",
+"cat": "Timeline",
+"tags": [],
+"stars": 3,
+"min": 9,
+"double": false,
+"hint": false,
+"title": "The Wrong Clocks",
+"bet": [
+"LUIGI",
+"DIETER",
+"MEHMET",
+"MIA",
+"HEIKE",
+"IGOR",
+"DRAGAN"
+],
+"task": "Who unscrewed the bell?",
+"tip1": "278",
+"tip2": "225",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Someone has unscrewed Luigi's shop bell. Luigi is outraged: \"At 18:20 by my kitchen clock! I looked very carefully.\" Three people are suspects:"
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Dieter",
+"Heike saw him at the market. Her wristwatch showed 18:15 at the time."
+],
+[
+"Mehmet",
+"He printed a receipt in his bakery. It says 18:12."
+],
+[
+"Mia",
+"She was in Igor's taxi. According to the taxi meter, she rode from 18:05 to 18:20."
+]
+]
+},
+{
+"t": "p",
+"text": "Walking times: from Luigi's pizzeria to the market 10 minutes, to the bakery 5 minutes."
+},
+{
+"t": "p",
+"text": "Dragan, the watchmaker, has checked all the clocks: \"Luigi's kitchen clock is 10 minutes fast, Heike's wristwatch 15 minutes slow, Mehmet's till clock 4 minutes fast. Igor's taxi meter is accurate to the second.\""
+}
+]
+},
+{
+"n": "61",
+"cat": "Evidence",
+"tags": [
+"PICTURE CLUE"
+],
+"stars": 3,
+"min": 7,
+"double": false,
+"hint": true,
+"title": "The Step Counter",
+"bet": [
+"LARS",
+"BELLO (DOG)",
+"INSPECTOR BRANDT"
+],
+"task": "Can Lars's story be true?",
+"tip1": "220",
+"tip2": "231",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "At 20:20 a big model ship disappears from the window of the toy shop on the market square. Lars says: \"From eight to quarter to nine I was only out with Bello. Three laps around our block, nothing more. One lap is 300 metres.\""
+},
+{
+"t": "p",
+"text": "Inspector Brandt knows: from Lars's front door to the market square it is exactly 1.5 kilometres. Lars wears a sports watch that counts every step. He's happy to show it."
+},
+{
+"t": "ill",
+"kind": "hint",
+"text": "The sports watch display: \"Today 20:00 to 20:45: 4,000 steps\". In the settings below: \"Step length: 75 cm\"."
+}
+]
+},
+{
+"n": "62",
+"cat": "Lateral Thinking",
+"tags": [
+"Brandt's Classic"
+],
+"stars": 3,
+"min": 6,
+"double": false,
+"hint": false,
+"title": "The Three Lockers",
+"bet": [
+"MEHMET",
+"THE HOST"
+],
+"task": "Should Mehmet switch, or does it not matter?",
+"tip1": "228",
+"tip2": "212",
+"classic": true,
+"body": [
+{
+"t": "p",
+"text": "In a prize game there are three lockers. One contains a gold bar, the other two an old trainer each. Mehmet picks locker 1."
+},
+{
+"t": "p",
+"text": "The host knows where the gold is. He always opens one of the other two lockers that contains a trainer, and always offers a switch. Today he opens locker 3: a trainer. \"Do you stick with locker 1, or switch to locker 2?\""
+}
+]
+},
+{
+"n": "63",
+"cat": "Crime Scene",
+"tags": [
+"PICTURE CLUE"
+],
+"stars": 3,
+"min": 7,
+"double": false,
+"hint": true,
+"title": "The Torn-Off Note",
+"bet": [
+"AYŞE",
+"MEHMET",
+"MIA",
+"HANS",
+"INSPECTOR BRANDT"
+],
+"task": "Who wrote the note?",
+"tip1": "243",
+"tip2": "270",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "The new sound system has disappeared from the clubhouse. On the table lies a note: \"The sound system is safe. You'll get it back when someone finally fixes the heating!\" The note is squared paper and was torn out of a spiral notebook. Little scraps of paper are still hanging from its left edge."
+},
+{
+"t": "p",
+"text": "Only four people have a key: Ayşe, Mehmet, Mia and Hans the caretaker. Each of them has their notebook with them. Inspector Brandt asks to see all four notebooks."
+},
+{
+"t": "ill",
+"kind": "hint",
+"text": "Left: the squared note with a jagged left edge. Right: four open spiral notebooks with name tags. Mehmet's notebook: lined, no page missing. Mia's notebook: squared, scraps in the spiral with a different jagged pattern. Hans's notebook: lined, scraps in the spiral. Ayşe's notebook: squared, the scraps match the edge of the note exactly."
+}
+]
+},
+{
+"n": "64",
+"cat": "Interrogation",
+"tags": [],
+"stars": 3,
+"min": 9,
+"double": false,
+"hint": false,
+"title": "The Raffle",
+"bet": [
+"ELIF",
+"GRANDMA GRETA",
+"DIETER",
+"LUIGI",
+"MEHMET",
+"ANNA"
+],
+"task": "Who took the ticket, and who is fibbing?",
+"tip1": "291",
+"tip2": "175",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "School fair: shortly before the draw, the ticket for the top prize, a spa weekend, has gone. Five adults helped sell raffle tickets. Inspector Brandt asks them:"
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Elif",
+"\"Greta did it.\""
+],
+[
+"Grandma Greta",
+"\"Dieter did it.\""
+],
+[
+"Dieter",
+"\"Greta is lying.\""
+],
+[
+"Luigi",
+"\"Elif is lying.\""
+],
+[
+"Mehmet",
+"\"Luigi is lying.\""
+]
+]
+},
+{
+"t": "p",
+"text": "Anna watched all five the whole time and whispers: \"Exactly two of them are fibbing.\""
+}
+]
+},
+{
+"n": "65",
+"cat": "Logic",
+"tags": [],
+"stars": 3,
+"min": 12,
+"double": false,
+"hint": false,
+"title": "The Safe",
+"bet": [
+"DIETER",
+"JAN"
+],
+"task": "What is the code?",
+"tip1": "182",
+"tip2": "361",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Dieter is on holiday. Jan is supposed to open the safe in the shop, but he has forgotten the code. The code has four different digits. After every wrong attempt, little lights come on: green means a correct digit in the correct place. Yellow means a correct digit in the wrong place. The lights don't reveal which digit they mean."
+},
+{
+"t": "p",
+"text": "Yesterday Jan wrote down five attempts:"
+},
+{
+"t": "table",
+"head": [
+"Attempt",
+"Green",
+"Yellow"
+],
+"rows": [
+[
+"8 3 1 6",
+"2",
+"0"
+],
+[
+"3 2 1 0",
+"2",
+"0"
+],
+[
+"6 5 0 3",
+"0",
+"1"
+],
+[
+"7 9 0 3",
+"0",
+"0"
+],
+[
+"1 7 4 0",
+"0",
+"1"
+]
+]
+}
+]
+},
+{
+"n": "66",
+"cat": "Lateral Thinking",
+"tags": [
+"Brandt's Classic"
+],
+"stars": 3,
+"min": 10,
+"double": false,
+"hint": false,
+"title": "The Bridge at Night",
+"bet": [
+"ANNA",
+"BEN",
+"GRANDMA HILDE",
+"INSPECTOR BRANDT"
+],
+"task": "How do all four get across in 17 minutes?",
+"tip1": "126",
+"tip2": "213",
+"classic": true,
+"body": [
+{
+"t": "p",
+"text": "Night hike. The four are standing in front of an old suspension bridge over a gorge. The bridge holds at most two people at a time, and without a torch it's far too dark. They only have one torch, and the battery will last exactly 17 more minutes. When two go together, they have to go at the slower one's pace."
+},
+{
+"t": "p",
+"text": "Anna needs 1 minute to cross the bridge, Ben 2 minutes, Grandma Hilde 5 minutes and Inspector Brandt 10 minutes."
+}
+]
+},
+{
+"n": "67",
+"cat": "Master Case",
+"tags": [
+"Double Page"
+],
+"stars": 3,
+"min": 12,
+"double": true,
+"hint": false,
+"title": "Grandma Hilde's Brooch",
+"bet": [
+"GRANDMA HILDE",
+"DIETER",
+"LUIGI",
+"HEIKE",
+"EMRE"
+],
+"task": "Who took the brooch?",
+"tip1": "336",
+"tip2": "282",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Grandma Hilde is celebrating her 80th birthday. Apart from her, there are only four guests: Dieter, Luigi, Heike and Emre."
+},
+{
+"t": "p",
+"text": "At 15:00 Grandma puts her gold brooch on the chest of drawers in the bedroom upstairs and is the last to come down the stairs. After that, nobody is upstairs. Upstairs there is only the bedroom and a bathroom."
+},
+{
+"t": "p",
+"text": "The old wooden staircase is the only way up, and it creaks with every step. Grandma sits in the armchair right next to the stairs for the whole of the next hour. She hears creaking footsteps on the stairs exactly twice, each time from just one person: at 15:20 and at 15:40."
+},
+{
+"t": "p",
+"text": "At 16:00 the brooch is gone. Nobody is upstairs."
+},
+{
+"t": "stmts",
+"rows": [
+[
+"Dieter",
+"\"I was at the grill in the garden with Luigi the whole time.\""
+],
+[
+"Luigi",
+"\"Almost the whole time. Dieter was gone for a moment.\""
+],
+[
+"Dieter",
+"\"True, I fetched charcoal from the car. It's parked in front of the house.\""
+],
+[
+"Heike",
+"\"I was upstairs in the bathroom at half past three, but really only for two minutes.\""
+],
+[
+"Emre",
+"\"I was taking photos all afternoon. Here, my phone.\""
+]
+]
+},
+{
+"t": "p",
+"text": "Emre was taking photos all afternoon. For every photo, he himself was standing at that place. His photos, with times:"
+},
+{
+"t": "table",
+"head": [
+"Time",
+"What you can see"
+],
+"rows": [
+[
+"15:10",
+"Emre photographs the cake in the living room"
+],
+[
+"15:25",
+"Emre photographs Luigi alone at the grill in the garden"
+],
+[
+"15:35",
+"Emre photographs Dieter coming through the garden gate with a bag of charcoal"
+],
+[
+"15:50",
+"Emre photographs everyone raising a toast in the garden"
+]
+]
+},
+{
+"t": "ill",
+"kind": "ill",
+"text": "Double page. Left: a cross-section of the house with stairs, armchair and rooms. Right: the four photos as instant prints with times. Plus a timeline from 15:00 to 16:00 to fill in."
+}
+]
+},
+{
+"n": "68",
+"cat": "Master Case",
+"tags": [
+"Double Page"
+],
+"stars": 3,
+"min": 15,
+"double": true,
+"hint": false,
+"title": "Brandt's Notebook",
+"bet": [
+"INSPECTOR BRANDT",
+"EVERYONE"
+],
+"task": "Who took Inspector Brandt's notebook?",
+"tip1": "216",
+"tip2": "397",
+"classic": false,
+"body": [
+{
+"t": "p",
+"text": "Inspector Brandt is turning 70. Dieter has closed his shop for the evening, and everyone has come: Grandma Hilde, Grandma Greta, Anna, Ben, Carla, Lea, Tom, Max, Luigi, Heike, Mehmet, Ayşe, Defne, Emre, Hans, Lars, Mia, Igor, Dragan and Jan."
+},
+{
+"t": "p",
+"text": "At 20:00 Inspector Brandt hangs his coat in the small cloakroom behind the kitchen. In the inside pocket is his old notebook, in which he has written down every case for years. At 20:30 he wants to read from it. The inside pocket is empty."
+},
+{
+"t": "p",
+"text": "Jan looked after the cloakroom that evening. Everyone went in alone, fetched their things and came straight back out. Jan noted the time on his phone as each person went in: Jan recorded every single trip to the cloakroom. The list is complete."
+},
+{
+"t": "table",
+"head": [
+"Time",
+"Who",
+"What for"
+],
+"rows": [
+[
+"20:02",
+"Lars",
+"gets his phone from his jacket"
+],
+[
+"20:06",
+"Heike",
+"gets her scarf"
+],
+[
+"20:09",
+"Anna",
+"hangs up her jacket"
+],
+[
+"20:12",
+"Luigi",
+"gets his lighter"
+],
+[
+"20:15",
+"Grandma Hilde",
+"gets her reading glasses"
+],
+[
+"20:21",
+"Hans",
+"gets his car keys"
+],
+[
+"20:30",
+"Inspector Brandt",
+"notebook gone"
+]
+]
+},
+{
+"t": "p",
+"text": "Inspector Brandt remembers something else. When everyone signed the guest book, he watched closely: Lars, Ayşe and Grandma Hilde write with their left hand. Heike, Anna, Luigi, Hans and Mia write with their right. Hans has his left arm in a cast. He signed anyway, with his right."
+},
+{
+"t": "p",
+"text": "In the empty coat pocket there is a note, in pencil and block capitals: \"DON'T WORRY. YOU'LL GET IT BACK. BETTER THAN BEFORE.\""
+},
+{
+"t": "ill",
+"kind": "ill",
+"text": "First double page: Dieter's shop full of guests, bunting, a cake with 70 candles. Second double page: the cloakroom with Brandt's coat, next to it Jan's list as a note and the open guest book."
+}
+]
+}
+]

@@ -1,0 +1,688 @@
+{
+"01": {
+"n": "01",
+"title": "The Cake Thief",
+"paras": [
+"Carla. If it were Anna, Ben and Carla would both be telling the truth. If it were Ben, Anna and Carla would both be telling the truth. Only with Carla is exactly one statement true: Ben's."
+],
+"trail": "Anna points at Ben, and everyone knows Ben is always hungry. This time it wasn't him.",
+"mark": "W",
+"epilog": ""
+},
+"02": {
+"n": "02",
+"title": "Broken Glass in the Living Room",
+"paras": [
+"Tom. Mom Elif only said \"the vase\", not which one. She threw the pieces away and put the unbroken vases in the cupboard, so the kids couldn't see anything. Only someone who was there can know it was the blue one. That is exactly what Tom gives away."
+],
+"trail": "Max was playing with a ball, and balls love breaking vases. But there is nothing wrong with his statement. Only Tom knows something he can't know.",
+"mark": "H",
+"epilog": ""
+},
+"03": {
+"n": "03",
+"title": "Who Didn't Pay for the Kebab?",
+"paras": [
+"Peter. Paying by card has been impossible since Monday, the machine is broken. Ali has a receipt, and Luigi's money is under his plate."
+],
+"trail": "Luigi runs off and looks suspicious. But he paid, and his oven really is burning.",
+"mark": "O",
+"epilog": ""
+},
+"04": {
+"n": "04",
+"title": "Power Cut on Linden Street",
+"paras": [
+"At 20:00 there was no electricity on the whole of Linden Street. Hans can't have been watching TV at home."
+],
+"trail": "The score is right. But anyone can read that the next morning.",
+"mark": "T",
+"epilog": ""
+},
+"05": {
+"n": "05",
+"title": "Grandma's Bike Lock",
+"paras": [
+"462. From 6x = 12 it follows that x = 2. First digit 4, middle 6, last 2."
+],
+"trail": "If you start with the middle digit, you'll get stuck quickly, because it depends on the other two.",
+"mark": "O",
+"epilog": ""
+},
+"06": {
+"n": "06",
+"title": "Darkness in the Tunnel",
+"paras": [
+"Emre. The train was in the tunnel the whole time. There were no mountains to see, only black."
+],
+"trail": "Peter was very close by and would have had time. But his story is possible, Emre's isn't.",
+"mark": "O",
+"epilog": ""
+},
+"07": {
+"n": "07",
+"title": "Snow Under the Car",
+"paras": [
+"The snow under the car. If the car had been standing there since last night, the ground underneath would have stayed dry. But there is some snow under the car, just much less than on the street. So Peter parked when it had already been snowing for a while, shortly before eight. He was out in the morning."
+],
+"trail": "The snow on the roof proves nothing. A bit of snow lands on any car that parks while it's snowing.",
+"mark": "K",
+"epilog": ""
+},
+"08": {
+"n": "08",
+"title": "Ice Cream in the Heat",
+"paras": [
+"Mehmet's. Fresh ice cream in a thin cardboard box doesn't survive twenty minutes at 38 degrees in the sun like that: it would have started melting, and the box would be wet and soft. Frost and rock-hard cold only happen if the ice cream has just come out of a freezer, for example from his own flat next door. So he wasn't at the station at 15:00."
+],
+"trail": "Carla's wet hair fits her story.",
+"mark": "B",
+"epilog": ""
+},
+"09": {
+"n": "09",
+"title": "The Note on the Mirror",
+"paras": [
+"THE TREASURE IS IN THE CELLAR. The whole sentence is written backwards."
+],
+"trail": "If you flip each word but keep the order, you get \"CELLAR THE IN IS TREASURE THE\". Almost right.",
+"mark": "R",
+"epilog": ""
+},
+"10": {
+"n": "10",
+"title": "The Wet Umbrella",
+"paras": [
+"Igor. It has been raining since exactly 14:00. Anyone who, as Igor claims, has been sitting inside since 13:00 without going out for a single minute has a dry umbrella. But his is standing in a puddle and dripping, so he was out in the rain after 14:00."
+],
+"trail": "Lars is soaking wet and has just come in from outside. But that fits his story exactly.",
+"mark": "A",
+"epilog": ""
+},
+"11": {
+"n": "11",
+"title": "Greetings from Mallorca",
+"paras": [
+"The card was posted in Germany: a Deutsche Post stamp and the postmark \"Mail Centre 80\", which is Munich. From Spain it would need a Spanish stamp and a Spanish postmark. So the card doesn't prove that Dragan was in Mallorca. His alibi falls apart."
+],
+"trail": "The beach photo proves nothing. You can buy postcards with beaches anywhere.",
+"mark": "N",
+"epilog": ""
+},
+"12": {
+"n": "12",
+"title": "Pizza at Luigi's",
+"paras": [
+"4 slices. That leaves 6 for Ben and Tom. Tom had x, Ben 2x, together 3x = 6. Tom had 2, Ben 4. If Ben had 3 slices, Tom would have had one and a half, and Luigi doesn't cut half slices."
+],
+"trail": "3 sounds like a fair third of 8. That's exactly why Ben lies like that.",
+"mark": "D",
+"epilog": ""
+},
+"13": {
+"n": "13",
+"title": "The Dog That Didn't Bark",
+"paras": [
+"Frank. Bruno barks at everyone except family. He stayed quiet, so it was someone from the family. Frank admits it: he wanted to have the old can polished secretly, as a present for Greta's birthday. (A Brandt classic, loosely based on Sherlock Holmes.)"
+],
+"trail": "Mia is new and a stranger, Lars comes by often. Bruno would have barked at both of them.",
+"mark": "T",
+"epilog": ""
+},
+"14": {
+"n": "14",
+"title": "Broken Glass on the Lawn",
+"paras": [
+"The window was smashed from the inside. Glass flies in the direction of the blow. If the thief had come from outside, the pieces would be lying inside. Someone just wanted to fake a break-in."
+],
+"trail": "The jagged pieces in the frame only show that the glass is broken, not from which side.",
+"mark": "S",
+"epilog": ""
+},
+"15": {
+"n": "15",
+"title": "The Bus Ticket",
+"paras": [
+"Heike only got on at the town hall at 10:42. So at 10:20 she wasn't sitting on the bus. Her alibi for the time of the theft falls apart."
+],
+"trail": "The ticket is real, and that's why Heike feels safe. But real evidence can work against you too.",
+"mark": "N",
+"epilog": ""
+},
+"16": {
+"n": "16",
+"title": "The New Candle",
+"paras": [
+"Since 20:00. 2 cm have burned down, and the candle needs one hour for that. If it had been burning since six, it would only be 14 cm long. So Luigi didn't get home until about eight."
+],
+"trail": "The open book looks cosy, but proves nothing.",
+"mark": "O",
+"epilog": ""
+},
+"17": {
+"n": "17",
+"title": "The Selfie with the Clock Tower",
+"paras": [
+"The photo shows quarter past four, not twelve. It was taken at a different time and proves nothing about 12:00. Mia showed an old photo."
+],
+"trail": "The cappuccino looks fresh. But that says nothing about the time.",
+"mark": "T",
+"epilog": ""
+},
+"18": {
+"n": "18",
+"title": "The Change",
+"paras": [
+"€10.70. The kebab and ayran cost €9.30 together. €20 minus €9.30 is €10.70. Ben is right, Jan gave him one euro too little."
+],
+"trail": "€9.70 looks almost like the price, €9.30. That's exactly where Jan slipped up.",
+"mark": "E",
+"epilog": ""
+},
+"19": {
+"n": "19",
+"title": "Brandt's Shopping List",
+"paras": [
+"At the KIOSK. The first letters of the lines, read from top to bottom, spell the word."
+],
+"trail": "Kiwis, oranges and kale sound like the market. But Inspector Brandt isn't going to the market this time.",
+"mark": "B",
+"epilog": ""
+},
+"20": {
+"n": "20",
+"title": "One Roll Short",
+"paras": [
+"One. The full bag should weigh 730 grams. 60 grams are missing, so exactly one roll."
+],
+"trail": "Ben's full mouth already gives him away. But only the scales tell you how many.",
+"mark": "O",
+"epilog": ""
+},
+"21": {
+"n": "21",
+"title": "Three Full Milk Bottles",
+"paras": [
+"Three bottles means: on Wednesday, Thursday and Friday nobody brought the milk in. Igor hasn't been home since Wednesday morning. He can't have seen the man from his window on Wednesday."
+],
+"trail": "The blue jacket sounds like a real clue, but it's made up.",
+"mark": "O",
+"epilog": ""
+},
+"22": {
+"n": "22",
+"title": "Who Came First?",
+"paras": [
+"Anna. The order is Anna, Tom, Ben, Carla. Ben and Carla must arrive right after each other. Tom isn't last and comes after Anna. That only works if Anna is first and Tom second."
+],
+"trail": "Tom arrived second. But by then the bowl was already empty.",
+"mark": "K",
+"epilog": ""
+},
+"23": {
+"n": "23",
+"title": "The Saturday Bus",
+"paras": [
+"Emre's. The 17:40 bus only runs Monday to Friday. On Saturdays the 7 leaves at 17:20 and 17:50."
+],
+"trail": "Luigi's pizzeria is right next to the kiosk. Being nearby proves nothing on its own, and his customers can back him up.",
+"mark": "I",
+"epilog": ""
+},
+"24": {
+"n": "24",
+"title": "Brandt's Postcard",
+"paras": [
+"THE KEY IS UNDER THE RED FLOWERPOT. B becomes E, so shift every letter three places back: W becomes T, K becomes H, H becomes E."
+],
+"trail": "If you shift the letters forwards instead of backwards, you get nonsense.",
+"mark": "T",
+"epilog": ""
+},
+"25": {
+"n": "25",
+"title": "Counting the Cash at Dieter's",
+"paras": [
+"11 in the morning, 7 in the evening. Morning: 11 × €2 + 9 × €1 = €31. Evening: 7 × €2 + 13 × €1 = €27. The thief took 4 two-euro coins and put in 4 one-euro coins so the number would match."
+],
+"trail": "\"4 euros are missing, so 4 coins are missing.\" No – there are still exactly 20.",
+"mark": "H",
+"epilog": ""
+},
+"26": {
+"n": "26",
+"title": "Four Orders at Table 4",
+"paras": [
+"Ali. From 1, 4 and 6: falafel with water, pide with tea, lahmacun with cola, so kebab with ayran, and that's Carla. Emre: no pide, no water, so lahmacun with cola. Ben: no falafel, so pide with tea. That leaves falafel and water for Ali."
+],
+"trail": "Emre left first and looks suspicious. But he drank cola, not water.",
+"mark": "A",
+"epilog": ""
+},
+"27": {
+"n": "27",
+"title": "Who Took the Scooter?",
+"paras": [
+"Ali. Then Mia's and Heike's statements are true, exactly two. If it were Mia, three statements would be true (Ali, Peter, Heike). If it were Peter, none would be true. If it were Heike, only hers."
+],
+"trail": "Two people point at Mia. But a majority is no proof.",
+"mark": "P",
+"epilog": ""
+},
+"28": {
+"n": "28",
+"title": "The Tricky Spice Jars",
+"paras": [
+"From the \"mixed\" jar. It contains only one kind. If the pinch tastes of chilli, that's the chilli jar. The \"Pepper\" jar then can't contain pepper (wrong label) or chilli (already taken), so it's the mixed one. That leaves \"Chilli\": it contains pepper. If it tastes of pepper, everything is the other way round."
+],
+"trail": "Tasting from \"Chilli\" doesn't help: if you find pepper, you don't know whether the jar holds only pepper or the mix.",
+"mark": "P",
+"epilog": ""
+},
+"29": {
+"n": "29",
+"title": "The Old Text Message",
+"paras": [
+"At the BRIDGE. 22 = B, 777 = R, 444 = I, 3 = D, 4 = G, 33 = E."
+],
+"trail": "If you take each digit on its own, you just get a jumble of letters.",
+"mark": "E",
+"epilog": ""
+},
+"30": {
+"n": "30",
+"title": "At the Cinema Box Office",
+"paras": [
+"Defne is exactly 16, Ayşe 48. In sixteen years Defne will be 32 and Ayşe 64, so twice as old. They're allowed in."
+],
+"trail": "Lots of people think Ayşe is trying to cheat. This time everything is above board.",
+"mark": "N",
+"epilog": ""
+},
+"31": {
+"n": "31",
+"title": "A Call to New York",
+"paras": [
+"In New York it was 3 o'clock at night. Nobody is having lunch at the office then. Dragan's phone call is made up."
+],
+"trail": "A phone call can be checked, so it sounds believable. But do the maths first, then believe.",
+"mark": "E",
+"epilog": ""
+},
+"32": {
+"n": "32",
+"title": "The Clock in the Mirror",
+"paras": [
+"In the mirror the clock is reversed. What looks like 9:40 in the mirror is really 2:20 (or 14:20). So the photo was taken at 2:20 and says nothing about where Jan was at 9:40."
+],
+"trail": "The photo is real and unedited. It just shows a different time than Jan thinks.",
+"mark": "D",
+"epilog": ""
+},
+"33": {
+"n": "33",
+"title": "The Combination Lock at the Clubhouse",
+"paras": [
+"697. The 1 is out: in 147 it would be correctly at the front, so it would also be correct in 189, but there it says wrong place. If the 4 in the middle were correct, the 9 can't be in the code (according to 189 it would have to be at the front, according to 964 it's wrong there). Then the 8 from 189 and the 6 from 964 would have to be correct, and 286 would have two correct digits instead of one. So the 7 is at the back, and the 4 is out. In 964, the 9 and 6 are then correct, both in the wrong place: the 6 can't go in the middle, so the 6 is at the front and the 9 in the middle. Check 189: the 9 is correct, it's at the back there and belongs in the middle. Check 286: the 6 is correct, it's at the back and belongs at the front."
+],
+"trail": "The 8 appears twice and seems important. It isn't in the code at all.",
+"mark": "A",
+"epilog": ""
+},
+"34": {
+"n": "34",
+"title": "Dieter's Skewers",
+"paras": [
+"Yes, 15 minutes. Minute 0 to 5: skewers A and B, side 1 each. Minute 5 to 10: A side 2 and C side 1, B waits. Minute 10 to 15: B side 2 and C side 2. The grill is never half empty."
+],
+"trail": "\"Finish two first, then the third\" takes 20 minutes, because the grill is half empty at the end.",
+"mark": "F",
+"epilog": ""
+},
+"35": {
+"n": "35",
+"title": "The Water Stain",
+"paras": [
+"Peter. Mia lives on floor 3, Greta on 5, Peter on 4, Igor on 2. If Mia lived on floor 2, Greta would be on 4, Peter would have to be on 3 and Igor on 5. But Peter lives higher than Igor. That doesn't work."
+],
+"trail": "Greta also lives above Mia, but two floors higher. Her water would have to go through Peter's flat first.",
+"mark": "T",
+"epilog": ""
+},
+"36": {
+"n": "36",
+"title": "The New Year's Eve Birthday",
+"paras": [
+"Yes, if his birthday is on 31 December. On 30 December he was 9, on 31 December he turned 10. This year he turns 11 on 31 December, and next year he turns 12 on 31 December."
+],
+"trail": "Three years older in two years sounds impossible. The trick is the day Tom says it.",
+"mark": "E",
+"epilog": ""
+},
+"37": {
+"n": "37",
+"title": "Whose Dog Is It?",
+"paras": [
+"Luigi. Heike lives on floor 4 and has the cat, so the hamster lives on floor 3. The parrot lives on floor 1, which leaves floor 2 for the dog. Who lives there? Luigi lives directly above Jan, and Ayşe doesn't live on floor 1. If Jan lived on floor 2, Luigi would have to live on 3 and Ayşe on 1. That doesn't work. So Jan lives on floor 1 (parrot), Luigi on 2 (dog) and Ayşe on 3 (hamster)."
+],
+"trail": "Ayşe lives directly below Heike and looks suspicious. But she only has a hamster, and the case says: it was the dog.",
+"mark": "R",
+"epilog": ""
+},
+"38": {
+"n": "38",
+"title": "Until the Credits Roll",
+"paras": [
+"No. After the adverts, the film starts at 20:35 and ends at 22:25. With a 5-minute walk home, Mia would have been home at 22:30 at the earliest. Mia left early and just isn't saying where she went."
+],
+"trail": "If you work out 20:15 plus 1 hr 50 min plus 5 minutes home, you land exactly on 22:10 and believe Mia. The adverts are easy to forget.",
+"mark": "E",
+"epilog": ""
+},
+"39": {
+"n": "39",
+"title": "Sunset on the Zugspitze",
+"paras": [
+"In mid-December the sun sets in Bavaria at around half past four. By seven it has long been pitch dark. Lars didn't take a photo of a sunset at seven."
+],
+"trail": "On a mountain you can see the sun a little longer. But two and a half hours longer? No.",
+"mark": "I",
+"epilog": ""
+},
+"40": {
+"n": "40",
+"title": "The Burnt Cake",
+"paras": [
+"Ayşe. The cake didn't come by bus or by bike (the salad came by bike), so it came by car, and Ayşe came by car. Mehmet isn't bringing bread, so he brought the salad and came by bike. Luigi brought the bread by bus."
+],
+"trail": "Mehmet is a baker, so lots of people guess him. But this time he brought the salad.",
+"mark": "G",
+"epilog": ""
+},
+"41": {
+"n": "41",
+"title": "The Last Slice of Cheesecake",
+"paras": [
+"Ayşe ate the slice, and Defne is fibbing. If Mehmet were lying, Emre would be lying too, because Emre says Mehmet is honest. That would make two fibbers. So Mehmet and Emre are honest, and Mehmet didn't do it. That makes Ayşe's statement true as well. The only fibber must be Defne: \"Mum didn't do it\" is false. Defne wanted to protect her mother."
+],
+"trail": "Mehmet is a baker and loves cake. That's exactly why so many people guess him.",
+"mark": "H",
+"epilog": ""
+},
+"42": {
+"n": "42",
+"title": "The Walk to the Bakery",
+"paras": [
+"No, 4 km/h. Over 6 km he needs 1 hour there and 2 hours back: 12 km in 3 hours. Because he spends much longer walking slowly, that pulls the average down."
+],
+"trail": "4.5 is the middle of the two numbers, but not the average speed.",
+"mark": "T",
+"epilog": ""
+},
+"43": {
+"n": "43",
+"title": "Three Switches, One Lamp",
+"paras": [
+"Turn on switch 1 and wait a few minutes. Then switch 1 off, switch 2 on, and go straight up. If the lamp is on: switch 2. Off but warm: switch 1. Off and cold: switch 3."
+],
+"trail": "With only on and off you can't tell three switches apart. You need a third property.",
+"mark": "T",
+"epilog": ""
+},
+"44": {
+"n": "44",
+"title": "The Cake in Eight Pieces",
+"paras": [
+"Two cuts crosswise from the top, then one horizontal cut through the middle of the cake's height. Four pieces on top, four below."
+],
+"trail": "Three cuts from the top give at most seven pieces, and they aren't the same size.",
+"mark": "E",
+"epilog": ""
+},
+"45": {
+"n": "45",
+"title": "The Tourist Tax",
+"paras": [
+"No. Two people and two nights would be 4 times €3.50, so €14. The bill only shows €7, which is exactly one night for two. Mehmet already left on Saturday morning and could easily have been home by the evening."
+],
+"trail": "The bill is real, stamp and all. It just proves something different from what Mehmet thinks.",
+"mark": "N",
+"epilog": ""
+},
+"46": {
+"n": "46",
+"title": "The Tear-Off Calendar",
+"paras": [
+"If nobody had been in the flat, the calendar would still show Friday. Someone tore off the pages for Friday, Saturday and Sunday, the last one on Monday. Only Jonas has the key. So he was in the flat after all, and tore off the pages out of sheer habit."
+],
+"trail": "A burglar doesn't tear off calendar pages, and there are no marks on the lock.",
+"mark": "P",
+"epilog": ""
+},
+"47": {
+"n": "47",
+"title": "The Scanner Log",
+"paras": [
+"Lars was at 9 Station Road at 10:03, supposedly at Rose Lane at 10:05, and back at 11 Station Road at 10:07. But one way takes him 15 minutes, so there and back takes 30, not 4. He only scanned Greta's parcel and never delivered it."
+],
+"trail": "The log looks neat, line by line. That's exactly what makes it suspicious.",
+"mark": "M",
+"epilog": ""
+},
+"48": {
+"n": "48",
+"title": "The Castle Dungeon",
+"paras": [
+"Door 1. If Kuno is honest, then Bodo lies. So Gero and Kuno are different, and Gero lies. If Kuno lies, then Bodo is honest. So Gero and Kuno are the same, and Gero lies too. In both cases Gero lies, so there are no lions behind door 1. Who Kuno and Bodo are remains open. It doesn't matter for the door."
+],
+"trail": "Almost everyone first tries to work out which of Kuno and Bodo is lying. That's impossible, and you don't need it.",
+"mark": "T",
+"epilog": ""
+},
+"49": {
+"n": "49",
+"title": "The Secret Writing by the Garden Fence",
+"paras": [
+"IN THE BOATHOUSE. Top row: I T E O T O S. Bottom row: N H B A H U E. Read alternately: I, N, T, H, E, B, O, A, T, H, O, U, S, E."
+],
+"trail": "Reading backwards or shifting letters only gives you a jumble. The key is the picture, not the letters.",
+"mark": "H",
+"epilog": ""
+},
+"50": {
+"n": "50",
+"title": "The Shadow in the Photo",
+"paras": [
+"The photo was taken early in the morning. In the morning the sun is low in the east, so the shadow falls to the west and is long. At noon the sun is high in the south, so the shadow is short and points north. Emre's shadow is almost twice as long as he is and points west. That only fits the low morning sun, not the midday sun at twelve. By car, Emre could easily have been back at the lake by twelve. His photo is no alibi."
+],
+"trail": "The photo is real, and Emre really was at the lookout point. Only the time is wrong.",
+"mark": "E",
+"epilog": ""
+},
+"51": {
+"n": "51",
+"title": "Popcorn at the Cinema",
+"paras": [
+"Max. If Anna sat in seat 6, Tom would be in seat 5 (clue 2). Carla would have to sit to Tom's right (clue 4), so in seat 6, and that's taken. So Anna sits in seat 1, Tom in seat 2 and Max in seat 4 (clue 3). Seats 3, 5 and 6 are still free. Ben sits directly to Lea's right, which only works with Lea in 5 and Ben in 6. So Carla sits in seat 3, and to her right, in seat 4, sat Max."
+],
+"trail": "Ben, who is always hungry, sits right at the end. He couldn't even reach the bucket.",
+"mark": "T",
+"epilog": ""
+},
+"52": {
+"n": "52",
+"title": "Dieter's Ayran Jugs",
+"paras": [
+"In six steps. 1. Fill the big jug (5 and 0). 2. Use it to fill the small one (2 and 3). 3. Empty the small one (2 and 0). 4. Pour the 2 litres into the small one (0 and 2). 5. Fill the big one again (5 and 2). 6. Top up the small one from the big one; only 1 litre fits (4 and 3). There are exactly 4 litres in the big jug."
+],
+"trail": "\"Fill the big one four-fifths full\" doesn't work without markings. Without markings there's only completely full or completely empty.",
+"mark": "H",
+"epilog": ""
+},
+"53": {
+"n": "53",
+"title": "Thunder and Lightning",
+"paras": [
+"The light of the lightning arrives instantly, the thunder takes time. From three kilometres it took nine seconds, as Igor counted. But Hans noticed lightning and thunder at the same time. That's only possible if you're standing right next to the church. Hans wasn't at home, he was on the church square."
+],
+"trail": "It may well be true that Hans saw the lightning: lightning is easy to see even from three kilometres away. Only the thunder gives him away.",
+"mark": "I",
+"epilog": ""
+},
+"54": {
+"n": "54",
+"title": "One True and One False Statement",
+"paras": [
+"Jan, and the crown is in the attic. If it were Igor, both of Mia's statements would be true. So it wasn't Igor, Mia's second statement is false and her first true: Mia didn't do it. If it were Heike, both of Jan's statements would be true. So that only leaves Jan. Then Heike's \"I did it\" is false, so \"not in the garden\" is true. Igor's \"I didn't do it\" is true, so \"in the cellar\" is false. That leaves the attic. Jan wanted to set up a treasure hunt for the kids."
+],
+"trail": "Heike says \"I did it\". Lots of people believe her straight away. But that's exactly her false statement.",
+"mark": "E",
+"epilog": ""
+},
+"55": {
+"n": "55",
+"title": "The Way Through Town",
+"paras": [
+"Only Luigi. Heike would reach the kiosk at 10:02 at the earliest, and so would Dieter. Anna would reach the kiosk at 9:59, but then wouldn't be at the bakery until 10:04, one minute too late. Luigi: bakery at 9:55, kiosk at 9:59, 10:00 the grab into the till, station at 10:12. Exactly to the minute. Detours don't help anyone: every direct route is shorter than going via a third place."
+],
+"trail": "Anna was the closest and almost made it. Almost isn't enough.",
+"mark": "F",
+"epilog": ""
+},
+"56": {
+"n": "56",
+"title": "The Number Grid",
+"paras": [
+"BY THE FOUNTAIN AT FOUR. The grid is row 1: B R A N D. Row 2: T C E F G. Row 3: H I K L M. Row 4: O P Q S U. Row 5: V W X Y Z. Then 11 = B, 54 = Y, 21 = T, 31 = H, 23 = E and so on."
+],
+"trail": "If you simply start the grid with A, B, C, you read \"AY FLH IQUDFCMD CF IQUB\". It doesn't work without the key.",
+"mark": "I",
+"epilog": ""
+},
+"57": {
+"n": "57",
+"title": "The Adjusted Driver's Seat",
+"paras": [
+"Peter. At 1.58 metres, Mia can't reach the pedals with the seat pushed all the way back, and her seat cushion is in the back. The headrest all the way up fits a very tall driver, and the huge shoe print fits size 46, not 41. Mia wanted to protect her brother."
+],
+"trail": "Mia admits it straight away, and that sounds honest. But admitting something doesn't mean you did it: you can also be protecting someone.",
+"mark": "S",
+"epilog": ""
+},
+"58": {
+"n": "58",
+"title": "The Twelve Balls",
+"paras": [
+"First weighing: 1, 2, 3, 4 against 5, 6, 7, 8.",
+"Case A, the scale stays level: the fake is among 9 to 12, and 1 to 8 are genuine. Second weighing: 9, 10, 11 against 1, 2, 3. If it stays level, it's 12. Third weighing: 12 against 1 shows whether it's heavier or lighter. If the scale tips, you know whether the fake among 9, 10, 11 is heavier or lighter. Third weighing: 9 against 10. The matching side is the fake; if it stays level, it's 11.",
+"Case B, the left side is heavier: then one of 1 to 4 is too heavy or one of 5 to 8 is too light, and 9 to 12 are genuine. Second weighing: 1, 2, 5 against 3, 6, 9.",
+"Left heavier: 1 or 2 is too heavy, or 6 is too light. Third weighing: 1 against 2. The heavier one is the fake; if it stays level, 6 is too light.",
+"Right heavier: 3 is too heavy or 5 is too light. Third weighing: 3 against 9. If 3 is heavier, it's the fake, otherwise 5 is too light.",
+"Level: 4 is too heavy, or 7 or 8 is too light. Third weighing: 7 against 8. The lighter one is the fake; if it stays level, 4 is too heavy.",
+"Case C, the right side is heavier: just like case B, only with the sides swapped."
+],
+"trail": "Six against six sounds fair, but wastes a whole weighing, because afterwards you don't know whether the heavier side has a heavy ball or the lighter side a light one.",
+"mark": "L",
+"epilog": ""
+},
+"59": {
+"n": "59",
+"title": "The Flea Market",
+"paras": [
+"Mr Sommer. The clock costs 20 euros (1). The teddy costs 5 euros and is directly to its left (3). Stall 3 costs 10 euros, so neither the clock nor the teddy is there, and the clock isn't at stall 4. That leaves: teddy at stall 1, clock at stall 2. Heike is at 2 or 3 (4). At stall 2 everything costs 20 euros, so she could never be cheaper than Mr Sommer there (6). So Heike is at stall 3 with 10 euros and isn't selling a lamp, so she's selling the records. The lamp is at stall 4 with Dragan (2) for 15 euros. Mr Sommer must charge more than 10 euros, so he is at stall 2 with the clock. Grandma Greta is at stall 1 with the teddy."
+],
+"trail": "Grandma Greta is right next to the clock and knows Grandma Hilde well. But she's only selling a teddy.",
+"mark": "E",
+"epilog": ""
+},
+"60": {
+"n": "60",
+"title": "The Wrong Clocks",
+"paras": [
+"Dieter. Real time of the crime: 18:20 minus 10 minutes, so 18:10. Dieter: Heike's watch showed 18:15, the real time was 18:30. From the pizzeria at 18:10 he needs 10 minutes to the market, which fits easily. Mehmet: receipt at 18:12, really 18:08. He can't have been at the pizzeria at 18:10, he'd need 5 minutes. Mia was in the taxi from 18:05 to 18:20. Dieter admits it: the bell rings all day long, and he finally wanted some peace while grilling."
+],
+"trail": "If you don't convert the clocks, you suspect Mehmet: receipt at 18:12 plus 5 minutes, and he'd have been at the pizzeria at 18:17. Dieter, on the other hand, seems too late with 18:15 plus 10 minutes.",
+"mark": "F",
+"epilog": ""
+},
+"61": {
+"n": "61",
+"title": "The Step Counter",
+"paras": [
+"No. 4,000 steps times 75 centimetres is 3,000 metres, so 3 kilometres. Three laps around the block would only be 900 metres, which is 1,200 steps. 3 kilometres is exactly the way to the market square and back."
+],
+"trail": "Lars is a delivery driver and walks a lot all day. But the watch only shows the steps between 20:00 and 20:45.",
+"mark": "T",
+"epilog": ""
+},
+"62": {
+"n": "62",
+"title": "The Three Lockers",
+"paras": [
+"Switch! His first choice was only right in 1 out of 3 cases. In the other 2 out of 3 cases the gold was in locker 2 or 3, and the host opened the empty one of those. Then the gold is in the remaining locker. So whoever switches wins in 2 out of 3 cases. With 100 lockers you see it straight away: the first locker had a 1 in 100 chance. The one locker the host leaves closed has all the rest."
+],
+"trail": "\"Two lockers, so fifty-fifty.\" That would be right if the host opened a locker at random. But he knows where the gold is. <b>Did you know?</b> This puzzle once sparked a huge debate in the letters pages of an American magazine. Even mathematicians got it wrong at first.",
+"mark": "H",
+"epilog": ""
+},
+"63": {
+"n": "63",
+"title": "The Torn-Off Note",
+"paras": [
+"Ayşe. The note comes from a squared spiral notebook. Mehmet's and Hans's notebooks are lined, and no page is missing from Mehmet's at all. Mia's notebook is squared, but the scraps in her spiral have a different pattern. Only the scraps in Ayşe's spiral match the edge of the note exactly. Ayşe admits it: she has been freezing in her Zumba class for weeks."
+],
+"trail": "Hans is in charge of the heating and would have the best reason to be annoyed. But he'd hardly write a complaint note to himself.",
+"mark": "A",
+"epilog": ""
+},
+"64": {
+"n": "64",
+"title": "The Raffle",
+"paras": [
+"Grandma Greta took the ticket. Mehmet says Luigi is lying. So exactly one of Mehmet and Luigi is a liar. Since exactly two people are lying in total, exactly one of Elif, Greta and Dieter must be lying too. Greta can't be telling the truth: then Dieter would be the culprit. Elif's statement (\"Greta did it\") would be false and Dieter's statement (\"Greta is lying\") would also be false. That would already make two liars among these three, plus one of Mehmet and Luigi. That would be at least three liars. So Greta is lying. Dieter is telling the truth, and Elif is right: Greta took the ticket. Luigi's statement (\"Elif is lying\") is false, Mehmet is telling the truth. The two liars are Greta and Luigi. Greta had promised him a spa day if he kept quiet."
+],
+"trail": "Greta points at Dieter, and it sounds very certain. But whoever accuses first isn't automatically honest.",
+"mark": "N",
+"epilog": ""
+},
+"65": {
+"n": "65",
+"title": "The Safe",
+"paras": [
+"8215. From 7 9 0 3, the 7, 9, 0 and 3 are out. In 3 2 1 0 only 2 and 1 remain, both green: position 2 is the 2, position 3 the 1. In 1 7 4 0 the 1 is the yellow light, so the 4 is out too. In 8 3 1 6 the 1 is already one green light; the second is either the 8 at the front or the 6 at the back. In 6 5 0 3 exactly one of 6 and 5 is in the code. If it were the 6, it would have to be at the back (at the front it would be green in 6 5 0 3, and the middle is taken). Then in 8 3 1 6 the 6 would be the second green light, the 8 couldn't be in the code at all, and neither could the 5. There would be no digit left for position 1. So the 6 isn't in the code, the 8 is at the front, and the 5 is in the code. It must be in position 4."
+],
+"trail": "The 3 appears in four out of five attempts and seems important. It isn't in the code at all.",
+"mark": "D",
+"epilog": ""
+},
+"66": {
+"n": "66",
+"title": "The Bridge at Night",
+"paras": [
+"Anna and Ben cross (2 minutes). Anna brings the torch back (1 minute, 3 in total). Grandma Hilde and Inspector Brandt cross (10 minutes, 13 in total). Ben brings the torch back (2 minutes, 15 in total). Anna and Ben cross (2 minutes, 17 in total)."
+],
+"trail": "\"Anna is the fastest, so she brings the torch back every time.\" That takes 19 minutes, because then Grandma Hilde and Inspector Brandt cross separately.",
+"mark": "E",
+"epilog": ""
+},
+"67": {
+"n": "67",
+"title": "Grandma Hilde's Brooch",
+"paras": [
+"Heike. At 15:00 nobody was upstairs, and at 16:00 nobody was either. So two creaks mean: one person went up at 15:20 and came back down at 15:40. If it had been two different people, the first would still have been upstairs at 16:00. Who was definitely downstairs between 15:20 and 15:40? Emre: he took photos in the garden himself at 15:25 and 15:35. Luigi: he is in Emre's photo at the grill at 15:25. Dieter: he comes through the garden gate with the charcoal in Emre's photo at 15:35. That leaves Heike, and she admits herself that she was upstairs at half past three. Her \"two minutes\" are a lie. Then the stairs would have creaked twice in quick succession, not twenty minutes apart."
+],
+"trail": "Dieter really was gone for a moment. But only to the car, as Emre's photo at 15:35 shows.",
+"mark": "D",
+"epilog": ""
+},
+"68": {
+"n": "68",
+"title": "Brandt's Notebook",
+"paras": [
+"Grandma Hilde. The evidence letters from Chapter 2 spell: IT HAPPENED AFTER EIGHT TEN PM. Everyone went in alone and came straight back out, and Jan's list is complete. So anyone who went in before 20:10 is ruled out. That leaves Luigi, Grandma Hilde and Hans. The evidence letters from Chapter 3 reveal: THE THIEF IS LEFT HANDED. Luigi writes with his right hand. So does Hans: even though his left arm is in a cast, he signed with his right. Only Grandma Hilde writes with her left hand. So the answer is clear: Grandma Hilde took the notebook."
+],
+"trail": "Hans fetches his car keys, even though he can't drive with his arm in a cast. Suspicious, but harmless: Ayşe is driving him home, and he brought her the keys. Lars writes with his left hand, but he was in the cloakroom at 20:02.",
+"mark": "",
+"epilog": "Grandma Hilde smiles and pulls a parcel out from under the table. \"I only hid your notebook for a little while, so that for once you'd have to investigate yourself today. I've been copying out the cases all year, every time you read one to me.\" Inspector Brandt unwraps the parcel. Inside are his notebook and a book with a yellow cover: RIDDLE TIME. The very book you are holding in your hands right now."
+}
+}
