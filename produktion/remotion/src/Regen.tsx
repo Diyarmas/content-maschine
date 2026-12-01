@@ -61,7 +61,7 @@ const Regen:React.FC<{lang:'de'|'en'|'es'|'pt';part:1|2}>=({lang,part})=>{
     </g>
     {[0,1,2].map(i=>show(i)&&<g key={'n'+i}>{tag(XS[i],1600,X.names[i],(solved&&i===2)?G:(solved&&i!==2)?'#bbb':'#fff',N,40)}<text x={XS[i]} y={1668} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={X.roles[i].length>10?26:32} fill="#fff">{X.roles[i]}</text></g>)}
     {q&&<g>{XS.map((x,i)=><g key={'q'+i}>{qb(t,x,1010,.9)}</g>)}</g>}
-    {talk&&bubble(540,1180,talk[1],PB(t,s(+talk[0])-.1,.3),lang==='de'?50:46)}
+    {talk&&bubble(540,985,talk[1],PB(t,s(+talk[0])-.1,.3),lang==='de'?50:46)}
     {vign}
     {cards(t,S,P.cards,part===1?[11,12]:[5])}
     {part===2&&stamp(t,s(0)+.1,1.6,X.sol)}
