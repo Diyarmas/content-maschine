@@ -245,3 +245,9 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 02.12 09:35: PT-TikTok (horadacharada0) ist in Metricool verknüpft (Diyar bestätigt). Alle 8 geplanten PT-Posts 02.–05.12. um TikTok ergänzt (isAigc=true). Ab jetzt PT immer mit TikTok planen.
 - 02.12 09:50: PT-TikTok-Nachholen: Cavalos (29.11.) und Retrato (30.11.) liefen laut Log schon auf TikTok (= die 2 Videos auf horadacharada0) → Nachhol-Posts 10:30/20:00 auf Entwurf gesetzt. Nachgeholt nur Engrenagens 15:30 und Domingo 23:30. Fehlerursache: PT-TikTok ab 1.12. nicht mehr mitgeplant. REGEL: Vor jeder Planung Kanäle je Marke aus Metricool + COO-Log prüfen, nicht aus dem Gedächtnis.
 - 02.12 12:08: Diyar: Brandt #1 komplett = Wiederholung von gestern (Teil 1). KZ 14:00 Brandt#1-komplett → Entwurf, stattdessen KZ Quiz2 (3 Fangfragen) von Sa 12:00 auf heute 14:00. RT 12:00 war schon live. REGEL: Nie dasselbe Rätsel zweimal posten, auch nicht als 'komplett'-Version. Offene Auflösung für Teil-1-Zuschauer: Lösung als Antwort/angepinnter Kommentar unter Teil 1 (KZ/RT, alle Plattformen) bei nächster Browser-Kommentarrunde.
+- 02.12 12:10 PFLICHT-PRÜFUNG VOR JEDEM EINPLANEN (Diyar, nach Brandt-Wiederholung, 83 % Wochennutzung → bis Reset keine Fehler mehr):
+  1. Zuschauer-Check: Hat ein Follower das in den letzten Tagen schon gesehen (auch teilweise, auch als Teil 1)? Bringt es Neues? Würde ich selbst weiterscrollen? → dann NICHT posten.
+  2. Kanal-Check: Welche Netzwerke hat die Marke laut Metricool + Log (PT hat TikTok!)? Nichts aus dem Gedächtnis.
+  3. Duplikat-Check gegen alles Gepostete aller 4 Marken.
+  4. Grafik-QC (Contact-Sheet) + KI-Flags + Erster Kommentar.
+  5. Nicht fragen, was ich selbst in Log/Metricool nachsehen kann.
