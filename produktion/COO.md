@@ -251,3 +251,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   3. Duplikat-Check gegen alles Gepostete aller 4 Marken.
   4. Grafik-QC (Contact-Sheet) + KI-Flags + Erster Kommentar.
   5. Nicht fragen, was ich selbst in Log/Metricool nachsehen kann.
+- 02.12 12:20: Diyar-Refs (Gift-Teststreifen 1000 Flaschen + Auflösung, Quiz 5 Level) → Specs in produktion/BACKLOG_KW50.md. Bau ab Sa-Produktion nach Reset (83 % Wochennutzung). Gift-Rätsel als EIN Video mit Auflösung; 5 Prüfungen Teil 2 frühestens 09.12.
