@@ -9,7 +9,7 @@ Refs lokal: /home/claude/refs (v1 Gift-Teststreifen Teil 1, v2 Quiz 5 Level, v3 
 - Zuschauer-Check: Mechanik neu (Binär), kein Rechenrätsel im Sinne „links/rechts“ → ok. Erster Kommentar: „Wie viele Streifen hättest du gebraucht? 👇“
 - 4 Sprachen, ~75–85 s.
 
-## B) „5 Prüfungen“ Teil 2 (v2) – frühestens 7 Tage nach Teil 1 (also ab Mi 09.12.)
+## B) „5 Prüfungen“ als Serie: 2× pro Woche (Diyar 02.12.), Mo + Do, alle 4 Sprachen. Folge 2 = Fragen unten; Folge 3+ jeweils neue Fragen sammeln (Fragen-Pool führen, keine Wiederholung).
 - Fragen neu: 1) Welches Glas hat am meisten Wasser? (gleiche Füllhöhe, darin Schere/Büroklammer/Radiergummi/Uhr → kleinster Gegenstand = meistes Wasser = Büroklammer) 2) Finde die 3 zwischen lauter E 3) Doppelt tippen 4) Teilen→Mehr: welche App zuerst? 5) Kommentar-Button halten, Emoji wählen 6) Finale: Zahl im Farbpunkte-Bild (nur ehrlich: eine Zahl, die man wirklich sieht, Auflösung zeigen).
 - Bilder (Gläser mit Gegenständen, Farbpunkt-Tafel) in ElevenLabs Seedream erzeugen; Rest wie Pruef.tsx.
 - Ehrlich bleiben: kein „Folg mir, dann…“-Fake-Versprechen.
