@@ -252,3 +252,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   4. Grafik-QC (Contact-Sheet) + KI-Flags + Erster Kommentar.
   5. Nicht fragen, was ich selbst in Log/Metricool nachsehen kann.
 - 02.12 12:20: Diyar-Refs (Gift-Teststreifen 1000 Flaschen + Auflösung, Quiz 5 Level) → Specs in produktion/BACKLOG_KW50.md. Bau ab Sa-Produktion nach Reset (83 % Wochennutzung). Gift-Rätsel als EIN Video mit Auflösung; 5 Prüfungen Teil 2 frühestens 09.12.
+- 02.12 15:08 LEARNING: ES TikTok '5 pruebas' 1.148 Views / 24 Likes / 33 Kommentare / 5 Saves nach 2 h (ES-TT davor max 240, meist 0). Engagement-Format (Fragen zum Mitmachen + Kommentar-CTA + 3D-Bild) zündet. Folge: Format-Serie für alle Sprachen, ES zuerst; 5 Prüfungen Teil 2 für ES vorziehen (ES hat kaum Follower → Wiederholungsrisiko gering); Kommentare darunter zuerst beantworten.
