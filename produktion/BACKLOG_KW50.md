@@ -20,3 +20,13 @@ Refs lokal: /home/claude/refs (v1 Gift-Teststreifen Teil 1, v2 Quiz 5 Level, v3 
 - Look-Upgrade nach Vorbild granddetective (1,2 Mio Views, Kanal 1,5 Monate): Szenen-Baukasten in Remotion (Parallax-Ebenen, Kamera Zoom/Schwenk, Tag-Nacht-Himmel, Kalender-Zähler, Papierschild-Komponente, Fahrzeuge), Seedream-Hintergründe im flachen Vektorstil, Brandt in Einzelteilen. Pilot = Giftflaschen-Rätsel, zuerst ES+PT. Mid-CTA + End-CTA, "1 Rätsel jeden Tag" als Plakat in der Szene.
 - PT-Kommentar zum Akzent ("trex... doix...") = positiv/lustig, Brasilianer schauen mit.
 - Kommentare evtl. über Metricool-Web-Inbox (Browser) testen -> sieht evtl. Kommentare, die TikTok Studio nicht zeigt.
+
+## D) Offene Punkte (Check 02.12. 21:55)
+- Zahlenraten 1-1000 mit 10 Ja/Nein-Fragen (Blueprint-Look), >=3 Tage Abstand zum Giftflaschen-Rätsel, Auflösung im selben Video.
+- 3 Referenzvideos von Diyar (refs/) ALLE 3 für nächste Woche nachbauen (nicht nur 2), ElevenLabs-Bilder wenn nötig.
+- Buch: Portugal kauft über amazon.es -> pt-PT + ES Übersetzung (erst eBook), NUR mit Diyars OK. EN-Paperback-Trigger So 09:10, DE-Paperback-Entscheidung offen.
+- Kommentare, die in TikTok Studio unsichtbar sind, in der App beantworten: PT jogadordebrokk, sofiaramos201500; ES antoniapereziniesta_9, c.trillo1srb.
+- YouTube: rassistischen Kommentar von @oktoberrevolution7709 löschen (YT Studio).
+- Brandt Teil 1 (KZ/RT): Lösung als angepinnter Kommentar.
+- Alte ES-TikToks (1-2 Views) prüfen, ggf. neu hochladen. KZ-Facebook (369 Views) prüfen.
+- Samstag: volle Metricool-Zahlen + Charts (Gesamt, je Sprache, je Kanal).
