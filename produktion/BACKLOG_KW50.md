@@ -13,3 +13,10 @@ Refs lokal: /home/claude/refs (v1 Gift-Teststreifen Teil 1, v2 Quiz 5 Level, v3 
 - Fragen neu: 1) Welches Glas hat am meisten Wasser? (gleiche Füllhöhe, darin Schere/Büroklammer/Radiergummi/Uhr → kleinster Gegenstand = meistes Wasser = Büroklammer) 2) Finde die 3 zwischen lauter E 3) Doppelt tippen 4) Teilen→Mehr: welche App zuerst? 5) Kommentar-Button halten, Emoji wählen 6) Finale: Zahl im Farbpunkte-Bild (nur ehrlich: eine Zahl, die man wirklich sieht, Auflösung zeigen).
 - Bilder (Gläser mit Gegenständen, Farbpunkt-Tafel) in ElevenLabs Seedream erzeugen; Rest wie Pruef.tsx.
 - Ehrlich bleiben: kein „Folg mir, dann…“-Fake-Versprechen.
+
+## C) Neue Formate/Learnings 02.12. abends (Diyar)
+- Doppeltipp-CTA ("toca duas vezes"/"toca dos veces"/"tippe doppelt") zieht laut Diyar stark -> in 5 Prüfungen Teil 2 + Kommentar-Antworten fest einbauen.
+- Split Brain (Referenz spotquestt, 9.2k Kommentare/7.6k Shares): 2 Hütchenspiele gleichzeitig oben/unten, sprachunabhängig, eigener Look (Brandt-Hüte statt Becher), 20-25 s, Auflösung im selben Video, Countdown + Frage + Doppeltipp. Remotion, keine Bilder nötig.
+- Look-Upgrade nach Vorbild granddetective (1,2 Mio Views, Kanal 1,5 Monate): Szenen-Baukasten in Remotion (Parallax-Ebenen, Kamera Zoom/Schwenk, Tag-Nacht-Himmel, Kalender-Zähler, Papierschild-Komponente, Fahrzeuge), Seedream-Hintergründe im flachen Vektorstil, Brandt in Einzelteilen. Pilot = Giftflaschen-Rätsel, zuerst ES+PT. Mid-CTA + End-CTA, "1 Rätsel jeden Tag" als Plakat in der Szene.
+- PT-Kommentar zum Akzent ("trex... doix...") = positiv/lustig, Brasilianer schauen mit.
+- Kommentare evtl. über Metricool-Web-Inbox (Browser) testen -> sieht evtl. Kommentare, die TikTok Studio nicht zeigt.
