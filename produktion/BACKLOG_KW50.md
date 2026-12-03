@@ -30,3 +30,9 @@ Refs lokal: /home/claude/refs (v1 Gift-Teststreifen Teil 1, v2 Quiz 5 Level, v3 
 - Brandt Teil 1 (KZ/RT): Lösung als angepinnter Kommentar.
 - Alte ES-TikToks (1-2 Views) prüfen, ggf. neu hochladen. KZ-Facebook (369 Views) prüfen.
 - Samstag: volle Metricool-Zahlen + Charts (Gesamt, je Sprache, je Kanal).
+
+## E) Buch-Layout-Feinschliff (Diyar 03.12. 01:53) -> knobelzeit/buch/FEEDBACK_Layout_03-12.md
+- DE Manuskript nach Checkliste korrigieren (S.6-7 Namensschilder weg + Bruno, S.14 Fahrrad -15-20 %, S.91 Anschnitt, S.96-99 Tipps lesbarer, S.100-113 Lösungen einheitlich, Arbeitsblätter 67/73/77/79/89, Anschnitte, Fußzeilen).
+- Seitenzahl 118 BEHALTEN (sonst Buchrücken/Cover neu). Tipps-Seiten innerhalb der 4 Seiten lesbarer machen.
+- Cover nur ändern, wenn Figuren/Schuhe unten außerhalb der Sicherheitszone liegen; sonst unverändert lassen.
+- Danach dieselben Änderungen im EN-Buch (RiddleTime_Manuscript_KDP). Diyar lädt neu bei KDP hoch.
