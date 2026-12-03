@@ -61,7 +61,7 @@
    "LEA",
    "TOM",
    "MAX",
-   "MAMA ELIF"
+   "MAMA EMMA"
   ],
   "task": "Wer hat die Vase zerbrochen, und woran erkennst du das?",
   "tip1": "358",
@@ -103,7 +103,7 @@
   "bet": [
    "DIETER",
    "JAN",
-   "ALI",
+   "ALEX",
    "PETER",
    "LUIGI"
   ],
@@ -204,7 +204,7 @@
    "CARLA",
    "LARS",
    "PETER",
-   "EMRE"
+   "ERIK"
   ],
   "task": "Wer lügt?",
   "tip1": "326",
@@ -289,7 +289,7 @@
   "title": "Eis in der Hitze",
   "bet": [
    "OMA HILDE",
-   "MEHMET",
+   "MARKUS",
    "CARLA",
    "HERR BRANDT"
   ],
@@ -363,7 +363,7 @@
   "hint": false,
   "title": "Der nasse Regenschirm",
   "bet": [
-   "IGOR",
+   "INGO",
    "LARS",
    "HERR BRANDT"
   ],
@@ -403,8 +403,8 @@
   "hint": true,
   "title": "Grüße aus Mallorca",
   "bet": [
-   "DRAGAN",
-   "MEHMET",
+   "DIRK",
+   "MARKUS",
    "HERR BRANDT"
   ],
   "task": "Warum glaubt Herr Brandt Dirk nicht?",
@@ -681,7 +681,7 @@
   "hint": false,
   "title": "Ein Brötchen zu wenig",
   "bet": [
-   "MEHMET",
+   "MARKUS",
    "BEN"
   ],
   "task": "Wie viele Brötchen fehlen?",
@@ -705,7 +705,7 @@
   "hint": false,
   "title": "Drei volle Milchflaschen",
   "bet": [
-   "IGOR",
+   "INGO",
    "HERR BRANDT"
   ],
   "task": "Warum glaubt Herr Brandt Ingo nicht?",
@@ -765,7 +765,7 @@
   "hint": false,
   "title": "Der Samstagsbus",
   "bet": [
-   "EMRE",
+   "ERIK",
    "LUIGI",
    "HEIKE"
   ],
@@ -894,10 +894,10 @@
   "hint": false,
   "title": "Vier Bestellungen an Tisch 4",
   "bet": [
-   "ALI",
+   "ALEX",
    "BEN",
    "CARLA",
-   "EMRE",
+   "ERIK",
    "DIETER"
   ],
   "task": "Wer hat was bestellt, und wer ist ohne Bezahlen gegangen?",
@@ -933,7 +933,7 @@
   "hint": false,
   "title": "Wer hat den Roller genommen?",
   "bet": [
-   "ALI",
+   "ALEX",
    "MIA",
    "PETER",
    "HEIKE"
@@ -1038,8 +1038,8 @@
   "hint": false,
   "title": "Kinokasse",
   "bet": [
-   "AYŞE",
-   "DEFNE",
+   "ANJA",
+   "FRIDA",
    "KASSIERER"
   ],
   "task": "Wie alt ist Frida? Dürfen die beiden rein?",
@@ -1063,7 +1063,7 @@
   "hint": false,
   "title": "Anruf nach New York",
   "bet": [
-   "DRAGAN",
+   "DIRK",
    "HERR BRANDT"
   ],
   "task": "Was stimmt an Dirks Geschichte nicht?",
@@ -1191,7 +1191,7 @@
   "bet": [
    "GRETA",
    "PETER",
-   "IGOR",
+   "INGO",
    "MIA",
    "HANS"
   ],
@@ -1255,7 +1255,7 @@
    "HEIKE",
    "JAN",
    "LUIGI",
-   "AYŞE"
+   "ANJA"
   ],
   "task": "Wem gehört der Hund?",
   "tip1": "372",
@@ -1338,9 +1338,9 @@
   "hint": false,
   "title": "Die angebrannte Torte",
   "bet": [
-   "AYŞE",
+   "ANJA",
    "LUIGI",
-   "MEHMET",
+   "MARKUS",
    "OMA HILDE"
   ],
   "task": "Wer hat die angebrannte Torte mitgebracht? Und wer kam womit und brachte was?",
@@ -1374,10 +1374,10 @@
   "hint": false,
   "title": "Das letzte Stück Käsesahne",
   "bet": [
-   "AYŞE",
-   "DEFNE",
-   "EMRE",
-   "MEHMET",
+   "ANJA",
+   "FRIDA",
+   "ERIK",
+   "MARKUS",
    "OMA HILDE"
   ],
   "task": "Wer hat das Stück gegessen, und wer schwindelt?",
@@ -1503,7 +1503,7 @@
   "hint": false,
   "title": "Die Kurtaxe",
   "bet": [
-   "MEHMET",
+   "MARKUS",
    "HERR BRANDT"
   ],
   "task": "Kann Markus' Geschichte stimmen?",
@@ -1740,7 +1740,7 @@
   "hint": true,
   "title": "Der Schatten auf dem Foto",
   "bet": [
-   "EMRE",
+   "ERIK",
    "HERR BRANDT"
   ],
   "task": "Wann ist das Foto wirklich entstanden, und hat Erik ein Alibi?",
@@ -1854,7 +1854,7 @@
   "title": "Blitz und Donner",
   "bet": [
    "HANS",
-   "IGOR",
+   "INGO",
    "HERR BRANDT"
   ],
   "task": "Warum glaubt Herr Brandt Hans nicht?",
@@ -1888,7 +1888,7 @@
   "bet": [
    "JAN",
    "MIA",
-   "IGOR",
+   "INGO",
    "HEIKE",
    "HERR BRANDT"
   ],
@@ -2152,7 +2152,7 @@
    "HERR SOMMER",
    "OMA GRETA",
    "HEIKE",
-   "DRAGAN",
+   "DIRK",
    "HERR BRANDT"
   ],
   "task": "Wer verkauft Oma Hildes Kuckucksuhr?",
@@ -2199,11 +2199,11 @@
   "bet": [
    "LUIGI",
    "DIETER",
-   "MEHMET",
+   "MARKUS",
    "MIA",
    "HEIKE",
-   "IGOR",
-   "DRAGAN"
+   "INGO",
+   "DIRK"
   ],
   "task": "Wer hat die Glocke abgeschraubt?",
   "tip1": "278",
@@ -2289,7 +2289,7 @@
   "hint": false,
   "title": "Die drei Schließfächer",
   "bet": [
-   "MEHMET",
+   "MARKUS",
    "DER MODERATOR"
   ],
   "task": "Sollte Markus wechseln, oder ist es egal?",
@@ -2319,8 +2319,8 @@
   "hint": true,
   "title": "Der abgerissene Zettel",
   "bet": [
-   "AYŞE",
-   "MEHMET",
+   "ANJA",
+   "MARKUS",
    "MIA",
    "HANS",
    "HERR BRANDT"
@@ -2355,11 +2355,11 @@
   "hint": false,
   "title": "Die Tombola",
   "bet": [
-   "ELIF",
+   "EMMA",
    "OMA GRETA",
    "DIETER",
    "LUIGI",
-   "MEHMET",
+   "MARKUS",
    "ANNA"
   ],
   "task": "Wer hat das Los genommen, und wer schwindelt?",
@@ -2513,7 +2513,7 @@
    "DIETER",
    "LUIGI",
    "HEIKE",
-   "EMRE"
+   "ERIK"
   ],
   "task": "Wer hat die Brosche genommen?",
   "tip1": "336",

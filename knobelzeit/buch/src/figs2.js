@@ -182,6 +182,7 @@ function person(o){
     return r;};
   const items=o.items||[];
   // vorderer Arm (R) + Haende
+  if(['hold','write','cross','chin'].includes(o.armL))s+=drawArm(aL);
   s+=drawArm(aR);
   s+=drawHand(aL)+drawHand(aR);
   items.forEach(([t,hand])=>{const a=hand==='L'?aL:aR;s+=itemAt(a,t,hand==='L'?-1:1)});

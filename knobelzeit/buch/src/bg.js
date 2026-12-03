@@ -66,7 +66,13 @@ function bgLiving(o){let s=wallFloor({wall:G1,floor:G2,wallpaper:1.2});
   return s}
 function bgDoener(o){const dy=(o&&o.sy)||0;let s=wallFloor({wall:G1,floor:G2,tiles:1});
   s+=P('M0 '+(142+dy)+' h1000 v52 h-1000Z',G6,0)+`<text x="500" y="${180+dy}" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="34" fill="#fff" letter-spacing="8">${(o&&o.name)||'DIETERS CURRYWURST'}</text>`;
-  s+=grill(180,400,1.6)+counter(430,340,450,130)+P('M470 300 h130 v40 h-130Z',G5,3.2)+R(640,296,70,44,G4,5,3.2);
+  const T=(x,y,t,fs)=>`<text x="${x}" y="${y}" font-family="Poppins" font-weight="700" font-size="${fs||22}" fill="#fff">${t}</text>`;
+  s+=R(600,222+dy,340,150,'#2E2A28',8,4)+T(625,262+dy,'CURRYWURST')+T(625,298+dy,'POMMES')+T(625,334+dy,'BRATWURST')+T(800,298+dy,'LIMO',20)+T(800,334+dy,'COLA',20)+`<circle cx="905" cy="252" r="14" fill="#F6C431"/>`;
+  [220,500,780].forEach(x=>{s+=L(`M${x} ${194+dy} v34`,3)+P(`M${x-26} ${254+dy} q26 -34 52 0Z`,'#F6C431',3)});
+  s+=counter(300,340,640,130);
+  s+=R(330,318,190,24,'#9AA3AB',4,3);for(let i=0;i<6;i++)s+=R(340+i*30,309,24,12,'#B5532C',6,2.4);
+  s+=P('M560 318 h70 l-8 22 h-54Z','#fff',3)+Array.from({length:7}).map((_,i)=>R(566+i*8,296+(i%2)*4,5,26,'#F6C431',1,1.6)).join('');
+  s+=E(700,334,46,10,'#fff',3)+R(668,318,64,12,'#B5532C',6,2.4)+`<path d="M670 322 q30 -8 60 0" fill="none" stroke="#C0392B" stroke-width="6" stroke-linecap="round"/>`;
   s+=tableP(60,400,200,90,{cloth:G1});
   return s}
 function bgStreet(o){o=o||{};let s=`<rect width="1000" height="620" fill="${o.sky||'#DDF1FB'}"/>`;
@@ -76,7 +82,7 @@ function bgStreet(o){o=o||{};let s=`<rect width="1000" height="620" fill="${o.sk
   return s}
 function bgTrain(o){let s=`<rect width="1000" height="620" fill="${G3}"/>`;
   s+=P('M0 0 h1000 v90 h-1000Z',G2,0)+`<rect y="470" width="1000" height="150" fill="${G4}"/>`+L('M0 470 H1000',3.4);
-  s+=P('M300 80 h400 v250 h-400Z',(o&&o.tunnel)?G6:'#fff',4)+(o&&o.tunnel?`<circle cx="360" cy="140" r="4" fill="#fff"/><circle cx="600" cy="230" r="3" fill="#fff"/><circle cx="470" cy="180" r="3" fill="#fff"/>`:L('M320 280 q60 -100 130 -40 t140 -30 t90 -30',4,G3))+L('M500 80 v250',4);
+  s+=P('M300 80 h400 v250 h-400Z',(o&&o.tunnel)?'#1F2630':'#fff',4)+(o&&o.tunnel?[0,1,2,3].map(i=>`<path d="M${310+i*95} ${120+i*12} h${60+i*10}" stroke="#F6C431" stroke-width="5" stroke-linecap="round" opacity=".85"/>`).join('')+`<path d="M300 300 h400" stroke="#3A4452" stroke-width="10"/><path d="M320 260 h360 M330 200 h340" stroke="#2C3542" stroke-width="4"/>`:L('M320 280 q60 -100 130 -40 t140 -30 t90 -30',4,G3))+L('M500 80 v250',4);
   s+=P('M60 330 h180 v100 h-180Z',G4,3.4)+P('M760 330 h180 v100 h-180Z',G4,3.4)+P('M300 400 h400 v20 h-400Z',G2,3.4)+P('M310 420 h380 v50 h-380Z',G4,3);
   return s}
 function bgGarden(o){o=o||{};let s=`<rect width="1000" height="620" fill="#DDF1FB"/>`;
