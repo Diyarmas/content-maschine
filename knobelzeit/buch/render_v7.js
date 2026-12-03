@@ -56,6 +56,8 @@ await p.evaluate(([map,X,A])=>{const U=f=>'file://'+X+f,UA=f=>'file://'+A+f;cons
   let h='<table style="border-collapse:collapse;font-family:Poppins,sans-serif;font-weight:700;font-size:10pt"><tr><td></td>'+[1,2,3,4,5].map(i=>`<td style="width:11mm;height:6mm;text-align:center">${i}</td>`).join('')+'</tr>';
   for(let r=1;r<=5;r++)h+=`<tr><td style="width:8mm;text-align:center">${r}</td>`+[1,2,3,4,5].map(()=>'<td style="width:11mm;height:11mm;border:.5mm solid #1E1E1E;background:#fff"></td>').join('')+'</tr>';
   e.innerHTML=h+'</table>'}}
+ // S.1 Titelseite = Cover-Front
+ {const t=P(1);t.innerHTML=`<img src="${UA('titel_front.jpg')}" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover">`}
  // S.116 Urkunde
  {const u=P(116);u.style.backgroundImage=`url("${UA('urkunde_rahmen_v7.jpg')}")`;u.style.backgroundSize='100% 100%';u.style.backgroundColor='#FBEFC7';
   u.querySelectorAll('.frame,.frame2').forEach(f=>{f.style.borderColor='transparent';f.style.background='transparent'});const fr=u.querySelector('.frame');fr.style.left='18mm';fr.style.right='18mm';fr.style.top='20mm';fr.style.bottom='20mm';
