@@ -1168,14 +1168,14 @@
    "DEFNE",
    "KASSIERER"
   ],
-  "task": "Wie alt ist Defne? Dürfen die beiden rein?",
+  "task": "Wie alt ist Frida? Dürfen die beiden rein?",
   "tip1": "359",
   "tip2": "378",
   "classic": false,
   "body": [
    {
     "t": "p",
-    "text": "Ayşe will mit ihrer Tochter Defne einen Film ab 16 Jahren sehen. Der Kassierer zweifelt: „Ist sie überhaupt schon 16?\" Ayşe lacht: „Ich bin dreimal so alt wie sie. Und in sechzehn Jahren bin ich nur noch doppelt so alt.\""
+    "text": "Ayşe will mit ihrer Tochter Frida einen Film ab 16 Jahren sehen. Der Kassierer zweifelt: „Ist sie überhaupt schon 16?\" Ayşe lacht: „Ich bin dreimal so alt wie sie. Und in sechzehn Jahren bin ich nur noch doppelt so alt.\""
    },
    {
     "t": "table",
@@ -1595,7 +1595,7 @@
       "„Mehmet sagt die Wahrheit.\""
      ],
      [
-      "Defne",
+      "Frida",
       "„Mama war's nicht.\""
      ],
      [
@@ -2961,7 +2961,7 @@
   "body": [
    {
     "t": "p",
-    "text": "Herr Brandt wird 70. Dieter hat seinen Laden für den Abend geschlossen, und alle sind gekommen: Oma Hilde, Oma Greta, Anna, Ben, Carla, Lea, Tom, Max, Luigi, Heike, Mehmet, Ayşe, Defne, Emre, Hans, Lars, Mia, Igor, Dragan und Jan."
+    "text": "Herr Brandt wird 70. Dieter hat seinen Laden für den Abend geschlossen, und alle sind gekommen: Oma Hilde, Oma Greta, Anna, Ben, Carla, Lea, Tom, Max, Luigi, Heike, Mehmet, Ayşe, Frida, Emre, Hans, Lars, Mia, Igor, Dragan und Jan."
    },
    {
     "t": "p",

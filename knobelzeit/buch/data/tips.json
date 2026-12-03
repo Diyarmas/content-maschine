@@ -15,7 +15,7 @@
   "k": 1
  },
  "107": {
-  "text": "Muss ein Spieß nach der ersten Seite sofort wieder auf den Grill?",
+  "text": "Muss ein Würstchen nach der ersten Seite sofort wieder auf den Grill?",
   "fall": "34",
   "k": 1
  },
@@ -55,7 +55,7 @@
   "k": 1
  },
  "137": {
-  "text": "Mehmet und Emre sagen also beide die Wahrheit. Prüf jetzt Ayşe.",
+  "text": "Markus und Erik sagen also beide die Wahrheit. Prüf jetzt Anja.",
   "fall": "41",
   "k": 2
  },
@@ -100,7 +100,7 @@
   "k": 1
  },
  "157": {
-  "text": "Was passiert mit Eis, das man bei 34 Grad durch die Sonne trägt?",
+  "text": "Was passiert mit Eis, das man bei 38 Grad durch die Sonne trägt?",
   "fall": "08",
   "k": 1
  },
@@ -130,7 +130,7 @@
   "k": 2
  },
  "169": {
-  "text": "Fang bei Mia an. Was wäre, wenn Igor es war?",
+  "text": "Fang bei Mia an. Was wäre, wenn Ingo es war?",
   "fall": "54",
   "k": 1
  },
@@ -140,12 +140,12 @@
   "k": 1
  },
  "175": {
-  "text": "Elif und Greta beschuldigen verschiedene Leute. Mindestens eine von beiden schwindelt also. Was heißt das für Dieter?",
+  "text": "Emma und Greta beschuldigen verschiedene Leute. Mindestens eine von beiden schwindelt also. Was heißt das für Dieter?",
   "fall": "64",
   "k": 2
  },
  "176": {
-  "text": "Igor war genauso weit weg wie Hans angeblich. Wie lange hätte Hans auf den Donner warten müssen?",
+  "text": "Ingo war genauso weit weg wie Hans angeblich. Wie lange hätte Hans auf den Donner warten müssen?",
   "fall": "53",
   "k": 2
  },
@@ -230,7 +230,7 @@
   "k": 1
  },
  "221": {
-  "text": "Was passiert, wenn Mehmet lügt? Wie viele würden dann schwindeln?",
+  "text": "Was passiert, wenn Markus lügt? Wie viele würden dann schwindeln?",
   "fall": "41",
   "k": 1
  },
@@ -255,7 +255,7 @@
   "k": 2
  },
  "228": {
-  "text": "Wie wahrscheinlich war es, dass Mehmet mit seiner allerersten Wahl schon richtig lag?",
+  "text": "Wie wahrscheinlich war es, dass Markus mit seiner allerersten Wahl schon richtig lag?",
   "fall": "62",
   "k": 1
  },
@@ -335,7 +335,7 @@
   "k": 2
  },
  "254": {
-  "text": "Für den Döner bleibt Ayran, also isst Carla Döner. Prüf jetzt Emre.",
+  "text": "Für die Currywurst bleibt Limo, also isst Carla Currywurst. Prüf jetzt Erik.",
   "fall": "26",
   "k": 2
  },
@@ -435,7 +435,7 @@
   "k": 2
  },
  "291": {
-  "text": "Luigi und Mehmet können nicht beide die Wahrheit sagen und auch nicht beide lügen. Warum?",
+  "text": "Luigi und Markus können nicht beide die Wahrheit sagen und auch nicht beide lügen. Warum?",
   "fall": "64",
   "k": 1
  },
@@ -485,12 +485,12 @@
   "k": 2
  },
  "317": {
-  "text": "Wie viele Flaschen stünden vor der Tür, wenn Igor jeden Morgen da war?",
+  "text": "Wie viele Flaschen stünden vor der Tür, wenn Ingo jeden Morgen da war?",
   "fall": "21",
   "k": 1
  },
  "319": {
-  "text": "Wie viel Kurbeitrag hätte Mehmet für zwei Personen und zwei Nächte zahlen müssen?",
+  "text": "Wie viel Kurbeitrag hätte Markus für zwei Personen und zwei Nächte zahlen müssen?",
   "fall": "45",
   "k": 2
  },
@@ -510,7 +510,7 @@
   "k": 2
  },
  "325": {
-  "text": "Ali und Peter sagen dasselbe. Was heißt das für die Zahl der wahren Sätze, wenn Mia es war?",
+  "text": "Alex und Peter sagen dasselbe. Was heißt das für die Zahl der wahren Sätze, wenn Mia es war?",
   "fall": "27",
   "k": 1
  },
@@ -580,7 +580,7 @@
   "k": 1
  },
  "359": {
-  "text": "Nenne Defnes Alter x. Dann ist Ayşe 3x.",
+  "text": "Nenne Fridas Alter x. Dann ist Anja 3x.",
   "fall": "30",
   "k": 1
  },
@@ -605,7 +605,7 @@
   "k": 2
  },
  "367": {
-  "text": "Nach 5 Minuten nimm einen der beiden Spieße vom Grill.",
+  "text": "Nach 5 Minuten nimm eines der beiden Würstchen vom Grill.",
   "fall": "34",
   "k": 2
  },
