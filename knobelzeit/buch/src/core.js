@@ -15,7 +15,7 @@ function pnoHtml(){return `<div class="pno"></div>`}
 function setPno(el){const d=el.querySelector('.pno');if(d)d.textContent=el.dataset.pn}
 const KEY={ayse:'ayse'};
 function nameKey(n){let s=n.toLowerCase().replace(/\(.*\)/,'').trim().replace('oma ','').replace('herr ','').replace('mama ','').replace('ritter ','').replace('ş','s').replace('ı','i');
-  if(s==='der moderator')s='moderator';return (typeof F!=='undefined'&&F[s])?s:null}
+  if(s==='der moderator')s='moderator';const AL={alex:'ali',markus:'mehmet',erik:'emre',ingo:'igor',anja:'ayse',frida:'defne',emma:'elif',dirk:'dragan',dieter:'kemal',jan:'can',heike:'zeynep'};if(AL[s]&&!(typeof F!=='undefined'&&F[s]))s=AL[s];return (typeof F!=='undefined'&&F[s])?s:null}
 function dispName(n){return n.replace(/\s*\(.*\)/,'').trim().replace(/^Der Moderator$/,'Moderator')}
 function stNote(n){const m=n.match(/\((.*)\)/);if(!m)return '';const x=m[1];return x==='mit nassen Haaren im Planschbecken'?'sitzt mit nassen Haaren im Planschbecken':x}
 function dirHtml(nt){return nt?`<em class="dir">(${esc(nt)})</em> `:''}
