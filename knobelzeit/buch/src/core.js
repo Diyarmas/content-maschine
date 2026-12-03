@@ -62,8 +62,10 @@ function notePage(txt){const el=newPage('notes',`<div class="col"><div class="h2
 
 function fillNotes(el){const col=el.querySelector('.col');const mmpx=96/25.4;
   const last=col.lastElementChild;const used=(last.offsetTop+last.offsetHeight)/mmpx;const avail=col.clientHeight/mmpx-used;
-  if(avail>=26){const n=document.createElement('div');n.className='notes fillnotes';const h=avail-13;n.innerHTML=`<small>DEINE NOTIZEN</small><div class="dots" style="height:${h.toFixed(1)}mm;border:.3mm solid #cfcac0;border-radius:2mm"></div>`;col.appendChild(n);
-    if(col.scrollHeight>col.clientHeight+1)col.removeChild(n)}}
+  const ANS=`<div class="ans"><b>MEINE LÖSUNG</b><span></span></div>`;
+  if(avail>=37){const n=document.createElement('div');n.className='notes fillnotes';const h=avail-24;n.innerHTML=`<small>DEINE NOTIZEN</small><div class="dots" style="height:${h.toFixed(1)}mm;border:.3mm solid #cfcac0;border-radius:2mm"></div>`+ANS;col.appendChild(n);
+    if(col.scrollHeight>col.clientHeight+1)col.removeChild(n)}
+  else if(avail>=12){const n=document.createElement('div');n.className='fillnotes';n.innerHTML=ANS;col.appendChild(n);if(col.scrollHeight>col.clientHeight+1)col.removeChild(n)}}
 
 function txtPage(c,blocks){const el=newPage('case txtp',`<div class="col" style="top:15mm;bottom:${BOT}mm"><div class="lblrow"><span class="lbl">FALL ${c.n}</span><span class="meta"><span>Fortsetzung</span></span></div>${renderBlocks(c,blocks)}<div class="task"><small>AUFGABE</small><div>${typo(c.task)}</div></div></div>${footHtml(c)}${pnoHtml()}`);setPno(el);
   const col=el.querySelector('.col');if(col.scrollHeight>col.clientHeight+1)ISSUES.push('OVERFLOW Textseite '+c.n);fillNotes(el);return el}

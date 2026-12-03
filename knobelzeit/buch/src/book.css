@@ -222,3 +222,4 @@ p{font-size:11pt;line-height:1.42;margin:0 0 2.5mm}
 .wfig{justify-content:center}.wfig svg{display:block;flex:1 1 0;min-height:0;height:100%;width:100%}
 .tip{font-size:8.7pt;line-height:1.35}
 .tip b{font-size:7pt;padding:0 1.4mm;background:#F8DC86}
+.ans{display:flex;align-items:flex-end;gap:3mm;margin-top:3.5mm;height:8mm}.ans b{font-family:Poppins;font-weight:700;font-size:7.4pt;letter-spacing:.06em;white-space:nowrap}.ans span{flex:1;border-bottom:.5mm solid #1E1E1E;height:7mm}
