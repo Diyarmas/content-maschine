@@ -1,0 +1,19 @@
+KNOBELZEIT - Figuren einzeln freigestellt (transparentes PNG, ca. 500-1200 px, deutlich groesser als der Slot: bitte im Buch auf Slotgroesse skalieren, 300 dpi)
+Slotgroesse im Buch (px bei 300 dpi) und Seite:
+S.4  figur_p4_brandt.png      Herr Brandt (Slot ca. 351x854)
+S.5  figur_p5_anna.png        Anna      (S.5 Trio-Slot ca. 1488x856, drei Figuren nebeneinander: Anna, Ben, Oma Hilde, von links)
+S.5  figur_p5_ben.png         Ben
+S.5  figur_p5_hilde.png       Oma Hilde
+S.6  figur_p6_brandt.png      Herr Brandt (Slot 312x418, mit schwarzer 4 px Standlinie unten, die im alten Bild enthalten war)
+S.6  figur_p6_anna.png        Anna (312x337)
+S.6  figur_p6_ben.png         Ben (312x344)
+S.6  figur_p6_hilde.png       Oma Hilde (312x388)
+S.6  figur_p6_dieterjan.png   Dieter und Jan, zusammen (312x356)
+S.7  figur_p7_luigi.png       Luigi (Slot 356x473)
+S.7  figur_p7_heike.png       Heike (356x444)
+S.7  figur_p7_markus.png      Markus (356x476)
+S.7  figur_p7_greta.png       Oma Greta und Bruno (Dackel), zusammen (356x475)
+S.7  figur_p7_viele.png       Und viele mehr, 4 Figuren zusammen (356x277)
+Gruppenbilder (Dieter+Jan, Greta+Bruno, viele mehr) bleiben je eine Datei, da die Figuren sich ueberlappen.
+Standlinien auf S.6/S.7 sind in den Freistellern nicht enthalten, bitte als schwarze Linie unter den Fuessen (4 px) ergaenzen. Slotmasse aus dem PDF gemessen, kleine Abweichung moeglich. Auf S.6 hat Herr Brandt die Hand am Kinn (neue Pose), auf S.4 steht er frontal.
+Hinweis zu den Kapitelseiten: seiteNNN_vollseite_2047x2958.jpg = echte Buchseite (1:1.445, wie das PDF), mit Farbbalken oben/unten und Bild. Zusaetzlich *_2047x3050_1zu1.49.jpg = gleiche Seite, Farbbalken nach oben/unten verlaengert auf 1:1.49 (falls Claude diese Proportion braucht, z.B. mit Beschnitt).
