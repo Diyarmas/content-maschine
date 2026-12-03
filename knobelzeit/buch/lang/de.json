@@ -1,0 +1,80 @@
+{
+"K00": "Du siehst die Sessel von hinten. Platz 1 ist links.",
+"K01": "Die Anlage ist in Sicherheit.",
+"K02": "Ihr bekommt sie zurück,",
+"K03": "wenn endlich jemand die",
+"K04": "Auto (vor dem Haus)",
+"K05": "Heizung repariert!",
+"K06": "zum 70. Geburtstag",
+"K07": "Linie 3 · Rathaus",
+"K08": "Erik · Gartentor",
+"K09": "Erik · Garten",
+"K10": "Stadtverkehr",
+"K11": "Erik · Torte",
+"K12": "Schlafzimmer",
+"K13": "BEWEISSTÜCK",
+"K14": "Einzelfahrt",
+"K15": "FAHRSCHEIN",
+"K16": "Wohnzimmer",
+"K17": "Esszimmer",
+"K18": "Gartentor",
+"K19": "Gästebuch",
+"K20": "Oma Hilde",
+"K21": "LEINWAND",
+"K22": "Bäckerei",
+"K23": "Kommode",
+"K24": "Bahnhof",
+"K25": "Treppe",
+"K26": "Sessel",
+"K27": "Garten",
+"K28": "MARKUS",
+"K29": "Stand ",
+"K30": "Platz ",
+"K31": "Grill",
+"K32": "Kiosk",
+"K33": "Markt",
+"K34": " Min.",
+"K35": "HANS",
+"K36": "ANJA",
+"K37": "Bad",
+"K38": "MIA",
+"GB": [
+[
+"Lars",
+1
+],
+[
+"Heike",
+0
+],
+[
+"Anna",
+0
+],
+[
+"Luigi",
+0
+],
+[
+"Oma Hilde",
+1
+],
+[
+"Hans",
+0
+],
+[
+"Anja",
+1
+],
+[
+"Mia",
+0
+]
+],
+"MIN": " Min.",
+"NK": "K",
+"NM": "M",
+"NBA": "Bä",
+"NBF": "Bf"
+}
