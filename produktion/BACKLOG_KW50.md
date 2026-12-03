@@ -36,3 +36,7 @@ Refs lokal: /home/claude/refs (v1 Gift-Teststreifen Teil 1, v2 Quiz 5 Level, v3 
 - Seitenzahl 118 BEHALTEN (sonst Buchrücken/Cover neu). Tipps-Seiten innerhalb der 4 Seiten lesbarer machen.
 - Cover nur ändern, wenn Figuren/Schuhe unten außerhalb der Sicherheitszone liegen; sonst unverändert lassen.
 - Danach dieselben Änderungen im EN-Buch (RiddleTime_Manuscript_KDP). Diyar lädt neu bei KDP hoch.
+
+## F) BUCH DE v3 LAEUFT (Start 03.12. 02:10, Diyar: "mach jetzt so gut es geht, bei Limit weitermachen")
+Arbeitsdir /home/claude/bk (build.js -> render.js -> gs -dNoOutputFonts). Backup src: /tmp/bk_src_backup_0312.
+Diyar-Kritik: Bilder unprofessionell (Arme fehlen S.1/10/11/14, Figuren-Größen uneinheitlich S.57, Kalender am Fenster S.57, Tür im Fenster S.58, Kuchen S.10 unklar, Vasen S.11, Imbiss-Hintergrund S.12 -> CURRYWURST-LADEN, Fahrrad S.14 noch zu groß, Tunnel-Bild, S.17 Planschbecken Müll, was hält Brandt in der Hand). Türkische Namen -> deutsche. Einheitliches Lösungsfeld auf jeder Rätselseite. Ggf. ElevenLabs Seedream. Seiten 118 halten, Cover bleibt. Danach EN.
