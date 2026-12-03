@@ -1,0 +1,682 @@
+{
+"102": {
+"text": "Forget the roof. Look under the car.",
+"fall": "07",
+"k": 1
+},
+"103": {
+"text": "Then check Holly: if she did it, how many of Dev's statements would be true?",
+"fall": "54",
+"k": 2
+},
+"106": {
+"text": "When did the rain start?",
+"fall": "10",
+"k": 1
+},
+"107": {
+"text": "Does a sausage have to go straight back on the grill after its first side?",
+"fall": "34",
+"k": 1
+},
+"109": {
+"text": "Each person has to manage two routes: to the kiosk by 10:00 and then to the second place in time.",
+"fall": "55",
+"k": 1
+},
+"113": {
+"text": "The items themselves don't matter.",
+"fall": "19",
+"k": 1
+},
+"126": {
+"text": "The torch has to be brought back after every crossing except the last.",
+"fall": "66",
+"k": 1
+},
+"127": {
+"text": "What season is mid-December?",
+"fall": "39",
+"k": 1
+},
+"130": {
+"text": "What day of the week is it today?",
+"fall": "23",
+"k": 2
+},
+"132": {
+"text": "An old light bulb can do more than shine.",
+"fall": "43",
+"k": 1
+},
+"134": {
+"text": "The day before yesterday was 30 December.",
+"fall": "36",
+"k": 1
+},
+"137": {
+"text": "So George and Jack are both telling the truth. Now check Priya.",
+"fall": "41",
+"k": 2
+},
+"139": {
+"text": "For each person, work out the arrival at the kiosk and the arrival at the second place. One minute late is enough.",
+"fall": "55",
+"k": 2
+},
+"140": {
+"text": "When do you stamp a ticket?",
+"fall": "15",
+"k": 1
+},
+"142": {
+"text": "Where does no snow land if a car stands in the same place all night?",
+"fall": "07",
+"k": 2
+},
+"146": {
+"text": "How much has already burned down?",
+"fall": "16",
+"k": 1
+},
+"147": {
+"text": "Which three days go with the three bottles?",
+"fall": "21",
+"k": 2
+},
+"151": {
+"text": "Don't read the words from left to right.",
+"fall": "09",
+"k": 1
+},
+"152": {
+"text": "Which is faster, light or sound?",
+"fall": "53",
+"k": 1
+},
+"153": {
+"text": "Read everything that's written in the shop.",
+"fall": "03",
+"k": 1
+},
+"157": {
+"text": "What happens to ice cream you carry through the sun at 38 degrees?",
+"fall": "08",
+"k": 1
+},
+"158": {
+"text": "Where can Mia live if Maggie lives two floors higher and floor 1 is already taken?",
+"fall": "35",
+"k": 1
+},
+"159": {
+"text": "How long does Ben take there, and how long back?",
+"fall": "42",
+"k": 2
+},
+"161": {
+"text": "Try each person as the culprit once.",
+"fall": "01",
+"k": 1
+},
+"165": {
+"text": "Where was Liam at 10:03, and where at 10:07?",
+"fall": "47",
+"k": 1
+},
+"167": {
+"text": "The second letter on the 2 is B.",
+"fall": "29",
+"k": 2
+},
+"169": {
+"text": "Start with Mia. What if Oscar did it?",
+"fall": "54",
+"k": 1
+},
+"173": {
+"text": "First work out how much Ben has to pay in total.",
+"fall": "18",
+"k": 1
+},
+"175": {
+"text": "Sarah and Maggie accuse different people. So at least one of them is fibbing. What does that mean for Raj?",
+"fall": "64",
+"k": 2
+},
+"176": {
+"text": "Oscar was just as far away as Bill supposedly was. How long should Bill have waited for the thunder?",
+"fall": "53",
+"k": 2
+},
+"179": {
+"text": "The fence is the instructions. The letters were written alternately in two rows, top and bottom.",
+"fall": "49",
+"k": 1
+},
+"182": {
+"text": "Start with the attempt with no lights. Which digits are out? Then look at 3 2 1 0.",
+"fall": "65",
+"k": 1
+},
+"193": {
+"text": "If the scale tips, swap balls between the sides for the second weighing and add a ball you know for sure is genuine.",
+"fall": "58",
+"k": 2
+},
+"202": {
+"text": "Which label tells you the most if you know it's wrong?",
+"fall": "28",
+"k": 1
+},
+"203": {
+"text": "You don't need to work out who Kay and Bors are. Just play through both possibilities for Kay.",
+"fall": "48",
+"k": 1
+},
+"208": {
+"text": "What kind of stamp do you use to send a card from Spain?",
+"fall": "11",
+"k": 2
+},
+"209": {
+"text": "What letter should Inspector Brandt really sign with?",
+"fall": "24",
+"k": 1
+},
+"210": {
+"text": "Who came by that vehicle?",
+"fall": "40",
+"k": 2
+},
+"211": {
+"text": "Fill the big jug and use it to fill the small one. What's left in the big one?",
+"fall": "52",
+"k": 2
+},
+"212": {
+"text": "Imagine the same game with 100 lockers. The host opens 98 lockers with trainers. Would you stick with your first locker?",
+"fall": "62",
+"k": 2
+},
+"213": {
+"text": "Let the two slowest go together.",
+"fall": "66",
+"k": 2
+},
+"215": {
+"text": "How could you pay at Raj's this week?",
+"fall": "03",
+"k": 2
+},
+"216": {
+"text": "Get out your evidence letters from Chapter 2. From what time on are people even still suspects?",
+"fall": "68",
+"k": 1
+},
+"217": {
+"text": "A cake isn't flat. It has height too.",
+"fall": "44",
+"k": 2
+},
+"218": {
+"text": "Who can drive with the seat set like that?",
+"fall": "57",
+"k": 1
+},
+"220": {
+"text": "How far did Liam walk according to the watch?",
+"fall": "61",
+"k": 1
+},
+"221": {
+"text": "What happens if George is lying? How many would be fibbing then?",
+"fall": "41",
+"k": 1
+},
+"223": {
+"text": "What do you see out of the window when you go through a tunnel?",
+"fall": "06",
+"k": 2
+},
+"224": {
+"text": "Pick a distance, for example 6 km.",
+"fall": "42",
+"k": 1
+},
+"225": {
+"text": "The crime was at 18:10 real time. Who can get from there to their proof in time?",
+"fall": "60",
+"k": 2
+},
+"226": {
+"text": "Try each person as the culprit and count the true statements.",
+"fall": "27",
+"k": 2
+},
+"228": {
+"text": "How likely was it that George's very first choice was already right?",
+"fall": "62",
+"k": 1
+},
+"229": {
+"text": "Ben has twice as many as Tom. Split 6 into three equal parts.",
+"fall": "12",
+"k": 2
+},
+"230": {
+"text": "B becomes E. Every letter has slipped three places along in the alphabet.",
+"fall": "24",
+"k": 2
+},
+"231": {
+"text": "How far are three laps around the block, and how far is it to the market square and back?",
+"fall": "61",
+"k": 2
+},
+"232": {
+"text": "Where are the hands really, if they look like that in the mirror?",
+"fall": "32",
+"k": 2
+},
+"233": {
+"text": "Start with 964. Which two digits could it be?",
+"fall": "33",
+"k": 1
+},
+"234": {
+"text": "When does the film itself start?",
+"fall": "38",
+"k": 1
+},
+"235": {
+"text": "\"22\" means: press the 2 key twice.",
+"fall": "29",
+"k": 1
+},
+"240": {
+"text": "Who tore off Saturday and Sunday?",
+"fall": "46",
+"k": 2
+},
+"241": {
+"text": "Split the row into two halves of seven letters each. The first half is the top row. Now take one letter from the top and one from the bottom, in turn.",
+"fall": "49",
+"k": 2
+},
+"243": {
+"text": "Where does the note come from? Look closely at its edge and the paper.",
+"fall": "63",
+"k": 1
+},
+"244": {
+"text": "How long would he need to get to Maggie's and back?",
+"fall": "47",
+"k": 2
+},
+"245": {
+"text": "What time is it in New York when it's 9 o'clock in Munich?",
+"fall": "31",
+"k": 1
+},
+"248": {
+"text": "How long was the ice cream supposedly on the way?",
+"fall": "08",
+"k": 2
+},
+"250": {
+"text": "How long does the candle need for that much?",
+"fall": "16",
+"k": 2
+},
+"253": {
+"text": "First write the keyword into the grid, letter by letter. Then the rest of the alphabet in order, without repeating letters and without J.",
+"fall": "56",
+"k": 2
+},
+"254": {
+"text": "That leaves lemonade for the hot dog, so Carla eats the hot dog. Now check Jack.",
+"fall": "26",
+"k": 2
+},
+"259": {
+"text": "Subtract that from €20.",
+"fall": "18",
+"k": 2
+},
+"260": {
+"text": "How did the cake come, if it didn't come by bus and the salad had the bike?",
+"fall": "40",
+"k": 1
+},
+"261": {
+"text": "Take a close look at the stamp.",
+"fall": "11",
+"k": 1
+},
+"264": {
+"text": "Each time, count how many statements would then be true. It must be exactly one.",
+"fall": "01",
+"k": 2
+},
+"266": {
+"text": "Where is the sun in the morning, and where at noon?",
+"fall": "50",
+"k": 1
+},
+"268": {
+"text": "Each two-digit number is a letter: first the row, then the column.",
+"fall": "56",
+"k": 1
+},
+"270": {
+"text": "Compare the edge of the note with the scraps of paper in the four spirals.",
+"fall": "63",
+"k": 2
+},
+"272": {
+"text": "When does it end?",
+"fall": "38",
+"k": 2
+},
+"273": {
+"text": "Read the small print too.",
+"fall": "45",
+"k": 1
+},
+"275": {
+"text": "Compare the time on the stamp with Holly's story.",
+"fall": "15",
+"k": 2
+},
+"278": {
+"text": "First convert all the times into the real time. Start with Luigi's kitchen clock.",
+"fall": "60",
+"k": 1
+},
+"279": {
+"text": "What did Bruno not do that night?",
+"fall": "13",
+"k": 1
+},
+"280": {
+"text": "Two cuts crosswise make four pieces.",
+"fall": "44",
+"k": 1
+},
+"281": {
+"text": "Luigi and Dev live directly above each other. Which two floors are left for that?",
+"fall": "37",
+"k": 2
+},
+"282": {
+"text": "One person went up at 15:20 and came down at 15:40. Who was provably somewhere else during that time?",
+"fall": "67",
+"k": 2
+},
+"283": {
+"text": "Who does Bruno never bark at?",
+"fall": "13",
+"k": 2
+},
+"284": {
+"text": "How early does it get dark in winter?",
+"fall": "39",
+"k": 2
+},
+"287": {
+"text": "How heavy should the full bag be?",
+"fall": "20",
+"k": 1
+},
+"289": {
+"text": "Only look at the start of each line.",
+"fall": "19",
+"k": 2
+},
+"291": {
+"text": "Luigi and George can't both be telling the truth, and they can't both be lying. Why?",
+"fall": "64",
+"k": 1
+},
+"293": {
+"text": "Which way does glass fly when you hit a window?",
+"fall": "14",
+"k": 1
+},
+"295": {
+"text": "Where can the clock be if the teddy is directly to its left, costs 5 euros, and stall 3 already charges 10 euros?",
+"fall": "59",
+"k": 1
+},
+"297": {
+"text": "Try Mia on floor 2 and on floor 3.",
+"fall": "35",
+"k": 2
+},
+"304": {
+"text": "That leaves 6 slices for Ben and Tom together.",
+"fall": "12",
+"k": 1
+},
+"305": {
+"text": "Ben and Carla always arrive right after each other, like a pair.",
+"fall": "22",
+"k": 1
+},
+"306": {
+"text": "Imagine all 20 coins were 1-euro coins. How much is missing to reach 31 euros?",
+"fall": "25",
+"k": 1
+},
+"307": {
+"text": "The 1 can't be in the code, otherwise 147 and 189 contradict each other. So in 147 it's either the 4 in the middle or the 7 at the back. Try the 4 and check 286 at the end.",
+"fall": "33",
+"k": 2
+},
+"310": {
+"text": "How many birthdays can Tom celebrate in the next two years?",
+"fall": "36",
+"k": 2
+},
+"316": {
+"text": "Read the power company's notice again.",
+"fall": "04",
+"k": 2
+},
+"317": {
+"text": "How many bottles would be outside the door if Oscar had been there every morning?",
+"fall": "21",
+"k": 1
+},
+"319": {
+"text": "How much tourist tax would George have had to pay for two people and two nights?",
+"fall": "45",
+"k": 2
+},
+"322": {
+"text": "First match up food and drinks. Three pairs are given directly.",
+"fall": "26",
+"k": 1
+},
+"323": {
+"text": "Read the timetable line by line.",
+"fall": "23",
+"k": 1
+},
+"324": {
+"text": "What follows for Gareth in both cases?",
+"fall": "48",
+"k": 2
+},
+"325": {
+"text": "Sam and Peter say the same thing. What does that mean for the number of true statements if Mia did it?",
+"fall": "27",
+"k": 1
+},
+"326": {
+"text": "Where was the train during those twenty minutes?",
+"fall": "06",
+"k": 1
+},
+"331": {
+"text": "Start with the last letter.",
+"fall": "09",
+"k": 2
+},
+"335": {
+"text": "Look at the town hall clock. So when was the photo taken?",
+"fall": "17",
+"k": 2
+},
+"336": {
+"text": "What do the two creaks tell you? How many people were upstairs, and for how long?",
+"fall": "67",
+"k": 1
+},
+"337": {
+"text": "12 times 60 plus 10.",
+"fall": "20",
+"k": 2
+},
+"338": {
+"text": "Do people have lunch at the office at that time?",
+"fall": "31",
+"k": 2
+},
+"342": {
+"text": "The clock is at stall 2. Where can Holly be now, if she has to be cheaper than Mr Summers?",
+"fall": "59",
+"k": 2
+},
+"346": {
+"text": "Number the balls 1 to 12 and start with 1, 2, 3, 4 against 5, 6, 7, 8.",
+"fall": "58",
+"k": 1
+},
+"347": {
+"text": "Compare the shoe print with the shoe sizes.",
+"fall": "57",
+"k": 2
+},
+"352": {
+"text": "Then the first is 2x and the middle one 3x. Together 6x.",
+"fall": "05",
+"k": 2
+},
+"356": {
+"text": "Where can Tom be if he isn't last and comes after Anna?",
+"fall": "22",
+"k": 2
+},
+"357": {
+"text": "Raj may fill jugs, empty them (back into the canister) and pour from one jug into the other.",
+"fall": "52",
+"k": 1
+},
+"358": {
+"text": "Read Mom's question again very carefully.",
+"fall": "02",
+"k": 1
+},
+"359": {
+"text": "Call Anika's age x. Then Priya is 3x.",
+"fall": "30",
+"k": 1
+},
+"360": {
+"text": "If Anna sits in seat 6, Tom must sit in seat 5. Where would there still be room for Carla?",
+"fall": "51",
+"k": 2
+},
+"361": {
+"text": "After 3 2 1 0, the 2 and 1 are fixed in positions 2 and 3. Now check: can the 6 be in the code?",
+"fall": "65",
+"k": 2
+},
+"363": {
+"text": "How could anyone know which vase it was?",
+"fall": "02",
+"k": 2
+},
+"366": {
+"text": "The \"mixed\" jar is definitely not mixed.",
+"fall": "28",
+"k": 2
+},
+"367": {
+"text": "After 5 minutes, take one of the two sausages off the grill.",
+"fall": "34",
+"k": 2
+},
+"372": {
+"text": "Where does the hamster live if the cat lives on floor 4?",
+"fall": "37",
+"k": 1
+},
+"373": {
+"text": "Every 2-euro coin instead of a 1-euro coin adds exactly 1 euro.",
+"fall": "25",
+"k": 2
+},
+"374": {
+"text": "Which page should be on top if nobody has been there since Friday?",
+"fall": "46",
+"k": 1
+},
+"375": {
+"text": "Try both possibilities for Anna: seat 1 and seat 6.",
+"fall": "51",
+"k": 1
+},
+"376": {
+"text": "A shadow always points away from the sun. At noon shadows are short, in the morning long.",
+"fall": "50",
+"k": 2
+},
+"378": {
+"text": "In sixteen years: 3x + 16 = 2 × (x + 16).",
+"fall": "30",
+"k": 2
+},
+"379": {
+"text": "What can you feel on a light bulb that has been on for a while?",
+"fall": "43",
+"k": 2
+},
+"381": {
+"text": "Start with the last digit and call it x.",
+"fall": "05",
+"k": 1
+},
+"384": {
+"text": "There's more to see in the photo than Mia and her cappuccino.",
+"fall": "17",
+"k": 1
+},
+"385": {
+"text": "What does Bill need to watch football on TV at home?",
+"fall": "04",
+"k": 1
+},
+"388": {
+"text": "What does a mirror do to left and right?",
+"fall": "32",
+"k": 1
+},
+"390": {
+"text": "How does a puddle get under an umbrella that has been standing inside since one o'clock?",
+"fall": "10",
+"k": 2
+},
+"396": {
+"text": "Where would the glass be lying if someone had smashed it from outside?",
+"fall": "14",
+"k": 2
+},
+"397": {
+"text": "Now the evidence letters from Chapter 3. Which of the remaining people fits?",
+"fall": "68",
+"k": 2
+}
+}
