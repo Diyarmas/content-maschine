@@ -1,0 +1,4 @@
+S24 seite24_ticket_1500x442.jpg: Fahrschein ohne Text (Bus-Icon links, gestrichelte Perforation, leerer roter Stempelrahmen rechts, weisser Hintergrund). Text (FAHRSCHEIN, Einzelfahrt, Stadtverkehr, Stempel "Linie 3 . Rathaus 10:42") legt Claude zurueck. Proportion 3.4:1, hoeher als das alte Ticket (4.9:1).
+S73 seite73_stadtplan_1317x843.jpg: ruhigere Karte, gleiches Layout: 4 gelbe Knoten (K oben links, M oben rechts, Ba Mitte, Bf unten rechts), 6 leere Minuten-Schilder auf den Wegen, Namensschilder bitte neben die Knoten setzen. Wege: K-M 10, K-Ba 4, Ba-M 8, M-Bf 5, Ba-Bf 9, K-Bf 12 (langer Bogen um den See). Zeitleiste ist Claudes Grafik.
+S79 seite79_staende_1418x496.jpg: 4 leere Staende mit leeren Schildern (Stand 1-4 schreibt Claude), alle mit breitem Rand. Hinweis: auf S79 sind keine Personen, nur die Staende.
+S93 seite93_bild_2047x1772.jpg: Dieter, Heike, Markus, Luigi komplett im Bild, ueber 12 Prozent Rand links/rechts.
