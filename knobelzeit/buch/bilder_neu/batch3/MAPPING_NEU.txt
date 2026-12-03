@@ -1,0 +1,7 @@
+S63 seite63_bild_2047x778.jpg: Gartenzaun, Bildblock oben, 300dpi. Pruefen: passt zu Text.
+S70 seite70_bild_2047x778.jpg: Theaterbuehne. seite70_ingo_avatar_600.png: runder Ingo (transparent), auf ca. 100 px skalieren neben Ingos Aussage.
+S74 seite74_bild_2047x778.jpg: Klassenzimmer unter den Boxen. Boxen/Schrift bleiben bei Claude.
+S89 seite89_foto1..4_800x800.jpg: 4 einzelne Fotos (1 Kuchen im Wohnzimmer, 2 Luigi allein am Grill, 3 Dieter mit Sack am Tor, 4 Dieter/Luigi/Heike beim Anstossen). In Polaroids setzen; Reihenfolge gegen Loesung pruefen.
+S92 seite92_bild_2047x1369.jpg: Currywurst-Finale.
+Cover: cover_front_A/B_2041x2958.jpg = Vorderseite (x 2130..4171 im 4171x2958 Wrap), oberes Drittel frei fuer Titel. A empfohlen. Figuren leicht anders als im Buch.
+Alle Bilder ohne Text.

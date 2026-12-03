@@ -43,3 +43,9 @@ Diyar-Kritik: Bilder unprofessionell (Arme fehlen S.1/10/11/14, Figuren-Größen
 
 ## G) Buch v6 – Arbeitsseiten-Grafiken komplett geliefert (03.12. 07:41)
 bilder_neu/arbeit/: S.67 Kino, S.73 Stadtplan, S.77 Waage (3x), S.79 Stände, S.83 Zettel+Blöcke, S.89 Haus+Fotos, S.93 Finale, S.94 Garderobe, S.95 Gästebuch, S.116 Urkunde (Rahmen+Brandt). Alle OHNE Text -> Originaltexte/Zahlen/Namen per HTML-Overlay darüberlegen (render_v5.js erweitern), gegen Lösungen prüfen (S.83 Blocktyp HANS/ANJA vs Lösung S.111, S.95 Links/Rechtshänder, S.73 Wege/Minuten). Danach v6 PDF, dann EN-Buch.
+
+## H) Buch v7 Feedback (03.12. 08:18)
+- S.74 Boxen/Schrift/Text-Ausrichtung kaputt -> neu mit Klassenzimmer-Bild.
+- S.70 Ingo-Avatar fehlt -> neben Ingos Aussage. GANZES Buch prüfen: jede namentlich genannte Person im Fall braucht Bild/Avatar.
+- Qualitätscheck gesamt: Figuren konsistent, Ausrichtung, Text. Bekannt: Brandt S.6 Hand am Kinn, Urkunde weißer Rand, S.83 Hinweise vs Lösung.
+- Neue Bilder in bilder_neu/batch3: S63, S70 (+Ingo), S74, S89 Fotos einzeln, S92, Cover A/B (A empfohlen, nur mit Diyars OK tauschen? -> Cover-Wechsel ändert nichts an Seitenzahl).
