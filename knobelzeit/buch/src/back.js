@@ -13,7 +13,7 @@ SC['68d']=()=>{const nm=[['Lars',1],['Heike',0],['Anna',0],['Luigi',0],['Oma Hil
   return SVGS(s)};
 window.finalCase=function(c){const b=c.body;const P_=b.filter(x=>x.t==='p'),TB=b.filter(x=>x.t==='table');
   const mk=(sc,blocks,pos,extra,fitOpt)=>{const html=`<div class="img">${sc()}</div><div class="col">${extra.head||''}${renderBlocks(c,blocks)}${extra.tail||''}</div>${extra.foot||''}${pnoHtml()}`;const el=newPage('case',html);window.__last=el;setPno(el);const r=fitPage(el,fitOpt||{tag:'Fall 68'+pos});el.dataset.fit=r?r.h+r.lv:'FAIL';return el};
-  const head1=labelRow(c)+`<h1>${typo(c.title)}</h1><div class="bet">BETEILIGTE: HERR BRANDT UND ALLE</div>`;
+  const head1=labelRow(c)+`<h1>${typo(c.title)}</h1><div class="bet">BETEILIGTE: HERR BRANDT UND ALLE</div><div class="tr" style="margin:1.5mm 0 2mm;font-size:9.4pt"><b>Das große Finale über vier Seiten:</b> Finde heraus, wer Herrn Brandts Notizbuch genommen hat. Du brauchst deine Beweismarken aus Kapitel 2 und 3.</div>`;
   const taskH=`<div class="task"><small>AUFGABE</small><div>${typo(c.task)}</div></div>`;
   mk(SC['68'],[P_[0],P_[1]],'A',{head:head1},{tag:'68A',sizes:[116,104,94,72]});
   const r2=mk(SC['68b'],[],'A2',{head:'<div style="height:1mm"></div>'},{tag:'68A2',sizes:[150]});fillNotes(r2);
