@@ -49,3 +49,6 @@ bilder_neu/arbeit/: S.67 Kino, S.73 Stadtplan, S.77 Waage (3x), S.79 Stände, S.
 - S.70 Ingo-Avatar fehlt -> neben Ingos Aussage. GANZES Buch prüfen: jede namentlich genannte Person im Fall braucht Bild/Avatar.
 - Qualitätscheck gesamt: Figuren konsistent, Ausrichtung, Text. Bekannt: Brandt S.6 Hand am Kinn, Urkunde weißer Rand, S.83 Hinweise vs Lösung.
 - Neue Bilder in bilder_neu/batch3: S63, S70 (+Ingo), S74, S89 Fotos einzeln, S92, Cover A/B (A empfohlen, nur mit Diyars OK tauschen? -> Cover-Wechsel ändert nichts an Seitenzahl).
+
+## I) YouTube-Screen 03.12. (Diyar: virale Rätsel finden und nachbauen) -> trends/yt_screen_2026-12-03.md
+Bau Sa 05.12. VOR anderen neuen Formaten: 1) Magischer Hahn (Knoblauch), 2) Scharfer Eiswürfel (statt Gift), 3) Fußspuren im Schnee (Weihnachten, entschärft), 4) 15-s-Trickfragen mit Antwort im Video. Ablauf nach Zack-D.-Films-Muster, Lösung immer im selben Video. Nicht: Gestohlenes Geld (Rechnen), Acertijo del asesino (zu düster).
