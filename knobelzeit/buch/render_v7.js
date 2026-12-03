@@ -34,13 +34,11 @@ await p.evaluate(([map,X,A])=>{const U=f=>'file://'+X+f,UA=f=>'file://'+A+f;cons
  {const sv=top(P(77))[1];const NS='http://www.w3.org/2000/svg';[0,210,420].forEach(dy=>{const r=document.createElementNS(NS,'rect');r.setAttribute('x',70);r.setAttribute('y',92+dy);r.setAttribute('width',290);r.setAttribute('height',118);r.setAttribute('fill','#fff');sv.appendChild(r);const im=document.createElementNS(NS,'image');im.setAttribute('href',UA('seite077_waage.png'));im.setAttribute('x',110);im.setAttribute('y',96+dy);im.setAttribute('width',196);im.setAttribute('height',113);sv.appendChild(im)})}
  // S.79 Stände
  ov(top(P(79))[0],'seite079_standbild.jpg',1418,496,[197,535,880,1222].map((x,i)=>[x,110,'Stand '+(i+1),{fs:52}]));
- // S.83 Zettel + Blöcke
- {const hw={fs:44,css:"font-family:Lora,serif;font-style:italic;font-weight:500;transform:none;"};
-  const d=ov(P(83).querySelector('.img svg')||P(83).querySelector('.img'),'seite083_bild.jpg',2047,778,[
-   ...['Die Anlage ist in Sicherheit.','Ihr bekommt sie zurück,','wenn endlich jemand die','Heizung repariert!'].map((t,i)=>[175,200+i*80,t,hw]),
-   [1085,357,'HANS',{fs:44}],[1640,357,'ANJA',{fs:44}],
-   [1150,240,'MARKUS',{fs:40,css:'background:#fff;border:3px solid #1E1E1E;border-radius:10px;padding:4px 24px'}],[1700,240,'MIA',{fs:40,css:'background:#fff;border:3px solid #1E1E1E;border-radius:10px;padding:4px 24px'}]]);
-  d.querySelectorAll('div').forEach(x=>{if(x.style.transform==='none'){x.style.transform='translate(0,-50%)'}})}
+ // S.83 Zettel + Blöcke (v2)
+ {const hw={fs:37,css:"font-family:Lora,serif;font-style:italic;font-weight:500;transform:translate(0,-50%)"};const tb={fs:27,css:'letter-spacing:.08em'};
+  ov(P(83).querySelector('.img svg')||P(83).querySelector('.img'),'seite083_v2_pad.jpg',2047,778,[
+   ...['Die Anlage ist in Sicherheit.','Ihr bekommt sie zurück,','wenn endlich jemand die','Heizung repariert!'].map((t,i)=>[330,291+i*76,t,hw]),
+   [1075,91,'MARKUS',tb],[1531,91,'MIA',tb],[1075,421,'HANS',tb],[1534,421,'ANJA',tb]])}
  // S.89 Haus + Fotos
  {const t=top(P(89));const lab={fs:30,css:'background:rgba(255,255,255,.88);border:2px solid #1E1E1E;border-radius:8px;padding:1px 9px'};
   ov(t[0],'seite089_haus.jpg',1100,640,[[150,130,'Schlafzimmer',lab],[560,130,'Bad',lab],[150,290,'Wohnzimmer',lab],[560,290,'Esszimmer',lab],[127,235,'Kommode',lab],[400,405,'Treppe',lab],[255,365,'Sessel',lab],[850,330,'Grill',lab],[760,470,'Garten',lab],[1045,445,'Gartentor',lab],[370,600,'Auto (vor dem Haus)',lab]]);
