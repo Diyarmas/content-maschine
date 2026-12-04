@@ -34,3 +34,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 22:56 Neue Folgen fertig + Entwürfe: „5 Seh-Tests“ Fr 11.12. (4 Sprachen), „5 charadas“ PT Sa 12.12.; DE/EN/ES-Scherzfragen rendern. Amazon-Seiten-Vorschlag (nur Aufbau, nichts geändert): https://claude.ai/artifact/TJX79Zpv8Dn8HBWDWrhb1a
 - 23:02 Scherzfragen DE/EN/ES fertig + Entwürfe Sa 12.12. Stand Entwürfe: Mo 07. (5 Prüfungen), Do 10. (Genie/Kartoffel), Fr 11. (Seh-Tests), Sa 12. (Scherzfragen/Charadas), Mo 14. (Bist du ehrlich?) – je 4 Sprachen, alles Entwurf.
 - 23:05 Kommentar-Runde: KZ 1, ES 1, PT 1 (eroscoura kam zurück – Comeback-Taktik wirkt). Keine Teil-Ankündigungen mehr.
+- 23:08 Auffällig: Langvideos Sa (KZ 18:00 id 454787737, RT 19:00 id 454787766) seit 23:01 auf Entwurf (nicht von mir) → Diyar gefragt.
