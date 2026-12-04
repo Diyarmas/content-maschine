@@ -106,7 +106,7 @@ export const Pruef3:React.FC<{lang:string;cap?:boolean}>=({lang,cap})=>{
     <div style={{marginTop:36,display:'inline-block',background:C,color:N,fontFamily:FONT,fontWeight:700,fontSize:62,padding:'12px 34px',borderRadius:26,border:`8px solid ${N}`}}>{X.endS}</div></div>
    {t>=s(34)-.1&&<div style={{marginTop:70,transform:`scale(${PB(t,s(34)-.1,.35)})`}}><svg width={120} height={152} viewBox="-75 -95 150 190"><path d="M-60 -85 h120 v170 l-60 -45 l-60 45Z" fill={Y} stroke={N} strokeWidth={9} strokeLinejoin="round"/></svg>
     <div style={{display:'inline-block',marginTop:10,background:'#fff',color:N,fontFamily:FONT,fontWeight:700,fontSize:56,padding:'8px 30px',borderRadius:18,border:`6px solid ${N}`}}>{X.save}</div></div>}
-   {t>=s(36)-.1&&!loop&&<div style={{marginTop:40,transform:`rotate(-3deg) scale(${PB(t,s(36)-.1,.35)})`,display:'inline-block',background:R,color:'#fff',fontFamily:FONT,fontWeight:700,fontSize:54,padding:'10px 30px',borderRadius:20,border:`6px solid ${N}`}}>{X.teaser}</div>}
+   
   </div>}
   {outro&&!loop&&t>=s(33)-.1&&<div style={{position:'absolute',left:0,right:0,top:1130,textAlign:'center'}}><span style={{display:'inline-block',background:G,color:'#fff',fontFamily:FONT,fontWeight:700,fontSize:40,padding:'10px 26px',borderRadius:18,border:`6px solid ${N}`,transform:`scale(${PB(t,s(33)-.1,.35)})`}}>{X.shr}</span></div>}
   {cap&&<Caps W={X.W} t={t}/>}
