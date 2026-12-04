@@ -44,6 +44,7 @@ import {FeuerDE,FeuerEN} from './Feuer';
 import {PferdeDE,PferdeEN,PferdeES,PferdePT} from './Pferde';
 import {BridgeEN} from './Bridge';
 import {SonntagDE,SonntagEN,SonntagPT} from './Sonntag';
+import {Zahnrad3HQDE} from './Zahnrad3HQ';
 import {Zahnrad3DE,Zahnrad3EN,Zahnrad3ES,Zahnrad3PT} from './Zahnrad3';
 import {Zahnrad2DE,Zahnrad2EN,Zahnrad2ES,Zahnrad2PT} from './Zahnrad2';
 import {Quiz1DE,Quiz1EN,Quiz1ES,Quiz1PT,Quiz2DE,Quiz2EN,Quiz2ES,Quiz2PT} from './Quiz';
@@ -67,4 +68,5 @@ export const Root: React.FC = () => <><Composition id="Hut" component={Hut} dura
 <Composition id="Trick1ES" component={Trick1ES} durationInFrames={481} fps={30} width={1080} height={1920}/>
 <Composition id="Trick1PT" component={Trick1PT} durationInFrames={452} fps={30} width={1080} height={1920}/>
 <Composition id="Buch03DE" component={Buch03DE} durationInFrames={1511} fps={30} width={1080} height={1920}/>
+<Composition id="Zahnrad3HQDE" component={Zahnrad3HQDE} durationInFrames={1857} fps={30} width={1080} height={1920}/>
 </>;
