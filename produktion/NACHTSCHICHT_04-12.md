@@ -37,3 +37,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 23:08 Auffällig: Langvideos Sa (KZ 18:00 id 454787737, RT 19:00 id 454787766) seit 23:01 auf Entwurf (nicht von mir) → Diyar gefragt.
 - 23:20 Diyar ok → Langvideos Sa (KZ 18:00, RT 19:00) wieder normal eingeplant (IDs 454805262 / 454805274). Paradox „Papier bis zum Mond“ als Entwurf Di 08.12. (4 Sprachen).
 - 23:38 Seh-Test 2 (Stroop, dominantes Auge, Stern, Necker-Würfel, schwarzes Finale) als Entwurf Mi 09.12. (4 Sprachen). Damit Mo 07.–Mo 14.12. jeden Tag außer So 13. ein neues Video je Sprache (Entwürfe).
+- 00:02 FR live eingeplant (Diyar-OK 23:46): Sa 05.12. 08:00 „5 épreuves“ (454840274), 19:00 „5 tests de vue“ (454840490). 6 weitere FR-Videos rendern (Papier, 5 épreuves 2+3, Corde, Tests de vue 2, Devinettes).
