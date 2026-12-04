@@ -17,3 +17,10 @@ Regel: Keine Prüfung doppelt. Jede Folge = 2 Logik/Wahrnehmung + 1 Doppeltipp/H
 - Gag: „Schließ die Augen 3 Sekunden“ (Ton sagt etwas, das nur hört, wer mitmacht)
 - Gag: „Leg dein Handy quer“ / „Dreh den Bildschirm“ → Bild ergibt erst gedreht Sinn
 - Finale: Café-Wand-Täuschung (Linien parallel) · Schachbrett-Schatten (gleich hell)
+
+## Sonderfolge „Seh-Test“ (BR-Analyse 04.12.) – 5 Level
+- L1 Finde das Quadrat mit anderem Farbton (Raster 6×6, Abweichung klein)
+- L2 Versteckte Zahl im Farbpunkt-Bild (andere Zahl als 72)
+- L3 Lies die Zeile (Text wird immer kleiner, letzte Zeile = Pointe)
+- L4 Täuschung: Bewegt sich das Bild? (Schachbrett-Schatten oder Café-Wand)
+- L5 Finale: Wie viele Gesichter siehst du? (Vasen-Gesichter) – nur eindeutige Auflösung

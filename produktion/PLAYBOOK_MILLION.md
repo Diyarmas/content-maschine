@@ -30,6 +30,11 @@ Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene
 - „Bist du schlauer als ein 12-Jähriger / als Einstein / als deine Eltern?“ ist in DE ein bewährter Titel-Hook (1,7–2,8 Mio).
 - Folgerung für KZ: Mehr „Das kann nicht sein“-Paradoxe (Kugel-Dreieck, Seil um die Erde, Geburtstags-Paradox war schon) und Figuren-Fangfragen; 5 Prüfungen in DE eher als „Teste dich“-Persönlichkeitstest testen.
 
+## 0d. Was in BRASILIEN zieht (YouTube-Screen 04.12. 22:10, 15 PT-BR-Suchbegriffe)
+- Mehrfragen-Tests mit „Quantas você acertou/errou?“: „Quantas charadas você iria acertar“ 19,7 Mio (39 s), „Teste de inteligência nível difícil – Quantos errou?“ 5,8 Mio (68 s) → genau unser 5-Testes-Format. Weiter so in PT, 2×/Woche.
+- **Seh-Tests / optische Täuschungen sind riesig:** „Não pisque! – Ilusão de óptica“ 14,1 Mio, „Será que sua visão está perfeita?“ 6,7 Mio, „Teste de visão nível impossível“ 5,9 Mio (74 s), Lápis-Illusion 7,1 Mio. → Neue PT/ES-Folge „Teste de visão / Prueba de vista“: 5 Level (anderer Farbton finden, versteckte Zahl, kleiner werdender Text, Täuschung, Finale) – sprachunabhängig, auch für DE/EN testbar.
+- Humor-Quiz mit Personen („Brincadeira das perguntas e respostas“ 6,0 Mio) zeigt: Lachen + Mitraten.
+
 ## 1. Wie die Algorithmen 2026 entscheiden (Kurzfassung)
 **YouTube Shorts**
 - Jedes Short geht erst an ein kleines Testpublikum (ca. 50–150 Zuschauer), dann in größeren Stufen weiter, wenn die Werte stimmen.
