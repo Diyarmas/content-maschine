@@ -1,11 +1,32 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,PB,FONT,sents,countdown,stamp,fig,flash,vign} from './kit';
-import WP from './w_charadas1_pt.json';
+import WP from './w_charadas1_pt.json'; import WD from './w_charadas1_de.json'; import WE from './w_charadas1_en.json'; import WS from './w_charadas1_es.json';
 // „5 charadas – quantas você acerta?“ (BR-Wortwitz-Scherzfragen). Kommentar-Mechanik: „Eu: …“-Antworten.
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
 const rnd=(i:number)=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x);};
 const L:any={
+ de:{W:WD,lbl:'SCHERZFRAGE',last:'LETZTE FRAGE',intro:'WIE VIELE SCHAFFST DU?',first:'SCHREIB DEINE ANTWORT ZUERST! 👇',
+  Q:[{s:2,q:[3],cd:[4,5,6],a:7,txt:'Was ist grün und klopft an die Tür?',ans:'EIN KLOPFSALAT!',em:'🥬🚪'},
+     {s:8,q:[9],cd:[10,11,12],a:13,txt:'Welcher Bus fährt über den Ozean?',ans:'KOLUMBUS!',em:'🚌🌊'},
+     {s:14,q:[15],cd:[16,17,18],a:19,txt:'Was ist orange und läuft durch den Wald?',ans:'EINE WANDERINE!',em:'🍊🥾'},
+     {s:20,q:[21],cd:[22,23,24],a:25,txt:'Was sitzt im Dschungel und schummelt?',ans:'MOGLI!',em:'🌴🤫'},
+     {s:26,q:[27],cd:[28,29,30],a:31,txt:'Was ist braun, klebrig und läuft durch die Wüste?',ans:'EIN KARAMEL!',em:'🐪🍬'}],
+  o:32,end:['WIE VIELE','HATTEST DU?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SPEICHERN',shr:"📤 SCHICK'S DEM, DER KEINE SCHAFFT",name:'KOMMISSAR BRANDT',ok:'HAHA ✓'},
+ en:{W:WE,lbl:'QUESTION',last:'FINAL QUESTION',intro:'HOW MANY CAN YOU GET?',first:'COMMENT YOUR ANSWER FIRST! 👇',
+  Q:[{s:2,q:[3],cd:[4,5,6],a:7,txt:"Why can't a bicycle stand on its own?",ans:"IT'S TWO-TIRED!",em:'🚲😴'},
+     {s:8,q:[9],cd:[10,11,12],a:13,txt:'What do you call a fake noodle?',ans:'AN IMPASTA!',em:'🍝🥸'},
+     {s:14,q:[15],cd:[16,17,18],a:19,txt:'What do you call a bear with no teeth?',ans:'A GUMMY BEAR!',em:'🐻🍬'},
+     {s:20,q:[21],cd:[22,23,24],a:25,txt:'Why did the scarecrow win an award?',ans:'OUTSTANDING IN HIS FIELD!',em:'🌾🏆'},
+     {s:26,q:[27],cd:[28,29,30],a:31,txt:'What has to be broken before you can use it?',ans:'AN EGG!',em:'🥚'}],
+  o:32,end:['HOW MANY','DID YOU GET?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SAVE',shr:'📤 SEND THIS TO SOMEONE WHO GETS ZERO',name:'INSPECTOR BRANDT',ok:'HAHA ✓'},
+ es:{W:WS,lbl:'PREGUNTA',last:'ÚLTIMA PREGUNTA',intro:'¿CUÁNTAS ACIERTAS?',first:'¡ESCRIBE TU RESPUESTA ANTES! 👇',
+  Q:[{s:2,q:[3],cd:[4,5,6],a:7,txt:'¿Qué le dice un pez a otro?',ans:'¡NADA!',em:'🐟🏊'},
+     {s:8,q:[9],cd:[10,11,12],a:13,txt:'¿Qué hace una abeja en el gimnasio?',ans:'¡ZUM-BA!',em:'🐝💪'},
+     {s:14,q:[15],cd:[16,17,18],a:19,txt:'¿Qué le dijo una uva verde a una morada?',ans:'¡RESPIRA, RESPIRA!',em:'🍇😮\u200d💨'},
+     {s:20,q:[21],cd:[22,23,24],a:25,txt:'¿Cómo se dice pañuelo en japonés?',ans:'¡SAKA-MOKO!',em:'🤧🇯🇵'},
+     {s:26,q:[27],cd:[28,29,30],a:31,txt:'¿Cuál es el colmo de un electricista?',ans:'¡SU MUJER LUZ Y SUS HIJOS LE SIGUEN LA CORRIENTE!',em:'💡⚡'}],
+  o:32,end:['¿CUÁNTAS','ACERTASTE?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'GUARDAR',shr:'📤 MÁNDALO A QUIEN NO ACIERTA NINGUNA',name:'INSPECTOR BRANDT',ok:'JAJAJA ✓'},
  pt:{W:WP,lbl:'CHARADA',last:'ÚLTIMA CHARADA',intro:'QUANTAS VOCÊ ACERTA?',first:'ESCREVE SUA RESPOSTA ANTES! 👇',
   Q:[{s:2,q:[3,4],cd:[5,6,7],a:8,txt:'O que é, o que é: cai em pé e corre deitado?',ans:'A CHUVA!',em:'🌧️'},
      {s:9,q:[10],cd:[11,12,13],a:14,txt:'Qual é o rei dos queijos?',ans:'O REQUEIJÃO!',em:'👑🧀'},
@@ -38,10 +59,10 @@ export const Charadas:React.FC<{lang:string}>=({lang})=>{
    <div style={{background:C,border:`9px solid ${N}`,borderRadius:40,padding:'46px 40px',fontFamily:FONT,fontWeight:700,fontSize:q.txt.length>40?70:78,lineHeight:1.15,color:N,boxShadow:'0 14px 0 #0b0b2a'}}>{q.txt}</div>
    {!open&&<div style={{marginTop:60,fontFamily:FONT,fontWeight:700,fontSize:220,color:'#fff',opacity:.9,transform:`rotate(${Math.sin(t*3)*6}deg)`}}>?</div>}
    {open&&<div style={{marginTop:40,transform:`scale(${PB(t,ansT,.35)})`}}><div style={{fontSize:170,lineHeight:1.1}}>{q.em}</div>
-    <div style={{display:'inline-block',marginTop:16,background:G,color:'#fff',border:`8px solid ${N}`,borderRadius:30,padding:'18px 40px',fontFamily:FONT,fontWeight:700,fontSize:80}}>{q.ans}</div></div>}
+    <div style={{display:'inline-block',marginTop:16,background:G,color:'#fff',border:`8px solid ${N}`,borderRadius:30,padding:'18px 40px',fontFamily:FONT,fontWeight:700,fontSize:q.ans.length>18?54:80}}>{q.ans}</div></div>}
   </div>}
   {cur===0&&t<s(2)&&<div style={{position:'absolute',left:0,right:0,top:300,textAlign:'center'}}><span style={{display:'inline-block',background:R,color:'#fff',fontFamily:FONT,fontWeight:700,fontSize:54,padding:'10px 30px',borderRadius:20,border:`6px solid ${N}`,transform:`rotate(-3deg) scale(${PB(t,.1,.35)})`}}>{X.intro}</span></div>}
-  {cur===0&&t>=s(4)&&t<ansT&&<div style={{position:'absolute',left:0,right:0,top:1330,textAlign:'center'}}><span style={{display:'inline-block',background:'#fff',color:N,fontFamily:FONT,fontWeight:700,fontSize:44,padding:'8px 26px',borderRadius:18,border:`6px solid ${N}`}}>{X.first}</span></div>}
+  {cur===0&&t>=s(q.q[q.q.length-1])&&t<ansT&&<div style={{position:'absolute',left:0,right:0,top:1250,textAlign:'center'}}><span style={{display:'inline-block',background:'#fff',color:N,fontFamily:FONT,fontWeight:700,fontSize:44,padding:'8px 26px',borderRadius:18,border:`6px solid ${N}`}}>{X.first}</span></div>}
   {outro&&<div style={{position:'absolute',left:90,right:90,top:360,textAlign:'center'}}>
    <div style={{transform:`scale(${PB(t,s(X.o)-.15,.4)})`}}><div style={{fontFamily:FONT,fontWeight:700,fontSize:96,color:Y,lineHeight:1.05,textShadow:'0 8px 0 #0b0b2a'}}>{X.end[0]}<br/>{X.end[1]}</div>
     <div style={{marginTop:36,display:'inline-block',background:C,color:N,fontFamily:FONT,fontWeight:700,fontSize:62,padding:'12px 34px',borderRadius:26,border:`8px solid ${N}`}}>{X.endS}</div></div>
@@ -51,4 +72,4 @@ export const Charadas:React.FC<{lang:string}>=({lang})=>{
   </div>}
  </AbsoluteFill>;
 };
-export const CharadasPT:React.FC=()=><Charadas lang="pt"/>;
+export const CharadasPT:React.FC=()=><Charadas lang="pt"/>; export const CharadasDE:React.FC=()=><Charadas lang="de"/>; export const CharadasEN:React.FC=()=><Charadas lang="en"/>; export const CharadasES:React.FC=()=><Charadas lang="es"/>;
