@@ -24,3 +24,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 20:45 Trick1 PT (So) war noch pt-PT ("É teu", "chamo-me") → pt-BR neu vertont + gerendert (HoraDaCharada_Trick1_Nome_HQ_CTA_ptBR.mp4). Austausch in Metricool braucht Diyars OK.
 - 21:00 5 Prüfungen Teil 3 fertig (DE 67 s, EN 56 s, ES 62 s, PT 52 s): Schatten der Tasse, Wochentag-Buchstabe, gedrückt halten, Genie oder Kartoffel, Ebbinghaus. PRUEF_POOL.md angelegt. Trick1 PT pt-BR-Version bereit.
 - 20:57 Kommentar-Runde: KZ 1, RT 1, ES 2, PT 2 (Comeback-Stil). Hinweis: In ES/PT-Antworten wurde „Parte 2 am Montag“ angekündigt → Freigabe Teil 2 wichtig. Teilen-Trigger („Schick's jemandem, der durchfällt“) in Teil 2+3 eingebaut, Re-Render läuft. Playbook: eigene TikTok-Daten aller Marken (5 Prüfungen zündet in PT/ES, nicht DE/EN).
+- 21:45 Teil 4 gebaut (Schlüssel, Spiegeluhr, Augen zu, Eule/Hahn, Müller-Lyer), Render läuft. Damit Serie bis Mo 14.12. vorproduziert (Teil 2–4).

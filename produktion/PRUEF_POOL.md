@@ -7,13 +7,13 @@ Regel: Keine Prüfung doppelt. Jede Folge = 2 Logik/Wahrnehmung + 1 Doppeltipp/H
 - Teil 2 (Mo 07.12., Pruef2.tsx): Gläser mit Gegenständen (Büroklammer) · Finde die 3 zwischen E · Doppelt tippen · Teilen → welche App zuerst (Kommentar) · Farbpunkte „72“
 - Teil 3 (Do 10.12., Pruef3.tsx): Schatten der Tasse · Wochentag-Buchstabe (S/S/D/D) · Bildschirm gedrückt halten · Genie oder Kartoffel (Kommentar) · Ebbinghaus-Kreise gleich groß
 
-## Ideen für Teil 4+ (vor Bau Logik prüfen)
-- Welcher Schlüssel passt ins Schloss? (Bart-Profil vergleichen)
+- Teil 4 (Mo 14.12., Pruef4.tsx): Welcher Schlüssel passt (2) · Spiegeluhr 10 → echt 2 Uhr · Augen zu 3 s („Wer das liest, hat geschummelt“) · Nachteule oder Frühaufsteher (Kommentar) · Müller-Lyer gleich lang
+
+## Ideen für Teil 5+ (vor Bau Logik prüfen)
 - Welches Zahnrad dreht sich NICHT? → Vorsicht, Zahnrad-Rätsel gab es schon 3×, nur als Mini-Test
 - Spiegelschrift: Welches Wort steht im Spiegel? (pro Sprache eigenes Wort)
 - Welcher Weg führt zum Ziel? (kleines Labyrinth, 3 Eingänge)
 - Wie viele Beine hat das Bild? (Pferd + Vogel + Mensch) → Zählen, kein Rechnen
 - Gag: „Schließ die Augen 3 Sekunden“ (Ton sagt etwas, das nur hört, wer mitmacht)
 - Gag: „Leg dein Handy quer“ / „Dreh den Bildschirm“ → Bild ergibt erst gedreht Sinn
-- Kommentar: „Team 🌙 Nachteule oder Team ☀️ Frühaufsteher?“
-- Finale: Café-Wand-Täuschung (Linien parallel) · Müller-Lyer (gleich lang) · Schachbrett-Schatten (gleich hell)
+- Finale: Café-Wand-Täuschung (Linien parallel) · Schachbrett-Schatten (gleich hell)
