@@ -7,7 +7,7 @@ const L:any={
  de:{W:WD,done:'DEIN NAME!',badge:'HALLO, ICH HEISSE',cards:{0:['NUR 3','SEKUNDEN!'],1:['GEHÖRT DIR,','ANDERE NUTZEN ES'],2:['WAS IST','ES?']}},
  en:{W:WE,done:'YOUR NAME!',badge:'HELLO, MY NAME IS',cards:{0:['ONLY 3','SECONDS!'],1:['YOURS, BUT','OTHERS USE IT'],2:['WHAT IS','IT?']}},
  es:{W:WS,done:'¡TU NOMBRE!',badge:'HOLA, ME LLAMO',cards:{0:['¡SOLO 3','SEGUNDOS!'],1:['ES TUYO, PERO','LO USAN OTROS'],2:['¿QUÉ','ES?']}},
- pt:{W:WP,done:'O TEU NOME!',badge:'OLÁ, CHAMO-ME',cards:{0:['SÓ 3','SEGUNDOS!'],1:['É TEU, MAS','OS OUTROS USAM'],2:['O QUE','É?']}},
+ pt:{W:WP,done:'O SEU NOME!',badge:'OLÁ, MEU NOME É',cards:{0:['SÓ 3','SEGUNDOS!'],1:['É SEU, MAS','OS OUTROS USAM'],2:['O QUE','É?']}},
 };
 const TrickHQ:React.FC<{lang:'de'|'en'|'es'|'pt'}>=({lang})=>{
   const f=useCurrentFrame(),t=f/30,X=L[lang],S=sents(X.W),s=(k:number)=>S[k].a;const dur=(X.W as any).duration;
