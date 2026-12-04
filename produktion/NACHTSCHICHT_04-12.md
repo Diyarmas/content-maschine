@@ -1,0 +1,15 @@
+# Nachtschicht 04.12. 19:35 → 05.12. 05:00 (Auftrag Diyar)
+
+Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, virale Rätsel finden, Nachbau-Liste für nächste Woche.
+
+## Aufgaben
+- [ ] KDP: Keywords (7) + Kategorien DE-Buch optimieren
+- [ ] YouTube-Deep-Screen: viele Suchbegriffe × DE/EN/ES/PT (+ FR/IT/TR/AR/HI als Ideenquelle), Shorts nach Views; Top-Videos mit Link, Views, Mechanik, Hook, Kommentar-Trigger → produktion/trends/yt_deep_2026-12-04.md
+- [ ] Nachbau-Liste nächste Woche (≥ 15 Ideen, sortiert nach Potenzial, keine Wiederholung unserer Rätsel)
+- [ ] Recherche: Hooks (erste 1–3 s), Retention-Kurve, Loops, Shorts/Reels/TikTok-Algorithmus 2026, Kommentar-Trigger, Titel/Cover, Posting-Frequenz, Serienbildung → produktion/PLAYBOOK_MILLION.md
+- [ ] Million-Views-Plan: konkrete Regeln + Formate + Produktions-Checkliste für Knobelzeit
+- [ ] Kommentarrunden alle ~2 h
+- [ ] 04:45 Zusammenfassung an Diyar
+
+## Log
+- 19:50 KDP DE optimiert (Taschenbuch + eBook neu eingereicht): 7 Keywords neu (rätselbuch für erwachsene krimi fälle lösen | logikrätsel kinder 10 11 12 jahre geschenk | denksport rätsel senioren jugendliche lösungen | weihnachtsgeschenk wichtelgeschenk rätselfans | geheimcodes knacken lügner entlarven buch | detektivgeschichten zum mitraten kinder | knobelaufgaben gehirnjogging familienspiel). Taschenbuch-Kategorie „Rollenspiele“ (falsch) → „Kinderbücher › Detektiv- & Kriminalgeschichten“. eBook-Kategorien-Button gesperrt (nur 1 Kategorie) → später erneut.
