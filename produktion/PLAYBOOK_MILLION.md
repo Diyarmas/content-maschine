@@ -24,6 +24,16 @@ Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene
 - Trial Reels: erst an Nicht-Follower testen.
 → Gemeinsamer Nenner: **(1) die ersten 2 s, (2) bis zum Ende schauen + nochmal schauen, (3) weiterschicken, (4) kommentieren.**
 
+## 1b. Harte Zahlen aus Studien (Nachtrag 20:00)
+- Metricool TikTok-Studie 2026 (2,3 Mio. Posts): 73 % der Views kommen über die For-You-Seite · Beschreibung mit Frage = +26 % Kommentare · Aufforderung zum Kommentieren = +14 % Engagement · **Aufforderung zum Liken = −60 % Engagement** · 1–5 spezifische Hashtags = ca. +5 % Views/+10 % Interaktionen · Aktivität am höchsten 18–21 Uhr, Peak 20 Uhr · 96 % der Views in den ersten 10 Tagen.
+- Emplifi-Reels-Analyse: Sprache in den ersten 3 s = +11,7 % 3-s-Retention, +24,7 % 10-s-Retention (gegenüber nur Musik) · Text-Overlay = +5 % 3-s-Retention · nahtlose Loops bei sehr kurzen Videos (≤ 7 s) = +18,7 % Replays, +23,6 % Reichweite · Hochformat = +38,5 % 30-s-Retention.
+- Hook-Analysen 2026: Wer nach Sekunde 3 noch da ist, sagt den Großteil der späteren Views voraus; Neugier-Lücken-Hooks halten am besten. **Bild und Satz müssen dasselbe zeigen** (Satz verspricht ein Rätsel → erstes Bild zeigt das Rätsel, nicht eine Person im Raum).
+
+### Folgerung für unsere Trigger (zur Entscheidung durch Diyar)
+- Der Mitte-Trigger „Tippe doppelt“ ist auf TikTok technisch eine Like-Aufforderung – laut Metricool-Daten der schwächste Aufruf. Vorschlag A/B-Test nächste Woche: TikTok-Version mit Mitte-Trigger „Schreib deine Antwort, bevor sie kommt 👇“ (Kommentar statt Like), IG/YT/FB behalten „Tippe doppelt“. Nach 4 Tagen vergleichen. Speichern-Trigger am Ende bleibt überall (Saves sind starkes Signal).
+- Beschreibung immer mit Frage enden lassen („Welche Antwort hattest du?“) + 3–5 Hashtags (#rätsel #logikrätsel #denksport + 1–2 themenbezogene).
+- Stimme startet in Sekunde 0 (keine stille Musik-Intro).
+
 ## 2. Die 10 Regeln für jedes Knobelzeit-Video (ab Produktion 05.12.)
 1. **Sekunde 0 = Frage auf dem Bildschirm.** Kein Intro, kein Logo, kein "Herr Brandt sitzt im Café…". Das erste Bild zeigt das Rätsel und die Frage als großer Text, die Stimme stellt sie in ≤ 2 s. ("Welches Glas hat am meisten Wasser?")
 2. **Ego-Hook in der ersten Zeile.** "Nur 3 % schaffen das", "Kinder lösen das in 5 Sekunden", "Wenn du das löst, bist du schlauer als 97 %". Prozente bleiben (Diyar), aber realistisch formuliert.
