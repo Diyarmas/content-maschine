@@ -36,3 +36,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 23:05 Kommentar-Runde: KZ 1, ES 1, PT 1 (eroscoura kam zurück – Comeback-Taktik wirkt). Keine Teil-Ankündigungen mehr.
 - 23:08 Auffällig: Langvideos Sa (KZ 18:00 id 454787737, RT 19:00 id 454787766) seit 23:01 auf Entwurf (nicht von mir) → Diyar gefragt.
 - 23:20 Diyar ok → Langvideos Sa (KZ 18:00, RT 19:00) wieder normal eingeplant (IDs 454805262 / 454805274). Paradox „Papier bis zum Mond“ als Entwurf Di 08.12. (4 Sprachen).
+- 23:38 Seh-Test 2 (Stroop, dominantes Auge, Stern, Necker-Würfel, schwarzes Finale) als Entwurf Mi 09.12. (4 Sprachen). Damit Mo 07.–Mo 14.12. jeden Tag außer So 13. ein neues Video je Sprache (Entwürfe).

@@ -160,5 +160,6 @@ Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene
 | Fr 11.12. | 5 Seh-Tests („Wie gut sind deine Augen?“) | Körper-/Seh-Tests = Top-Format in allen Märkten |
 | Sa 12.12. | 5 Scherzfragen / 5 charadas | BR-„Eu: …“-Kommentar-Mechanik |
 | Mo 14.12. | 5 Prüfungen („Bist du ehrlich?“) | Augen-zu-Gag |
-| Di 08.12. | Paradox „Papier bis zum Mond?“ | DE-Markt liebt „Das kann nicht sein“ |
+| Di 08.12. | Paradox „Papier bis zum Mond?“ |
+| Mi 09.12. | 5 neue Seh-Tests („Sag die Farbe, nicht das Wort“) | Stroop, dominantes Auge, schwarzes Finale | DE-Markt liebt „Das kann nicht sein“ |
 Nächste Kandidaten: Seh-Test 2 (Stroop, dominantes Auge, schwarzes Finale), „Finger runter, wenn …“ (DE), Seil um die Erde, Küstenlinien-Paradox.
