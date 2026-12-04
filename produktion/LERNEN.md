@@ -30,3 +30,8 @@
 ## 04.12. HQ-Look ist Standard
 - Alle geplanten Videos (Zahnrad3, Parkplatz, Ei, Quiz2, Hahn, Chili, Trick1) als *HQ.tsx neu gerendert und in Metricool ersetzt.
 - Ab jetzt jedes neue Video direkt im HQ-Look: Hintergrund mit Verläufen/Textur/Licht, Objekte mit Schatten (Filter `ds`), Bodenschatten unter Figuren, Körnung. Bewegung/Timing bleiben.
+
+## 04.12. Engagement-Trigger im Video (Pflicht ab jetzt)
+- Diyar: PT-Video in Brasilien ging durch Trigger ab. Jedes Video bekommt eingeblendete Trigger: Mitte (30 %) „Bist du schlau? Tippe doppelt!“, Ende (letzte 4 s) „Gelöst? Speichern & Freund schicken!“. Skript: produktion/cta_overlay.py <in> <out> <DE|EN|ES|PT> (CTA_Y=235 bei Quiz-Layout).
+- PT immer pt-BR (Brasilien ist der Markt).
+- Nächste Tests (je eine Variable): gesprochener Trigger in der Stimme, Kommentar-Trigger „Schreib 1 Wort“, Teilen-Trigger „Schick's dem, der das nie löst“.
