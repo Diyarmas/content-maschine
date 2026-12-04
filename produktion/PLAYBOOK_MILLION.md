@@ -151,3 +151,14 @@ Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene
 - vidiq.com – Loops (Jake Fellman ~187 % angesehene Dauer)
 - blog.youtube – Jake Fellman 11 Tipps; Rick Smith Jr. (Titel < 26 Zeichen)
 - saturaai.com, influencers-time.com – Kommentar-Strategien und Grenzen
+
+## 8. Produktionsstand nach der Nachtschicht (05.12. früh) – alles als ENTWURF in Metricool, 4 Sprachen
+| Datum | Video | Format-Begründung |
+|---|---|---|
+| Mo 07.12. | 5 Prüfungen („Nur 5 % schaffen alle 5“) | bester Hit PT/ES |
+| Do 10.12. | 5 Prüfungen („Genie oder Kartoffel?“) | Serie ohne Nummer, Kommentar-Lager |
+| Fr 11.12. | 5 Seh-Tests („Wie gut sind deine Augen?“) | Körper-/Seh-Tests = Top-Format in allen Märkten |
+| Sa 12.12. | 5 Scherzfragen / 5 charadas | BR-„Eu: …“-Kommentar-Mechanik |
+| Mo 14.12. | 5 Prüfungen („Bist du ehrlich?“) | Augen-zu-Gag |
+| offen | Paradox „Papier bis zum Mond“ (4 Sprachen) | DE-Markt liebt „Das kann nicht sein“ |
+Nächste Kandidaten: Seh-Test 2 (Stroop, dominantes Auge, schwarzes Finale), „Finger runter, wenn …“ (DE), Seil um die Erde, Küstenlinien-Paradox.
