@@ -10,7 +10,7 @@ TXT = {
     "DE": ("Bist du schlau?", "Tippe doppelt!", "Gelöst?", "Speichern & Freund schicken!"),
     "EN": ("Smart enough?", "Double tap!", "Solved it?", "Save & send to a friend!"),
     "ES": ("¿Eres listo?", "¡Toca dos veces!", "¿Lo resolviste?", "¡Guárdalo y envíaselo a un amigo!"),
-    "PT": ("És esperto?", "Toca duas vezes!", "Resolveste?", "Guarda e envia a um amigo!"),
+    "PT": ("Você é esperto?", "Toque duas vezes!", "Resolveu?", "Salve e mande pra um amigo!"),
 }
 N, Y, R, W = (29, 37, 64), (255, 201, 60), (228, 87, 46), (255, 255, 255)
 FONT = os.path.expanduser("~/.fonts/Fredoka.ttf")
