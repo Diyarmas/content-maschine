@@ -85,7 +85,7 @@ export const Pruef2:React.FC<{lang:string;cap?:boolean}>=({lang,cap})=>{
  const qOn=ph&&!cdOn&&!(t>=ansT&&t<ansT+1.5&&cur!==3);
  const loop=t>D-.5;
  let stage:any=null;
- if(cur===0||loop)stage=P1(t,loop?99:ansT);if(cur===1)stage=P2(t,ansT);if(cur===2)stage=P3(t,s(17),ansT);if(cur===3)stage=P4(t,s(23),s(25));if(cur===4)stage=P5(t,ansT);
+ if(cur===0||loop)stage=P1(t,loop?99:ansT);if(cur===1)stage=P2(t,ansT);if(cur===2)stage=P3(t,s(17),ansT);if(cur===3)stage=P4(t,s(22)+.15,s(25));if(cur===4)stage=P5(t,ansT);
  const pop=ph?PB(t,s(ph.s)-.2,.35):0;
  return <AbsoluteFill style={{background:'#16294a'}}>
   <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position:'absolute'}}>

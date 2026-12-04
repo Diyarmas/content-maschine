@@ -18,3 +18,5 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - Nächste Schübe: Hook-Deep-Dive (Transkripte Top-Videos: erste 2 s Wortlaut), DE/ES/PT-Nischen vertiefen, eigene Retention-Daten (IG Reels Retention/Skip-Rate) auswerten, Instagram-Reels-Viralrätsel, Playbook v2
 - 20:00 IG-Skip-Analyse (90 Reels): schwach 48,9 % vs stark 39,9 % Wegwischen → Playbook ergänzt; SPECS_KW50.md (Blitz-Serie T2–T6, Fehlender Euro, Wer lügt 20 s, Wahrnehmungstest, Wochenplan)
 - 20:05 Studien-Nachtrag (Metricool TikTok 2026, Emplifi Reels): Like-Aufforderung −60 % Engagement → A/B-Vorschlag TikTok-Mitte-Trigger (Entscheidung Diyar)
+- 19:52 Kommentar-Runde (KZ 4, ES 1, PT 1, RT nichts offen) – Comeback-Stil
+- 20:15 5 Prüfungen Teil 2 gebaut (Pruef2.tsx, 4 Sprachen, 45–61 s, Stimmen neu, SFX neu generiert da m9 weg) + DE-Untertitel-Testversion; Render läuft
