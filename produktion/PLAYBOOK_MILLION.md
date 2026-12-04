@@ -7,6 +7,7 @@ Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene
 - Unsere Länge: meist 45–98 s. Die viralsten Rätsel-Shorts der Welt sind 13–20 s (Trickfrage) oder 40–60 s (Paradoxon/IQ-Test), Kompilationen bis 175 s funktionieren nur mit extrem hohem Tempo.
 - Kommentare: KZ 0–4 pro Video. Der Durchbruch kam mit "5 Prüfungen" (PT 51K Views / 1.006 Kommentare): Mitmach-Format + Kommentar-Aufgabe + Doppeltipp-Gag.
 - Instagram-Daten KZ (90 Reels, 10.11.–03.12.): Reels unter 500 Views hatten im Schnitt 48,9 % Skip-Rate (Wegwischen in den ersten 3 s), Reels über 1.000 Views 39,9 %. Jeder Punkt weniger Wegwischen entscheidet über Ausspielung → Hook ist Hebel Nr. 1. Ziel: unter 30 %.
+- **Achtung, eigene Daten widersprechen teilweise:** Unsere kurzen Fragen (Monat, Busfahrer, Geburtstag, 20–40 s) hatten auf IG nur 5–12 s Ø-Sehzeit und weniger Views als die 55–72-s-Storys. Kurz ist also kein Selbstläufer: Blitz-Format nur mit starkem Bild in Sekunde 0 + Loop, und als Test (Trick1 läuft So) – nach 3 Folgen entscheiden.
 - Fazit: Unser Problem sind die ersten 2 Sekunden und die Länge, nicht die Optik. Die Optik ist jetzt stark (HQ-Look) – jetzt muss der Einstieg so stark werden wie das Bild.
 
 ## 1. Wie die Algorithmen 2026 entscheiden (Kurzfassung)
@@ -83,10 +84,11 @@ Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene
 2. Blitz: "Was gehört dir, aber andere benutzen es öfter?" ✔ (läuft So) → Folgeteil "Trickfrage #2".
 3. "Nur 3 % schaffen das": Streichholz-Gleichung (1 Hölzchen umlegen) – Zahl als Antwort.
 4. "Schreib ACHT mit nur 2 Strichen" / Buchstaben-Trick (DE-Wortspiel, pro Sprache eigenes Wort).
-5. Paradox: "Der fehlende Euro" (Hotel, 3 Freunde, 30 €) in Brandt-Optik, Streit-Garantie.
+5. Paradox: "Seil um die Erde" (+1 m → Katze passt drunter), Streit-Garantie. (Fehlender Euro war schon online.)
 6. Wer lügt? Kurz: 3 Kinder, 3 Sätze, Schneespur – 20 s, "Schreib den Namen".
 7. Krimi in 30 s: Eiswürfel-Gift (eigene Variante: Punsch auf dem Weihnachtsmarkt), Lösung im Video.
 8. Optischer Test: "Welche Linie ist länger?" + 4 Level (Wahrnehmungs-Prüfungen) – sprachunabhängig.
+   Dublettenregel: vor jedem Bau gegen Dateiliste in knobelzeit/ riddletime/ horadeacertijos/ horadacharada/ + COO.md prüfen.
 9. 5 Prüfungen #2 (Fragen stehen in BACKLOG_KW50.md) – Montag.
 10. 5 Prüfungen #3 – Donnerstag (neuer Fragen-Pool).
 11. "Kinder lösen das in 5 Sekunden": Muster-Folge mit Bildern (Parkplatz-Prinzip, neue Mechanik).
