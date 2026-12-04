@@ -44,3 +44,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - Bücher: EN/ES/PT v2 final neu gebaut (Fig.-Icons, EN-Code Kap.1); FR-Buch v2 komplett (kdp/fr, kindle_neu/HeureDesEnigmes_Kindle_v3.epub). Offen: FR-TikTok-Handle für QR verifizieren (Platzhalter @lheuredesenigmes; YT = @heure.des.enigmes).
 - Erinnerungen: So 01:10 EN-Upload (umgestellt), Grammatik Mi/Sa vor ES 13.12./PT 20.12./FR 27.12., Upload-Wecker je So 01:10.
 - Chrome ab ~00:45 nicht erreichbar → Kommentarrunde 01:30 entfällt.
+- 01:00 Bus-Rätsel ES/PT/FR fertig: FR live Mi 09.12. 19:00 (454886629); ES So 06.12. 10:00 (Entwurf 454886640), PT So 11:00 (Entwurf 454886655). Credits ~+2,3k Zeichen heute Nacht für FR-Parkplatz + 3× Bus.
