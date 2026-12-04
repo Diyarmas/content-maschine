@@ -57,3 +57,13 @@
 ## 04.12. 21:50 Keine Serien-Nummern (Diyar)
 - Keine „Teil 2/3“, „Parte 2“ o. Ä. in Titel, Beschreibung, Video oder Kommentar-Antworten – „keiner schaut diese Serie“. Jedes Video steht für sich, Titel = Hook/Frage („Genie oder Kartoffel? 🧠“).
 - 5-Prüfungen-Folgen ohne Teaser-Satz am Ende; Intro nur „Fünf Prüfungen. Nur 5 % bestehen alle.“
+
+## 04./05.12. Nachtschicht – Kernerkenntnisse (Details: PLAYBOOK_MILLION.md)
+- Nur „5 Prüfungen“ hat bisher die TikTok-Testgruppe verlassen (PT 51K, ES 13,5K), in DE/EN nicht (KZ 268, RT 721). Alles andere bleibt bei ~250 (KZ) bzw. ~700–1.800 (RT).
+- In allen 4 Märkten am stärksten: Tests, die man sofort am eigenen Körper macht (Auge zu, Handy näher, Daumen hoch), optische Täuschungen, „Das kann nicht sein“-Paradoxe. Reine Logikrätsel sind selten viral.
+- DE: Paradoxe/Mathe-Wunder, Topologie-Tricks, „Teste dich“-Persönlichkeitstests, Fangfragen mit Personen. BR: „Quantas você acerta“-Charadas (Wortwitz), Seh-Tests. ES: optische Täuschungen.
+- Kommentar-Motoren: „Eu: …“-Antworten (BR), unlösbares schwarzes Finale (Witze), Punktzahl „9/10“, Lager („Team 🧠/🥔“).
+- Erstes Bild: großes Gesicht mit Reaktion oder starkes Muster + große Frage oben.
+- IG-Skip-Rate KZ: schwache Reels 48,9 %, starke 39,9 %; 5 Prüfungen PT 23,8 %, ES 18,3 %.
+- Like-Aufruf auf TikTok laut Metricool −60 % Engagement → TikTok-Test mit Kommentar-Aufruf (cta_overlay *_TT).
+- Keine Serien-Nummern (Diyar). Dublettencheck gegen Dateiliste vor jedem Bau.
