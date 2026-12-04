@@ -67,3 +67,11 @@
 - IG-Skip-Rate KZ: schwache Reels 48,9 %, starke 39,9 %; 5 Prüfungen PT 23,8 %, ES 18,3 %.
 - Like-Aufruf auf TikTok laut Metricool −60 % Engagement → TikTok-Test mit Kommentar-Aufruf (cta_overlay *_TT).
 - Keine Serien-Nummern (Diyar). Dublettencheck gegen Dateiliste vor jedem Bau.
+
+## 04.12. 23:46 Französisch + Namen (Diyar)
+- Neue Marke „L'Heure des Énigmes“ (Metricool „Riddle France“, blogId 8586907; TT/IG/YT/FB). Start Sa 05.12., 2 Videos/Tag (08:00 + 19:00), danach Ramp-up nach Zahlen. Stimme: ElevenLabs-Library „Nicolas – Narrator“ (aQROLel5sQbj1vuIVi6B), Paris, eleven_v3, language_code fr. Ordner heuredesenigmes/.
+- Namen IMMER zur Sprache passend (alle 5 Sprachen), auch der Kommissar. Feste Zuordnung:
+  - DE Kommissar Brandt · EN Inspector Bradley · ES Inspector Ramírez · PT Delegado Barbosa · FR Commissaire Bernard
+  - Nebenfiguren je Sprache landestypisch (keine türkischen/deutschen Namen auf ES/PT/FR/EN-Kanälen).
+- Buch: EN-Upload nach Reset (So 0 Uhr/Mo), dann wöchentlich ES → PT → FR; bis dahin 2×/Woche Grammatik-Review der übersetzten Bücher.
+- ElevenLabs sparsam: ~700 Zeichen pro Video, Stand 04.12. 23:50: 91.390/197.197, Reset 25.12.
