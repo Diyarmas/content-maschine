@@ -22,3 +22,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 20:15 5 Prüfungen Teil 2 gebaut (Pruef2.tsx, 4 Sprachen, 45–61 s, Stimmen neu, SFX neu generiert da m9 weg) + DE-Untertitel-Testversion; Render läuft
 - 20:27 5 Prüfungen Teil 2 fertig (DE 61 s, EN 51 s, ES 54 s, PT 46 s) + DE-Untertitel-Test. Als ENTWURF in Metricool Mo 07.12. (RT 18:00, KZ 19:00, ES 20:00, PT 22:00) – Live-Einplanung braucht Diyars OK (Freigabe wurde technisch blockiert). IDs 454616951 / 454617202 / 454617247 / 454617285
 - 20:45 Trick1 PT (So) war noch pt-PT ("É teu", "chamo-me") → pt-BR neu vertont + gerendert (HoraDaCharada_Trick1_Nome_HQ_CTA_ptBR.mp4). Austausch in Metricool braucht Diyars OK.
+- 21:00 5 Prüfungen Teil 3 fertig (DE 67 s, EN 56 s, ES 62 s, PT 52 s): Schatten der Tasse, Wochentag-Buchstabe, gedrückt halten, Genie oder Kartoffel, Ebbinghaus. PRUEF_POOL.md angelegt. Trick1 PT pt-BR-Version bereit.
