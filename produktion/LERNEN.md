@@ -40,3 +40,11 @@
 - Trigger im Video UND in Kommentar-Antworten provokant formulieren, Ego/Stolz ansprechen: „Drück auf Speichern, wenn du schlau genug warst, das Rätsel zu lösen.“ „Nur Schlaue lösen das – tippe doppelt, wenn du's bist.“
 - Kommentar-Antworten: nie nur „Danke“, immer mit Herausforderung enden (Doppeltippen/Speichern/„schick's dem, der's nicht schafft“/„beweis es im nächsten Rätsel“).
 - cta_overlay.py nutzt ab jetzt die provokanten Texte.
+
+## 04.12. 14:14 Kommentar-Antworten: Ziel = Leute kommen zurück (Diyar)
+- Nicht Speichern/Doppeltippen in Antworten, sondern offene Schleife zum Wiederkommen:
+  1. Herausforderung fürs nächste Rätsel: „Morgen kommt eins, das nur 2 % schaffen. Ich wette, das knackst du nicht 😏 Folg, damit du's nicht verpasst.“
+  2. Gegenfrage, die eine Antwort braucht (Benachrichtigung holt sie zurück): „Und wie lange hast du gebraucht? Ehrlich 👀“
+  3. Persönlich wiedererkennen: „Du schon wieder 😄 3 von 3 bisher, hältst du die Serie?“
+  4. Teaser auf Serien: „Fall #3 von Kommissar Brandt kommt am Sonntag. Bist du dabei?“
+- Bei falschen Antworten: Tipp geben, nicht auflösen → sie kommen zurück, um es nochmal zu versuchen.
