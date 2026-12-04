@@ -38,3 +38,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 23:20 Diyar ok → Langvideos Sa (KZ 18:00, RT 19:00) wieder normal eingeplant (IDs 454805262 / 454805274). Paradox „Papier bis zum Mond“ als Entwurf Di 08.12. (4 Sprachen).
 - 23:38 Seh-Test 2 (Stroop, dominantes Auge, Stern, Necker-Würfel, schwarzes Finale) als Entwurf Mi 09.12. (4 Sprachen). Damit Mo 07.–Mo 14.12. jeden Tag außer So 13. ein neues Video je Sprache (Entwürfe).
 - 00:02 FR live eingeplant (Diyar-OK 23:46): Sa 05.12. 08:00 „5 épreuves“ (454840274), 19:00 „5 tests de vue“ (454840490). 6 weitere FR-Videos rendern (Papier, 5 épreuves 2+3, Corde, Tests de vue 2, Devinettes).
+- 00:45 FR live bis Di 08.12. (So 08 Papier/19 Génie, Mo 08 Corde/19 Tests vue 2, Di 08 Honnête/19 Devinettes). Bücher EN/ES/PT v2 gebaut (Namen, Fall 56 neu verschlüsselt, EN Fall 26 pakora-Fehler, Mum) → knobelzeit/buch/BUCH_V2_AENDERUNGEN.md. Video-Komponenten: Kommissar-Namen lokalisiert.
