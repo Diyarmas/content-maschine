@@ -15,6 +15,7 @@ TXT = {
     "DE_TT": ("Nur Schlaue lösen das", "Schreib deine Antwort, bevor sie kommt!", "Warst du schlau genug?", "Dann drück auf Speichern!"),
     "EN_TT": ("Only smart people get this", "Comment your answer before it drops!", "Smart enough to solve it?", "Prove it: hit save!"),
     "ES_TT": ("Solo los listos lo resuelven", "¡Comenta tu respuesta antes de verla!", "¿Fuiste lo bastante listo?", "¡Demuéstralo: guárdalo!"),
+    "FR_TT": ("Seuls les malins trouvent", "Écris ta réponse avant la solution !", "Assez malin pour trouver ?", "Prouve-le : enregistre !"),
     "PT_TT": ("Só gente esperta resolve", "Comenta sua resposta antes de ver!", "Foi esperto o bastante?", "Prova: salva o vídeo!"),
 }
 N, Y, R, W = (29, 37, 64), (255, 201, 60), (228, 87, 46), (255, 255, 255)

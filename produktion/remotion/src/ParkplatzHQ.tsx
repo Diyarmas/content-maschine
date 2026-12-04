@@ -1,12 +1,13 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,eio,PB,FONT,sents,cards,countdown,stamp,qb,tag,cam,flash,vign} from './kit';
-import WD from './w_park_de.json'; import WE from './w_park_en.json'; import WS from './w_park_es.json'; import WP from './w_park_pt.json';
+import WD from './w_park_de.json'; import WE from './w_park_en.json'; import WS from './w_park_es.json'; import WP from './w_park_pt.json'; import WF from './w_park_fr.json';
 // Parkplatz-Klassiker: 16 06 68 88 [Auto] 98 -> umgedreht 86 [87] 88 89 90 91.
 const L:any={
  de:{W:WD,sol:'LÖSUNG',done:'87!',cards:{0:['KINDER LÖSEN DAS','IN 5 SEKUNDEN'],2:['AUF WELCHER NUMMER','STEHT DAS AUTO?'],8:['DREH DAS BILD','EINFACH UM!'],10:['DAS AUTO STEHT','AUF DER 87']}},
  en:{W:WE,sol:'ANSWER',done:'87!',cards:{0:['KIDS SOLVE THIS','IN 5 SECONDS'],2:['WHAT NUMBER IS','THE CAR PARKED ON?'],8:['JUST TURN THE','PICTURE AROUND!'],10:['THE CAR IS','PARKED ON 87']}},
  es:{W:WS,sol:'SOLUCIÓN',done:'¡87!',cards:{0:['LOS NIÑOS LO','RESUELVEN EN 5 S'],2:['¿EN QUÉ NÚMERO','ESTÁ EL COCHE?'],8:['¡DALE LA VUELTA','A LA IMAGEN!'],10:['EL COCHE ESTÁ','EN EL 87']}},
+ fr:{W:WF,sol:'SOLUTION',done:'87 !',cards:{0:['LES ENFANTS TROUVENT','EN 5 SECONDES'],2:['SUR QUEL NUMÉRO','EST GARÉE LA VOITURE ?'],8:["RETOURNE","L'IMAGE !"],10:['LA VOITURE EST','SUR LE 87']}},
  pt:{W:WP,sol:'SOLUÇÃO',done:'87!',cards:{0:['CRIANÇAS RESOLVEM','EM 5 SEGUNDOS'],2:['EM QUE NÚMERO','ESTÁ O CARRO?'],8:['É SÓ VIRAR','A IMAGEM!'],10:['O CARRO ESTÁ','NA VAGA 87']}},
 };
 const NUMS=['16','06','68','88','','98'];const SW=130,X0=540-3*SW,Y0=760,SH=420;
@@ -75,3 +76,4 @@ export const ParkHQDE:React.FC=()=><ParkplatzHQ lang="de"/>;
 export const ParkHQEN:React.FC=()=><ParkplatzHQ lang="en"/>;
 export const ParkHQES:React.FC=()=><ParkplatzHQ lang="es"/>;
 export const ParkHQPT:React.FC=()=><ParkplatzHQ lang="pt"/>;
+export const ParkHQFR:React.FC=()=><ParkplatzHQ lang="fr"/>;

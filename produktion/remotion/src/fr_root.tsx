@@ -8,6 +8,7 @@ import {SeilFR} from './Seil';
 import {Seh2FR} from './Seh2';
 import {Pruef4FR} from './Pruef4';
 import {CharadasFR} from './Charadas';
+import {ParkHQFR} from './ParkplatzHQ';
 const C=(id:string,c:any,n:number)=><Composition id={id} component={c} durationInFrames={n} fps={30} width={1080} height={1920}/>;
-const R:React.FC=()=><>{C('Pruef2FR',Pruef2FR,1592)}{C('SehFR',SehFR,1401)}{C('PapierFR',PapierFR,1086)}{C('Pruef3FR',Pruef3FR,1484)}{C('SeilFR',SeilFR,1181)}{C('Seh2FR',Seh2FR,1523)}{C('Pruef4FR',Pruef4FR,1525)}{C('CharadasFR',CharadasFR,1309)}</>;
+const R:React.FC=()=><>{C('Pruef2FR',Pruef2FR,1592)}{C('SehFR',SehFR,1401)}{C('PapierFR',PapierFR,1086)}{C('Pruef3FR',Pruef3FR,1484)}{C('SeilFR',SeilFR,1181)}{C('Seh2FR',Seh2FR,1523)}{C('Pruef4FR',Pruef4FR,1525)}{C('CharadasFR',CharadasFR,1309)}{C('ParkHQFR',ParkHQFR,1124)}</>;
 registerRoot(R);
