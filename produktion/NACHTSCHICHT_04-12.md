@@ -30,3 +30,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 21:55 Diyar: keine Teil-Nummern → Teaser raus, Teil 3/4 neu vertont, alle 12 Videos rendern neu, Titel der Entwürfe werden angepasst
 - 22:20 Markt-Screens DE/BR/ES/EN (je 13–20 Suchbegriffe, Views verifiziert) → Playbook 0c–0e. Neue Folge „5 Seh-Tests“ gebaut, Render in Warteschlange.
 - 22:13 Kommentar-Runde: ES 1 (Tipp), sonst nichts Neues. Ab jetzt keine „Parte 2“-Ankündigungen mehr in Antworten.
+- 22:37 Alle 12 Entwürfe neu: Dateien ohne Teil-Nummern/Teaser, Titel = Hook (Mo „Nur 5 % schaffen alle 5“, Do „Genie oder Kartoffel?“, Mo 14. „Bist du ehrlich?“)
