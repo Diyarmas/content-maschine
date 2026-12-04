@@ -11,6 +11,11 @@ TXT = {
     "EN": ("Only smart people get this", "Double tap if that's you!", "Smart enough to solve it?", "Prove it: hit save!"),
     "ES": ("Solo los listos lo resuelven", "¡Toca dos veces si eres uno!", "¿Fuiste lo bastante listo?", "¡Demuéstralo: guárdalo!"),
     "PT": ("Só gente esperta resolve", "Toque duas vezes se for você!", "Foi esperto o bastante?", "Prova: salva o vídeo!"),
+    # TikTok-Testvariante (Diyar 04.12. ok): Mitte Kommentar- statt Like-Aufruf
+    "DE_TT": ("Nur Schlaue lösen das", "Schreib deine Antwort, bevor sie kommt!", "Warst du schlau genug?", "Dann drück auf Speichern!"),
+    "EN_TT": ("Only smart people get this", "Comment your answer before it drops!", "Smart enough to solve it?", "Prove it: hit save!"),
+    "ES_TT": ("Solo los listos lo resuelven", "¡Comenta tu respuesta antes de verla!", "¿Fuiste lo bastante listo?", "¡Demuéstralo: guárdalo!"),
+    "PT_TT": ("Só gente esperta resolve", "Comenta sua resposta antes de ver!", "Foi esperto o bastante?", "Prova: salva o vídeo!"),
 }
 N, Y, R, W = (29, 37, 64), (255, 201, 60), (228, 87, 46), (255, 255, 255)
 FONT = os.path.expanduser("~/.fonts/Fredoka.ttf")
@@ -35,6 +40,11 @@ def bookmark(d, cx, cy, s, col):
     d.polygon([(cx - s * .6, cy - s), (cx + s * .6, cy - s), (cx + s * .6, cy + s), (cx, cy + s * .5), (cx - s * .6, cy + s)], fill=col)
 
 
+def bubble(d, cx, cy, s, col):
+    d.rounded_rectangle([cx - s, cy - s * .75, cx + s, cy + s * .55], int(s * .35), fill=col)
+    d.polygon([(cx - s * .45, cy + s * .5), (cx - s * .05, cy + s * .5), (cx - s * .55, cy + s * 1.0)], fill=col)
+
+
 def badge(l1, l2, icon, path):
     f1, f2 = font(46), font(62)
     tmp = ImageDraw.Draw(Image.new("RGB", (10, 10)))
@@ -48,17 +58,17 @@ def badge(l1, l2, icon, path):
     d.rounded_rectangle([12, 14, bw + 12, bh + 14], 46, fill=(0, 0, 0, 90))  # Schatten
     d.rounded_rectangle([4, 4, bw + 4, bh + 4], 46, fill=Y, outline=N, width=8)
     d.ellipse([30, 47, 130, 147], fill=W, outline=N, width=6)
-    (heart if icon == "heart" else bookmark)(d, 80, 97 if icon == "heart" else 97, 30, R if icon == "heart" else N)
+    {"heart": heart, "bubble": bubble}.get(icon, bookmark)(d, 80, 97, 30, N if icon == "bookmark" else R)
     tx = 150 + (bw - 160 - w) / 2
     d.text((tx, 32), l1, font=f1, fill=N)
-    d.text((tx, 84), l2, font=f2, fill=R if icon == "heart" else N)
+    d.text((tx, 84), l2, font=f2, fill=N if icon == "bookmark" else R)
     im.save(path)
     return im.size
 
 
 def main(src, dst, lang):
     a, b, c, e = TXT[lang]
-    s1 = badge(a, b, "heart", "/tmp/cta_mid.png")
+    s1 = badge(a, b, "bubble" if lang.endswith("_TT") else "heart", "/tmp/cta_mid.png")
     s2 = badge(c, e, "bookmark", "/tmp/cta_end.png")
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src]).decode())
     m0 = round(dur * .30, 2); m1 = m0 + 3.0

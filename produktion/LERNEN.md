@@ -48,3 +48,8 @@
   3. Persönlich wiedererkennen: „Du schon wieder 😄 3 von 3 bisher, hältst du die Serie?“
   4. Teaser auf Serien: „Fall #3 von Kommissar Brandt kommt am Sonntag. Bist du dabei?“
 - Bei falschen Antworten: Tipp geben, nicht auflösen → sie kommen zurück, um es nochmal zu versuchen.
+
+## 04.12. 21:45 Test TikTok-Mitte-Trigger (Diyar ok)
+- Grund: Metricool-Studie 2026 – Like-Aufruf −60 % Engagement, Kommentar-Aufruf +14 %.
+- Ab KW50: TikTok bekommt eigene Datei mit Mitte-Trigger „Schreib deine Antwort, bevor sie kommt!“ (cta_overlay.py <in> <out> DE_TT/EN_TT/ES_TT/PT_TT, Sprechblasen-Icon). IG/YT/FB behalten „Tippe doppelt“. Ende (Speichern) überall gleich.
+- Dafür TikTok als eigenen Metricool-Post anlegen (gleiche Zeit, andere Datei). Auswertung nach 4 Tagen: Kommentare pro 1.000 Views und Views TikTok vs. Vorwoche.

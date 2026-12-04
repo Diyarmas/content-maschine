@@ -26,3 +26,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 20:57 Kommentar-Runde: KZ 1, RT 1, ES 2, PT 2 (Comeback-Stil). Hinweis: In ES/PT-Antworten wurde „Parte 2 am Montag“ angekündigt → Freigabe Teil 2 wichtig. Teilen-Trigger („Schick's jemandem, der durchfällt“) in Teil 2+3 eingebaut, Re-Render läuft. Playbook: eigene TikTok-Daten aller Marken (5 Prüfungen zündet in PT/ES, nicht DE/EN).
 - 21:45 Teil 4 gebaut (Schlüssel, Spiegeluhr, Augen zu, Eule/Hahn, Müller-Lyer), Render läuft. Damit Serie bis Mo 14.12. vorproduziert (Teil 2–4).
 - 21:46 Teil 4 fertig + als Entwurf Mo 14.12. (IDs 454708678/454708759/454708883/454708934). Alle Entwürfe Teil 2–4 haben den Teilen-Trigger.
+- 21:50 Diyar ok zum TikTok-Trigger-Test → cta_overlay.py Variante *_TT gebaut, Regel in LERNEN.md
