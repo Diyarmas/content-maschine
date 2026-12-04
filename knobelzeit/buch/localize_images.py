@@ -6,6 +6,7 @@ L=sys.argv[1];OUT=B+'lang/'+L+'/';os.makedirs(OUT,exist_ok=True)
 TX={
 'en':dict(t20=('Greetings from Palma','Greetings from Palma!','Yours, Victor','Front','Back'),t23=('OUTSIDE','INSIDE'),t39=('CHILLI','PEPPER','CHILLI &','PEPPER'),t57=('BISCUITS','Monday'),t64=('W','E'),t75=("Driver's mat","Mia's shoe"),t81=('Today','20:00 to 20:45','steps','Step length: 75 cm','4,000')),
 'es':dict(t20=('Saludos desde Palma','¡Saludos desde Palma!','Tu Darío','Anverso','Reverso'),t23=('FUERA','DENTRO'),t39=('CANELA','PIMIENTA','CANELA Y','PIMIENTA'),t57=('GALLETAS','Lunes'),t64=('O','E'),t75=('Alfombra conductor','Zapato de Mia'),t81=('Hoy','de 20:00 a 20:45','pasos','Largo de paso: 75 cm',None)),
+'fr':dict(t20=('Bons baisers de Palma','Bons baisers de Palma !','Amitiés, Victor','Recto','Verso'),t23=('DEHORS','DEDANS'),t39=('PIMENT','POIVRE','PIMENT &','POIVRE'),t57=('BISCUITS','Lundi'),t64=('O','E'),t75=('Tapis conducteur',"Chaussure d'Inès"),t81=("Aujourd'hui",'de 20:00 à 20:45','pas','Longueur de pas : 75 cm','4 000')),
 'pt':dict(t20=('Saudações de Palma','Saudações de Palma!','Abraço, Diogo','Frente','Verso'),t23=('FORA','DENTRO'),t39=('CANELA','PIMENTA','CANELA E','PIMENTA'),t57=('BISCOITOS','Segunda'),t64=('O','L'),t75=('Tapete motorista','Sapato da Mia'),t81=('Hoje','das 20:00 às 20:45','passos','Passada: 75 cm',None)),
 }[L]
 def load(f):return Image.open(B+f).convert('RGB')

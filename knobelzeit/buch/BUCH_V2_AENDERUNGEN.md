@@ -15,3 +15,8 @@ Format unverändert: 118 Seiten, 170×244 mm, Schrift als Pfade (Ghostscript wie
 
 Nebenfiguren waren bereits lokalisiert (EN Anna/Ben/Grandma Edith…, ES Ana/Leo/Abuela Rosa…, PT Ana/Leo/Avó Rosa…).
 Build: tools/rb.sh (HTML→PDF), tools/rb2.sh (Ghostscript + Cover), tools/mkepub.sh (Kindle), Arbeitskopien unter /home/claude/bk_xx.
+
+## Nachtrag 05.12. ~00:50
+5. EN Kapitel-1-Beweisbuchstaben ergaben noch „WHO TOOK BRANDTS NOTEBOOK“ → neu „WHO HAS TAKEN HIS NOTEBOOK“ (22 Buchstaben, namensneutral).
+6. Figuren-Icons: umbenannter Kommissar (bradley/bermudez/barbosa → Figur „brandt“) und EN „Mum“ werden wieder erkannt.
+7. FR-Buch „L'Heure des Énigmes“ in Arbeit (bk_fr): kompletter Text + UI übersetzt (aus EN), Namen: Commissaire Bernard, Manon, Hugo, Chloé, Mamie Odette, Mamie Simone, Karim/Sami, Camille, Gérard, Julien, Michel, Marcel, Inès, Yasmina/Lina …; Buchstaben-Rätsel neu (Spiegel, Caesar, Handy-Tasten PONT, Zaun DANS LA CABANE, Einkaufsliste STADE, Gitter BERNARD), Beweisbuchstaben QUI A PRIS SON VIEUX CARNET / C'ETAIT APRES VINGT HEURES DIX / LE VOLEUR EST UN GAUCHER. Offen: echter TikTok-Handle für QR (Platzhalter @lheuredesenigmes).

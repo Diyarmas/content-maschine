@@ -14,8 +14,8 @@ function side(pn){return pn%2?'odd':'even'}
 function pnoHtml(){return `<div class="pno"></div>`}
 function setPno(el){const d=el.querySelector('.pno');if(d)d.textContent=el.dataset.pn}
 const KEY={ayse:'ayse'};
-function nameKey(n){let s=n.toLowerCase().replace(/\(.*\)/,'').trim().replace('grandma ','').replace('inspector ','').replace('mom ','').replace('sir ','').replace('mr ','').replace('ş','s').replace('ı','i');
-  if(s==='the host')s='moderator';const AL={raj:'kemal',dev:'can',holly:'zeynep',george:'mehmet',jack:'emre',oscar:'igor',priya:'ayse',anika:'defne',sarah:'elif',victor:'dragan',sam:'ali',edith:'hilde',maggie:'greta',liam:'lars',bill:'hans',lily:'lea',kay:'kuno',bors:'bodo',gareth:'gero'};if(AL[s]&&!(typeof F!=='undefined'&&F[s]))s=AL[s];return (typeof F!=='undefined'&&F[s])?s:null}
+function nameKey(n){let s=n.toLowerCase().replace(/\(.*\)/,'').trim().replace('grandma ','').replace('inspector ','').replace('mom ','').replace('mum ','').replace('sir ','').replace('mr ','').replace('ş','s').replace('ı','i');
+  if(s==='the host')s='moderator';const AL={bradley:'brandt',raj:'kemal',dev:'can',holly:'zeynep',george:'mehmet',jack:'emre',oscar:'igor',priya:'ayse',anika:'defne',sarah:'elif',victor:'dragan',sam:'ali',edith:'hilde',maggie:'greta',liam:'lars',bill:'hans',lily:'lea',kay:'kuno',bors:'bodo',gareth:'gero'};if(AL[s]&&!(typeof F!=='undefined'&&F[s]))s=AL[s];return (typeof F!=='undefined'&&F[s])?s:null}
 function dispName(n){return n.replace(/\s*\(.*\)/,'').trim().replace(/^The Host$/,'The Host')}
 function stNote(n){const m=n.match(/\((.*)\)/);if(!m)return '';const x=m[1];return x==='with wet hair in the paddling pool'?'sitting in the paddling pool with wet hair':x}
 function dirHtml(nt){return nt?`<em class="dir">(${esc(nt)})</em> `:''}
