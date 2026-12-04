@@ -35,3 +35,8 @@
 - Diyar: PT-Video in Brasilien ging durch Trigger ab. Jedes Video bekommt eingeblendete Trigger: Mitte (30 %) „Bist du schlau? Tippe doppelt!“, Ende (letzte 4 s) „Gelöst? Speichern & Freund schicken!“. Skript: produktion/cta_overlay.py <in> <out> <DE|EN|ES|PT> (CTA_Y=235 bei Quiz-Layout).
 - PT immer pt-BR (Brasilien ist der Markt).
 - Nächste Tests (je eine Variable): gesprochener Trigger in der Stimme, Kommentar-Trigger „Schreib 1 Wort“, Teilen-Trigger „Schick's dem, der das nie löst“.
+
+## 04.12. Trigger provokant (Diyar: „Das ist das Wichtigste“)
+- Trigger im Video UND in Kommentar-Antworten provokant formulieren, Ego/Stolz ansprechen: „Drück auf Speichern, wenn du schlau genug warst, das Rätsel zu lösen.“ „Nur Schlaue lösen das – tippe doppelt, wenn du's bist.“
+- Kommentar-Antworten: nie nur „Danke“, immer mit Herausforderung enden (Doppeltippen/Speichern/„schick's dem, der's nicht schafft“/„beweis es im nächsten Rätsel“).
+- cta_overlay.py nutzt ab jetzt die provokanten Texte.

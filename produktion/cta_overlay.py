@@ -7,10 +7,10 @@ import sys, subprocess, json, os
 from PIL import Image, ImageDraw, ImageFont
 
 TXT = {
-    "DE": ("Bist du schlau?", "Tippe doppelt!", "Gelöst?", "Speichern & Freund schicken!"),
-    "EN": ("Smart enough?", "Double tap!", "Solved it?", "Save & send to a friend!"),
-    "ES": ("¿Eres listo?", "¡Toca dos veces!", "¿Lo resolviste?", "¡Guárdalo y envíaselo a un amigo!"),
-    "PT": ("Você é esperto?", "Toque duas vezes!", "Resolveu?", "Salve e mande pra um amigo!"),
+    "DE": ("Nur Schlaue lösen das", "Tippe doppelt, wenn du's bist!", "Warst du schlau genug?", "Dann drück auf Speichern!"),
+    "EN": ("Only smart people get this", "Double tap if that's you!", "Smart enough to solve it?", "Prove it: hit save!"),
+    "ES": ("Solo los listos lo resuelven", "¡Toca dos veces si eres uno!", "¿Fuiste lo bastante listo?", "¡Demuéstralo: guárdalo!"),
+    "PT": ("Só gente esperta resolve", "Toque duas vezes se for você!", "Foi esperto o bastante?", "Prova: salva o vídeo!"),
 }
 N, Y, R, W = (29, 37, 64), (255, 201, 60), (228, 87, 46), (255, 255, 255)
 FONT = os.path.expanduser("~/.fonts/Fredoka.ttf")
