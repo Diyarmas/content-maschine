@@ -11,6 +11,17 @@ Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene
 - **Achtung, eigene Daten widersprechen teilweise:** Unsere kurzen Fragen (Monat, Busfahrer, Geburtstag, 20–40 s) hatten auf IG nur 5–12 s Ø-Sehzeit und weniger Views als die 55–72-s-Storys. Kurz ist also kein Selbstläufer: Blitz-Format nur mit starkem Bild in Sekunde 0 + Loop, und als Test (Trick1 läuft So) – nach 3 Folgen entscheiden.
 - Fazit: Unser Problem sind die ersten 2 Sekunden und die Länge, nicht die Optik. Die Optik ist jetzt stark (HQ-Look) – jetzt muss der Einstieg so stark werden wie das Bild.
 
+## 0b. Eigene TikTok-Daten 20.11.–04.12. (alle 4 Marken, Nachtschicht 21:00)
+| Marke | Videos | typische Views | Ausreißer |
+|---|---|---|---|
+| KZ (DE) | 46 | 220–300 | 3.502 (03.12., 53 s), 2.937 (Zahnrad, 29.11., 31 Kommentare), 1.202, 773 |
+| RT (EN) | 48 | 600–1.800 | 1.848 – kein echter Ausreißer, aber 3–6× KZ-Niveau |
+| ES | 12 | 190–330 | **13.508 = 5 Pruebas** (518 Kommentare, 485 Shares) |
+| PT | 9 | 360–1.000 | **51.264 = 5 Testes** (1.006 Kommentare, 1.305 Shares) |
+- **Wichtig:** Dieselbe „5 Prüfungen“-Folge lief auf KZ (02.12., 76 s) nur mit 268 Views und auf RT mit 721. Das Format zündet bisher in PT/ES, nicht in DE/EN. Mögliche Gründe: DE-Version 11 s länger (76 vs. 65 s), andere Märkte, Zufall der Testgruppe. → Teil 2/3 sind kürzer (DE 61/67 s). Nach Teil 2 und 3 pro Sprache vergleichen, bevor wir DE/EN weiter darauf setzen.
+- Bei den Hits sind die Shares ≥ Kommentare (PT 1.305 Shares!). Mitmach-Tests werden an Freunde geschickt („Teste dich“). → Teilen-Trigger „Schick das jemandem, der durchfällt“ einbauen.
+- KZ postet 3×/Tag, fast alles bleibt bei ~250 = Testgruppe. Mehr Posts bringen keine Reichweite (passt zur Metricool-Studie: mehr Content, weniger Views pro Post). Vorschlag: KZ auf 2 starke Videos/Tag statt 3, dafür jedes mit Hook-Prüfung.
+
 ## 1. Wie die Algorithmen 2026 entscheiden (Kurzfassung)
 **YouTube Shorts**
 - Jedes Short geht erst an ein kleines Testpublikum (ca. 50–150 Zuschauer), dann in größeren Stufen weiter, wenn die Werte stimmen.
