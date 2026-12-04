@@ -22,6 +22,14 @@ Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene
 - Bei den Hits sind die Shares ≥ Kommentare (PT 1.305 Shares!). Mitmach-Tests werden an Freunde geschickt („Teste dich“). → Teilen-Trigger „Schick das jemandem, der durchfällt“ einbauen.
 - KZ postet 3×/Tag, fast alles bleibt bei ~250 = Testgruppe. Mehr Posts bringen keine Reichweite (passt zur Metricool-Studie: mehr Content, weniger Views pro Post). Vorschlag: KZ auf 2 starke Videos/Tag statt 3, dafür jedes mit Hook-Prüfung.
 
+## 0c. Was im DEUTSCHEN Markt zieht (YouTube-Screen 04.12. 22:00, 20 DE-Suchbegriffe, 489 Shorts, Views per Player verifiziert)
+- **Wissens-Paradoxe / „Mind-blown“-Mathe (60–80 s):** Bieso Mathe-Physik „Wer das schafft bekommt ne 1“ 6,8 Mio, „Ein Dreieck mit 3 rechten Winkeln?!“ 4,4 Mio, „Das Stau-Problem“ 2,0 Mio, „Goldbachs Vermutung“ 0,6 Mio. → Deutsche schauen lange, wenn es ein „Das kann nicht sein!“ gibt. Passt zu unserem „Seil um die Erde“ und Kugel-Dreieck.
+- **Topologie-/Trick-Rätsel:** Rätsel-Meister „Topologisches Rätsel von 1874“ 6,3 Mio, „Ring in Sekunden abnehmen“ 3,3 Mio (danach Folgevideos nur 33 K → Thema muss neu sein, nicht Kanal-Treue).
+- **„Teste dich“-Selbsttests (≈ unser 5-Prüfungen-Prinzip, aber über die Person):** Kanal „Teste Dich“ – „Test für einzigartige Kinder“ 0,93 Mio, „Wie einzigartig bist du?“ 0,24 Mio, alle 63–75 s. → In DE eher „Was sagt das über dich?“ als „Bist du schlau?“.
+- **Fangfragen mit echten Personen:** El Margo „Kinder, die schlauer als ihre Eltern sind“ 10,6 Mio, laserluca „Sandra fällt auf Fangfrage rein“ 3,9 Mio, Mamiversum 4,6 Mio. → Reaktion einer Figur auf die Frage ist der Hook. Für uns: Brandt stellt Fangfrage an eine Figur, Figur fällt rein (Animations-Reaktion), Zuschauer soll es besser machen.
+- „Bist du schlauer als ein 12-Jähriger / als Einstein / als deine Eltern?“ ist in DE ein bewährter Titel-Hook (1,7–2,8 Mio).
+- Folgerung für KZ: Mehr „Das kann nicht sein“-Paradoxe (Kugel-Dreieck, Seil um die Erde, Geburtstags-Paradox war schon) und Figuren-Fangfragen; 5 Prüfungen in DE eher als „Teste dich“-Persönlichkeitstest testen.
+
 ## 1. Wie die Algorithmen 2026 entscheiden (Kurzfassung)
 **YouTube Shorts**
 - Jedes Short geht erst an ein kleines Testpublikum (ca. 50–150 Zuschauer), dann in größeren Stufen weiter, wenn die Werte stimmen.
