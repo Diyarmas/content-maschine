@@ -1,12 +1,18 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,eio,PB,P,FONT,sents,cards,countdown,stamp,qb,tag,cam,flash,vign} from './kit';
-import WD from './w_bus_de.json'; import WE from './w_bus_en.json';
+import WD from './w_bus_de.json'; import WE from './w_bus_en.json'; import WS from './w_bus_es.json'; import WP from './w_bus_pt.json'; import WF from './w_bus_fr.json';
 const L={
  de:{W:WD,dir:-1,city:'BERLIN',col:'#f6c90e',sol:'LÖSUNG',done:'NACH LINKS!',left:'LINKS',right:'RECHTS',other:'ANDERE SEITE',
   cards:{0:['KINDER: 3 SEK.','ERWACHSENE: ???'],1:['EIN BUS','IN BERLIN'],2:['LINKS ODER','RECHTS?'],3:['VORNE = HINTEN'],4:['WOHIN FÄHRT','DER BUS?'],10:['NACH','LINKS!'],11:['KEINE','EINZIGE TÜR'],12:['TÜREN SIND','AUF DER ANDEREN SEITE'],13:['DEUTSCHLAND:','TÜREN RECHTS'],14:['FRONT ZEIGT','NACH LINKS']}},
  en:{W:WE,dir:1,city:'LONDON',col:'#d62828',sol:'ANSWER',done:'TO THE RIGHT!',left:'LEFT',right:'RIGHT',other:'OTHER SIDE',
   cards:{0:['KIDS: 3 SECONDS','ADULTS: ???'],1:['A BUS','IN LONDON'],2:['LEFT OR','RIGHT?'],3:['FRONT = BACK'],4:['WHICH WAY IS','IT GOING?'],10:['TO THE','RIGHT!'],11:['NOT A','SINGLE DOOR'],12:['THE DOORS ARE','ON THE OTHER SIDE'],13:['UK: DOORS','ON THE LEFT'],14:['FRONT POINTS','RIGHT']}},
+ es:{W:WS,dir:-1,city:'MADRID',col:'#d62828',sol:'SOLUCIÓN',done:'¡A LA IZQUIERDA!',left:'IZQUIERDA',right:'DERECHA',other:'OTRO LADO',
+  cards:{0:['NIÑOS: 3 SEG.','ADULTOS: ???'],1:['UN AUTOBÚS','EN MADRID'],2:['¿IZQUIERDA O','DERECHA?'],3:['DELANTE = DETRÁS'],4:['¿HACIA DÓNDE','VA EL AUTOBÚS?'],10:['¡HACIA LA','IZQUIERDA!'],11:['NI UNA','SOLA PUERTA'],12:['LAS PUERTAS ESTÁN','DEL OTRO LADO'],13:['ESPAÑA:','PUERTAS A LA DERECHA'],14:['EL FRENTE APUNTA','A LA IZQUIERDA']}},
+ pt:{W:WP,dir:-1,city:'SÃO PAULO',col:'#2a9d8f',sol:'SOLUÇÃO',done:'PARA A ESQUERDA!',left:'ESQUERDA',right:'DIREITA',other:'OUTRO LADO',
+  cards:{0:['CRIANÇAS: 3 SEG.','ADULTOS: ???'],1:['UM ÔNIBUS','EM SÃO PAULO'],2:['ESQUERDA OU','DIREITA?'],3:['FRENTE = TRASEIRA'],4:['PARA QUE LADO','ELE VAI?'],10:['PARA A','ESQUERDA!'],11:['NENHUMA','PORTA'],12:['AS PORTAS ESTÃO','DO OUTRO LADO'],13:['BRASIL: PORTAS','À DIREITA'],14:['A FRENTE APONTA','PARA A ESQUERDA']}},
+ fr:{W:WF,dir:-1,city:'PARIS',col:'#2a7de1',sol:'SOLUTION',done:'VERS LA GAUCHE !',left:'GAUCHE',right:'DROITE',other:'AUTRE CÔTÉ',
+  cards:{0:['ENFANTS : 3 SEC.','ADULTES : ???'],1:['UN BUS','À PARIS'],2:['GAUCHE OU','DROITE ?'],3:['AVANT = ARRIÈRE'],4:['DANS QUEL SENS','ROULE LE BUS ?'],10:['VERS LA','GAUCHE !'],11:['PAS UNE','SEULE PORTE'],12:['LES PORTES SONT','DE L\'AUTRE CÔTÉ'],13:['FRANCE : PORTES','À DROITE'],14:["L'AVANT POINTE",'VERS LA GAUCHE']}},
 };
 const busSvg=(col:string,doors:boolean,dd:boolean,t:number,moving:number)=>{const w=820,h=dd?560:360,x0=-w/2,y0=-h;
   const wheel=(x:number)=><g transform={`translate(${x} 0) rotate(${moving*t*400})`}><circle r={62} fill="#222" stroke={N} strokeWidth={8}/><circle r={28} fill="#bbb" stroke={N} strokeWidth={6}/><line x1={-26} y1={0} x2={26} y2={0} stroke={N} strokeWidth={6}/><line x1={0} y1={-26} x2={0} y2={26} stroke={N} strokeWidth={6}/></g>;
@@ -58,3 +64,6 @@ const Bus:React.FC<{lang:'de'|'en'}>=({lang})=>{
 };
 export const BusDE:React.FC=()=><Bus lang="de"/>;
 export const BusEN:React.FC=()=><Bus lang="en"/>;
+export const BusES:React.FC=()=><Bus lang="es"/>;
+export const BusPT:React.FC=()=><Bus lang="pt"/>;
+export const BusFR:React.FC=()=><Bus lang="fr"/>;

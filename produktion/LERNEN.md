@@ -75,3 +75,6 @@
   - Nebenfiguren je Sprache landestypisch (keine türkischen/deutschen Namen auf ES/PT/FR/EN-Kanälen).
 - Buch: EN-Upload nach Reset (So 0 Uhr/Mo), dann wöchentlich ES → PT → FR; bis dahin 2×/Woche Grammatik-Review der übersetzten Bücher.
 - ElevenLabs sparsam: ~700 Zeichen pro Video, Stand 04.12. 23:50: 91.390/197.197, Reset 25.12.
+
+## 05.12. Signal „Kinder lösen das in 5 Sekunden“
+- Parkplatz-Rätsel (Umdrehen) in ES/PT stark (ES 6,5k in 4 h), DE/EN schwach. Hypothese: ES/PT-Publikum liebt schnelle Visual-Tricks mit „Kinder vs. Erwachsene“-Hook. Nächste: Bus-Richtung (ES/PT/FR), weitere 5-Sek.-Visualtricks nur für ES/PT/FR priorisieren; DE/EN lieber Paradoxe/Selbsttests.

@@ -39,3 +39,8 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 23:38 Seh-Test 2 (Stroop, dominantes Auge, Stern, Necker-Würfel, schwarzes Finale) als Entwurf Mi 09.12. (4 Sprachen). Damit Mo 07.–Mo 14.12. jeden Tag außer So 13. ein neues Video je Sprache (Entwürfe).
 - 00:02 FR live eingeplant (Diyar-OK 23:46): Sa 05.12. 08:00 „5 épreuves“ (454840274), 19:00 „5 tests de vue“ (454840490). 6 weitere FR-Videos rendern (Papier, 5 épreuves 2+3, Corde, Tests de vue 2, Devinettes).
 - 00:45 FR live bis Di 08.12. (So 08 Papier/19 Génie, Mo 08 Corde/19 Tests vue 2, Di 08 Honnête/19 Devinettes). Bücher EN/ES/PT v2 gebaut (Namen, Fall 56 neu verschlüsselt, EN Fall 26 pakora-Fehler, Mum) → knobelzeit/buch/BUCH_V2_AENDERUNGEN.md. Video-Komponenten: Kommissar-Namen lokalisiert.
+- 00:55 Puls 00:00: „Kinder lösen das in 5 Sek.“ (Parkplatz) in ES 6.480/4 h, PT 3.794/2,7 h – in DE/EN kaum. → Format ausbauen: FR-Parkplatz gebaut (live Mi 09.12. 08:00, id 454874981), Bus-Rätsel („Kinder: 3 Sek.“, bisher nur DE/EN) neu in ES/PT/FR (Rendering r15).
+- 00:55 PT Sa 23:00 Zahnrad-Text „Engrenagens, parte 3“ → Nummerierung entfernt (Regel Diyar), id jetzt 454882557.
+- Bücher: EN/ES/PT v2 final neu gebaut (Fig.-Icons, EN-Code Kap.1); FR-Buch v2 komplett (kdp/fr, kindle_neu/HeureDesEnigmes_Kindle_v3.epub). Offen: FR-TikTok-Handle für QR verifizieren (Platzhalter @lheuredesenigmes; YT = @heure.des.enigmes).
+- Erinnerungen: So 01:10 EN-Upload (umgestellt), Grammatik Mi/Sa vor ES 13.12./PT 20.12./FR 27.12., Upload-Wecker je So 01:10.
+- Chrome ab ~00:45 nicht erreichbar → Kommentarrunde 01:30 entfällt.
