@@ -26,3 +26,7 @@
 - 04.12.: Multi-Prüfungs-Quiz mit „schreib dein Ergebnis/Emoji in die Kommentare“ zündet in PT/ES extrem (51k/13k TikTok-Views, 500–1000 Kommentare). Format „5 Prüfungen“ fortsetzen, Kommentar-Aufforderung früh und konkret.
 - 04.12. Review-Feedback: ES Engranajes 3 Hook „Solo el 4% personas fallan esto“ grammatisch falsch. Diyar: Prozent-Hooks („nur 5 % schaffen alle“) bleiben, sie sind wichtig. Regel: fremdsprachige Hooks vor dem Vertonen grammatisch gegenlesen (ES: „el 4 % de las personas“); wo möglich echte Zahlen aus den eigenen Kommentaren nutzen.
 - 04.12. Trend: Straßenumfrage „Wie viele Löcher hat dieses T-Shirt?“ (Antwort 8) 124.900 Views/17,5 h (@mit_den_jungz). Kandidat für Trickfrage #2 (neben Eier).
+
+## 04.12. HQ-Look ist Standard
+- Alle geplanten Videos (Zahnrad3, Parkplatz, Ei, Quiz2, Hahn, Chili, Trick1) als *HQ.tsx neu gerendert und in Metricool ersetzt.
+- Ab jetzt jedes neue Video direkt im HQ-Look: Hintergrund mit Verläufen/Textur/Licht, Objekte mit Schatten (Filter `ds`), Bodenschatten unter Figuren, Körnung. Bewegung/Timing bleiben.
