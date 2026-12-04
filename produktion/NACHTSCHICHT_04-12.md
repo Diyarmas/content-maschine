@@ -20,3 +20,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 20:05 Studien-Nachtrag (Metricool TikTok 2026, Emplifi Reels): Like-Aufforderung −60 % Engagement → A/B-Vorschlag TikTok-Mitte-Trigger (Entscheidung Diyar)
 - 19:52 Kommentar-Runde (KZ 4, ES 1, PT 1, RT nichts offen) – Comeback-Stil
 - 20:15 5 Prüfungen Teil 2 gebaut (Pruef2.tsx, 4 Sprachen, 45–61 s, Stimmen neu, SFX neu generiert da m9 weg) + DE-Untertitel-Testversion; Render läuft
+- 20:27 5 Prüfungen Teil 2 fertig (DE 61 s, EN 51 s, ES 54 s, PT 46 s) + DE-Untertitel-Test. Als ENTWURF in Metricool Mo 07.12. (RT 18:00, KZ 19:00, ES 20:00, PT 22:00) – Live-Einplanung braucht Diyars OK (Freigabe wurde technisch blockiert). IDs 454616951 / 454617202 / 454617247 / 454617285
