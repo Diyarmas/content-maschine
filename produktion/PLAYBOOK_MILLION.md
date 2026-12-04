@@ -46,6 +46,12 @@ Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene
 3. **Punktzahl-Kommentare (DE 0,93 Mio „Test für einzigartige Kinder“):** „Halte 10 Finger hoch, senk einen, wenn …“ → Kommentare „9/10“, „Team 8“. → DE-Format „Finger runter, wenn …“ für KZ testen (Persönlichkeit statt Logik, passt zu DE-Markt 0c).
 4. **Erklär-Threads (EN Dominant Eye):** Leute melden ihr Ergebnis („both eyes dominant?“) → Körper-Test mit 2–3 möglichen Ergebnissen erzeugt Diskussion.
 
+## 0g. Erstes Bild der Top-24 (alle Sprachen, 3–166 Mio Views, Cover/erstes Bild am 04.12. 22:50 gesichtet)
+- 15 von 24 zeigen ein **Gesicht in Nahaufnahme mit Reaktion** (Staunen, Lachen, Zweifel). 5 zeigen ein **starkes Muster/Grafik** (Spirale, Treppen-Illusion, Küstenlinie, 3D-Gehirn). Animiert funktioniert auch (Comic-Figur, Among-Us-Stil).
+- Fast immer **große Text-Zeile oben** mit Level/Frage („WHICH COLOR IS DIFFERENT? LEVEL: EASY“, „BRAIN TEST – 45“, Stroop-Test „Black Blue Red Green“).
+- **Level-Anzeige** („LEVEL: EASY → 10“) ist ein wiederkehrendes Element – passt zu unserem Fortschritts-Zähler; sollte aber OBEN groß stehen, nicht unten klein.
+- Folgerung für uns: (1) Brandts **Gesicht groß** mit Reaktion im ersten Bild (nicht klein unten links), (2) Frage/Level groß oben, (3) Test-Bild sofort sichtbar. Ideen-Pool: Stroop-Test („Sag die FARBE, nicht das Wort“) als Level für den nächsten Seh-Test.
+
 ## 1. Wie die Algorithmen 2026 entscheiden (Kurzfassung)
 **YouTube Shorts**
 - Jedes Short geht erst an ein kleines Testpublikum (ca. 50–150 Zuschauer), dann in größeren Stufen weiter, wenn die Werte stimmen.

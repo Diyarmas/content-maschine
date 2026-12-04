@@ -24,3 +24,4 @@ Regel: Keine Prüfung doppelt. Jede Folge = 2 Logik/Wahrnehmung + 1 Doppeltipp/H
 - L3 Lies die Zeile (Text wird immer kleiner, letzte Zeile = Pointe)
 - L4 Täuschung: Bewegt sich das Bild? (Schachbrett-Schatten oder Café-Wand)
 - L5 Finale: Wie viele Gesichter siehst du? (Vasen-Gesichter) – nur eindeutige Auflösung
+- Stroop-Test (Farbe sagen, nicht Wort) · Dominantes Auge · schwarzes Finale (ehrlich auflösen)
