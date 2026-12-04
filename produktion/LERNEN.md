@@ -53,3 +53,7 @@
 - Grund: Metricool-Studie 2026 – Like-Aufruf −60 % Engagement, Kommentar-Aufruf +14 %.
 - Ab KW50: TikTok bekommt eigene Datei mit Mitte-Trigger „Schreib deine Antwort, bevor sie kommt!“ (cta_overlay.py <in> <out> DE_TT/EN_TT/ES_TT/PT_TT, Sprechblasen-Icon). IG/YT/FB behalten „Tippe doppelt“. Ende (Speichern) überall gleich.
 - Dafür TikTok als eigenen Metricool-Post anlegen (gleiche Zeit, andere Datei). Auswertung nach 4 Tagen: Kommentare pro 1.000 Views und Views TikTok vs. Vorwoche.
+
+## 04.12. 21:50 Keine Serien-Nummern (Diyar)
+- Keine „Teil 2/3“, „Parte 2“ o. Ä. in Titel, Beschreibung, Video oder Kommentar-Antworten – „keiner schaut diese Serie“. Jedes Video steht für sich, Titel = Hook/Frage („Genie oder Kartoffel? 🧠“).
+- 5-Prüfungen-Folgen ohne Teaser-Satz am Ende; Intro nur „Fünf Prüfungen. Nur 5 % bestehen alle.“

@@ -27,3 +27,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 21:45 Teil 4 gebaut (Schlüssel, Spiegeluhr, Augen zu, Eule/Hahn, Müller-Lyer), Render läuft. Damit Serie bis Mo 14.12. vorproduziert (Teil 2–4).
 - 21:46 Teil 4 fertig + als Entwurf Mo 14.12. (IDs 454708678/454708759/454708883/454708934). Alle Entwürfe Teil 2–4 haben den Teilen-Trigger.
 - 21:50 Diyar ok zum TikTok-Trigger-Test → cta_overlay.py Variante *_TT gebaut, Regel in LERNEN.md
+- 21:55 Diyar: keine Teil-Nummern → Teaser raus, Teil 3/4 neu vertont, alle 12 Videos rendern neu, Titel der Entwürfe werden angepasst
