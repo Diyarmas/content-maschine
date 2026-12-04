@@ -21,8 +21,8 @@ for x, y, s in [(70, 60, 70), (40, 420, 60), (520, 30, 55), (1000, 540, 60), (15
     d.text((x, y), "?", font=f, fill=(245, 180, 40))
 
 # Brandt im Kreis
-R = 175
-cx, cy = 520, 250
+R = 135
+cx, cy = 520, 175
 brandt = Image.open(src).convert("RGB").resize((2 * R, 2 * R))
 mask = Image.new("L", (2 * R, 2 * R), 0)
 ImageDraw.Draw(mask).ellipse((0, 0, 2 * R, 2 * R), fill=255)
@@ -30,20 +30,20 @@ d.ellipse((cx - R - 10, cy - R - 10, cx + R + 10, cy + R + 10), fill=NAVY)
 img.paste(brandt, (cx - R, cy - R), mask)
 
 # Titel
-x0 = 740
-tf = ImageFont.truetype(BOLD, 78)
-d.text((x0, 85), "L'HEURE DES", font=tf, fill=NAVY)
-d.text((x0, 165), "ÉNIGMES", font=tf, fill=NAVY)
+x0 = 700
+tf = ImageFont.truetype(BOLD, 64)
+d.text((x0, 40), "L'HEURE DES", font=tf, fill=NAVY)
+d.text((x0, 108), "ÉNIGMES", font=tf, fill=NAVY)
 
 # Pille
-pf = ImageFont.truetype(BOLD, 34)
+pf = ImageFont.truetype(BOLD, 28)
 txt = "Une nouvelle énigme chaque jour"
 tw = d.textlength(txt, font=pf)
-py = 275
-d.rounded_rectangle((x0, py, x0 + tw + 50, py + 60), radius=16, fill=TEAL)
-d.text((x0 + 25, py + 6), txt, font=pf, fill="white")
+py = 200
+d.rounded_rectangle((x0, py, x0 + tw + 50, py + 50), radius=16, fill=TEAL)
+d.text((x0 + 25, py + 5), txt, font=pf, fill="white")
 
-sf = ImageFont.truetype(BOLD, 30)
-d.text((x0, py + 78), "Logique · Mystère · Astuce", font=sf, fill=NAVY)
+sf = ImageFont.truetype(BOLD, 26)
+d.text((x0, py + 64), "Logique · Mystère · Astuce", font=sf, fill=NAVY)
 
 img.save(out, quality=95)
