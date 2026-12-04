@@ -6,16 +6,16 @@ import WD from './w_pruef3_de.json'; import WE from './w_pruef3_en.json'; import
 // P1 Schatten der Tasse (3) · P2 fehlender Buchstabe Wochentage · P3 Bildschirm gedrückt halten · P4 Genie oder Kartoffel (Kommentar) · P5 Ebbinghaus-Kreise (gleich groß)
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
 const L:any={
- de:{W:WD,lbl:'PRÜFUNG',last:'LETZTE PRÜFUNG',q:['WELCHER SCHATTEN GEHÖRT ZUR TASSE?','WELCHER BUCHSTABE FEHLT?','BIST DU SCHLAU?','GENIE ODER KARTOFFEL?','WELCHER ORANGE KREIS IST GRÖSSER?'],
+ de:{shr:"📤 SCHICK'S JEMANDEM, DER DURCHFÄLLT",W:WD,lbl:'PRÜFUNG',last:'LETZTE PRÜFUNG',q:['WELCHER SCHATTEN GEHÖRT ZUR TASSE?','WELCHER BUCHSTABE FEHLT?','BIST DU SCHLAU?','GENIE ODER KARTOFFEL?','WELCHER ORANGE KREIS IST GRÖSSER?'],
   nr:'NR. 3 ✓',exp:'HENKEL RECHTS + KEINE UNTERTASSE',found:'S = SONNTAG ✓',tap:'GEDRÜCKT HALTEN',pass:'BESTANDEN ✓',fin:'GLEICH GROSS ✓',seq:['M','D','M','D','F','S'],ans:'S',
   b1:'GEHIRN',b2:'KARTOFFEL',end:['WIE VIELE','HAST DU GESCHAFFT?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SPEICHERN',teaser:'TEIL 4: MONTAG',name:'KOMMISSAR BRANDT',intro:'NUR 5 % SCHAFFEN ALLE'},
- en:{W:WE,lbl:'TEST',last:'FINAL TEST',q:['WHICH SHADOW BELONGS TO THE CUP?','WHICH LETTER IS MISSING?','ARE YOU SMART?','GENIUS OR POTATO?','WHICH ORANGE CIRCLE IS BIGGER?'],
+ en:{shr:"📤 SEND THIS TO SOMEONE WHO'D FAIL",W:WE,lbl:'TEST',last:'FINAL TEST',q:['WHICH SHADOW BELONGS TO THE CUP?','WHICH LETTER IS MISSING?','ARE YOU SMART?','GENIUS OR POTATO?','WHICH ORANGE CIRCLE IS BIGGER?'],
   nr:'NO. 3 ✓',exp:'HANDLE RIGHT + NO SAUCER',found:'S = SUNDAY ✓',tap:'PRESS AND HOLD',pass:'PASSED ✓',fin:'SAME SIZE ✓',seq:['M','T','W','T','F','S'],ans:'S',
   b1:'BRAIN',b2:'POTATO',end:['HOW MANY','DID YOU PASS?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SAVE',teaser:'PART 4: MONDAY',name:'INSPECTOR BRANDT',intro:'ONLY 5% PASS THEM ALL'},
- es:{W:WS,lbl:'PRUEBA',last:'ÚLTIMA PRUEBA',q:['¿QUÉ SOMBRA ES LA DE LA TAZA?','¿QUÉ LETRA FALTA?','¿ERES LISTO?','¿GENIO O PAPA?','¿QUÉ CÍRCULO NARANJA ES MÁS GRANDE?'],
+ es:{shr:"📤 MÁNDALO A ALGUIEN QUE NO LO SUPERE",W:WS,lbl:'PRUEBA',last:'ÚLTIMA PRUEBA',q:['¿QUÉ SOMBRA ES LA DE LA TAZA?','¿QUÉ LETRA FALTA?','¿ERES LISTO?','¿GENIO O PAPA?','¿QUÉ CÍRCULO NARANJA ES MÁS GRANDE?'],
   nr:'N.º 3 ✓',exp:'ASA A LA DERECHA + SIN PLATO',found:'D = DOMINGO ✓',tap:'MANTÉN PULSADO',pass:'¡SUPERADA! ✓',fin:'¡IGUALES! ✓',seq:['L','M','X','J','V','S'],ans:'D',
   b1:'CEREBRO',b2:'PAPA',end:['¿CUÁNTAS','SUPERASTE?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'GUARDAR',teaser:'PARTE 4: LUNES',name:'INSPECTOR BRANDT',intro:'SOLO EL 5 % LAS SUPERA'},
- pt:{W:WP,lbl:'TESTE',last:'ÚLTIMO TESTE',q:['QUAL SOMBRA É DA XÍCARA?','QUAL LETRA ESTÁ FALTANDO?','VOCÊ É ESPERTO?','GÊNIO OU BATATA?','QUAL CÍRCULO LARANJA É MAIOR?'],
+ pt:{shr:"📤 MANDA PRA ALGUÉM QUE NÃO PASSA",W:WP,lbl:'TESTE',last:'ÚLTIMO TESTE',q:['QUAL SOMBRA É DA XÍCARA?','QUAL LETRA ESTÁ FALTANDO?','VOCÊ É ESPERTO?','GÊNIO OU BATATA?','QUAL CÍRCULO LARANJA É MAIOR?'],
   nr:'Nº 3 ✓',exp:'ALÇA À DIREITA + SEM PIRES',found:'D = DOMINGO ✓',tap:'SEGURE O DEDO',pass:'PASSOU ✓',fin:'IGUAIS ✓',seq:['S','T','Q','Q','S','S'],ans:'D',
   b1:'CÉREBRO',b2:'BATATA',end:['QUANTOS','VOCÊ PASSOU?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SALVAR',teaser:'PARTE 4: SEGUNDA',name:'DELEGADO BRANDT',intro:'SÓ 5 % PASSAM EM TODOS'},
 };
@@ -108,6 +108,7 @@ export const Pruef3:React.FC<{lang:string;cap?:boolean}>=({lang,cap})=>{
     <div style={{display:'inline-block',marginTop:10,background:'#fff',color:N,fontFamily:FONT,fontWeight:700,fontSize:56,padding:'8px 30px',borderRadius:18,border:`6px solid ${N}`}}>{X.save}</div></div>}
    {t>=s(36)-.1&&!loop&&<div style={{marginTop:40,transform:`rotate(-3deg) scale(${PB(t,s(36)-.1,.35)})`,display:'inline-block',background:R,color:'#fff',fontFamily:FONT,fontWeight:700,fontSize:54,padding:'10px 30px',borderRadius:20,border:`6px solid ${N}`}}>{X.teaser}</div>}
   </div>}
+  {outro&&!loop&&t>=s(33)-.1&&<div style={{position:'absolute',left:0,right:0,top:1130,textAlign:'center'}}><span style={{display:'inline-block',background:G,color:'#fff',fontFamily:FONT,fontWeight:700,fontSize:40,padding:'10px 26px',borderRadius:18,border:`6px solid ${N}`,transform:`scale(${PB(t,s(33)-.1,.35)})`}}>{X.shr}</span></div>}
   {cap&&<Caps W={X.W} t={t}/>}
  </AbsoluteFill>;
 };

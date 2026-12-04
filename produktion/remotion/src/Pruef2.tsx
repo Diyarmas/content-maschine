@@ -8,16 +8,16 @@ import WD from './w_pruef2_de.json'; import WE from './w_pruef2_en.json'; import
 // 32-33 Kommentar · 34-35 Speichern · 36 Teaser Teil 3
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
 const L:any={
- de:{W:WD,lbl:'PRÜFUNG',last:'LETZTE PRÜFUNG',q:['WELCHES GLAS HAT AM MEISTEN WASSER?','FINDE DIE 3','BIST DU SCHLAU?','WELCHE APP KOMMT ZUERST?','WELCHE ZAHL SIEHST DU?'],
+ de:{shr:"📤 SCHICK'S JEMANDEM, DER DURCHFÄLLT",W:WD,lbl:'PRÜFUNG',last:'LETZTE PRÜFUNG',q:['WELCHES GLAS HAT AM MEISTEN WASSER?','FINDE DIE 3','BIST DU SCHLAU?','WELCHE APP KOMMT ZUERST?','WELCHE ZAHL SIEHST DU?'],
   nr:'NR. 2 ✓',exp:'KLEINSTER GEGENSTAND = MEISTES WASSER',found:'GEFUNDEN ✓',tap:'2× TIPPEN',pass:'BESTANDEN ✓',share:'TEILEN',more:'KOMMENTARE',
   end:['WIE VIELE','HAST DU GESCHAFFT?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SPEICHERN',teaser:'TEIL 3: DONNERSTAG',name:'KOMMISSAR BRANDT',intro:'NUR 5 % SCHAFFEN ALLE'},
- en:{W:WE,lbl:'TEST',last:'FINAL TEST',q:['WHICH GLASS HAS THE MOST WATER?','FIND THE 3','ARE YOU SMART?','WHICH APP COMES FIRST?','WHAT NUMBER DO YOU SEE?'],
+ en:{shr:"📤 SEND THIS TO SOMEONE WHO'D FAIL",W:WE,lbl:'TEST',last:'FINAL TEST',q:['WHICH GLASS HAS THE MOST WATER?','FIND THE 3','ARE YOU SMART?','WHICH APP COMES FIRST?','WHAT NUMBER DO YOU SEE?'],
   nr:'NO. 2 ✓',exp:'SMALLEST OBJECT = MOST WATER',found:'FOUND IT ✓',tap:'DOUBLE TAP',pass:'PASSED ✓',share:'SHARE',more:'COMMENTS',
   end:['HOW MANY','DID YOU PASS?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SAVE',teaser:'PART 3: THURSDAY',name:'INSPECTOR BRANDT',intro:'ONLY 5% PASS THEM ALL'},
- es:{W:WS,lbl:'PRUEBA',last:'ÚLTIMA PRUEBA',q:['¿QUÉ VASO TIENE MÁS AGUA?','ENCUENTRA EL 3','¿ERES LISTO?','¿QUÉ APP SALE PRIMERO?','¿QUÉ NÚMERO VES?'],
+ es:{shr:"📤 MÁNDALO A ALGUIEN QUE NO LO SUPERE",W:WS,lbl:'PRUEBA',last:'ÚLTIMA PRUEBA',q:['¿QUÉ VASO TIENE MÁS AGUA?','ENCUENTRA EL 3','¿ERES LISTO?','¿QUÉ APP SALE PRIMERO?','¿QUÉ NÚMERO VES?'],
   nr:'N.º 2 ✓',exp:'OBJETO MÁS PEQUEÑO = MÁS AGUA',found:'¡AHÍ ESTÁ! ✓',tap:'TOCA 2 VECES',pass:'¡SUPERADA! ✓',share:'COMPARTIR',more:'COMENTARIOS',
   end:['¿CUÁNTAS','SUPERASTE?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'GUARDAR',teaser:'PARTE 3: JUEVES',name:'INSPECTOR BRANDT',intro:'SOLO EL 5 % LAS SUPERA'},
- pt:{W:WP,lbl:'TESTE',last:'ÚLTIMO TESTE',q:['QUAL COPO TEM MAIS ÁGUA?','ENCONTRE O 3','VOCÊ É ESPERTO?','QUAL APP APARECE PRIMEIRO?','QUE NÚMERO VOCÊ VÊ?'],
+ pt:{shr:"📤 MANDA PRA ALGUÉM QUE NÃO PASSA",W:WP,lbl:'TESTE',last:'ÚLTIMO TESTE',q:['QUAL COPO TEM MAIS ÁGUA?','ENCONTRE O 3','VOCÊ É ESPERTO?','QUAL APP APARECE PRIMEIRO?','QUE NÚMERO VOCÊ VÊ?'],
   nr:'Nº 2 ✓',exp:'MENOR OBJETO = MAIS ÁGUA',found:'ACHOU! ✓',tap:'TOQUE 2 VEZES',pass:'PASSOU ✓',share:'COMPARTILHAR',more:'COMENTÁRIOS',
   end:['QUANTOS','VOCÊ PASSOU?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SALVAR',teaser:'PARTE 3: QUINTA',name:'DELEGADO BRANDT',intro:'SÓ 5 % PASSAM EM TODOS'},
 };
@@ -124,6 +124,7 @@ export const Pruef2:React.FC<{lang:string;cap?:boolean}>=({lang,cap})=>{
     <div style={{display:'inline-block',marginTop:10,background:'#fff',color:N,fontFamily:FONT,fontWeight:700,fontSize:56,padding:'8px 30px',borderRadius:18,border:`6px solid ${N}`}}>{X.save}</div></div>}
    {t>=s(36)-.1&&!loop&&<div style={{marginTop:40,transform:`rotate(-3deg) scale(${PB(t,s(36)-.1,.35)})`,display:'inline-block',background:R,color:'#fff',fontFamily:FONT,fontWeight:700,fontSize:54,padding:'10px 30px',borderRadius:20,border:`6px solid ${N}`}}>{X.teaser}</div>}
   </div>}
+  {outro&&!loop&&t>=s(33)-.1&&<div style={{position:'absolute',left:0,right:0,top:1130,textAlign:'center'}}><span style={{display:'inline-block',background:G,color:'#fff',fontFamily:FONT,fontWeight:700,fontSize:40,padding:'10px 26px',borderRadius:18,border:`6px solid ${N}`,transform:`scale(${PB(t,s(33)-.1,.35)})`}}>{X.shr}</span></div>}
   {cap&&<Caps W={X.W} t={t}/>}
  </AbsoluteFill>;
 };
