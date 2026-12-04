@@ -40,6 +40,12 @@ Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene
 - EN (nur Videos seit 06/2025): Zack D. Films „Dominant Eye Test“ 31,7 Mio, „Coastline Paradox“ 35,2 Mio, „Effort Paradox“ 23,9 Mio; „Close one eye and watch it come out of your screen“ 30,3 Mio; „Handwriting Personality Test“ 14,4 Mio.
 - **Fazit über alle 4 Märkte:** Was am meisten zieht, ist etwas, das der Zuschauer **sofort am eigenen Körper ausprobiert** (Auge zu, Handy näher, Daumen hoch) oder ein „Das kann nicht sein“-Paradox. Reine Logikrätsel sind die Ausnahme. → Neue Folge „5 Seh-Tests“ gebaut (Farbfeld, blinder Fleck, Ampel, Rubin-Vase, rotierende Schlangen). Nächste Kandidaten: Dominantes-Auge-Test, Nachbild-Test (10 s starren → Farbe sehen), Küstenlinien-Paradox, Papier bis zum Mond.
 
+## 0f. Kommentar-Mechaniken der Top-Videos (Kommentar-Analyse 04.12. 22:45)
+1. **„Eu: …“-Antworten (BR, 19,7 Mio „Quantas charadas você iria acertar“):** Die Leute schreiben ihre eigene (oft lustige) Antwort auf eine **Wortwitz-Charada** („Por que a múmia chega atrasada? Porque se enrola“, „Rei dos queijos? Requeijão“). In Brasilien heißt „Charada“ = Scherzfrage mit Wortspiel! → Für Hora da Charada: Folge „5 charadas – quantas você acerta?“ mit klassischen BR-Scherzfragen. DE-Gegenstück: Scherzfragen („Was ist grün und klopft? Ein Klopfsalat“), ES: adivinanzas/chistes.
+2. **Unlösbares letztes Level als Witz-Magnet (ES 13 Mio „¿Tienes visión nocturna?“):** Letztes Bild ist komplett schwarz → Kommentare „Das letzte ist meine Zukunft“, „…meine Freundin“. Ehrlich umsetzen: am Ende auflösen „Da war nichts 😂 – was hast du gesehen?“.
+3. **Punktzahl-Kommentare (DE 0,93 Mio „Test für einzigartige Kinder“):** „Halte 10 Finger hoch, senk einen, wenn …“ → Kommentare „9/10“, „Team 8“. → DE-Format „Finger runter, wenn …“ für KZ testen (Persönlichkeit statt Logik, passt zu DE-Markt 0c).
+4. **Erklär-Threads (EN Dominant Eye):** Leute melden ihr Ergebnis („both eyes dominant?“) → Körper-Test mit 2–3 möglichen Ergebnissen erzeugt Diskussion.
+
 ## 1. Wie die Algorithmen 2026 entscheiden (Kurzfassung)
 **YouTube Shorts**
 - Jedes Short geht erst an ein kleines Testpublikum (ca. 50–150 Zuschauer), dann in größeren Stufen weiter, wenn die Werte stimmen.

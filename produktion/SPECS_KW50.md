@@ -47,3 +47,9 @@ Mo: 5 Prüfungen #2 (alle 4) + Blitz T2 · Di: Wer lügt 20 s + Blitz T3 · Mi: 
 4. **Kürzester Flug Frankfurt → Los Angeles führt über Grönland** – auf der Karte gekrümmt, auf dem Globus gerade (Großkreis) ✔.
 5. **Figuren-Fangfrage:** Brandt fragt Opa „Wie viele Tiere passen in eine leere Kiste? – Eins, danach ist sie nicht mehr leer.“ Opa fällt rein (Reaktion), Zuschauer soll es besser wissen. Vorher gegen Dublettenliste prüfen.
 Nur DE/EN zuerst (KZ/RT), ES/PT bleiben bei 5 Prüfungen.
+
+## G) Neue Formate aus Kommentar-Analyse (04.12. 22:45)
+1. **PT „5 charadas – quantas você acerta?“** (Wortwitz-Scherzfragen, 45–60 s, Countdown je 3 s, Antwort + Lacher). Nur bekannte Volks-Charadas, jede vor Bau auf pt-BR-Verständlichkeit prüfen. Beispiele: O que é, o que é: cai em pé e corre deitado? (a chuva) · Qual é o rei dos queijos? (o requeijão) · O que o tomate foi fazer no banco? (tirar extrato) · Qual é o doce preferido do átomo? (pé de molécula) · Por que a múmia chega atrasada? (porque se enrola).
+2. **DE „5 Scherzfragen – wie viele schaffst du?“** (Klopfsalat-Typ, kein Logikrätsel) – Gegenstück für KZ.
+3. **DE „Finger runter, wenn …“** (10 Finger, Persönlichkeit/Kindheit, Ergebnis in Kommentare „x/10“).
+4. **Seh-Test 2 mit schwarzem Finale** (ehrliche Auflösung „da war nichts 😂“).
