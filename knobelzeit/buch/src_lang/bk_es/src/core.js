@@ -36,7 +36,7 @@ function renderBlocks(c,blocks){let h='';blocks.forEach(b=>{
   else if(b.t==='ill'&&b.kind==='ill'&&typeof DOC!=='undefined'&&DOC[c.n]&&b.useDoc!==false){h+=`<div class="inl" style="height:${DOC[c.n].h||26}mm">${DOC[c.n].svg()}</div>`}
  });return h}
 function footHtml(c){return `<div class="foot">PISTAS · CÓDIGO <b>${c.tip1}</b> · CÓDIGO <b>${c.tip2}</b> &nbsp;|&nbsp; SOLUCIÓN P. <b class="ref" data-sol="${c.n}">?</b></div>`}
-function labelRow(c){const isHint=c.hint;return `<div class="lblrow"><span class="lbl">CASO ${c.n}</span>${isHint?'<span class="hint">PISTA EN LA IMAGEN</span>':''}${c.classic?'<span class="hint ol">CLÁSICO DE BRANDT</span>':''}<span class="meta"><span>${esc(c.cat)}</span><span class="dot">·</span>${starsHtml(c.stars)}<span class="dot">·</span><span>aprox. ${c.min} min</span></span></div>`}
+function labelRow(c){const isHint=c.hint;return `<div class="lblrow"><span class="lbl">CASO ${c.n}</span>${isHint?'<span class="hint">PISTA EN LA IMAGEN</span>':''}${c.classic?'<span class="hint ol">CLÁSICO DE BERMÚDEZ</span>':''}<span class="meta"><span>${esc(c.cat)}</span><span class="dot">·</span>${starsHtml(c.stars)}<span class="dot">·</span><span>aprox. ${c.min} min</span></span></div>`}
 function fixHeads(img){if(!img||img.clientHeight<5)return;const sv=img.querySelector('svg');if(!sv)return;
   for(let it=0;it<4;it++){const t=img.getBoundingClientRect().top+9;let ch=false;
     img.querySelectorAll('.pf').forEach(g=>{const r=g.getBoundingClientRect();if(r.top>=t)return;const s=Math.max(0.55,(r.bottom-t)/(r.bottom-r.top));
@@ -56,7 +56,7 @@ function fitPage(page,o){o=o||{};const img=page.querySelector('.img'),col=page.q
 // Einzelseiten-Fall
 function casePage(c,o){o=o||{};const blocks=o.blocks||c.body.filter(b=>!(b.t==='ill'&&b.kind==='hint'));
   const sc=o.scene||SC[c.n];
-  const el=newPage('case',`<div class="img">${sc()}</div><div class="col">${labelRow(c)}<h1>${typo(c.title)}</h1><div class="bet">IMPLICADOS: ${c.n==='68'?'EL INSPECTOR BRANDT Y TODOS':c.bet.map(esc).join(' · ')}</div>${renderBlocks(c,blocks)}${o.noTask?'':`<div class="task"><small>TU MISIÓN</small><div>${typo(c.task)}</div></div>`}</div>${o.noFoot?'':footHtml(c)}${pnoHtml()}`);
+  const el=newPage('case',`<div class="img">${sc()}</div><div class="col">${labelRow(c)}<h1>${typo(c.title)}</h1><div class="bet">IMPLICADOS: ${c.n==='68'?'EL INSPECTOR BERMÚDEZ Y TODOS':c.bet.map(esc).join(' · ')}</div>${renderBlocks(c,blocks)}${o.noTask?'':`<div class="task"><small>TU MISIÓN</small><div>${typo(c.task)}</div></div>`}</div>${o.noFoot?'':footHtml(c)}${pnoHtml()}`);
   setPno(el);const r=fitPage(el,Object.assign({tag:'Fall '+c.n,sizes:[window.UNI||66],uni:true,notes:!o.noFill},o.fitOpt||{}));el.dataset.fit=r?r.h+r.lv:'FAIL';if(!o.noFill)fillNotes(el);return el}
 function notePage(txt){const el=newPage('notes',`<div class="col"><div class="h2">Tus notas</div><div class="sub">${esc(txt||'Espacio para dibujos, cálculos y sospechosos.')}</div><div class="dots" style="height:170mm;margin-top:4mm"></div></div>${pnoHtml()}`);setPno(el);return el}
 

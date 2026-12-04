@@ -1,0 +1,17 @@
+# Bücher EN/ES/PT – Version 2 (05.12.2026, Nachtschicht)
+
+Dateien (alte Versionen bleiben unverändert liegen):
+- EN: kdp/en/RiddleTime_Manuskript_KDP_v2.pdf + RiddleTime_Cover_KDP_v2.pdf, Kindle: kindle_neu/RiddleTime_Kindle_v3.epub
+- ES: kdp/es/HoraDeAcertijos_*_v2.pdf, kindle_neu/HoraDeAcertijos_Kindle_v3.epub
+- PT: kdp/pt/HoraDaCharada_*_v2.pdf, kindle_neu/HoraDaCharada_Kindle_v3.epub
+Format unverändert: 118 Seiten, 170×244 mm, Schrift als Pfade (Ghostscript wie v1), Cover 118 S. Rücken.
+
+## Änderungen
+1. Kommissar-Name an die Sprache angepasst (alle beginnen mit B, damit das Caesar-Rätsel Fall 24 „B wird zu E“ weiter stimmt):
+   EN Inspector Bradley · ES Inspector Bermúdez · PT Inspetor Barbosa · (FR später Commissaire Bernard). Auch Rückseite des Covers.
+2. Fall 56 „Zahlengitter“: Schlüsselwort ist jetzt der neue Name → Geheimcode, Lösung (Gitter, Zuordnungen) und „falsche Fährte“ neu berechnet und geprüft.
+3. EN Fall 26 „Four Orders at Table 4“: Logikfehler behoben – Hinweis 1 und Lösung sprachen von „pakora“, das gar nicht auf der Speisekarte steht → „bratwurst“ (wie DE/ES/PT).
+4. EN einheitlich britisch: „Mom“ → „Mum“ (Buch nutzt sonst litres, maths, neighbour, €).
+
+Nebenfiguren waren bereits lokalisiert (EN Anna/Ben/Grandma Edith…, ES Ana/Leo/Abuela Rosa…, PT Ana/Leo/Avó Rosa…).
+Build: tools/rb.sh (HTML→PDF), tools/rb2.sh (Ghostscript + Cover), tools/mkepub.sh (Kindle), Arbeitskopien unter /home/claude/bk_xx.

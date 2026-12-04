@@ -10,7 +10,7 @@ function chap(k,from,to){divider(k);for(let n=from;n<=to;n++){const c=C[String(n
 needEven();chap(1,1,22);needEven();chap(2,23,47);needEven();chap(3,48,67);needEven();divider(4);needEven();
 if(window.finalCase)window.finalCase(C['68']);
 if(window.backMatter)window.backMatter();
-if(PAGES.length%2===1)notePage('Espacio para todo lo que se le escapó al inspector Brandt.');
+if(PAGES.length%2===1)notePage('Espacio para todo lo que se le escapó al inspector Bermúdez.');
 // Seitennummern, Verweise
 PAGES.forEach(p=>setPno(p.el));
 document.querySelectorAll('.ref[data-k]').forEach(e=>{e.textContent=REFS[e.dataset.k]||'?'});
