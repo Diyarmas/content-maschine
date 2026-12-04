@@ -6,6 +6,7 @@ Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene
 - KZ-TikTok: Fast alle Videos bleiben bei 200–400 Views hängen = sie kommen nicht aus dem ersten Testpublikum raus. Ausreißer: Gläser 3.502, Zahnrad 2.937 (beides Mitmach-Rätsel mit klarer Frage).
 - Unsere Länge: meist 45–98 s. Die viralsten Rätsel-Shorts der Welt sind 13–20 s (Trickfrage) oder 40–60 s (Paradoxon/IQ-Test), Kompilationen bis 175 s funktionieren nur mit extrem hohem Tempo.
 - Kommentare: KZ 0–4 pro Video. Der Durchbruch kam mit "5 Prüfungen" (PT 51K Views / 1.006 Kommentare): Mitmach-Format + Kommentar-Aufgabe + Doppeltipp-Gag.
+- Instagram-Daten KZ (90 Reels, 10.11.–03.12.): Reels unter 500 Views hatten im Schnitt 48,9 % Skip-Rate (Wegwischen in den ersten 3 s), Reels über 1.000 Views 39,9 %. Jeder Punkt weniger Wegwischen entscheidet über Ausspielung → Hook ist Hebel Nr. 1. Ziel: unter 30 %.
 - Fazit: Unser Problem sind die ersten 2 Sekunden und die Länge, nicht die Optik. Die Optik ist jetzt stark (HQ-Look) – jetzt muss der Einstieg so stark werden wie das Bild.
 
 ## 1. Wie die Algorithmen 2026 entscheiden (Kurzfassung)

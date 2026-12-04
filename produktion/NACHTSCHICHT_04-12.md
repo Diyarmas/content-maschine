@@ -16,3 +16,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 20:15 YouTube-Deep-Screen v1: 63 Suchbegriffe, 1.328 Shorts, Top 70 verifiziert → produktion/trends/yt_deep_2026-12-04.md
 - 20:20 Recherche Algorithmus/Hooks/Loops/Kommentare → produktion/PLAYBOOK_MILLION.md v1 (10 Regeln, Formate, Nachbau-Liste 17 Ideen)
 - Nächste Schübe: Hook-Deep-Dive (Transkripte Top-Videos: erste 2 s Wortlaut), DE/ES/PT-Nischen vertiefen, eigene Retention-Daten (IG Reels Retention/Skip-Rate) auswerten, Instagram-Reels-Viralrätsel, Playbook v2
+- 20:00 IG-Skip-Analyse (90 Reels): schwach 48,9 % vs stark 39,9 % Wegwischen → Playbook ergänzt; SPECS_KW50.md (Blitz-Serie T2–T6, Fehlender Euro, Wer lügt 20 s, Wahrnehmungstest, Wochenplan)
