@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,PB,FONT,sents,countdown,stamp,fig,flash,vign} from './kit';
-import WD from './w_seil_de.json'; import WE from './w_seil_en.json'; import WS from './w_seil_es.json'; import WP from './w_seil_pt.json';
+import WD from './w_seil_de.json'; import WE from './w_seil_en.json'; import WS from './w_seil_es.json'; import WP from './w_seil_pt.json'; import WF from './w_seil_fr.json';
 // Paradox „Seil um die Erde“ (+1 m → +16 cm). 17 Sätze wie Papier: 0 Frage · 1-2 Optionen · 3-5 CD · 6 Antwort · 7-12 Erklärung · 13 Fast alle falsch · 14-16 Outro
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
 const rnd=(i:number)=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x);};
@@ -10,6 +10,7 @@ const L:any={
  en:{W:WE,q:'ROPE AROUND EARTH + 1 METER: CAN A CAT FIT UNDER?',a:'NO',b:'YES',l1:'+1 M ROPE',l3:'≈ 16 CM HIGHER',tb:'TENNIS BALL: ALSO 16 CM',eq:'SIZE DOES NOT MATTER!',real:'ALMOST EVERYONE GUESSES WRONG',end:['DID YOU','KNOW?'],endS:'YES / NO 👇',shr:"📤 SEND THIS TO SOMEONE WHO WON'T BELIEVE IT",dec:'.',name:'INSPECTOR BRANDT',ok:'CAT FITS ✓'},
  es:{W:WS,q:'CUERDA A LA TIERRA + 1 METRO: ¿CABE UN GATO DEBAJO?',a:'NO',b:'SÍ',l1:'+1 M DE CUERDA',l3:'≈ 16 CM MÁS ALTA',tb:'PELOTA DE TENIS: 16 CM',eq:'¡DA IGUAL EL TAMAÑO!',real:'CASI TODOS FALLAN',end:['¿LO','SABÍAS?'],endS:'SÍ / NO 👇',shr:'📤 MÁNDASELO A QUIEN NO SE LO CREA',dec:',',name:'INSPECTOR BRANDT',ok:'¡EL GATO PASA! ✓'},
  pt:{W:WP,q:'CORDA NA TERRA + 1 METRO: PASSA UM GATO POR BAIXO?',a:'NÃO',b:'SIM',l1:'+1 M DE CORDA',l3:'≈ 16 CM MAIS ALTA',tb:'BOLA DE TÊNIS: 16 CM',eq:'O TAMANHO NÃO IMPORTA!',real:'QUASE TODO MUNDO ERRA',end:['VOCÊ','SABIA?'],endS:'SIM / NÃO 👇',shr:'📤 MANDA PRA QUEM NÃO VAI ACREDITAR',dec:',',name:'DELEGADO BRANDT',ok:'O GATO PASSA ✓'},
+ fr:{W:WF,q:'CORDE AUTOUR DE LA TERRE + 1 MÈTRE : UN CHAT PEUT-IL PASSER ?',a:'NON',b:'OUI',l1:'+1 M DE CORDE',l3:'≈ 16 CM PLUS HAUT',tb:'BALLE DE TENNIS : 16 CM AUSSI',eq:'LA TAILLE NE COMPTE PAS !',real:'PRESQUE TOUT LE MONDE SE TROMPE',end:['TU LE','SAVAIS ?'],endS:'OUI / NON 👇',shr:"📤 ENVOIE ÇA À QUELQU'UN QUI NE LE CROIRA PAS",dec:',',name:'COMMISSAIRE BERNARD',ok:'LE CHAT PASSE ✓'},
 };
 const fmt=(mm:number,dec:string)=>{let v:number,u:string;if(mm<10){v=mm;u='mm'}else if(mm<1000){v=mm/10;u='cm'}else if(mm<1e6){v=mm/1000;u='m'}else{v=mm/1e6;u='km'};const s=v<10?(dec===','?v.toFixed(1).replace('.',','):v.toFixed(1)):Math.round(v).toLocaleString(dec===','?'de-DE':'en-US');return s+' '+u;};
 export const Seil:React.FC<{lang:string}>=({lang})=>{
@@ -53,3 +54,4 @@ export const Seil:React.FC<{lang:string}>=({lang})=>{
  </AbsoluteFill>;
 };
 export const SeilDE:React.FC=()=><Seil lang="de"/>; export const SeilEN:React.FC=()=><Seil lang="en"/>; export const SeilES:React.FC=()=><Seil lang="es"/>; export const SeilPT:React.FC=()=><Seil lang="pt"/>;
+export const SeilFR:React.FC=()=><Seil lang="fr"/>;

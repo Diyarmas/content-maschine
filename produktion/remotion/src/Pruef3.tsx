@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,PB,FONT,sents,countdown,stamp,fig,flash,vign} from './kit';
-import WD from './w_pruef3_de.json'; import WE from './w_pruef3_en.json'; import WS from './w_pruef3_es.json'; import WP from './w_pruef3_pt.json';
+import WD from './w_pruef3_de.json'; import WE from './w_pruef3_en.json'; import WS from './w_pruef3_es.json'; import WP from './w_pruef3_pt.json'; import WF from './w_pruef3_fr.json';
 // „5 Prüfungen – Teil 3“ (Do 10.12.). Gleiches 37-Satz-Gerüst wie Pruef2.
 // P1 Schatten der Tasse (3) · P2 fehlender Buchstabe Wochentage · P3 Bildschirm gedrückt halten · P4 Genie oder Kartoffel (Kommentar) · P5 Ebbinghaus-Kreise (gleich groß)
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
@@ -18,6 +18,9 @@ const L:any={
  pt:{shr:"📤 MANDA PRA ALGUÉM QUE NÃO PASSA",W:WP,lbl:'TESTE',last:'ÚLTIMO TESTE',q:['QUAL SOMBRA É DA XÍCARA?','QUAL LETRA ESTÁ FALTANDO?','VOCÊ É ESPERTO?','GÊNIO OU BATATA?','QUAL CÍRCULO LARANJA É MAIOR?'],
   nr:'Nº 3 ✓',exp:'ALÇA À DIREITA + SEM PIRES',found:'D = DOMINGO ✓',tap:'SEGURE O DEDO',pass:'PASSOU ✓',fin:'IGUAIS ✓',seq:['S','T','Q','Q','S','S'],ans:'D',
   b1:'CÉREBRO',b2:'BATATA',end:['QUANTOS','VOCÊ PASSOU?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SALVAR',teaser:'PARTE 4: SEGUNDA',name:'DELEGADO BRANDT',intro:'SÓ 5 % PASSAM EM TODOS'},
+ fr:{shr:"📤 ENVOIE ÇA À QUELQU'UN QUI VA ÉCHOUER",W:WF,lbl:'ÉPREUVE',last:'DERNIÈRE ÉPREUVE',q:["QUELLE OMBRE APPARTIENT À LA TASSE ?",'QUELLE LETTRE MANQUE ?','TU ES MALIN ?','GÉNIE OU PATATE ?','QUEL CERCLE ORANGE EST LE PLUS GRAND ?'],
+  nr:'N° 3 ✓',exp:'ANSE À DROITE + PAS DE SOUCOUPE',found:'D = DIMANCHE ✓',tap:'MAINTIENS TON DOIGT',pass:'RÉUSSI ✓',fin:'PAREILS ✓',seq:['L','M','M','J','V','S'],ans:'D',
+  b1:'CERVEAU',b2:'PATATE',end:['COMBIEN','AS-TU RÉUSSI ?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'ENREGISTRER',teaser:'',name:'COMMISSAIRE BERNARD',intro:'SEULS 5 % RÉUSSISSENT TOUT'},
 };
 // Phasen: Start-Satz je Prüfung, Countdown-Sätze, Antwort-Satz
 const PH=[{s:0,cd:[4,5,6],a:7,end:9},{s:9,cd:[11,12,13],a:14,end:15},{s:15,cd:[18,19,20],a:21,end:22},{s:22,cd:[],a:25,end:26},{s:26,cd:[28,29,30],a:31,end:32}];
@@ -114,3 +117,4 @@ export const Pruef3:React.FC<{lang:string;cap?:boolean}>=({lang,cap})=>{
 };
 export const Pruef3DE:React.FC=()=><Pruef3 lang="de"/>; export const Pruef3EN:React.FC=()=><Pruef3 lang="en"/>;
 export const Pruef3ES:React.FC=()=><Pruef3 lang="es"/>; export const Pruef3PT:React.FC=()=><Pruef3 lang="pt"/>;
+export const Pruef3FR:React.FC=()=><Pruef3 lang="fr"/>;

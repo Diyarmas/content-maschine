@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,PB,FONT,sents,countdown,stamp,fig,flash,vign} from './kit';
-import WD from './w_papier_de.json'; import WE from './w_papier_en.json'; import WS from './w_papier_es.json'; import WP from './w_papier_pt.json';
+import WD from './w_papier_de.json'; import WE from './w_papier_en.json'; import WS from './w_papier_es.json'; import WP from './w_papier_pt.json'; import WF from './w_papier_fr.json';
 // Paradox „Papier bis zum Mond“ (42 Faltungen). 17 Sätze: 0 Frage · 1-2 Optionen · 3-5 CD · 6 Antwort · 7-12 Erklärung (10/20/30/42) · 13 in echt ~7 · 14-16 Outro
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
 const rnd=(i:number)=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x);};
@@ -10,8 +10,9 @@ const L:any={
  en:{W:WE,q:'HOW MANY FOLDS TO REACH THE MOON?',a:'1,000,000×',b:'42×',fold:'FOLDS',th:'THICKNESS',mk:['1 SHEET','10 CM','100 M','100 KM','MOON'],real:'IN REAL LIFE: ~7×',end:['DID YOU','KNOW?'],endS:'YES / NO 👇',shr:"📤 SEND THIS TO SOMEONE WHO WON'T BELIEVE IT",dec:'.',name:'INSPECTOR BRANDT'},
  es:{W:WS,q:'¿CUÁNTOS DOBLECES PARA LLEGAR A LA LUNA?',a:'1.000.000×',b:'42×',fold:'DOBLECES',th:'GROSOR',mk:['1 HOJA','10 CM','100 M','100 KM','LUNA'],real:'EN LA VIDA REAL: ~7×',end:['¿LO','SABÍAS?'],endS:'SÍ / NO 👇',shr:'📤 MÁNDASELO A QUIEN NO SE LO CREA',dec:',',name:'INSPECTOR BRANDT'},
  pt:{W:WP,q:'QUANTAS DOBRAS ATÉ A LUA?',a:'1.000.000×',b:'42×',fold:'DOBRAS',th:'ESPESSURA',mk:['1 FOLHA','10 CM','100 M','100 KM','LUA'],real:'NA VIDA REAL: ~7×',end:['VOCÊ','SABIA?'],endS:'SIM / NÃO 👇',shr:'📤 MANDA PRA QUEM NÃO VAI ACREDITAR',dec:',',name:'DELEGADO BRANDT'},
+ fr:{W:WF,q:'COMBIEN DE PLIAGES POUR ATTEINDRE LA LUNE ?',a:'1 000 000×',b:'42×',fold:'PLIAGES',th:'ÉPAISSEUR',mk:['1 FEUILLE','10 CM','100 M','100 KM','LUNE'],real:'EN VRAI : ~7×',end:['TU LE','SAVAIS ?'],endS:'OUI / NON 👇',shr:"📤 ENVOIE ÇA À QUELQU'UN QUI NE LE CROIRA PAS",dec:'fr',name:'COMMISSAIRE BERNARD'},
 };
-const fmt=(mm:number,dec:string)=>{let v:number,u:string;if(mm<10){v=mm;u='mm'}else if(mm<1000){v=mm/10;u='cm'}else if(mm<1e6){v=mm/1000;u='m'}else{v=mm/1e6;u='km'};const s=v<10?(dec===','?v.toFixed(1).replace('.',','):v.toFixed(1)):Math.round(v).toLocaleString(dec===','?'de-DE':'en-US');return s+' '+u;};
+const fmt=(mm:number,dec:string)=>{let v:number,u:string;if(mm<10){v=mm;u='mm'}else if(mm<1000){v=mm/10;u='cm'}else if(mm<1e6){v=mm/1000;u='m'}else{v=mm/1e6;u='km'};const s=v<10?(dec==='.'?v.toFixed(1):v.toFixed(1).replace('.',',')):Math.round(v).toLocaleString(dec==='fr'?'fr-FR':dec===','?'de-DE':'en-US');return s+' '+u;};
 export const Papier:React.FC<{lang:string}>=({lang})=>{
  const X=L[lang];const t=useCurrentFrame()/30;const S=sents(X.W);const s=(k:number)=>S[k].a;const D=X.W.duration;
  const ans=s(6)-.05;const cdOn=t>=s(3)-.05&&t<ans;const expl=t>=s(7)-.1&&t<s(14)-.15;const outro=t>=s(14)-.15&&t<D-.5;const loop=t>=D-.5;
@@ -59,3 +60,4 @@ export const Papier:React.FC<{lang:string}>=({lang})=>{
  </AbsoluteFill>;
 };
 export const PapierDE:React.FC=()=><Papier lang="de"/>; export const PapierEN:React.FC=()=><Papier lang="en"/>; export const PapierES:React.FC=()=><Papier lang="es"/>; export const PapierPT:React.FC=()=><Papier lang="pt"/>;
+export const PapierFR:React.FC=()=><Papier lang="fr"/>;

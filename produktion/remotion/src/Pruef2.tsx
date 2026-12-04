@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,PB,FONT,sents,countdown,stamp,fig,flash,vign} from './kit';
-import WD from './w_pruef2_de.json'; import WE from './w_pruef2_en.json'; import WS from './w_pruef2_es.json'; import WP from './w_pruef2_pt.json';
+import WD from './w_pruef2_de.json'; import WE from './w_pruef2_en.json'; import WS from './w_pruef2_es.json'; import WP from './w_pruef2_pt.json'; import WF from './w_pruef2_fr.json';
 // „5 Prüfungen – Teil 2“ (Serie Mo+Do). 37 Sätze, in allen Sprachen gleich:
 // 0-1 Intro · 2 P1 · 3 Frage · 4-6 CD · 7 Antwort · 8 Erklärung · 9 P2 · 10 Frage · 11-13 CD · 14 Antwort
 // 15 P3 · 16-17 Frage · 18-20 CD · 21 Bestanden · 22 P4 · 23-25 · 26 P5 · 27 Frage · 28-30 CD · 31 Antwort
@@ -20,6 +20,9 @@ const L:any={
  pt:{shr:"📤 MANDA PRA ALGUÉM QUE NÃO PASSA",W:WP,lbl:'TESTE',last:'ÚLTIMO TESTE',q:['QUAL COPO TEM MAIS ÁGUA?','ENCONTRE O 3','VOCÊ É ESPERTO?','QUAL APP APARECE PRIMEIRO?','QUE NÚMERO VOCÊ VÊ?'],
   nr:'Nº 2 ✓',exp:'MENOR OBJETO = MAIS ÁGUA',found:'ACHOU! ✓',tap:'TOQUE 2 VEZES',pass:'PASSOU ✓',share:'COMPARTILHAR',more:'COMENTÁRIOS',
   end:['QUANTOS','VOCÊ PASSOU?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SALVAR',teaser:'PARTE 3: QUINTA',name:'DELEGADO BRANDT',intro:'SÓ 5 % PASSAM EM TODOS'},
+ fr:{shr:"📤 ENVOIE ÇA À QUELQU'UN QUI VA ÉCHOUER",W:WF,lbl:'ÉPREUVE',last:'DERNIÈRE ÉPREUVE',q:["QUEL VERRE CONTIENT LE PLUS D'EAU ?",'TROUVE LE 3','TU ES MALIN ?','QUELLE APPLI EN PREMIER ?','QUEL NOMBRE VOIS-TU ?'],
+  nr:'N° 2 ✓',exp:"PLUS PETIT OBJET = PLUS D'EAU",found:'TROUVÉ ✓',tap:'TAPE 2 FOIS',pass:'RÉUSSI ✓',share:'PARTAGER',more:'COMMENTAIRES',
+  end:['COMBIEN','AS-TU RÉUSSI ?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'ENREGISTRER',teaser:'',name:'COMMISSAIRE BERNARD',intro:'SEULS 5 % RÉUSSISSENT TOUT'},
 };
 // Phasen: Start-Satz je Prüfung, Countdown-Sätze, Antwort-Satz
 const PH=[{s:0,cd:[4,5,6],a:7,end:9},{s:9,cd:[11,12,13],a:14,end:15},{s:15,cd:[18,19,20],a:21,end:22},{s:22,cd:[],a:25,end:26},{s:26,cd:[28,29,30],a:31,end:32}];
@@ -130,4 +133,5 @@ export const Pruef2:React.FC<{lang:string;cap?:boolean}>=({lang,cap})=>{
 };
 export const Pruef2DE:React.FC=()=><Pruef2 lang="de"/>; export const Pruef2EN:React.FC=()=><Pruef2 lang="en"/>;
 export const Pruef2ES:React.FC=()=><Pruef2 lang="es"/>; export const Pruef2PT:React.FC=()=><Pruef2 lang="pt"/>;
+export const Pruef2FR:React.FC=()=><Pruef2 lang="fr"/>;
 export const Pruef2DEcap:React.FC=()=><Pruef2 lang="de" cap/>;

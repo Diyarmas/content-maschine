@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,PB,FONT,sents,countdown,stamp,fig,flash,vign} from './kit';
-import WP from './w_charadas1_pt.json'; import WD from './w_charadas1_de.json'; import WE from './w_charadas1_en.json'; import WS from './w_charadas1_es.json';
+import WP from './w_charadas1_pt.json'; import WD from './w_charadas1_de.json'; import WE from './w_charadas1_en.json'; import WS from './w_charadas1_es.json'; import WF from './w_charadas1_fr.json';
 // „5 charadas – quantas você acerta?“ (BR-Wortwitz-Scherzfragen). Kommentar-Mechanik: „Eu: …“-Antworten.
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
 const rnd=(i:number)=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x);};
@@ -34,6 +34,13 @@ const L:any={
      {s:21,q:[22],cd:[23,24,25],a:26,txt:'Qual é o doce preferido do átomo?',ans:'PÉ DE MOLÉCULA!',em:'⚛️🍬'},
      {s:27,q:[28,29],cd:[30,31,32],a:33,txt:'O que é, o que é: quanto mais se tira, maior fica?',ans:'O BURACO!',em:'🕳️'}],
   o:34,end:['QUANTAS VOCÊ','ACERTOU?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SALVAR',shr:'📤 MANDA PRA QUEM NÃO ACERTA NENHUMA',name:'DELEGADO BRANDT',ok:'KKKKK ✓'},
+ fr:{W:WF,lbl:'DEVINETTE',last:'DERNIÈRE QUESTION',intro:'COMBIEN TU EN TROUVES ?',first:'ÉCRIS TA RÉPONSE AVANT ! 👇',
+  Q:[{s:2,q:[3],cd:[4,5,6],a:7,txt:"Qu'est-ce qui est jaune et qui attend ?",ans:"JONATHAN !",em:"\ud83d\udfe1\u23f3"},
+     {s:8,q:[9],cd:[10,11,12],a:13,txt:"Que fait un crocodile quand il rencontre une superbe femelle ?",ans:"IL LACOSTE !",em:"\ud83d\udc0a\ud83d\udc98"},
+     {s:14,q:[15],cd:[16,17,18],a:19,txt:"Pourquoi les plongeurs plongent-ils toujours en arri\u00e8re ?",ans:"SINON ILS TOMBENT DANS LE BATEAU !",em:"\ud83e\udd3f\ud83d\udea4"},
+     {s:20,q:[21],cd:[22,23,24],a:25,txt:"Qu'est-ce qui a des dents mais ne mord jamais ?",ans:"UN PEIGNE !",em:"\ud83e\udeae"},
+     {s:26,q:[27],cd:[28,29,30],a:31,txt:"Qu'est-ce qui monte et descend sans jamais bouger ?",ans:"UN ESCALIER !",em:"\ud83e\ude9c"}],
+  o:32,end:['COMBIEN','TU EN AS ?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'ENREGISTRER',shr:"📤 ENVOIE ÇA À QUELQU'UN QUI N'EN TROUVE AUCUNE",name:'COMMISSAIRE BERNARD',ok:'MDR ✓'},
 };
 export const Charadas:React.FC<{lang:string}>=({lang})=>{
  const X=L[lang];const t=useCurrentFrame()/30;const S=sents(X.W);const s=(k:number)=>S[k].a;const D=X.W.duration;
@@ -73,3 +80,4 @@ export const Charadas:React.FC<{lang:string}>=({lang})=>{
  </AbsoluteFill>;
 };
 export const CharadasPT:React.FC=()=><Charadas lang="pt"/>; export const CharadasDE:React.FC=()=><Charadas lang="de"/>; export const CharadasEN:React.FC=()=><Charadas lang="en"/>; export const CharadasES:React.FC=()=><Charadas lang="es"/>;
+export const CharadasFR:React.FC=()=><Charadas lang="fr"/>;

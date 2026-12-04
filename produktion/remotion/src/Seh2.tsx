@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,PB,FONT,sents,countdown,stamp,fig,flash,vign} from './kit';
-import WD from './w_seh2_de.json'; import WE from './w_seh2_en.json'; import WS from './w_seh2_es.json'; import WP from './w_seh2_pt.json';
+import WD from './w_seh2_de.json'; import WE from './w_seh2_en.json'; import WS from './w_seh2_es.json'; import WP from './w_seh2_pt.json'; import WF from './w_seh2_fr.json';
 // „5 neue Seh-Tests“ (Stroop, dominantes Auge, Stern-Doppeltipp, Necker-Würfel, schwarzes Finale). 36-Satz-Gerüst.
 // P1 Schatten der Tasse (3) · P2 fehlender Buchstabe Wochentage · P3 Bildschirm gedrückt halten · P4 Genie oder Kartoffel (Kommentar) · P5 Ebbinghaus-Kreise (gleich groß)
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
@@ -18,6 +18,9 @@ const L:any={
  pt:{shr:'📤 MANDA PRA ALGUÉM COM VISTA RUIM',W:WP,lbl:'TESTE',last:'ÚLTIMO TESTE',q:['FALA A COR – NÃO A PALAVRA!','TRIÂNGULO COM AS MÃOS · OLHE O PONTO · FECHE O OLHO ESQUERDO','VOCÊ É RÁPIDO?','CUBO DE CIMA OU DE BAIXO?','QUE ANIMAL ESTÁ ESCONDIDO AQUI?'],
   nr:'CONSEGUIU? ✓',exp:'QUASE TODO MUNDO LÊ A PALAVRA',found:'DIREITO = DOMINANTE ✓',tap:'TOQUE 2 VEZES NA ESTRELA',pass:'AGORA ✓',fin:'SÓ PRETO 😂',b1:'CIMA',b2:'BAIXO',cw:['VERMELHO','AZUL','VERDE','AMARELO'],
   end:['QUANTOS','VOCÊ PASSOU?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SALVAR',name:'DELEGADO BRANDT',intro:'SÓ 5 % PASSAM EM TODOS'},
+ fr:{shr:"📤 ENVOIE ÇA À QUELQU'UN QUI VOIT MAL",W:WF,lbl:'TEST',last:'DERNIER TEST',q:['DIS LA COULEUR – PAS LE MOT !','TRIANGLE AVEC LES MAINS · REGARDE LE POINT · FERME L\'ŒIL GAUCHE','TU ES RAPIDE ?',"CUBE D'EN HAUT OU D'EN BAS ?",'QUEL ANIMAL SE CACHE ICI ?'],
+  nr:'RÉUSSI ? ✓',exp:'LA PLUPART LISENT LE MOT',found:'DROIT = ŒIL DOMINANT ✓',tap:"TAPE 2 FOIS À L'ÉTOILE",pass:'MAINTENANT ✓',fin:'JUSTE DU NOIR 😂',b1:'HAUT',b2:'BAS',cw:['ROUGE','BLEU','VERT','JAUNE'],
+  end:['COMBIEN','AS-TU RÉUSSI ?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'ENREGISTRER',name:'COMMISSAIRE BERNARD',intro:'SEULS 5 % RÉUSSISSENT TOUT'},
 };
 // Phasen: Start-Satz je Prüfung, Countdown-Sätze, Antwort-Satz
 const PH=[{s:0,cd:[4,5,6],a:7,end:9},{s:9,cd:[11,12,13],a:14,end:15},{s:15,cd:[18,19,20],a:21,end:22},{s:22,cd:[],a:25,end:26},{s:26,cd:[28,29,30],a:31,end:32}];
@@ -105,3 +108,4 @@ export const Seh2:React.FC<{lang:string;cap?:boolean}>=({lang,cap})=>{
 };
 export const Seh2DE:React.FC=()=><Seh2 lang="de"/>; export const Seh2EN:React.FC=()=><Seh2 lang="en"/>;
 export const Seh2ES:React.FC=()=><Seh2 lang="es"/>; export const Seh2PT:React.FC=()=><Seh2 lang="pt"/>;
+export const Seh2FR:React.FC=()=><Seh2 lang="fr"/>;

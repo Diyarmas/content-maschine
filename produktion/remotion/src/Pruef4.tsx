@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,PB,FONT,sents,countdown,stamp,fig,flash,vign} from './kit';
-import WD from './w_pruef4_de.json'; import WE from './w_pruef4_en.json'; import WS from './w_pruef4_es.json'; import WP from './w_pruef4_pt.json';
+import WD from './w_pruef4_de.json'; import WE from './w_pruef4_en.json'; import WS from './w_pruef4_es.json'; import WP from './w_pruef4_pt.json'; import WF from './w_pruef4_fr.json';
 // „5 Prüfungen – Teil 4“ (Mo 14.12.). Gleiches 37-Satz-Gerüst wie Pruef2.
 // P1 Schatten der Tasse (3) · P2 fehlender Buchstabe Wochentage · P3 Bildschirm gedrückt halten · P4 Genie oder Kartoffel (Kommentar) · P5 Ebbinghaus-Kreise (gleich groß)
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
@@ -18,6 +18,9 @@ const L:any={
  pt:{shr:'📤 MANDA PRA ALGUÉM QUE NÃO PASSA',W:WP,lbl:'TESTE',last:'ÚLTIMO TESTE',q:['QUAL CHAVE ABRE?','O RELÓGIO NO ESPELHO MOSTRA 10. QUE HORAS SÃO?','VOCÊ É HONESTO?','CORUJA OU MADRUGADOR?','QUAL LINHA É MAIOR?'],
   nr:'Nº 2 ✓',exp:'TODOS OS DENTES ENCAIXAM',found:'2 HORAS ✓',tap:'OLHOS FECHADOS – 3 SEGUNDOS',pass:'TE PEGUEI? 😄',cheat:['SE VOCÊ ESTÁ LENDO ISSO,','VOCÊ TRAPACEOU!'],fin:'IGUAIS ✓',mirror:'ESPELHO',real:'REAL',
   b1:'CORUJA',b2:'GALO',end:['QUANTOS','VOCÊ PASSOU?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SALVAR',teaser:'PARTE 5: QUINTA',name:'DELEGADO BRANDT',intro:'SÓ 5 % PASSAM EM TODOS'},
+ fr:{shr:"📤 ENVOIE ÇA À QUELQU'UN QUI VA ÉCHOUER",W:WF,lbl:'ÉPREUVE',last:'DERNIÈRE ÉPREUVE',q:['QUELLE CLÉ OUVRE ?',"L'HORLOGE DU MIROIR INDIQUE 10 H. QUELLE HEURE EST-IL ?",'TU ES HONNÊTE ?','COUCHE-TARD OU LÈVE-TÔT ?','QUELLE LIGNE EST LA PLUS LONGUE ?'],
+  nr:'N° 2 ✓',exp:'TOUTES LES DENTS COLLENT',found:'2 HEURES ✓',tap:'YEUX FERMÉS – 3 SECONDES',pass:'PRIS ? 😄',cheat:['SI TU LIS ÇA,','TU AS TRICHÉ !'],fin:'MÊME LONGUEUR ✓',mirror:'MIROIR',real:'VRAIE HEURE',
+  b1:'HIBOU',b2:'COQ',end:['COMBIEN','AS-TU RÉUSSI ?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'ENREGISTRER',teaser:'',name:'COMMISSAIRE BERNARD',intro:'SEULS 5 % RÉUSSISSENT TOUT'},
 };
 // Phasen: Start-Satz je Prüfung, Countdown-Sätze, Antwort-Satz
 const PH=[{s:0,cd:[4,5,6],a:7,end:9},{s:9,cd:[11,12,13],a:14,end:15},{s:15,cd:[18,19,20],a:21,end:22},{s:22,cd:[],a:25,end:26},{s:26,cd:[28,29,30],a:31,end:32}];
@@ -116,3 +119,4 @@ export const Pruef4:React.FC<{lang:string;cap?:boolean}>=({lang,cap})=>{
 };
 export const Pruef4DE:React.FC=()=><Pruef4 lang="de"/>; export const Pruef4EN:React.FC=()=><Pruef4 lang="en"/>;
 export const Pruef4ES:React.FC=()=><Pruef4 lang="es"/>; export const Pruef4PT:React.FC=()=><Pruef4 lang="pt"/>;
+export const Pruef4FR:React.FC=()=><Pruef4 lang="fr"/>;

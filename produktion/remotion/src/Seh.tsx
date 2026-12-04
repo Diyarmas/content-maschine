@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,PB,FONT,sents,countdown,stamp,fig,flash,vign} from './kit';
-import WD from './w_seh_de.json'; import WE from './w_seh_en.json'; import WS from './w_seh_es.json'; import WP from './w_seh_pt.json';
+import WD from './w_seh_de.json'; import WE from './w_seh_en.json'; import WS from './w_seh_es.json'; import WP from './w_seh_pt.json'; import WF from './w_seh_fr.json';
 // „5 Seh-Tests“ (Farbfeld, Blinder Fleck, Ampel-Doppeltipp, Rubin-Vase, Rotierende-Schlangen-Täuschung). 36-Satz-Gerüst.
 // P1 Schatten der Tasse (3) · P2 fehlender Buchstabe Wochentage · P3 Bildschirm gedrückt halten · P4 Genie oder Kartoffel (Kommentar) · P5 Ebbinghaus-Kreise (gleich groß)
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
@@ -18,6 +18,9 @@ const L:any={
  pt:{shr:'📤 MANDA PRA ALGUÉM COM VISTA RUIM',W:WP,lbl:'TESTE',last:'ÚLTIMO TESTE',q:['QUAL QUADRADO TEM OUTRA COR?','OLHO ESQUERDO FECHADO · OLHE A CRUZ · CELULAR MAIS PERTO','VOCÊ É RÁPIDO?','VASO OU DOIS ROSTOS?','OS CÍRCULOS ESTÃO SE MEXENDO?'],
   nr:'ESSE! ✓',exp:'A PEQUENA DIFERENÇA',found:'SUMIU ✓',tap:'TOQUE 2 VEZES NO VERDE',pass:'VERDE ✓',fin:'IMAGEM PARADA ✓',b1:'VASO',b2:'ROSTOS',
   end:['QUANTOS','VOCÊ PASSOU?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'SALVAR',name:'DELEGADO BRANDT',intro:'SÓ 5 % PASSAM EM TODOS'},
+ fr:{shr:'📤 ENVOIE ÇA À QUELQU\'UN QUI VOIT MAL',W:WF,lbl:'TEST',last:'DERNIER TEST',q:['QUELLE CASE A UNE AUTRE COULEUR ?',"ŒIL GAUCHE FERMÉ · REGARDE LA CROIX · TÉLÉPHONE PLUS PRÈS",'TU ES RAPIDE ?','UN VASE OU DEUX VISAGES ?','LES CERCLES BOUGENT-ILS ?'],
+  nr:'TROUVÉ ✓',exp:'LA PETITE DIFFÉRENCE',found:'DISPARU ✓',tap:'TAPE 2 FOIS AU VERT',pass:'VERT ✓',fin:'IMAGE FIXE ✓',b1:'VASE',b2:'VISAGES',
+  end:['COMBIEN','AS-TU RÉUSSI ?'],endS:'0 · 1 · 2 · 3 · 4 · 5 👇',save:'ENREGISTRER',name:'COMMISSAIRE BERNARD',intro:'SEULS 5 % RÉUSSISSENT TOUT'},
 };
 // Phasen: Start-Satz je Prüfung, Countdown-Sätze, Antwort-Satz
 const PH=[{s:0,cd:[4,5,6],a:7,end:9},{s:9,cd:[11,12,13],a:14,end:15},{s:15,cd:[18,19,20],a:21,end:22},{s:22,cd:[],a:25,end:26},{s:26,cd:[28,29,30],a:31,end:32}];
@@ -104,3 +107,4 @@ export const Seh:React.FC<{lang:string;cap?:boolean}>=({lang,cap})=>{
 };
 export const SehDE:React.FC=()=><Seh lang="de"/>; export const SehEN:React.FC=()=><Seh lang="en"/>;
 export const SehES:React.FC=()=><Seh lang="es"/>; export const SehPT:React.FC=()=><Seh lang="pt"/>;
+export const SehFR:React.FC=()=><Seh lang="fr"/>;

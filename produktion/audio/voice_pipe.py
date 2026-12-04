@@ -26,7 +26,7 @@ for i, ch in enumerate(c):
     intag[i] = bool(dep)
     if ch == ']': dep = 0
 full = ''.join(c)
-CD = {'de': ['Drei.', 'Zwei.', 'Eins.'], 'en': ['Three.', 'Two.', 'One.'], 'es': ['Tres.', 'Dos.', 'Uno.'], 'pt': ['Três.', 'Dois.', 'Um.']}[LANG]
+CD = {'de': ['Drei.', 'Zwei.', 'Eins.'], 'en': ['Three.', 'Two.', 'One.'], 'es': ['Tres.', 'Dos.', 'Uno.'], 'pt': ['Três.', 'Dois.', 'Um.'], 'fr': ['Trois.', 'Deux.', 'Un.']}[LANG]
 drama = set()
 for m in CD:
     for mm in re.finditer(re.escape(m), full): drama.add(mm.start())
