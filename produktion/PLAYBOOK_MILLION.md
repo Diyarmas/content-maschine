@@ -1,0 +1,98 @@
+# Million-Views-Playbook Knobelzeit (Stand 04.12.2026, Nachtschicht)
+
+Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene Metricool-Daten, Recherche zu Shorts/Reels/TikTok-Algorithmus, Hooks, Loops und Kommentar-Psychologie (Quellen am Ende).
+
+## 0. Diagnose: Wo wir stehen
+- KZ-TikTok: Fast alle Videos bleiben bei 200–400 Views hängen = sie kommen nicht aus dem ersten Testpublikum raus. Ausreißer: Gläser 3.502, Zahnrad 2.937 (beides Mitmach-Rätsel mit klarer Frage).
+- Unsere Länge: meist 45–98 s. Die viralsten Rätsel-Shorts der Welt sind 13–20 s (Trickfrage) oder 40–60 s (Paradoxon/IQ-Test), Kompilationen bis 175 s funktionieren nur mit extrem hohem Tempo.
+- Kommentare: KZ 0–4 pro Video. Der Durchbruch kam mit "5 Prüfungen" (PT 51K Views / 1.006 Kommentare): Mitmach-Format + Kommentar-Aufgabe + Doppeltipp-Gag.
+- Fazit: Unser Problem sind die ersten 2 Sekunden und die Länge, nicht die Optik. Die Optik ist jetzt stark (HQ-Look) – jetzt muss der Einstieg so stark werden wie das Bild.
+
+## 1. Wie die Algorithmen 2026 entscheiden (Kurzfassung)
+**YouTube Shorts**
+- Jedes Short geht erst an ein kleines Testpublikum (ca. 50–150 Zuschauer), dann in größeren Stufen weiter, wenn die Werte stimmen.
+- Wichtigster Wert: Wegwisch-Rate in den ersten ~2 s (unter 30 % = Ausweitung, über 50 % = tot) und Zuschauzeit pro Ausspielung.
+- Richtwerte fürs Weiterschieben: ca. 65 % Retention bei Shorts unter 30 s, ca. 50 % bei 30–60 s.
+- Wiederholungen zählen (Loop), Wechsel des Bildes alle paar Sekunden hält.
+**TikTok**
+- Stärkste Signale: Zuschauzeit/Abschlussrate, Wiederholungen, Shares; dann Kommentare, Saves, Follows; Likes schwächer.
+- Testphase zuerst bei Followern → kleine Kanäle brauchen Formate, die auch die eigenen Follower bis zum Ende schauen.
+- Kommentar-Tempo in der ersten Stunde zählt besonders.
+**Instagram Reels**
+- Laut Adam Mosseri: Zuschauzeit, Likes pro Reichweite und vor allem Sends pro Reichweite (DM-Weiterleitungen) – Sends wiegen für Nicht-Follower 3–5× mehr als Likes.
+- Trial Reels: erst an Nicht-Follower testen.
+→ Gemeinsamer Nenner: **(1) die ersten 2 s, (2) bis zum Ende schauen + nochmal schauen, (3) weiterschicken, (4) kommentieren.**
+
+## 2. Die 10 Regeln für jedes Knobelzeit-Video (ab Produktion 05.12.)
+1. **Sekunde 0 = Frage auf dem Bildschirm.** Kein Intro, kein Logo, kein "Herr Brandt sitzt im Café…". Das erste Bild zeigt das Rätsel und die Frage als großer Text, die Stimme stellt sie in ≤ 2 s. ("Welches Glas hat am meisten Wasser?")
+2. **Ego-Hook in der ersten Zeile.** "Nur 3 % schaffen das", "Kinder lösen das in 5 Sekunden", "Wenn du das löst, bist du schlauer als 97 %". Prozente bleiben (Diyar), aber realistisch formuliert.
+3. **Länge nach Format:** Blitzrätsel 12–20 s · Standardrätsel 25–40 s · Story-Krimi max. 55 s · Mehrstufen-Test ("5 Prüfungen") 45–75 s mit Level-Zähler. Alles, was länger ist, braucht alle 3–4 s einen Bildwechsel.
+4. **Alle 3–4 s passiert etwas** (Zoom, Schnitt, neues Objekt, Text-Pop, Soundeffekt). Nie ein Standbild länger als 4 s.
+5. **Countdown + "Schreib deine Antwort jetzt"** vor der Auflösung – das ist der Kommentar-Moment.
+6. **Auflösung bleibt im Video (Diyar-Regel)**, aber kurz und am Ende: 2–4 s Antwort + 1 Satz Erklärung. Danach sofort Loop zurück zur Frage (letztes Bild = erstes Bild), damit Leute nochmal schauen, um es nachzuprüfen.
+7. **Eingebauter Streit-Punkt.** Rätsel so wählen, dass es zwei "plausible" Antworten gibt, von denen eine falsch ist (die richtige muss eindeutig bleiben!). Das treibt Erklär- und Streit-Kommentare.
+8. **Trigger (Pflicht):** Mitte "Bist du schlau? Tippe doppelt!", Ende "Warst du schlau genug? Dann drück auf Speichern!" + **Teilen-Trigger für Reels**: "Schick's dem, der das nie löst" (Sends sind auf IG das stärkste Signal).
+9. **Untertitel Wort-für-Wort** (Test ab nächster Produktion), große Schrift, Schlüsselwörter gelb, im sicheren Bereich.
+10. **Serie statt Einzelstück:** "Teil 2", "Fall #3", "Level 4" – Serien holen Leute zurück und funktionieren nachweislich ("QUEM ESTÁ MENTINDO? parte 2": 16,7 M).
+
+## 3. Kommentar-Maschine
+- Im Video: konkrete Mini-Aufgabe statt "kommentiere": "Schreib nur die Zahl", "Schreib A oder B", "Schreib den Namen des Lügners".
+- Erster Kommentar (angeheftet, vor Veröffentlichung): eine Frage zu einem konkreten Moment ("Hast du die 2. Spur gesehen? 👀") – nicht die Lösung.
+- Lager-Bildung: "Die Schlauen hier ⬇️" / "Aquí los inteligentes" / "Só os gênios aqui" als angehefteter Kommentar – Leute antworten darunter (ES-Video mit 306K Kommentaren lebt davon).
+- Antworten auf Kommentare (Diyar-Regel): Leute zurückholen – Wette aufs nächste Rätsel, Gegenfrage, Stammgäste erkennen, bei falscher Antwort nur Tipp.
+- Erste 60 Minuten nach Upload: Kommentare schnell beantworten (Kommentar-Tempo in Stunde 1 zählt auf TikTok).
+- Kein Rage-Bait, keine absichtlich falschen Fakten, kein Fake-Cliffhanger – Reibung ja, Täuschung nein.
+
+## 4. Formate (nach Potenzial)
+| Format | Länge | Warum | Vorbild (Views) |
+|---|---|---|---|
+| **Blitz-Trickfrage** (Herr Brandt fragt Opa/Kind, 1 Frage, Pointe) | 12–20 s | Höchste Views weltweit, Loop-fähig | Trickfrage Vater/Sohn 81,6 M; Bruder 61,3 M |
+| **"Nur X % schaffen das"** (1 Bild-Rätsel, klare Zahl als Antwort) | 15–30 s | Ego-Hook + Zahl-Kommentare | "HOW SMART ARE YOU? 99% FAIL" 34 M |
+| **5 Prüfungen / Level-Test** (Serie, 2×/Woche) | 45–75 s | Unser bester Hit; Level-Zähler hält | Eigene PT 51K; "Only a Genius…" 52,7 M |
+| **Wer lügt? (Kurz, 3 Aussagen)** | 15–25 s | Streit, Namen als Antwort | PT "Quem está mentindo parte 2" 16,7 M |
+| **Paradox-Rätsel** (fehlender Euro, Wahrscheinlichkeit) | 40–55 s | Erklär-Threads, Streit | Missing Dollar 31,4 M |
+| **Krimi-Fall in 30 s** (Brandt, 1 Spur) | 30–45 s | Unsere Marke, Buch-Brücke | murder mystery 16,5 M / 178K Kommentare |
+| **Optische Täuschung / Wahrnehmungstest** | 15–40 s | Sehr hohe Views, sprachunabhängig | 1–100 Illusions 39,1 M |
+| **Wortspiel/Buchstaben-Trick** (DE-Version!) | 20–40 s | "Schreib KATZE mit 2 Buchstaben" | Spell CANDY 34 M |
+| **Fall aus dem Buch** | 30–45 s | Buchverkauf | – |
+
+## 5. Plattform-Feinheiten
+- **TikTok:** Text-Hook im ersten Frame, Titel mit Suchbegriff ("Rätsel", "Logikrätsel"), Upload wenn Follower aktiv; Kommentare in Stunde 1 beantworten.
+- **YouTube Shorts:** Titel ≤ 26 Zeichen + Frage ("Wer lügt hier?"), erster Frame = Thumbnail; Loop wichtiger als überall sonst (jede Wiederholung zählt als View).
+- **Instagram Reels:** Teilen-Trigger ("Schick's dem…"), Trial Reels für neue Formate testen, Cover mit Frage.
+- **Facebook Reels:** gleiche Datei, kein Extra-Aufwand.
+
+## 6. Messen & Lernen (jede Tagesrunde)
+- Pro Video: Views nach 24 h, Abschlussrate (TikTok), Retention (IG), Kommentare pro 1.000 Views, Shares/Sends.
+- Ziel-Werte: Wegwischen < 30 % · Retention > 65 % (unter 30 s) · Kommentare > 5 pro 1.000 Views · Shares > 3 pro 1.000 Views.
+- Ein Test = eine Variable (z. B. nur Länge oder nur Untertitel), 3–4 Tage, dann entscheiden.
+
+## 7. Nachbau-Liste KW50 (eigene Rätsel, eigener Look – keine Kopien)
+1. Blitz: "Ein Mann ist 20 Jahre alt, hatte aber erst 5 Geburtstage" (29. Feb.) – Brandt fragt Opa. 15 s.
+2. Blitz: "Was gehört dir, aber andere benutzen es öfter?" ✔ (läuft So) → Folgeteil "Trickfrage #2".
+3. "Nur 3 % schaffen das": Streichholz-Gleichung (1 Hölzchen umlegen) – Zahl als Antwort.
+4. "Schreib ACHT mit nur 2 Strichen" / Buchstaben-Trick (DE-Wortspiel, pro Sprache eigenes Wort).
+5. Paradox: "Der fehlende Euro" (Hotel, 3 Freunde, 30 €) in Brandt-Optik, Streit-Garantie.
+6. Wer lügt? Kurz: 3 Kinder, 3 Sätze, Schneespur – 20 s, "Schreib den Namen".
+7. Krimi in 30 s: Eiswürfel-Gift (eigene Variante: Punsch auf dem Weihnachtsmarkt), Lösung im Video.
+8. Optischer Test: "Welche Linie ist länger?" + 4 Level (Wahrnehmungs-Prüfungen) – sprachunabhängig.
+9. 5 Prüfungen #2 (Fragen stehen in BACKLOG_KW50.md) – Montag.
+10. 5 Prüfungen #3 – Donnerstag (neuer Fragen-Pool).
+11. "Kinder lösen das in 5 Sekunden": Muster-Folge mit Bildern (Parkplatz-Prinzip, neue Mechanik).
+12. Split Brain: 2 Hütchenspiele gleichzeitig (aus BACKLOG), Doppeltipp-Gag.
+13. Zahlenraten 1–1000 mit Ja/Nein-Fragen (BACKLOG) – Level-Zähler.
+14. Giftflaschen-Rätsel (1000 Flaschen, 10 Teststreifen) – Mathe-Paradox, ES+PT zuerst.
+15. "Wer war's? 15 Sekunden" – neue Serie, 3 Verdächtige, 1 Spur.
+16. Fall aus dem Buch #1 (Buch-Look) mit Buch-Hinweis am Ende.
+17. Weihnachts-Rätsel: "Wie viele Geschenke liegen unter dem Baum?" (Bilderzählen mit Falle).
+
+## Quellen (Recherche 04.12.)
+- dataslayer.ai – YouTube Algorithm 2026 (Retention-Schwellen 65 %/50 %)
+- fastlane.ai, kineclip.com, vexub.com, likes.io, clipiq.pro – Shorts-Algorithmus 2026 (Wegwisch-Rate, Testpublikum)
+- socialync.io – Bildwechsel < 4 s
+- Hootsuite, Sendible, socialpilot.co, eclincher.com – TikTok-Rankingsignale 2026
+- Buffer, Sprout Social, socialpilot.co, socialmediatoday.com – Instagram (Mosseri: Sends pro Reichweite)
+- dev.to "Hook Engineering" – Entscheidung in 1,4–2,3 s
+- vidiq.com – Loops (Jake Fellman ~187 % angesehene Dauer)
+- blog.youtube – Jake Fellman 11 Tipps; Rick Smith Jr. (Titel < 26 Zeichen)
+- saturaai.com, influencers-time.com – Kommentar-Strategien und Grenzen
