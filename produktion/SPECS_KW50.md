@@ -39,3 +39,11 @@ Bauplan muss neu geschrieben werden (Pruef.tsx verloren) → anhand der 4 Origin
 
 ## Reihenfolge (Vorschlag)
 Mo: 5 Prüfungen #2 (alle 4) + Blitz T2 · Di: Wer lügt 20 s + Blitz T3 · Mi: Seil um die Erde + Blitz T4 · Do: 5 Prüfungen #3 + Blitz T5 · Fr: Wahrnehmungs-Test + Blitz T6.
+
+## F) „Das kann nicht sein!“-Paradoxe für DE (aus DE-Markt-Analyse 04.12. 22:00) – je 50–70 s, Brandt erklärt mit Animation
+1. **Papier bis zum Mond:** Wie oft musst du ein Blatt (0,1 mm) falten, damit es bis zum Mond reicht? A) 1 Million B) 42. Lösung 42: 0,1 mm · 2^42 ≈ 440.000 km > 384.400 km ✔ (Hinweis im Video: rein theoretisch, praktisch geht's nur ~7×).
+2. **Seil um die Erde** (siehe B).
+3. **0,999… = 1?** Ja: 1/3 = 0,333…, mal 3 → 0,999… = 1 ✔ – Streit-Garantie in den Kommentaren.
+4. **Kürzester Flug Frankfurt → Los Angeles führt über Grönland** – auf der Karte gekrümmt, auf dem Globus gerade (Großkreis) ✔.
+5. **Figuren-Fangfrage:** Brandt fragt Opa „Wie viele Tiere passen in eine leere Kiste? – Eins, danach ist sie nicht mehr leer.“ Opa fällt rein (Reaktion), Zuschauer soll es besser wissen. Vorher gegen Dublettenliste prüfen.
+Nur DE/EN zuerst (KZ/RT), ES/PT bleiben bei 5 Prüfungen.
