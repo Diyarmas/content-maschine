@@ -23,3 +23,4 @@
 - Laterale „Was ist passiert?“-Rätsel weiter schwach (Goldfisch 126/276, Ballon 201/278) -> Regel max. 1/Woche bestätigt.
 - Starke IG-Kommentartreiber: Wer-lügt mit 1/2/3, klare Zahl-/Entweder-oder-Fragen (Hilbert 89 K., Fluss 82, Papagei 78, Hüte 73, Löffel 71, Monster-See 50).
 - Wettbewerber zeigen Lösung im Video (wie wir); Folgen-Köder-Quiz ohne Lösung erreicht viel (rtselwissen 46K) – unser Quiz-Test „3 Fangfragen“ mit Lösung passt.
+- 04.12.: Multi-Prüfungs-Quiz mit „schreib dein Ergebnis/Emoji in die Kommentare“ zündet in PT/ES extrem (51k/13k TikTok-Views, 500–1000 Kommentare). Format „5 Prüfungen“ fortsetzen, Kommentar-Aufforderung früh und konkret.
