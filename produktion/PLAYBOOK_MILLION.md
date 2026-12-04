@@ -35,6 +35,11 @@ Grundlage: YouTube-Deep-Screen (produktion/trends/yt_deep_2026-12-04.md), eigene
 - **Seh-Tests / optische Täuschungen sind riesig:** „Não pisque! – Ilusão de óptica“ 14,1 Mio, „Será que sua visão está perfeita?“ 6,7 Mio, „Teste de visão nível impossível“ 5,9 Mio (74 s), Lápis-Illusion 7,1 Mio. → Neue PT/ES-Folge „Teste de visão / Prueba de vista“: 5 Level (anderer Farbton finden, versteckte Zahl, kleiner werdender Text, Täuschung, Finale) – sprachunabhängig, auch für DE/EN testbar.
 - Humor-Quiz mit Personen („Brincadeira das perguntas e respostas“ 6,0 Mio) zeigt: Lachen + Mitraten.
 
+## 0e. ES- und EN-Markt (Screen 04.12. 22:20) – gleiches Muster überall: Augen-/Körper-Tests + Paradoxe
+- ES: optische Täuschungen dominieren (52 Mio, 21 Mio, 17 Mio, 14 Mio), Körper-Tests „¿Tienes visión nocturna?“ 13 Mio, „¿Tiene usted un punto ciego?“ 8,3 Mio.
+- EN (nur Videos seit 06/2025): Zack D. Films „Dominant Eye Test“ 31,7 Mio, „Coastline Paradox“ 35,2 Mio, „Effort Paradox“ 23,9 Mio; „Close one eye and watch it come out of your screen“ 30,3 Mio; „Handwriting Personality Test“ 14,4 Mio.
+- **Fazit über alle 4 Märkte:** Was am meisten zieht, ist etwas, das der Zuschauer **sofort am eigenen Körper ausprobiert** (Auge zu, Handy näher, Daumen hoch) oder ein „Das kann nicht sein“-Paradox. Reine Logikrätsel sind die Ausnahme. → Neue Folge „5 Seh-Tests“ gebaut (Farbfeld, blinder Fleck, Ampel, Rubin-Vase, rotierende Schlangen). Nächste Kandidaten: Dominantes-Auge-Test, Nachbild-Test (10 s starren → Farbe sehen), Küstenlinien-Paradox, Papier bis zum Mond.
+
 ## 1. Wie die Algorithmen 2026 entscheiden (Kurzfassung)
 **YouTube Shorts**
 - Jedes Short geht erst an ein kleines Testpublikum (ca. 50–150 Zuschauer), dann in größeren Stufen weiter, wenn die Werte stimmen.
