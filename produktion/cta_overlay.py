@@ -16,7 +16,7 @@ TXT = {
     "EN_TT": ("Only smart people get this", "Comment your answer before it drops!", "Smart enough to solve it?", "Prove it: hit save!"),
     "ES_TT": ("Solo los listos lo resuelven", "¡Comenta tu respuesta antes de verla!", "¿Fuiste lo bastante listo?", "¡Demuéstralo: guárdalo!"),
     "FR_TT": ("Seuls les malins trouvent", "Écris ta réponse avant la solution !", "Assez malin pour trouver ?", "Prouve-le : enregistre !"),
-    "PT_TT": ("Só gente esperta resolve", "Comenta sua resposta antes de ver!", "Foi esperto o bastante?", "Prova: salva o vídeo!"),
+    "PT_TT": ("Só gente esperta resolve", "Comenta a tua resposta antes de ver!", "Foste esperto o suficiente?", "Prova: guarda o vídeo!"),
 }
 N, Y, R, W = (29, 37, 64), (255, 201, 60), (228, 87, 46), (255, 255, 255)
 FONT = os.path.expanduser("~/.fonts/Fredoka.ttf")
@@ -72,7 +72,7 @@ def main(src, dst, lang):
     s1 = badge(a, b, "bubble" if lang.endswith("_TT") else "heart", "/tmp/cta_mid.png")
     s2 = badge(c, e, "bookmark", "/tmp/cta_end.png")
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src]).decode())
-    m0 = round(dur * .30, 2); m1 = m0 + 3.0
+    m0 = round(float(os.environ.get('CTA_MID', dur * .30)), 2); m1 = m0 + 3.0
     e0 = round(dur - 4.0, 2)
     y = int(os.environ.get("CTA_Y", 500))
     def pop(t0, t1):

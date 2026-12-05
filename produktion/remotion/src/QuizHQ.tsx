@@ -2,12 +2,21 @@ import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,PB,FONT,sents,countdown,stamp,fig,flash,vign} from './kit';
 import Q1D from './w_quiz1_de.json'; import Q1E from './w_quiz1_en.json'; import Q1S from './w_quiz1_es.json'; import Q1P from './w_quiz1_pt.json';
-import Q1F from './w_quiz1_fr.json'; import Q2F from './w_quiz2_fr.json';
+import Q1F from './w_quiz1_fr.json';
+import Q3D from './w_quiz3_de.json'; import Q3E from './w_quiz3_en.json'; import Q3S from './w_quiz3_es.json'; import Q3P from './w_quiz3_pt.json'; import Q2F from './w_quiz2_fr.json';
 import Q2D from './w_quiz2_de.json'; import Q2E from './w_quiz2_en.json'; import Q2S from './w_quiz2_es.json'; import Q2P from './w_quiz2_pt.json';
 // „3 Fangfragen“: pro Frage Satzindizes {s:Start(„Frage 1“), q:[Fragesätze], cd:[3,2,1], a:Antwort, x:Erklärung}; Outro o:[...]
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
 type Q={s:number;q:number[];cd:number[];a:number;x:number;txt:string;ans:string;exp:string};
 const EP:any={
+ '3de':{W:Q3D,xmas:1,title:'3 WEIHNACHTS-FANGFRAGEN',sub:'NUR 5 % SCHAFFEN ALLE',lbl:'FRAGE',sol:'RICHTIG:',end:['WIE VIELE','HATTEST DU?'],endS:'0 · 1 · 2 · 3 👇',name:'KOMMISSAR BRANDT',
+  Q:[{s:1,q:[2,3,4,5],cd:[6,7,8],a:9,x:10,txt:'Der Weihnachtsmann baut ein Haus. Alle vier Seiten zeigen nach Süden. Ein Bär läuft vorbei. Welche Farbe hat er?',ans:'WEISS',exp:'Das Haus steht am Nordpol.'},{s:11,q:[12,13,14],cd:[15,16,17],a:18,x:19,txt:'Auf dem Teller liegen 5 Plätzchen. Du nimmst 3 weg. Wie viele hast du?',ans:'DU HAST 3',exp:'Die 3, die du genommen hast.'},{s:20,q:[21,22,23],cd:[24,25,26],a:27,x:28,txt:'Der Weihnachtsexpress ist ein Elektrozug. Er fährt nach Norden, der Wind weht nach Süden. Wohin zieht der Rauch?',ans:'NIRGENDWOHIN',exp:'Ein Elektrozug macht keinen Rauch.'}],o:29},
+ '3en':{W:Q3E,xmas:1,title:'3 CHRISTMAS TRICK QUESTIONS',sub:'ONLY 5% GET ALL 3',lbl:'QUESTION',sol:'ANSWER:',end:['HOW MANY','DID YOU GET?'],endS:'0 · 1 · 2 · 3 👇',name:'INSPECTOR BRADLEY',
+  Q:[{s:1,q:[2,3,4,5],cd:[6,7,8],a:9,x:10,txt:'Santa builds a house. All four sides face south. A bear walks past. What color is the bear?',ans:'WHITE',exp:'The house is at the North Pole.'},{s:11,q:[12,13,14],cd:[15,16,17],a:18,x:19,txt:'There are 5 cookies on the plate. You take away 3. How many do you have?',ans:'YOU HAVE 3',exp:'The 3 you took.'},{s:20,q:[21,22,23],cd:[24,25,26],a:27,x:28,txt:'The Christmas Express is an electric train. It goes north, the wind blows south. Which way does the smoke go?',ans:'NOWHERE',exp:'An electric train makes no smoke.'}],o:29},
+ '3es':{W:Q3S,xmas:1,title:'3 PREGUNTAS TRAMPA DE NAVIDAD',sub:'SOLO EL 5 % ACIERTA TODAS',lbl:'PREGUNTA',sol:'RESPUESTA:',end:['¿CUÁNTAS','ACERTASTE?'],endS:'0 · 1 · 2 · 3 👇',name:'INSPECTOR BERMÚDEZ',
+  Q:[{s:1,q:[2,3,4,5],cd:[6,7,8],a:9,x:10,txt:'Papá Noel se construye una casa. Las cuatro paredes miran al sur. Pasa un oso. ¿De qué color es?',ans:'BLANCO',exp:'La casa está en el Polo Norte.'},{s:11,q:[12,13,14],cd:[15,16,17],a:18,x:19,txt:'En el plato hay 5 galletas. Te llevas 3. ¿Cuántas tienes tú?',ans:'TIENES 3',exp:'Las 3 que te llevaste.'},{s:20,q:[21,22,23],cd:[24,25,26],a:27,x:28,txt:'El Expreso de Navidad es un tren eléctrico. Va al norte y el viento sopla al sur. ¿Hacia dónde va el humo?',ans:'A NINGUNA PARTE',exp:'Un tren eléctrico no echa humo.'}],o:29},
+ '3pt':{W:Q3P,xmas:1,title:'3 PERGUNTAS RASTEIRA DE NATAL',sub:'SÓ 5 % ACERTAM TODAS',lbl:'PERGUNTA',sol:'RESPOSTA:',end:['QUANTAS','ACERTASTE?'],endS:'0 · 1 · 2 · 3 👇',name:'INSPETOR BARBOSA',
+  Q:[{s:1,q:[2,3,4,5],cd:[6,7,8],a:9,x:10,txt:'O Pai Natal constrói uma casa. As quatro paredes estão viradas para sul. Passa um urso. De que cor é?',ans:'BRANCO',exp:'A casa fica no Polo Norte.'},{s:11,q:[12,13,14],cd:[15,16,17],a:18,x:19,txt:'No prato há 5 bolachas. Tu tiras 3. Quantas tens tu?',ans:'TENS 3',exp:'As 3 que tiraste.'},{s:20,q:[21,22,23],cd:[24,25,26],a:27,x:28,txt:'O Expresso de Natal é um comboio elétrico. Vai para norte e o vento sopra para sul. Para onde vai o fumo?',ans:'PARA LADO NENHUM',exp:'Um comboio elétrico não faz fumo.'}],o:29},
  '1de':{W:Q1D,title:'3 FANGFRAGEN',sub:'NUR 5 % SCHAFFEN ALLE',lbl:'FRAGE',sol:'RICHTIG:',end:['WIE VIELE','HATTEST DU?'],endS:'0 · 1 · 2 · 3 👇',name:'KOMMISSAR BRANDT',
   Q:[{s:1,q:[2,3,4],cd:[5,6,7],a:8,x:9,txt:'Ein Bauer hat 17 Schafe. Alle bis auf 9 sterben. Wie viele bleiben übrig?',ans:'9 SCHAFE',exp:'„Alle bis auf 9“ – 9 leben noch.'},
      {s:10,q:[11],cd:[12,13,14],a:15,x:16,txt:'Wie viele Tiere jeder Art nahm Mose mit auf die Arche?',ans:'KEIN EINZIGES',exp:'Mit der Arche war Noah unterwegs, nicht Mose.'},
@@ -65,6 +74,8 @@ const QuizHQ:React.FC<{ep:string}>=({ep})=>{
     <path d="M0 1420 Q540 1360 1080 1420 V1920 H0Z" fill="url(#floor)"/>
     <ellipse cx={540} cy={1500} rx={520} ry={70} fill="#fff" opacity={.08} filter="url(#bl12)"/>
     {[...Array(22)].map((_,i)=><g key={'m'+i}><circle cx={70+i*45} cy={1425-Math.sin(i/21*Math.PI)*58} r={9} fill={(Math.floor(t*4)+i)%3===0?'#ffe9a0':'#a88a3a'} stroke="#2a1a05" strokeWidth={2}/></g>)}
+    {X.xmas&&[...Array(60)].map((_,i)=>{const sp=40+(i*37)%60;const y=((i*211)+t*sp)%1980-40;const x=(i*149)%1080+Math.sin(t*.8+i)*24;return <circle key={'sn'+i} cx={x} cy={y} r={4+(i%4)*2.5} fill="#fff" opacity={.55+.3*((i%3)/2)}/>})}
+    {X.xmas&&[...Array(14)].map((_,i)=><g key={'gl'+i}><path d={`M${i*80-10} ${40+Math.sin(i*.9)*8} q40 40 80 0`} stroke="#1f7a3a" strokeWidth={16} fill="none"/><circle cx={i*80+30} cy={62} r={11} fill={['#e63946','#ffd166','#4cc9f0'][i%3]} opacity={(Math.floor(t*3)+i)%2?1:.45}/></g>)}
     {/* Fortschritt */}
     {[0,1,2].map(i=>{const ok=done(i);const act=cur===i&&!outro;return <g key={i} transform={`translate(${400+i*140} 1330)`}><circle r={52} fill={ok?G:act?Y:'#33507a'} stroke={N} strokeWidth={7}/><text y={20} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={56} fill={ok?'#fff':N}>{ok?'✓':i+1}</text></g>;})}
     <ellipse cx={190} cy={1860} rx={150} ry={26} fill="#000" opacity={.4}/>
@@ -90,6 +101,10 @@ const QuizHQ:React.FC<{ep:string}>=({ep})=>{
      <div style={{marginTop:40,display:'inline-block',background:C,color:N,fontFamily:FONT,fontWeight:700,fontSize:70,padding:'14px 40px',borderRadius:26,border:`8px solid ${N}`}}>{X.endS}</div></div>}
   </AbsoluteFill>;
 };
+export const QuizHQ3DE:React.FC=()=><QuizHQ ep="3de"/>;
+export const QuizHQ3EN:React.FC=()=><QuizHQ ep="3en"/>;
+export const QuizHQ3ES:React.FC=()=><QuizHQ ep="3es"/>;
+export const QuizHQ3PT:React.FC=()=><QuizHQ ep="3pt"/>;
 export const QuizHQ1DE:React.FC=()=><QuizHQ ep="1de"/>;
 export const QuizHQ1EN:React.FC=()=><QuizHQ ep="1en"/>;
 export const QuizHQ1ES:React.FC=()=><QuizHQ ep="1es"/>;
