@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knobelzeit Live-Bühne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: verspielte Quiz-Show, laut und klar lesbar auf dem Handy
+   IDEA: die Bühne einer Rätsel-Show im Knobelzeit-Look (Herr Brandt moderiert)
+   PICTURE: 9:16-Bühne mit großer Rätselkarte, Timer-Ring und Bestenliste
+   COLOUR and TYPE: Creme, Gelb, Navy, Rot, Türkis; Fredoka
+   LAYOUT: links die Bühne zum Abfilmen, rechts die Regie */
+:root{color-scheme:light dark;--bg:light-dark(#e9e1cf,#14182b);--ink:light-dark(#1d2540,#eef0f7);--panel:light-dark(#fffaf0,#1e2438);--line:light-dark(#d6cbb3,#2f3753)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Fredoka,system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;padding:20px max(3vw,14px);align-items:start}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}}
+.stage{--N:#1d2540;--Y:#ffc93c;--R:#e4572e;--T:#2a9d8f;--C:#f3ead8;position:relative;aspect-ratio:9/16;height:min(92vh,1000px);max-width:100%;background:radial-gradient(120% 70% at 50% 0%,#2b3563 0%,#1d2540 60%,#141a33 100%);border-radius:22px;overflow:hidden;color:#fff;box-shadow:0 18px 50px rgba(0,0,0,.35);container-type:inline-size;margin-inline:auto}
+@media(max-width:900px){.stage{height:auto;width:100%}}
+.rays{position:absolute;inset:-30%;background:repeating-conic-gradient(from 0deg at 50% 38%,rgba(255,201,60,.07) 0 8deg,transparent 8deg 16deg);animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.top{position:absolute;left:5cqw;right:5cqw;top:4cqw;display:flex;justify-content:space-between;align-items:center;gap:3cqw}
+.pill{background:var(--Y);color:var(--N);border:.8cqw solid var(--N);border-radius:99px;padding:1cqw 3.5cqw;font-weight:700;font-size:4.2cqw;white-space:nowrap}
+.live{background:var(--R);color:#fff;border-color:#fff}
+.live::before{content:"";display:inline-block;width:2.4cqw;height:2.4cqw;border-radius:50%;background:#fff;margin-right:1.6cqw;vertical-align:.2cqw;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.25}}
+.count{font-weight:600;font-size:4.2cqw;opacity:.85;white-space:nowrap}
+.card{position:absolute;left:6cqw;right:6cqw;top:19cqw;background:var(--C);color:var(--N);border:1.2cqw solid var(--N);border-radius:5cqw;padding:6cqw 6cqw 7cqw;box-shadow:0 2cqw 0 #0e1430;transform:rotate(-1.2deg)}
+.kind{display:inline-block;background:var(--T);color:#fff;border-radius:99px;padding:.6cqw 3cqw;font-weight:600;font-size:3.6cqw;margin-bottom:3cqw}
+.q{font-weight:700;font-size:7.4cqw;line-height:1.15;text-wrap:balance}
+.q.long{font-size:6cqw}
+.ask{position:absolute;left:0;right:0;top:calc(19cqw + var(--ch,60cqw) + 6cqw);text-align:center;font-weight:700;font-size:5.2cqw;color:var(--Y)}
+.ring{position:absolute;left:50%;transform:translateX(-50%);bottom:52cqw;width:32cqw;height:32cqw}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .num{position:absolute;inset:0;display:grid;place-items:center;font-weight:700;font-size:13cqw;color:#fff}
+.ring.hot .num{color:var(--R)}
+.ans{position:absolute;left:8cqw;right:8cqw;bottom:46cqw;background:var(--T);border:1cqw solid #fff;border-radius:4cqw;padding:4cqw 5cqw;text-align:center;transform:rotate(1.5deg) scale(.6);opacity:0;transition:transform .35s cubic-bezier(.3,1.6,.5,1),opacity .2s}
+.ans.on{transform:rotate(1.5deg) scale(1);opacity:1}
+.ans b{display:block;font-size:8cqw;line-height:1.1}
+.ans span{display:block;font-size:4.3cqw;opacity:.95;margin-top:1.5cqw}
+.board{position:absolute;left:6cqw;right:6cqw;bottom:5cqw;background:rgba(255,255,255,.08);border:.6cqw solid rgba(255,255,255,.25);border-radius:4cqw;padding:3cqw 4cqw}
+.board h3{margin:0 0 1.5cqw;font-size:4.4cqw;color:var(--Y)}
+.board ol{margin:0;padding:0;list-style:none;display:grid;gap:1cqw}
+.board li{display:flex;justify-content:space-between;font-size:4.4cqw;font-weight:600}
+.board li span:last-child{color:var(--Y)}
+.firsts{position:absolute;left:8cqw;right:8cqw;bottom:38cqw;text-align:center;font-size:4.2cqw;font-weight:600;color:#fff;opacity:0}
+.firsts.on{opacity:1}
+.full{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10cqw;gap:4cqw}
+.full.on{display:flex}
+.full h2{margin:0;font-size:11cqw;line-height:1.05;color:var(--Y)}
+.full p{margin:0;font-size:5.4cqw;font-weight:500}
+.book{width:44cqw;aspect-ratio:3/4;background:var(--Y);border:1.2cqw solid #fff;border-radius:2cqw;display:grid;place-items:center;color:var(--N);font-weight:700;font-size:7cqw;line-height:1;transform:rotate(-4deg);box-shadow:0 3cqw 0 rgba(0,0,0,.3)}
+.book small{display:block;font-size:3.4cqw;font-weight:600;margin-top:2cqw}
+</style>
+<div class="wrap">
+<section class="stage" id="stage" aria-label="Bühne">
+  <div class="rays"></div>
+  <div class="top"><span class="pill live">LIVE</span><span class="pill">KNOBELZEIT</span><span class="count" id="count"></span></div>
+  <div class="card" id="card"><span class="kind" id="kind"></span><div class="q" id="q"></div></div>
+  <div class="ask" id="ask">Schreib deine Antwort in den Chat!</div>
+  <div class="ring" id="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="9"/><circle id="arc" cx="50" cy="50" r="44" fill="none" stroke="#ffc93c" stroke-width="9" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="0"/></svg><div class="num" id="num"></div></div>
+  <div class="ans" id="ans"><b id="aT"></b><span id="aX"></span></div>
+  <div class="firsts" id="firsts"></div>
+  <div class="board"><h3>Bestenliste · Top 3</h3><ol id="top"></ol></div>
+  <div class="full" id="pause"><h2>Gleich geht's weiter</h2><p>Schreib „🧠“ in den Chat, wenn du bereit bist!</p></div>
+  <div class="full" id="end"><h2>Danke fürs Mitknobeln!</h2><div class="book">KNOBEL<br>ZEIT<small>67 Krimi- &amp; Logikrätsel</small></div><p>Alle Fälle von Herrn Brandt gibt's im Buch.</p></div>
+</section>
+<style>
+.ctl{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:16px}
+.ctl h1{margin:0;font-size:28px;line-height:1.1}
+.ctl p{margin:0;font-size:14px;opacity:.8}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button,input,select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:light-dark(#fff,#262d45);color:var(--ink);padding:0 14px}
+button{cursor:pointer;font-weight:600}
+button.go{background:#ffc93c;color:#1d2540;border-color:#1d2540}
+button.rv{background:#2a9d8f;color:#fff;border-color:#2a9d8f}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e4572e;outline-offset:2px}
+kbd{font:600 12px Fredoka;border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+.note{font-size:14px;background:light-dark(#fff3cf,#2b2a1f);border-radius:10px;padding:10px 12px}
+.list{max-height:260px;overflow:auto;border:1px solid var(--line);border-radius:10px}
+.list button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;font-weight:500;min-height:40px}
+.list button.cur{background:#ffc93c;color:#1d2540}
+.sc{display:grid;gap:6px}
+.sc div{display:flex;justify-content:space-between;align-items:center;gap:8px}
+</style>
+<aside class="ctl" aria-label="Regie">
+  <h1>Regie</h1>
+  <p>Fang nur die Bühne links ab (Fenster- oder Bereichsaufnahme im Streaming-Programm). Sprich selbst live: TikTok erlaubt im LIVE keine KI-Stimme und keine Aufnahmen.</p>
+  <div class="row"><button id="prev">← Zurück</button><button class="go" id="start">▶ Timer</button><button class="rv" id="reveal">Auflösen</button><button id="next">Weiter →</button></div>
+  <div class="row"><label>Sekunden <select id="secs"><option>20</option><option selected>30</option><option>45</option><option>60</option></select></label><button id="bPause">Pause-Folie</button><button id="bEnd">Schluss-Folie</button></div>
+  <p>Tasten: <kbd>Leertaste</kbd> Timer · <kbd>A</kbd> Auflösen · <kbd>→</kbd>/<kbd>←</kbd> Rätsel · <kbd>P</kbd> Pause · <kbd>E</kbd> Schluss</p>
+  <form id="addf" class="row"><input id="who" placeholder="Name aus dem Chat" aria-label="Name" autocomplete="off" style="flex:1"><button class="go" type="submit">+1 richtig</button></form>
+  <div class="note">Die ersten drei richtigen Namen pro Rätsel erscheinen bei der Auflösung. Jeder Treffer gibt einen Punkt für die Bestenliste.</div>
+  <div><b>Punkte</b><div class="sc" id="sc"></div><div class="row" style="margin-top:8px"><button id="reset">Punkte zurücksetzen</button></div></div>
+  <div><b>Rätsel-Ablauf</b><div class="list" id="list"></div></div>
+</aside>
+</div>
+<script>
+{
+const R=[
+['Scherzfrage','Je mehr du davon wegnimmst, desto größer wird es. Was ist es?','Ein Loch','Jede Schaufel Erde macht es größer.'],
+['Scherzfrage','Was wird nasser, je mehr es trocknet?','Ein Handtuch','Es trocknet dich – und wird dabei nass.'],
+['Fangfrage','Ein Hahn legt ein Ei genau auf die Dachspitze. Auf welche Seite rollt es?','Auf gar keine','Hähne legen keine Eier.'],
+['Fangfrage','Wie viele Stücke Kuchen kannst du auf nüchternen Magen essen?','Eins','Danach ist dein Magen nicht mehr nüchtern.'],
+['Scherzfrage','Was reist um die ganze Welt und bleibt dabei immer in seiner Ecke?','Eine Briefmarke','Sie klebt in der Ecke des Briefs.'],
+['Rätsel','Ich habe Städte ohne Häuser, Wälder ohne Bäume und Meere ohne Fische. Was bin ich?','Eine Landkarte','Alles nur aufgemalt.'],
+['Fangfrage','Welches Wort schreibt jeder falsch?','„falsch“','Das Wort „falsch“ wird immer f-a-l-s-c-h geschrieben.'],
+['Scherzfrage','Was hat einen Hals, aber keinen Kopf?','Eine Flasche','Der Flaschenhals.'],
+['Rätsel','Wenn du mich hast, willst du mich teilen. Wenn du mich teilst, habe ich mich in Luft aufgelöst. Was bin ich?','Ein Geheimnis','Einmal erzählt, ist es keins mehr.'],
+['Muster','Wie geht es weiter? M, D, M, D, F, S, …','S','Die Wochentage: Montag bis Sonntag.'],
+['Fangfrage','Ein Mann schiebt sein Auto bis vor ein Hotel und ist sofort pleite. Was ist passiert?','Er spielt Monopoly','Die Straße mit Hotel gehört jemand anderem.'],
+['Fangfrage','Wie hält es ein Mensch acht Tage lang ohne Schlaf aus?','Er schläft nachts','Ohne Schlaf am Tag – nachts schläft er ganz normal.'],
+['Klassiker','Was geht morgens auf vier Beinen, mittags auf zwei und abends auf drei?','Der Mensch','Krabbeln, laufen, im Alter mit Stock.'],
+['Fangfrage','Marias Mutter hat vier Kinder: Januar, Februar und März. Wie heißt das vierte Kind?','Maria','Es steht schon in der Frage.'],
+['Scherzfrage','Was hört alles, sagt aber nie etwas?','Das Ohr','Es hört nur zu.'],
+['Fangfrage','Ein E-Zug fährt nach Norden, der Wind weht nach Süden. In welche Richtung zieht der Rauch?','Gar keine','Ein Elektrozug raucht nicht.'],
+['Rätsel','Was ist immer vor dir, aber du kannst es nie sehen?','Die Zukunft','Sie liegt immer vor dir.'],
+['Scherzfrage','Was kannst du fangen, aber nie werfen?','Eine Erkältung','Den Schnupfen fängt man sich ein.'],
+['Logik','Zwei Väter und zwei Söhne fangen drei Fische. Jeder bekommt genau einen. Wie geht das?','Es sind nur drei Personen','Großvater, Vater und Sohn.'],
+['Scherzfrage','Was muss zerbrochen werden, bevor man es benutzen kann?','Ein Ei','Erst aufschlagen, dann braten.'],
+['Rätsel','Ich bin leicht wie eine Feder, aber selbst der stärkste Mensch kann mich keine fünf Minuten halten. Was bin ich?','Der Atem','Luft anhalten klappt nicht lange.'],
+['Scherzfrage','Was hat ein Auge, kann aber nicht sehen?','Eine Nadel','Das Nadelöhr.'],
+['Fangfrage','Ein Mädchen fällt von einer 10-Meter-Leiter und verletzt sich nicht. Wie geht das?','Sie stand auf der untersten Sprosse','Nicht die Höhe der Leiter zählt.'],
+['Wortspiel','Welches Boot heißt vorwärts und rückwärts gleich?','Das Kajak','K-A-J-A-K von beiden Seiten.'],
+['Wortspiel','Es kommt einmal in jeder Minute vor, zweimal in jedem Moment, aber nie in tausend Jahren. Was ist es?','Der Buchstabe M','Minute: ein M, Moment: zwei M, tausend Jahre: keins.'],
+['Rätsel','Was ist sofort zu Ende, sobald du seinen Namen sagst?','Die Stille','Sobald du „Stille“ sagst, ist sie vorbei.'],
+['Rätsel','Je mehr davon da ist, desto weniger siehst du. Was ist es?','Die Dunkelheit','Mehr Dunkel, weniger Sicht.'],
+['Scherzfrage','Was hat Blätter, ist aber kein Baum?','Ein Buch','Zum Beispiel das Knobelzeit-Buch.'],
+['Logik','Tom ist größer als Lea. Lea ist größer als Ben. Wer ist am kleinsten?','Ben','Tom > Lea > Ben.'],
+['Meister-Rätsel','Ein Mann zeigt auf ein Foto: „Geschwister habe ich keine, aber der Vater dieses Mannes ist der Sohn meines Vaters.“ Wen zeigt das Foto?','Seinen Sohn','„Der Sohn meines Vaters“ ist er selbst – also ist er der Vater des Mannes auf dem Foto.']
+];
+const $=id=>document.getElementById(id);
+let i=0,left=0,tick=null,shown=false,firsts=[];
+let S={};try{S=JSON.parse(localStorage.getItem('kzlive')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('kzlive',JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function stopT(){clearInterval(tick);tick=null}
+function ring(){const tot=+$('secs').value;$('num').textContent=left>0?left:(tick?'':'?');$('arc').style.strokeDashoffset=276.5*(1-(left/tot||0));$('ring').classList.toggle('hot',left>0&&left<=5)}
+function show(n){stopT();i=(n+R.length)%R.length;shown=false;firsts=[];left=0;const r=R[i];
+  $('kind').textContent=r[0];$('q').textContent=r[1];$('q').classList.toggle('long',r[1].length>95);
+  $('count').textContent='Rätsel '+(i+1)+'/'+R.length;$('aT').textContent=r[2];$('aX').textContent=r[3];
+  $('ans').classList.remove('on');$('firsts').classList.remove('on');$('ask').style.display='';$('ring').style.display='';
+  fit();
+  ring();list()}
+function fit(){requestAnimationFrame(()=>{const st=$('stage').clientWidth;if(st)$('ask').style.setProperty('--ch',($('card').offsetHeight/st*100)+'cqw')})}
+function start(){if(shown)return;stopT();left=+$('secs').value;ring();tick=setInterval(()=>{left--;ring();if(left<=0){stopT();reveal()}},1000)}
+function reveal(){stopT();shown=true;left=0;$('ring').style.display='none';$('ask').style.display='none';$('ans').classList.add('on');
+  if(firsts.length){$('firsts').textContent='Zuerst richtig: '+firsts.slice(0,3).join(', ');$('firsts').classList.add('on')}}
+function board(){const a=Object.entries(S).sort((x,y)=>y[1]-x[1]);
+  $('top').innerHTML=a.slice(0,3).map(([n,p],k)=>`<li><span>${k+1}. ${esc(n)}</span><span>${p}</span></li>`).join('')||'<li><span>Noch keine Punkte</span><span></span></li>';
+  $('sc').innerHTML=a.map(([n,p])=>`<div><span>${esc(n)} · ${p}</span><button data-n="${esc(n)}" aria-label="Punkt abziehen">−1</button></div>`).join('')}
+function list(){$('list').innerHTML=R.map((r,k)=>`<button data-k="${k}" class="${k===i?'cur':''}">${k+1}. ${esc(r[1].slice(0,60))}${r[1].length>60?'…':''}</button>`).join('')}
+function full(id){const on=!$(id).classList.contains('on');document.querySelectorAll('.full').forEach(f=>f.classList.remove('on'));if(on)$(id).classList.add('on')}
+$('prev').onclick=()=>show(i-1);$('next').onclick=()=>show(i+1);$('start').onclick=start;$('reveal').onclick=reveal;
+$('bPause').onclick=()=>full('pause');$('bEnd').onclick=()=>full('end');
+$('list').onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.k)};
+$('sc').onclick=e=>{const b=e.target.closest('button');if(!b)return;const n=b.dataset.n;S[n]=(S[n]||0)-1;if(S[n]<=0)delete S[n];save();board()};
+$('addf').onsubmit=e=>{e.preventDefault();const n=$('who').value.trim().replace(/^@/,'');if(!n)return;S[n]=(S[n]||0)+1;if(!firsts.includes(n))firsts.push(n);if(shown){$('firsts').textContent='Zuerst richtig: '+firsts.slice(0,3).join(', ');$('firsts').classList.add('on')}save();board();$('who').value=''};
+$('reset').onclick=()=>{if($('reset').dataset.c){S={};save();board();$('reset').textContent='Punkte zurücksetzen';delete $('reset').dataset.c}else{$('reset').dataset.c=1;$('reset').textContent='Wirklich? Nochmal klicken'}};
+$('secs').onchange=ring;
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;
+  if(e.key===' '){e.preventDefault();start()}else if(e.key==='ArrowRight')show(i+1);else if(e.key==='ArrowLeft')show(i-1);
+  else if(e.key==='a'||e.key==='A')reveal();else if(e.key==='p'||e.key==='P')full('pause');else if(e.key==='e'||e.key==='E')full('end')});
+const ro=new ResizeObserver(fit);ro.observe($('stage'));
+board();show(0);
+}
+</script>
+</body>
+</html>
