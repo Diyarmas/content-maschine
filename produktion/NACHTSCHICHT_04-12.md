@@ -54,3 +54,9 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - Neue Stimmführung (VP_STAB 0.5, VP_GAP 0.36, Style 0.6, Tempo 1.0), alle 5 Sprachen; ~1.600 ElevenLabs-Zeichen. Längen: DE 47 s, EN 42, ES 40, PT 37, FR 37.
 - Eingeplant Sa 05.12. 12:00 (live): KZ 454985513, RT 454985530, ES 454985538, PT 454985550, FR 454985562.
 - Verschoben auf So 06.12.: KZ Hahn 11:30→14:00 (454980466), RT 3 Trickfragen 13:00→11:00 (454980475), ES 3 preguntas trampa 13:00→17:00 (454980481).
+
+## 05:10–05:35 Samstag-Produktionsstart (Wecker trig_01K2kN2yfLsksipxiLqmqihP)
+- Neu: „3 Weihnachts-Fangfragen“ (QuizHQ ep 3, Schnee + Girlande) DE/EN/ES/PT. Fragen: Bär am Nordpol (weiß), 5 Plätzchen/3 genommen (3), Elektrozug (kein Rauch). Mittlerer TikTok-Aufruf jetzt bei Frage 2 (CTA_MID), PT_TT auf pt-PT. ~2.950 Zeichen.
+- Als ENTWURF (draft) eingeplant: KZ Sa 17:30 (455047985), RT So 08:00 (455048002), ES So 08:00 (455048016), PT So 08:00 (455048029).
+- TikTok-Abstand korrigiert: KZ Hahn So 14:00→22:00 (455040233); RT/ES 3 Trickfragen So → Mo 07.12. 10:00 (455040509 / 455040513).
+- Kommentarrunde: Chrome weiter offline. Zahlen-Charts: nicht gemacht.
