@@ -11,7 +11,7 @@ key = os.environ.get('ELEVEN_KEY') or open(os.path.expanduser('~/.secrets/eleven
 txt = open(f'{D}/voice.txt').read().strip()
 if not os.path.exists(f'{D}/align.json'):
     body = json.dumps({'text': txt, 'model_id': 'eleven_v3', 'language_code': LANG,
-                       'voice_settings': {'stability': 0.3, 'similarity_boost': 0.8, 'style': STYLE}}).encode()
+                       'voice_settings': {'stability': float(os.environ.get('VP_STAB', 0.3)), 'similarity_boost': 0.8, 'style': STYLE}}).encode()
     r = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{VID}/with-timestamps?output_format=mp3_44100_128',
                                data=body, headers={'xi-api-key': key, 'Content-Type': 'application/json'})
     d = json.loads(urllib.request.urlopen(r, timeout=300).read())
@@ -31,7 +31,7 @@ drama = set()
 for m in CD:
     for mm in re.finditer(re.escape(m), full): drama.add(mm.start())
 idx = [i for i in range(len(c)) if not intag[i] and not c[i].isspace()]
-GAP, DR = 0.24, 0.7
+GAP, DR = float(os.environ.get('VP_GAP', 0.24)), 0.7
 keep = []; cur = [s[idx[0]], e[idx[0]]]
 for a_, b_ in zip(idx, idx[1:]):
     lim = DR if any(a_ < m <= b_ for m in drama) else GAP

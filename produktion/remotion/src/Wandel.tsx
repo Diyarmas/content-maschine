@@ -1,0 +1,116 @@
+import React from 'react';
+import {useCurrentFrame, AbsoluteFill} from 'remotion';
+import {N,FONT,fig,CAST} from './kit';
+import WD from './w_wandel_de.json';
+// Veränderungsblindheit: Sessel wechselt in 15 s unbemerkt von Rot zu Blau. Danach Simons & Levin 1998 (Tür-Experiment).
+// Sätze: 0 Hook,1 nicht sehen,2 15 s,3 schau hin,[15 s Countdown],4 Und?,5 gesehen?,6 rot,7 blau,8 langsam,9 Begriff,10 1998,11 Mann fragt,12 Tür,13 ausgetauscht,14 Hälfte,15 Gehirn,16 Rest,17 schick,18 findet er es?
+const O='#ff8a1f',W='#ffffff',NAVY='#1d2540';
+const L:any={de:{W:WD,
+ h0:[['AUF DIESEM BILD',0],['VERÄNDERT SICH',0],['ETWAS',0]],h1:[['DU WIRST ES',0],['NICHT',1],['SEHEN',0]],sek:'SEKUNDEN',badge:['Schreib in die Kommentare,','sobald du es siehst!'],
+ h4:[['HAST DU ES',0],['GESEHEN?',1]],before:'VORHER: ROT',now:'JETZT: BLAU',bar:'15 SEKUNDEN · GANZ LANGSAM',h9:[['VERÄNDERUNGS-',0],['BLINDHEIT',1]],
+ exp:'EXPERIMENT AUF DER STRASSE',ask:['Wo geht’s','zum Bahnhof?'],swap:'AUSGETAUSCHT!',h14:[['RUND DIE',0],['HÄLFTE',1]],sub14:'HAT ES NICHT BEMERKT',
+ h15:[['ES MERKT SICH NUR',0],['DAS WICHTIGE',1]],h16:[['DEN REST',0],['FÜLLT ES AUF',1]],h17:[['SCHICK DAS',0],['EINEM FREUND',1]],pill:'15 SEK.',find:'Findet er es?'}};
+const cl=(x:number)=>Math.max(0,Math.min(1,x));
+const ease=(x:number)=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const back=(x:number)=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const chairCol=(u:number)=>{u=cl(u);const h=(8-146*u+360)%360,s=72-10*Math.sin(u*Math.PI),l=52-4*u;return `hsl(${h.toFixed(1)},${s.toFixed(1)}%,${l.toFixed(1)}%)`};
+type Wd={w:string;s:number;e:number};
+const sentsW=(W:any)=>{const S:Wd[][]=[];let cur:Wd[]=[];for(const x of W.words){cur.push(x);if(/[.?!:]$/.test(x.w)){S.push(cur);cur=[];}}return S;};
+const head=(lines:[string,number][],y=170,size=86,p=1)=> <g transform={`translate(540 ${y}) scale(${p})`}>{lines.map(([s,o],i)=><text key={i} x={0} y={i*size*1.08} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={size} fill={o?O:W} stroke={NAVY} strokeWidth={16} paintOrder="stroke" strokeLinejoin="round">{s}</text>)}</g>;
+const chair=(x:number,y:number,col:string,sc=1)=> <g transform={`translate(${x} ${y}) scale(${sc})`}>
+ <ellipse cx={0} cy={6} rx={170} ry={22} fill="#000" opacity={.18}/>
+ <rect x={-130} y={-40} width={16} height={46} rx={6} fill="#5a3a22"/><rect x={114} y={-40} width={16} height={46} rx={6} fill="#5a3a22"/>
+ <rect x={-120} y={-330} width={240} height={250} rx={60} fill={col} stroke={NAVY} strokeWidth={8}/>
+ <rect x={-96} y={-300} width={192} height={60} rx={30} fill="#fff" opacity={.18}/>
+ <rect x={-150} y={-150} width={300} height={110} rx={34} fill={col} stroke={NAVY} strokeWidth={8}/>
+ <rect x={-178} y={-210} width={64} height={180} rx={30} fill={col} stroke={NAVY} strokeWidth={8}/><rect x={114} y={-210} width={64} height={180} rx={30} fill={col} stroke={NAVY} strokeWidth={8}/>
+ <rect x={-150} y={-60} width={300} height={22} fill="#000" opacity={.12}/></g>;
+const room=(t:number,col:string)=> <g>
+ <rect x={0} y={420} width={1080} height={830} fill="#f3e3c3"/>
+ {[...Array(12)].map((_,i)=><rect key={'s'+i} x={i*90+30} y={420} width={30} height={830} fill="#e9d5ae" opacity={.55}/>)}
+ <rect x={0} y={1240} width={1080} height={280} fill="#c98b55"/>{[...Array(5)].map((_,i)=><line key={'p'+i} x1={0} y1={1280+i*52} x2={1080} y2={1280+i*52} stroke="#a86f40" strokeWidth={5}/>)}
+ <rect x={0} y={1228} width={1080} height={22} fill="#f7f0e2" stroke={NAVY} strokeWidth={5}/>
+ {/* Fenster */}
+ <g><rect x={100} y={500} width={290} height={350} rx={10} fill="#9fd3ea" stroke={NAVY} strokeWidth={8}/><path d="M100 760 Q180 700 250 740 T390 720 L390 850 L100 850Z" fill="#7fc28a"/><circle cx={320} cy={570} r={34} fill="#ffd166"/>
+  <line x1={245} y1={500} x2={245} y2={850} stroke="#fff" strokeWidth={10}/><line x1={100} y1={675} x2={390} y2={675} stroke="#fff" strokeWidth={10}/>
+  <path d="M70 480 Q110 680 80 880 L140 880 Q150 680 130 480Z" fill="#2a9d8f" stroke={NAVY} strokeWidth={6}/><path d="M420 480 Q380 680 410 880 L350 880 Q340 680 360 480Z" fill="#2a9d8f" stroke={NAVY} strokeWidth={6}/>
+  <rect x={60} y={468} width={370} height={18} rx={8} fill="#5a3a22"/></g>
+ {/* Uhr */}
+ <g transform="translate(560 580)"><circle r={62} fill="#fff" stroke={NAVY} strokeWidth={8}/>{[...Array(12)].map((_,i)=><circle key={i} cx={Math.sin(i*Math.PI/6)*46} cy={-Math.cos(i*Math.PI/6)*46} r={4} fill={NAVY}/>)}
+  <line x1={0} y1={0} x2={Math.sin(t*0.4)*40} y2={-Math.cos(t*0.4)*40} stroke="#e4572e" strokeWidth={5} strokeLinecap="round"/><line x1={0} y1={0} x2={22} y2={-18} stroke={NAVY} strokeWidth={8} strokeLinecap="round"/><circle r={6} fill={NAVY}/></g>
+ {/* Bild */}
+ <g><rect x={700} y={500} width={220} height={170} fill="#fff7e6" stroke="#5a3a22" strokeWidth={12}/><path d="M712 655 L770 585 L810 625 L850 575 L908 655Z" fill="#3d7ea6"/><circle cx={870} cy={540} r={16} fill="#ffc93c"/></g>
+ {/* Regal */}
+ <g><rect x={830} y={760} width={190} height={480} fill="#8a5a36" stroke={NAVY} strokeWidth={7}/>{[0,1,2].map(r=><g key={r}><rect x={842} y={880+r*120} width={166} height={10} fill="#5a3a22"/>{[...Array(5)].map((_,i)=><rect key={i} x={848+i*32} y={800+r*120+(i%2)*10} width={26} height={78-(i%2)*10} fill={['#e4572e','#ffc93c','#3d7ea6','#6a994e','#8e6bbf'][(i+r)%5]} stroke={NAVY} strokeWidth={3}/>)}</g>)}</g>
+ {/* Stehlampe */}
+ <g><line x1={600} y1={860} x2={600} y2={1230} stroke={NAVY} strokeWidth={10}/><ellipse cx={600} cy={1232} rx={50} ry={12} fill={NAVY}/><path d="M545 860 L655 860 L630 780 L570 780Z" fill="#ffc93c" stroke={NAVY} strokeWidth={6}/></g>
+ {/* Teppich */}
+ <ellipse cx={500} cy={1400} rx={400} ry={70} fill="#ffc93c" stroke={NAVY} strokeWidth={6}/><ellipse cx={500} cy={1400} rx={320} ry={48} fill="none" stroke="#e9a23b" strokeWidth={10}/>
+ {/* Beistelltisch + Pflanze */}
+ <g><rect x={690} y={1100} width={120} height={14} rx={6} fill="#5a3a22"/><rect x={744} y={1110} width={14} height={120} fill="#5a3a22"/><path d="M720 1100 L780 1100 L772 1050 L728 1050Z" fill="#e4572e" stroke={NAVY} strokeWidth={5}/>
+  {[-30,-10,10,30].map((a,i)=><ellipse key={i} cx={750+a} cy={1010-(i%2)*30} rx={16} ry={44} fill="#4f9d5b" stroke={NAVY} strokeWidth={4} transform={`rotate(${a} ${750+a} ${1010-(i%2)*30})`}/>)}</g>
+ {/* Katze */}
+ <g transform="translate(760 1390)"><ellipse cx={0} cy={0} rx={80} ry={36} fill="#8a8f9c" stroke={NAVY} strokeWidth={6}/><circle cx={-70} cy={-20} r={30} fill="#8a8f9c" stroke={NAVY} strokeWidth={6}/><path d="M-92 -40 L-86 -64 L-72 -46Z M-62 -48 L-50 -66 L-46 -42Z" fill="#8a8f9c" stroke={NAVY} strokeWidth={4}/><path d="M-82 -20 q6 4 12 0 M-64 -20 q6 4 12 0" stroke={NAVY} strokeWidth={3} fill="none"/><path d="M70 10 Q120 0 100 -30" stroke="#8a8f9c" strokeWidth={16} fill="none" strokeLinecap="round"/></g>
+ {chair(330,1300,col)}
+</g>;
+const person=(x:number,y:number,c:string,sc=1)=> <g transform={`translate(${x} ${y}) scale(${sc})`}><circle cx={0} cy={-80} r={34} fill="#f1c7a3" stroke={W} strokeWidth={6}/><path d="M-46 0 Q-46 -46 0 -46 Q46 -46 46 0Z" fill={c} stroke={W} strokeWidth={6}/></g>;
+const Wandel:React.FC<{lang:string}>=({lang})=>{
+ const f=useCurrentFrame(),t=f/30,c=L[lang];const SW=sentsW(c.W);const s=(k:number)=>SW[k][0].s,e=(k:number)=>SW[k][SW[k].length-1].e;
+ const g0=(c.W as any).gap[0],g1=(c.W as any).gap[1];const u=cl((t-g0)/(g1-g0));const col=chairCol(t<g0?0:u);
+ const scene=t<s(4)-.1?'A':t<s(10)-.1?'B':t<s(14)-.1?'C':t<s(15)-.1?'D':t<s(17)-.1?'E':'F';
+ // Untertitel
+ const cur=SW.findIndex((ws,k)=>t>=ws[0].s-.05&&t<=(SW[k+1]?SW[k+1][0].s-.05:ws[ws.length-1].e+.6));
+ const cap=()=>{if(cur<0||(t>g0&&t<g1))return null;const ws=SW[cur];const lines:Wd[][]=[[]];let n=0;for(const w of ws){if(n+w.w.length>20&&lines[lines.length-1].length){lines.push([]);n=0;}lines[lines.length-1].push(w);n+=w.w.length+1;}
+  return <g>{lines.map((ln,i)=><text key={i} x={540} y={1650+i*78} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={62} stroke={NAVY} strokeWidth={14} paintOrder="stroke" strokeLinejoin="round">{ln.map((w,j)=><tspan key={j} fill={t>=w.s-.03&&t<=w.e+.12?O:W}>{(j?' ':'')+w.w}</tspan>)}</text>)}</g>};
+ const dark=scene==='D'||scene==='E'||scene==='F';
+ return <AbsoluteFill style={{background:dark?NAVY:'#8fc9e8'}}>
+  <svg viewBox="0 0 1080 1920" width="100%" height="100%">
+   {scene==='A'&&<g>{room(t,col)}
+     {t<s(1)-.05&&head(c.h0,140,84,back((t-s(0))/.35))}
+     {t>=s(1)-.05&&t<g0&&head(c.h1,130,82,back((t-s(1))/.35))}
+     {t>=s(2)-.05&&t<g0&&<g transform={`translate(540 392) scale(${back((t-s(2))/.3)})`}><rect x={-190} y={-44} width={380} height={88} rx={44} fill={O} stroke={NAVY} strokeWidth={7}/><text x={0} y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={50} fill={W}>15 {c.sek}</text></g>}
+     {t>=g0&&t<g1&&(()=>{const left=Math.max(1,Math.ceil(g1-t));const k=cl((t-g0)/(g1-g0));const r=Math.round(29+(228-29)*k),g=Math.round(37+(87-37)*k),b=Math.round(64+(46-64)*k);
+       return <g><g transform="translate(540 220)"><rect x={-170} y={-150} width={340} height={260} rx={34} fill={`rgb(${r},${g},${b})`} stroke={W} strokeWidth={8}/><text x={0} y={40} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={170} fill={W}>{left}</text><text x={0} y={92} textAnchor="middle" fontFamily={FONT} fontWeight={600} fontSize={40} fill={W}>{c.sek}</text></g>
+        <g transform="translate(540 1650)"><rect x={-430} y={-80} width={860} height={160} rx={30} fill={W} stroke={NAVY} strokeWidth={7}/><text x={0} y={-12} textAnchor="middle" fontFamily={FONT} fontWeight={600} fontSize={44} fill={NAVY}>{c.badge[0]}</text><text x={0} y={46} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={48} fill={O}>{c.badge[1]}</text></g></g>})()}
+     {t>=g1&&head([[c.h4[0][0],0]],150,88)}
+   </g>}
+   {scene==='B'&&<g>{room(t,chairCol(1))}<rect width={1080} height={1920} fill="#0b1024" opacity={.62}/>
+     {t<s(9)-.05?head(c.h4,150,92):head(c.h9,150,92,back((t-s(9))/.35))}
+     {[[290,0,c.before,s(6)],[790,1,c.now,s(7)]].map(([x,v,lab,a]:any,i)=>{const p=back((t-(i?s(7):s(5)))/.35);return <g key={i} transform={`translate(${x} 860) scale(${p})`}>
+       <rect x={-230} y={-260} width={460} height={480} rx={30} fill="#f3e3c3" stroke={W} strokeWidth={8}/>{chair(0,150,chairCol(v),.85)}
+       {t>=a-.05&&<g transform={`translate(0 290) scale(${back((t-a)/.3)})`}><rect x={-210} y={-44} width={420} height={88} rx={22} fill={v?'#3d63c9':'#e4572e'} stroke={W} strokeWidth={6}/><text x={0} y={17} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={46} fill={W}>{lab}</text></g>}</g>})}
+     {t>=s(7)&&<path d="M505 860 L575 860 M555 835 L580 860 L555 885" stroke={W} strokeWidth={12} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={ease((t-s(7))/.3)}/>}
+     {t>=s(8)-.05&&<g transform={`translate(540 1300) scale(${back((t-s(8))/.35)})`}><rect x={-440} y={-50} width={880} height={100} rx={50} fill={W}/><text x={0} y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={46} fill={NAVY}>{c.bar}</text></g>}
+   </g>}
+   {scene==='C'&&(()=>{const dA=s(12),dB=e(12)+.3;const dx=-260+(1340+260)*cl((t-dA)/(dB-dA));const swapped=t>=dA&&dx>420;
+     return <g><rect width={1080} height={1920} fill="#bfe3f2"/>
+     <g><rect x={140} y={560} width={800} height={720} fill="#e8d8bd" stroke={NAVY} strokeWidth={8}/><path d="M100 570 L540 380 L980 570Z" fill="#c7a77c" stroke={NAVY} strokeWidth={8}/>{[...Array(5)].map((_,i)=><rect key={i} x={200+i*150} y={640} width={60} height={600} fill="#f7efe0" stroke={NAVY} strokeWidth={6}/>)}<rect x={470} y={1080} width={140} height={200} fill="#5a3a22" stroke={NAVY} strokeWidth={6}/></g>
+     <rect x={0} y={1280} width={1080} height={640} fill="#9aa3ad"/><rect x={0} y={1280} width={1080} height={20} fill="#6b7480"/>
+     {head([[c.exp,0]],300,58)}
+     <g transform={`translate(540 160) scale(${back((t-s(10))/.35)})`}><rect x={-150} y={-70} width={300} height={140} rx={30} fill={O} stroke={NAVY} strokeWidth={8}/><text x={0} y={34} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={96} fill={W}>1998</text></g>
+     {fig(760,1560,'wd_pass',{...CAST.zeynep},'',.95,{look:-1})}
+     {!swapped?fig(320,1560,'wd_a',{...CAST.dragan,c:O},'',.95,{look:1}):fig(320,1560,'wd_b',{...CAST.peter,c:'#8e6bbf'},'',1,{look:1})}
+     {t>=s(11)&&t<dA+.2&&<g transform={`translate(330 830) scale(${back((t-s(11))/.3)})`}><rect x={-200} y={-90} width={400} height={170} rx={30} fill={W} stroke={NAVY} strokeWidth={7}/><path d="M-20 78 L10 130 L30 78Z" fill={W} stroke={NAVY} strokeWidth={7}/><text x={0} y={-12} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={48} fill={NAVY}>{c.ask[0]}</text><text x={0} y={46} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={48} fill={NAVY}>{c.ask[1]}</text></g>}
+     {t>=dA&&t<=dB&&<g transform={`translate(${dx} 1560)`}>{[-110,110].map((lx,i)=><g key={i}><rect x={lx-34} y={-110} width={24} height={110} fill={NAVY}/><rect x={lx+10} y={-110} width={24} height={110} fill={NAVY}/></g>)}<rect x={-190} y={-760} width={380} height={660} rx={10} fill="#a0693d" stroke={NAVY} strokeWidth={9}/><rect x={-150} y={-710} width={300} height={260} rx={8} fill="none" stroke="#7a4a2a" strokeWidth={8}/><rect x={-150} y={-420} width={300} height={260} rx={8} fill="none" stroke="#7a4a2a" strokeWidth={8}/><circle cx={130} cy={-430} r={16} fill="#ffc93c" stroke={NAVY} strokeWidth={4}/></g>}
+     {t>=s(13)&&<g transform={`translate(320 820) rotate(-6) scale(${back((t-s(13))/.35)})`}><rect x={-250} y={-60} width={500} height={120} rx={26} fill="#8e6bbf" stroke={W} strokeWidth={8}/><text x={0} y={22} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={60} fill={W}>{c.swap}</text></g>}
+     </g>})()}
+   {scene==='D'&&<g>{head(c.h14,330,120,back((t-s(14))/.35))}<text x={540} y={590} textAnchor="middle" fontFamily={FONT} fontWeight={600} fontSize={52} fill={W}>{c.sub14}</text>
+     {[...Array(15)].map((_,i)=>{const r=Math.floor(i/5),q=i%5;const on=[0,2,3,6,8,9,12].includes(i)&&t>=s(14)+.4+i*.06;return <g key={i}>{person(220+q*160,880+r*240,on?O:'#4a5578',1.3)}</g>})}
+   </g>}
+   {scene==='E'&&<g>{head(t<s(16)-.05?c.h15:c.h16,200,84)}
+     <g transform="translate(540 1060) scale(.8) translate(-540 -960)"><rect x={0} y={420} width={1080} height={1100} fill="#000"/>{room(t,chairCol(1))}
+      {[...Array(6)].map((_,r)=>[...Array(6)].map((_,q)=>{const x=q*180,y=420+r*183;const keep=(q<=2&&r<=2)||(q===3&&r===0)||(q>=3&&r>=4&&q<=4);return <g key={r+'_'+q}>{!keep&&<rect x={x} y={y} width={180} height={183} fill={NAVY} opacity={t>=s(16)?.86:.55}/>}<rect x={x} y={y} width={180} height={183} fill="none" stroke={NAVY} strokeWidth={6}/></g>}))}
+      {[[90,460,320,420],[490,500,140,160],[660,1320,200,120]].map(([x,y,w,h],i)=><rect key={i} x={x} y={y} width={w} height={h} rx={14} fill="none" stroke={O} strokeWidth={12} opacity={ease((t-s(15)-.3-i*.25)/.3)}/>)}</g>
+   </g>}
+   {scene==='F'&&<g>{head(c.h17,200,92,back((t-s(17))/.35))}
+     <g transform="translate(540 1080)"><rect x={-250} y={-500} width={500} height={960} rx={60} fill="#11162b" stroke={W} strokeWidth={10}/><rect x={-60} y={-480} width={120} height={22} rx={11} fill="#2c3352"/>
+      <g transform="scale(.42) translate(-540 -960)"><rect x={0} y={420} width={1080} height={1100} fill="#f3e3c3"/>{room(t,chairCol(0))}</g>
+      <g transform={`translate(${200+120*ease((t-s(17)-.4)/.8)} ${-430-160*ease((t-s(17)-.4)/.8)}) rotate(-20) scale(1.3)`}><path d="M-60 0 L60 -40 L20 50 L5 10Z" fill={O} stroke={W} strokeWidth={5} strokeLinejoin="round"/></g>
+      {t>=s(18)-.05&&<g transform={`translate(0 540) scale(${back((t-s(18))/.35)})`}><rect x={-130} y={-46} width={260} height={92} rx={46} fill={O} stroke={W} strokeWidth={6}/><text x={0} y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={50} fill={W}>{c.pill}</text></g>}</g>
+     {t>=s(18)&&<text x={540} y={1790} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={64} fill={W}>{c.find}</text>}
+   </g>}
+   {scene!=='F'&&cap()}
+  </svg>
+ </AbsoluteFill>;
+};
+export const WandelDE:React.FC=()=><Wandel lang="de"/>;
