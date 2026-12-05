@@ -7,13 +7,13 @@ import WD from './w_wandel_de.json';
 const O='#ff8a1f',W='#ffffff',NAVY='#1d2540';
 const L:any={de:{W:WD,
  h0:[['AUF DIESEM BILD',0],['VERÄNDERT SICH',0],['ETWAS',0]],h1:[['DU WIRST ES',0],['NICHT',1],['SEHEN',0]],sek:'SEKUNDEN',badge:['Schreib in die Kommentare,','sobald du es siehst!'],
- h4:[['HAST DU ES',0],['GESEHEN?',1]],before:'VORHER: ROT',now:'JETZT: BLAU',bar:'15 SEKUNDEN · GANZ LANGSAM',h9:[['VERÄNDERUNGS-',0],['BLINDHEIT',1]],
+ h4:[['HAST DU ES',0],['GESEHEN?',1]],before:'VORHER: GELB',now:'JETZT: MINT',bar:'15 SEKUNDEN · GANZ LANGSAM',h9:[['VERÄNDERUNGS-',0],['BLINDHEIT',1]],
  exp:'EXPERIMENT AUF DER STRASSE',ask:['Wo geht’s','zum Bahnhof?'],swap:'AUSGETAUSCHT!',h14:[['RUND DIE',0],['HÄLFTE',1]],sub14:'HAT ES NICHT BEMERKT',
  h15:[['ES MERKT SICH NUR',0],['DAS WICHTIGE',1]],h16:[['DEN REST',0],['FÜLLT ES AUF',1]],h17:[['SCHICK DAS',0],['EINEM FREUND',1]],pill:'15 SEK.',find:'Findet er es?'}};
 const cl=(x:number)=>Math.max(0,Math.min(1,x));
 const ease=(x:number)=>{x=cl(x);return 1-Math.pow(1-x,3)};
 const back=(x:number)=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
-const chairCol=(u:number)=>{u=cl(u);const h=(8-146*u+360)%360,s=72-10*Math.sin(u*Math.PI),l=52-4*u;return `hsl(${h.toFixed(1)},${s.toFixed(1)}%,${l.toFixed(1)}%)`};
+const chairCol=(u:number)=>{u=cl(u);const h=48+(155-48)*u,s=82-37*u,l=60+8*u;return `hsl(${h.toFixed(1)},${s.toFixed(1)}%,${l.toFixed(1)}%)`};
 type Wd={w:string;s:number;e:number};
 const sentsW=(W:any)=>{const S:Wd[][]=[];let cur:Wd[]=[];for(const x of W.words){cur.push(x);if(/[.?!:]$/.test(x.w)){S.push(cur);cur=[];}}return S;};
 const head=(lines:[string,number][],y=170,size=86,p=1)=> <g transform={`translate(540 ${y}) scale(${p})`}>{lines.map(([s,o],i)=><text key={i} x={0} y={i*size*1.08} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={size} fill={o?O:W} stroke={NAVY} strokeWidth={16} paintOrder="stroke" strokeLinejoin="round">{s}</text>)}</g>;
@@ -25,6 +25,15 @@ const chair=(x:number,y:number,col:string,sc=1)=> <g transform={`translate(${x} 
  <rect x={-150} y={-150} width={300} height={110} rx={34} fill={col} stroke={NAVY} strokeWidth={8}/>
  <rect x={-178} y={-210} width={64} height={180} rx={30} fill={col} stroke={NAVY} strokeWidth={8}/><rect x={114} y={-210} width={64} height={180} rx={30} fill={col} stroke={NAVY} strokeWidth={8}/>
  <rect x={-150} y={-60} width={300} height={22} fill="#000" opacity={.12}/></g>;
+const cushion=(x:number,y:number,col:string,sc=1)=> <g transform={`translate(${x} ${y}) scale(${sc})`}><path d="M-62 -52 Q0 -64 62 -52 Q72 0 62 52 Q0 64 -62 52 Q-72 0 -62 -52Z" fill={col} stroke={NAVY} strokeWidth={7}/><path d="M-40 -30 Q0 -38 30 -28" stroke="#fff" strokeWidth={8} opacity={.35} fill="none" strokeLinecap="round"/></g>;
+const sofa=(x:number,y:number,col:string)=> <g transform={`translate(${x} ${y})`}>
+ <ellipse cx={0} cy={6} rx={300} ry={24} fill="#000" opacity={.18}/>
+ {[-250,230].map((lx,i)=><rect key={i} x={lx} y={-40} width={20} height={46} rx={6} fill="#5a3a22"/>)}
+ <rect x={-260} y={-300} width={520} height={210} rx={50} fill="#5f7d95" stroke={NAVY} strokeWidth={8}/>
+ <rect x={-280} y={-150} width={560} height={110} rx={34} fill="#5f7d95" stroke={NAVY} strokeWidth={8}/>
+ <rect x={-310} y={-210} width={70} height={180} rx={30} fill="#5f7d95" stroke={NAVY} strokeWidth={8}/><rect x={240} y={-210} width={70} height={180} rx={30} fill="#5f7d95" stroke={NAVY} strokeWidth={8}/>
+ <line x1={0} y1={-150} x2={0} y2={-46} stroke={NAVY} strokeWidth={6}/>
+ {cushion(-150,-180,col,.95)}{cushion(150,-180,'#e9dcc4',.95)}</g>;
 const room=(t:number,col:string)=> <g>
  <rect x={0} y={420} width={1080} height={830} fill="#f3e3c3"/>
  {[...Array(12)].map((_,i)=><rect key={'s'+i} x={i*90+30} y={420} width={30} height={830} fill="#e9d5ae" opacity={.55}/>)}
@@ -45,13 +54,13 @@ const room=(t:number,col:string)=> <g>
  {/* Stehlampe */}
  <g><line x1={600} y1={860} x2={600} y2={1230} stroke={NAVY} strokeWidth={10}/><ellipse cx={600} cy={1232} rx={50} ry={12} fill={NAVY}/><path d="M545 860 L655 860 L630 780 L570 780Z" fill="#ffc93c" stroke={NAVY} strokeWidth={6}/></g>
  {/* Teppich */}
- <ellipse cx={500} cy={1400} rx={400} ry={70} fill="#ffc93c" stroke={NAVY} strokeWidth={6}/><ellipse cx={500} cy={1400} rx={320} ry={48} fill="none" stroke="#e9a23b" strokeWidth={10}/>
+ <ellipse cx={500} cy={1400} rx={400} ry={70} fill="#c8553d" stroke={NAVY} strokeWidth={6}/><ellipse cx={500} cy={1400} rx={320} ry={48} fill="none" stroke="#e08a6b" strokeWidth={10}/>
  {/* Beistelltisch + Pflanze */}
  <g><rect x={690} y={1100} width={120} height={14} rx={6} fill="#5a3a22"/><rect x={744} y={1110} width={14} height={120} fill="#5a3a22"/><path d="M720 1100 L780 1100 L772 1050 L728 1050Z" fill="#e4572e" stroke={NAVY} strokeWidth={5}/>
   {[-30,-10,10,30].map((a,i)=><ellipse key={i} cx={750+a} cy={1010-(i%2)*30} rx={16} ry={44} fill="#4f9d5b" stroke={NAVY} strokeWidth={4} transform={`rotate(${a} ${750+a} ${1010-(i%2)*30})`}/>)}</g>
  {/* Katze */}
  <g transform="translate(760 1390)"><ellipse cx={0} cy={0} rx={80} ry={36} fill="#8a8f9c" stroke={NAVY} strokeWidth={6}/><circle cx={-70} cy={-20} r={30} fill="#8a8f9c" stroke={NAVY} strokeWidth={6}/><path d="M-92 -40 L-86 -64 L-72 -46Z M-62 -48 L-50 -66 L-46 -42Z" fill="#8a8f9c" stroke={NAVY} strokeWidth={4}/><path d="M-82 -20 q6 4 12 0 M-64 -20 q6 4 12 0" stroke={NAVY} strokeWidth={3} fill="none"/><path d="M70 10 Q120 0 100 -30" stroke="#8a8f9c" strokeWidth={16} fill="none" strokeLinecap="round"/></g>
- {chair(330,1300,col)}
+ {sofa(390,1300,col)}
 </g>;
 const person=(x:number,y:number,c:string,sc=1)=> <g transform={`translate(${x} ${y}) scale(${sc})`}><circle cx={0} cy={-80} r={34} fill="#f1c7a3" stroke={W} strokeWidth={6}/><path d="M-46 0 Q-46 -46 0 -46 Q46 -46 46 0Z" fill={c} stroke={W} strokeWidth={6}/></g>;
 const Wandel:React.FC<{lang:string}>=({lang})=>{
@@ -77,8 +86,8 @@ const Wandel:React.FC<{lang:string}>=({lang})=>{
    {scene==='B'&&<g>{room(t,chairCol(1))}<rect width={1080} height={1920} fill="#0b1024" opacity={.62}/>
      {t<s(9)-.05?head(c.h4,150,92):head(c.h9,150,92,back((t-s(9))/.35))}
      {[[290,0,c.before,s(6)],[790,1,c.now,s(7)]].map(([x,v,lab,a]:any,i)=>{const p=back((t-(i?s(7):s(5)))/.35);return <g key={i} transform={`translate(${x} 860) scale(${p})`}>
-       <rect x={-230} y={-260} width={460} height={480} rx={30} fill="#f3e3c3" stroke={W} strokeWidth={8}/>{chair(0,150,chairCol(v),.85)}
-       {t>=a-.05&&<g transform={`translate(0 290) scale(${back((t-a)/.3)})`}><rect x={-210} y={-44} width={420} height={88} rx={22} fill={v?'#3d63c9':'#e4572e'} stroke={W} strokeWidth={6}/><text x={0} y={17} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={46} fill={W}>{lab}</text></g>}</g>})}
+       <rect x={-230} y={-260} width={460} height={480} rx={30} fill="#f3e3c3" stroke={W} strokeWidth={8}/>{cushion(0,0,chairCol(v),2.4)}
+       {t>=a-.05&&<g transform={`translate(0 290) scale(${back((t-a)/.3)})`}><rect x={-210} y={-44} width={420} height={88} rx={22} fill={v?'#3fae86':'#e2b21c'} stroke={W} strokeWidth={6}/><text x={0} y={17} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={46} fill={W}>{lab}</text></g>}</g>})}
      {t>=s(7)&&<path d="M505 860 L575 860 M555 835 L580 860 L555 885" stroke={W} strokeWidth={12} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={ease((t-s(7))/.3)}/>}
      {t>=s(8)-.05&&<g transform={`translate(540 1300) scale(${back((t-s(8))/.35)})`}><rect x={-440} y={-50} width={880} height={100} rx={50} fill={W}/><text x={0} y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={46} fill={NAVY}>{c.bar}</text></g>}
    </g>}
