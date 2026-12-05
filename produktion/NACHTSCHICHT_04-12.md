@@ -60,3 +60,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - Als ENTWURF (draft) eingeplant: KZ Sa 17:30 (455047985), RT So 08:00 (455048002), ES So 08:00 (455048016), PT So 08:00 (455048029).
 - TikTok-Abstand korrigiert: KZ Hahn So 14:00→22:00 (455040233); RT/ES 3 Trickfragen So → Mo 07.12. 10:00 (455040509 / 455040513).
 - Kommentarrunde: Chrome weiter offline. Zahlen-Charts: nicht gemacht.
+- 09:01 Diyar: „Wieso sind keine Videos online?“ → Weihnachts-Fangfragen v2 (Wecker statt Bär) LIVE: ES 09:20 (455157881), PT 09:20 (455157924), nach Diyars „Ja“ KZ 09:30 (455158688), RT 09:30 (455158706). Lehre: Vormittags-Slots nie leer lassen; Entwürfe nur, wenn Diyar wach ist.
