@@ -2,6 +2,7 @@ import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,FONT,fig,CAST} from './kit';
 import WD from './w_wandel_de.json';
+import KDE from './w_wandel_k_de.json';import KEN from './w_wandel_k_en.json';import KES from './w_wandel_k_es.json';import KPT from './w_wandel_k_pt.json';import KFR from './w_wandel_k_fr.json';
 // Veränderungsblindheit: Sessel wechselt in 15 s unbemerkt von Rot zu Blau. Danach Simons & Levin 1998 (Tür-Experiment).
 // Sätze: 0 Hook,1 nicht sehen,2 15 s,3 schau hin,[15 s Countdown],4 Und?,5 gesehen?,6 rot,7 blau,8 langsam,9 Begriff,10 1998,11 Mann fragt,12 Tür,13 ausgetauscht,14 Hälfte,15 Gehirn,16 Rest,17 schick,18 findet er es?
 const O='#ff8a1f',W='#ffffff',NAVY='#1d2540';
@@ -10,6 +11,16 @@ const L:any={de:{W:WD,
  h4:[['HAST DU ES',0],['GESEHEN?',1]],before:'VORHER: GELB',now:'JETZT: MINT',bar:'15 SEKUNDEN · GANZ LANGSAM',h9:[['VERÄNDERUNGS-',0],['BLINDHEIT',1]],
  exp:'EXPERIMENT AUF DER STRASSE',ask:['Wo geht’s','zum Bahnhof?'],swap:'AUSGETAUSCHT!',h14:[['RUND DIE',0],['HÄLFTE',1]],sub14:'HAT ES NICHT BEMERKT',
  h15:[['ES MERKT SICH NUR',0],['DAS WICHTIGE',1]],h16:[['DEN REST',0],['FÜLLT ES AUF',1]],h17:[['SCHICK DAS',0],['EINEM FREUND',1]],pill:'15 SEK.',find:'Findet er es?'}};
+const DEc=L.de;
+L.kde={...DEc,W:KDE,short:1,h4:[['HAST DU ES',0],['GESEHEN?',1]]};
+L.ken={W:KEN,short:1,h0:[['IN THIS PICTURE',0],['SOMETHING',0],['IS CHANGING',0]],h1:[["YOU WON'T",0],['SEE',1],['IT',0]],sek:'SECONDS',badge:['Comment the second','you spot it!'],
+ h4:[['DID YOU',0],['SEE IT?',1]],before:'BEFORE: YELLOW',now:'NOW: MINT',bar:'15 SECONDS · REALLY SLOWLY',h9:[['CHANGE',0],['BLINDNESS',1]],h17:[['SEND THIS',0],['TO A FRIEND',1]],pill:'15 SEC.',find:'Can they spot it?'};
+L.kes={W:KES,short:1,h0:[['EN ESTA IMAGEN',0],['ALGO ESTÁ',0],['CAMBIANDO',0]],h1:[['PERO NO LO',0],['VAS A VER',1]],sek:'SEGUNDOS',badge:['¡Comenta en cuanto','lo veas!'],
+ h4:[['¿LO',0],['VISTE?',1]],before:'ANTES: AMARILLO',now:'AHORA: MENTA',bar:'15 SEGUNDOS · MUY DESPACIO',h9:[['CEGUERA',0],['AL CAMBIO',1]],h17:[['MÁNDALO A',0],['UN AMIGO',1]],pill:'15 SEG.',find:'¿Lo encuentra?'};
+L.kpt={W:KPT,short:1,h0:[['NESTA IMAGEM',0],['ALGO ESTÁ',0],['A MUDAR',0]],h1:[['MAS TU NÃO',0],['VAIS VER',1]],sek:'SEGUNDOS',badge:['Comenta assim','que vires!'],
+ h4:[['E ENTÃO?',0],['VISTE?',1]],before:'ANTES: AMARELO',now:'AGORA: MENTA',bar:'15 SEGUNDOS · MUITO DEVAGAR',h9:[['CEGUEIRA',0],['À MUDANÇA',1]],h17:[['ENVIA A',0],['UM AMIGO',1]],pill:'15 SEG.',find:'Ele encontra?'};
+L.kfr={W:KFR,short:1,h0:[['SUR CETTE IMAGE',0],['QUELQUE CHOSE',0],['CHANGE',0]],h1:[['TU NE VAS PAS',0],['LE VOIR',1]],sek:'SECONDES',badge:['Commente dès que','tu le vois\u00a0!'],
+ h4:[["TU L'AS",0],['VU\u00a0?',1]],before:'AVANT\u00a0: JAUNE',now:'APRÈS\u00a0: MENTHE',bar:'15 SECONDES · TRÈS LENTEMENT',h9:[['CÉCITÉ AU',0],['CHANGEMENT',1]],h17:[['ENVOIE ÇA',0],['À UN AMI',1]],pill:'15 SEC.',find:'Il le trouve\u00a0?'};
 const cl=(x:number)=>Math.max(0,Math.min(1,x));
 const ease=(x:number)=>{x=cl(x);return 1-Math.pow(1-x,3)};
 const back=(x:number)=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
@@ -66,7 +77,7 @@ const person=(x:number,y:number,c:string,sc=1)=> <g transform={`translate(${x} $
 const Wandel:React.FC<{lang:string}>=({lang})=>{
  const f=useCurrentFrame(),t=f/30,c=L[lang];const SW=sentsW(c.W);const s=(k:number)=>SW[k][0].s,e=(k:number)=>SW[k][SW[k].length-1].e;
  const g0=(c.W as any).gap[0],g1=(c.W as any).gap[1];const u=cl((t-g0)/(g1-g0));const col=chairCol(t<g0?0:u);
- const scene=t<s(4)-.1?'A':t<s(10)-.1?'B':t<s(14)-.1?'C':t<s(15)-.1?'D':t<s(17)-.1?'E':'F';
+ const FS=c.short?10:17;const scene=t<s(4)-.1?'A':t<s(10)-.1?'B':c.short?'F':t<s(14)-.1?'C':t<s(15)-.1?'D':t<s(17)-.1?'E':'F';
  // Untertitel
  const cur=SW.findIndex((ws,k)=>t>=ws[0].s-.05&&t<=(SW[k+1]?SW[k+1][0].s-.05:ws[ws.length-1].e+.6));
  const cap=()=>{if(cur<0||(t>g0&&t<g1))return null;const ws=SW[cur];const lines:Wd[][]=[[]];let n=0;for(const w of ws){if(n+w.w.length>20&&lines[lines.length-1].length){lines.push([]);n=0;}lines[lines.length-1].push(w);n+=w.w.length+1;}
@@ -81,7 +92,7 @@ const Wandel:React.FC<{lang:string}>=({lang})=>{
      {t>=g0&&t<g1&&(()=>{const left=Math.max(1,Math.ceil(g1-t));const k=cl((t-g0)/(g1-g0));const r=Math.round(29+(228-29)*k),g=Math.round(37+(87-37)*k),b=Math.round(64+(46-64)*k);
        return <g><g transform="translate(540 220)"><rect x={-170} y={-150} width={340} height={260} rx={34} fill={`rgb(${r},${g},${b})`} stroke={W} strokeWidth={8}/><text x={0} y={40} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={170} fill={W}>{left}</text><text x={0} y={92} textAnchor="middle" fontFamily={FONT} fontWeight={600} fontSize={40} fill={W}>{c.sek}</text></g>
         <g transform="translate(540 1650)"><rect x={-430} y={-80} width={860} height={160} rx={30} fill={W} stroke={NAVY} strokeWidth={7}/><text x={0} y={-12} textAnchor="middle" fontFamily={FONT} fontWeight={600} fontSize={44} fill={NAVY}>{c.badge[0]}</text><text x={0} y={46} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={48} fill={O}>{c.badge[1]}</text></g></g>})()}
-     {t>=g1&&head([[c.h4[0][0],0]],150,88)}
+     {t>=g1&&(c.short?head(c.h4,150,92):head([[c.h4[0][0],0]],150,88))}
    </g>}
    {scene==='B'&&<g>{room(t,chairCol(1))}<rect width={1080} height={1920} fill="#0b1024" opacity={.62}/>
      {t<s(9)-.05?head(c.h4,150,92):head(c.h9,150,92,back((t-s(9))/.35))}
@@ -111,15 +122,16 @@ const Wandel:React.FC<{lang:string}>=({lang})=>{
       {[...Array(6)].map((_,r)=>[...Array(6)].map((_,q)=>{const x=q*180,y=420+r*183;const keep=(q<=2&&r<=2)||(q===3&&r===0)||(q>=3&&r>=4&&q<=4);return <g key={r+'_'+q}>{!keep&&<rect x={x} y={y} width={180} height={183} fill={NAVY} opacity={t>=s(16)?.86:.55}/>}<rect x={x} y={y} width={180} height={183} fill="none" stroke={NAVY} strokeWidth={6}/></g>}))}
       {[[90,460,320,420],[490,500,140,160],[660,1320,200,120]].map(([x,y,w,h],i)=><rect key={i} x={x} y={y} width={w} height={h} rx={14} fill="none" stroke={O} strokeWidth={12} opacity={ease((t-s(15)-.3-i*.25)/.3)}/>)}</g>
    </g>}
-   {scene==='F'&&<g>{head(c.h17,200,92,back((t-s(17))/.35))}
+   {scene==='F'&&<g>{head(c.h17,200,92,back((t-s(FS))/.35))}
      <g transform="translate(540 1080)"><rect x={-250} y={-500} width={500} height={960} rx={60} fill="#11162b" stroke={W} strokeWidth={10}/><rect x={-60} y={-480} width={120} height={22} rx={11} fill="#2c3352"/>
       <g transform="scale(.42) translate(-540 -960)"><rect x={0} y={420} width={1080} height={1100} fill="#f3e3c3"/>{room(t,chairCol(0))}</g>
-      <g transform={`translate(${200+120*ease((t-s(17)-.4)/.8)} ${-430-160*ease((t-s(17)-.4)/.8)}) rotate(-20) scale(1.3)`}><path d="M-60 0 L60 -40 L20 50 L5 10Z" fill={O} stroke={W} strokeWidth={5} strokeLinejoin="round"/></g>
-      {t>=s(18)-.05&&<g transform={`translate(0 540) scale(${back((t-s(18))/.35)})`}><rect x={-130} y={-46} width={260} height={92} rx={46} fill={O} stroke={W} strokeWidth={6}/><text x={0} y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={50} fill={W}>{c.pill}</text></g>}</g>
-     {t>=s(18)&&<text x={540} y={1790} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={64} fill={W}>{c.find}</text>}
+      <g transform={`translate(${200+120*ease((t-s(FS)-.4)/.8)} ${-430-160*ease((t-s(FS)-.4)/.8)}) rotate(-20) scale(1.3)`}><path d="M-60 0 L60 -40 L20 50 L5 10Z" fill={O} stroke={W} strokeWidth={5} strokeLinejoin="round"/></g>
+      {t>=s(FS+1)-.05&&<g transform={`translate(0 540) scale(${back((t-s(FS+1))/.35)})`}><rect x={-130} y={-46} width={260} height={92} rx={46} fill={O} stroke={W} strokeWidth={6}/><text x={0} y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={50} fill={W}>{c.pill}</text></g>}</g>
+     {t>=s(FS+1)&&<text x={540} y={1790} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={64} fill={W}>{c.find}</text>}
    </g>}
    {scene!=='F'&&cap()}
   </svg>
  </AbsoluteFill>;
 };
 export const WandelDE:React.FC=()=><Wandel lang="de"/>;
+export const WK:React.FC<{lang:string}>=({lang})=><Wandel lang={lang}/>;
