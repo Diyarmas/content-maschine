@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,eio,PB,FONT,CAST,sents,cards,countdown,stamp,qb,tag,fig,cam,flash,vign} from './kit';
-import WD from './w_ei_de.json'; import WE from './w_ei_en.json'; import WS from './w_ei_es.json'; import WP from './w_ei_pt.json';
+import WD from './w_ei_de.json'; import WE from './w_ei_en.json'; import WS from './w_ei_es.json'; import WF from './w_ei_fr.json'; import WP from './w_ei_pt.json';
 // Wette: Ei 1 Meter fallen lassen, ohne dass es kaputtgeht -> aus 2 m fallen lassen, der erste Meter übersteht es.
 const L:any={
  de:{W:WD,a:'ONKEL HANS',b:'MIA',sol:'LÖSUNG',done:'MIA ZAHLT!',m1:'1 METER: GANZ ✓',m:'m',
@@ -12,6 +12,8 @@ const L:any={
   cards:{0:['APUESTA:','UN CHOCOLATE'],2:['CAER 1 METRO','SIN ROMPERSE'],3:['SIN RED,','SIN COJÍN'],5:['¿CÓMO GANA','PACO?'],11:['SOLTARLO DESDE','2 METROS'],14:['LA APUESTA: SOLO','EL PRIMER METRO']}},
  pt:{W:WP,a:'TIO ZECA',b:'BIA',sol:'SOLUÇÃO',done:'BIA PAGA!',m1:'1 METRO: INTEIRO ✓',m:'m',
   cards:{0:['APOSTA:','UM QUENTÃO'],2:['CAIR 1 METRO','SEM QUEBRAR'],3:['SEM REDE,','SEM ALMOFADA'],5:['COMO O ZECA','GANHA?'],11:['SOLTAR DE','2 METROS'],14:['A APOSTA: SÓ','O PRIMEIRO METRO']}},
+ fr:{W:WF,a:'TONTON PAUL',b:'LÉNA',sol:'SOLUTION',done:'LÉNA PAIE !',m1:'1 MÈTRE : ENTIER ✓',m:'m',
+  cards:{0:['PARI :','UN CHOCOLAT'],2:["TOMBER D'1 MÈTRE",'SANS SE CASSER'],3:['PAS DE FILET,','PAS DE COUSSIN'],5:['COMMENT PAUL','GAGNE-T-IL ?'],11:['LÂCHÉ DE','2 MÈTRES'],14:['LE PARI : SEULEMENT','LE 1ER MÈTRE']}},
 };
 const FL=1450,M=300,RX=800;
 const egg=(x:number,y:number,broken=false)=>broken?<g transform={`translate(${x} ${y}) scale(1.6)`}><path d="M-70 0 Q-40 -18 -10 -4 Q20 -20 60 -2 Q30 10 -70 0Z" fill="#fff" stroke={N} strokeWidth={5}/><ellipse cx={0} cy={-4} rx={34} ry={14} fill="#ffb703" stroke={N} strokeWidth={5}/><path d="M-30 -10 l10 -26 l12 18 l10 -22" fill="#fff8e7" stroke={N} strokeWidth={5}/></g>
@@ -80,3 +82,4 @@ export const EiHQDE:React.FC=()=><EiHQ lang="de"/>;
 export const EiHQEN:React.FC=()=><EiHQ lang="en"/>;
 export const EiHQES:React.FC=()=><EiHQ lang="es"/>;
 export const EiHQPT:React.FC=()=><EiHQ lang="pt"/>;
+export const EiHQFR:React.FC=()=><EiHQ lang="fr"/>;

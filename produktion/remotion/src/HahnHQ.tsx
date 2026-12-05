@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,P,PB,FONT,CAST,sents,cards,countdown,stamp,qb,tag,fig,cam,flash,vign,bubble} from './kit';
-import WD from './w_hahn_de.json'; import WE from './w_hahn_en.json'; import WS from './w_hahn_es.json'; import WP from './w_hahn_pt.json';
+import WD from './w_hahn_de.json'; import WE from './w_hahn_en.json'; import WS from './w_hahn_es.json'; import WF from './w_hahn_fr.json'; import WP from './w_hahn_pt.json';
 // Der Zauberhahn: Schüssel mit Ruß, Unschuldige fassen an (schwarze Hände), nur der Dieb nicht (saubere Hände).
 // Satz-Indizes (alle Sprachen gleich): 0 Hook,1 Kekse leer,2 Schüssel,3 Zauberhahn,4 Ruß,5 allein rein,6 kräht nie,7 schwarze Hände,8 saubere Hände,9 Frage,10 CTA,11-13 Countdown,14 Lösung:,15 Name,16 kein Hahn,17 Unschuldige Ruß,18 Dieb Angst,19 sauber,20 Abschluss
 const L:any={
@@ -13,6 +13,8 @@ const L:any={
   cards:{0:['UN GALLO','ATRAPA AL LADRÓN'],1:['¡GALLETAS','VACÍAS!'],4:['A ESCONDIDAS:','HOLLÍN'],6:['NI UN','QUIQUIRIQUÍ'],7:['MANOS','NEGRAS'],8:['MANOS','LIMPIAS'],9:['¿QUIÉN','FUE?'],16:['¡NUNCA HUBO','GALLO!'],19:['SOLO ÉL','NO LO TOCÓ']}},
  pt:{W:WP,names:['IGOR','ZEYNEP','TIAGO'],opa:'AVÔ',sol:'SOLUÇÃO',done:'FOI O TIAGO!',say:{3:['AQUI DEBAIXO ESTÁ','O MEU GALO MÁGICO!']},
   cards:{0:['UM GALO','APANHA O LADRÃO'],1:['BOLACHAS','DESAPARECIDAS!'],4:['ÀS ESCONDIDAS:','FULIGEM'],6:['NEM UM','CÓCÓRÓCÓ'],7:['MÃOS','PRETAS'],8:['MÃOS','LIMPAS'],9:['QUEM','FOI?'],16:['NUNCA HOUVE','GALO!'],19:['SÓ ELE','NÃO TOCOU']}},
+ fr:{W:WF,names:['THÉO','CHLOÉ','LUCAS'],opa:'PAPI',sol:'SOLUTION',done:"C'EST LUCAS !",say:{3:['LÀ-DESSOUS, IL Y A','MON COQ MAGIQUE !']},
+  cards:{0:['UN COQ','DÉMASQUE LE VOLEUR'],1:['BISCUITS','DISPARUS !'],4:['EN CACHETTE :','DE LA SUIE'],6:['PAS UN SEUL','COCORICO'],7:['MAINS','NOIRES'],8:['MAINS','PROPRES'],9:['QUI','EST-CE ?'],16:["IL N'Y A JAMAIS",'EU DE COQ !'],19:['LUI SEUL',"N'A PAS TOUCHÉ"]}},
 };
 const B=[{...CAST.igor},{...CAST.zeynep},{...CAST.lars}];
 const XS=[220,540,860],FY=1700,SC=.72;
@@ -75,7 +77,7 @@ const HahnHQ:React.FC<{lang:'de'|'en'|'es'|'pt'}>=({lang})=>{
     <g><rect x={40} y={620} width={260} height={22} fill="url(#wd)" stroke="#2a1a10" strokeWidth={6}/><rect x={46} y={642} width={248} height={10} fill="#000" opacity={.25}/>
      <g opacity={P(t,s(1)-.1,.4)}><rect x={90} y={500} width={140} height={120} rx={20} fill="#e9c46a" stroke={N} strokeWidth={7}/>
       <ellipse cx={210} cy={520} rx={50} ry={16} fill="#e9c46a" stroke={N} strokeWidth={6} transform="rotate(25 210 520)"/>
-      <text x={160} y={578} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={lang==='es'||lang==='pt'?26:34} fill={N}>{lang==='en'?'COOKIES':lang==='de'?'KEKSE':lang==='es'?'GALLETAS':'BOLACHAS'}</text>
+      <text x={160} y={578} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={lang==='es'||lang==='pt'||lang==='fr'?26:34} fill={N}>{lang==='en'?'COOKIES':lang==='de'?'KEKSE':lang==='es'?'GALLETAS':lang==='fr'?'BISCUITS':'BOLACHAS'}</text>
       {[0,1,2,3].map(i=><circle key={i} cx={110+i*34} cy={612} r={6} fill="#8a4b2a"/>)}</g></g>
     {/* Tisch + Schüssel */}
     <g opacity={P(t,s(2)-.2,.4)}>
@@ -124,3 +126,4 @@ export const HahnHQDE:React.FC=()=><HahnHQ lang="de"/>;
 export const HahnHQEN:React.FC=()=><HahnHQ lang="en"/>;
 export const HahnHQES:React.FC=()=><HahnHQ lang="es"/>;
 export const HahnHQPT:React.FC=()=><HahnHQ lang="pt"/>;
+export const HahnHQFR:React.FC=()=><HahnHQ lang="fr"/>;

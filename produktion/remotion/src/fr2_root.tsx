@@ -1,0 +1,10 @@
+import React from 'react';
+import {Composition,registerRoot} from 'remotion';
+import {QuizHQ1FR,QuizHQ2FR} from './QuizHQ';
+import {HahnHQFR} from './HahnHQ';
+import {EiHQFR} from './EiHQ';
+import {ChiliHQFR} from './ChiliHQ';
+import {Trick1HQFR} from './Trick1HQ';
+const C=(id:string,c:any,d:number)=><Composition id={id} component={c} durationInFrames={d} fps={30} width={1080} height={1920}/>;
+const R:React.FC=()=><>{C('QuizHQ1FR',QuizHQ1FR,1448)}{C('QuizHQ2FR',QuizHQ2FR,1299)}{C('HahnHQFR',HahnHQFR,1636)}{C('EiHQFR',EiHQFR,1140)}{C('ChiliHQFR',ChiliHQFR,1531)}{C('Trick1HQFR',Trick1HQFR,436)}</>;
+registerRoot(R);

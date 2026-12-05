@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,P,PB,FONT,CAST,sents,cards,countdown,stamp,qb,tag,fig,cam,flash,vign} from './kit';
-import WD from './w_chili_de.json'; import WE from './w_chili_en.json'; import WS from './w_chili_es.json'; import WP from './w_chili_pt.json';
+import WD from './w_chili_de.json'; import WE from './w_chili_en.json'; import WS from './w_chili_es.json'; import WF from './w_chili_fr.json'; import WP from './w_chili_pt.json';
 // Scharfer Eiswürfel: Chili in Eis gefroren. Mia trinkt in 10 s (Eis fest), Ali 30 min (Eis schmilzt -> scharf).
 // 0 Hook,1 Kellner Streich,2 versteckt Soße,3 gleiche Limo/Eis,4 Mia 10s,5 Ali 30min,6 Mia gut,7 Ali rot,8 Flasche normal,9 Frage,10 CTA,11-13 Countdown,14 Lösung:,15 Das Eis,16 eingefroren,17 Mia ungeschmolzen,18 Ali geschmolzen,19 Zeit,20 Outro
 const L:any={
@@ -9,6 +9,7 @@ const L:any={
  en:{W:WE,sol:'ANSWER',done:'THE ICE!',cards:{0:['ONLY ONE','TURNS RED'],1:["THE WAITER'S",'PRANK'],2:['CHILI SAUCE','BUT WHERE?'],3:['SAME LEMONADE','SAME ICE'],4:['10','SECONDS'],5:['30','MINUTES'],7:['COUGH!','BRIGHT RED'],8:['LEMONADE','TOTALLY NORMAL'],9:['WHY ONLY','ALI?'],16:['CHILI IN','THE ICE'],17:['ICE STILL','FROZEN'],18:['ICE','MELTED'],19:['ONLY THE TIME','WAS DIFFERENT']}},
  es:{W:WS,sol:'SOLUCIÓN',done:'¡EL HIELO!',cards:{0:['SOLO UNO','SE PONE ROJO'],1:['LA BROMA','DEL CAMARERO'],2:['SALSA PICANTE','¿PERO DÓNDE?'],3:['MISMA LIMONADA','MISMO HIELO'],4:['10','SEGUNDOS'],5:['30','MINUTOS'],7:['¡COF, COF!','ROJO TOMATE'],8:['LIMONADA','NORMAL'],9:['¿POR QUÉ','SOLO ALI?'],16:['PICANTE','EN EL HIELO'],17:['HIELO AÚN','CONGELADO'],18:['HIELO','DERRETIDO'],19:['SOLO CAMBIÓ','EL TIEMPO']}},
  pt:{W:WP,sol:'SOLUÇÃO',done:'O GELO!',cards:{0:['SÓ UM','FICA VERMELHO'],1:['A PARTIDA','DO EMPREGADO'],2:['MOLHO PICANTE','MAS ONDE?'],3:['MESMA LIMONADA','MESMO GELO'],4:['10','SEGUNDOS'],5:['30','MINUTOS'],7:['COF, COF!','VERMELHO'],8:['LIMONADA','NORMAL'],9:['PORQUE SÓ','O ALI?'],16:['PICANTE','NO GELO'],17:['GELO AINDA','CONGELADO'],18:['GELO','DERRETIDO'],19:['SÓ O TEMPO','MUDOU']}},
+ fr:{W:WF,nm:['INÈS','THÉO'],sol:'SOLUTION',done:'LES GLAÇONS !',cards:{0:['UN SEUL','DEVIENT ROUGE'],1:['LA BLAGUE','DU SERVEUR'],2:['SAUCE PIQUANTE','MAIS OÙ ?'],3:['MÊME LIMONADE','MÊMES GLAÇONS'],4:['10','SECONDES'],5:['30','MINUTES'],7:['KOF, KOF !','ROUGE TOMATE'],8:['LIMONADE','NORMALE'],9:['POURQUOI','SEULEMENT THÉO ?'],16:['PIQUANT','DANS LA GLACE'],17:['GLAÇONS ENCORE','GELÉS'],18:['GLAÇONS','FONDUS'],19:['SEUL LE TEMPS','A CHANGÉ']}},
 };
 const MIA={...CAST.mia},ALI={...CAST.ali},KEM={...CAST.mehmet,c:'#fff',pants:'#1d2540'};
 const FY=1820,SC=.72,MX=225,AX=855,GM=400,GA=680,TY=1560;
@@ -89,8 +90,8 @@ const ChiliHQ:React.FC<{lang:'de'|'en'|'es'|'pt'}>=({lang})=>{
      {t>=s(8)&&t<s(9)+.2&&<g><circle cx={bottleX} cy={930} r={130} fill="none" stroke={G} strokeWidth={9}/><g transform={`translate(${bottleX+95} 820) scale(${PB(t,s(8)+.3,.3)})`}><circle r={40} fill={G} stroke={N} strokeWidth={6}/><path d="M-18 0 L-4 14 L20 -14" stroke="#fff" strokeWidth={10} fill="none" strokeLinecap="round"/></g></g>}</g>
     <g transform="translate(540 1900) scale(1.22) translate(-540 -1900)">
     {/* Gäste */}
-    {fig(MX,FY,'chili_mia_'+lang,MIA,'MIA',SC,{grin:t>=s(6)&&!(t>=s(9)&&t<s(15))})}
-    {fig(AX,FY,'chili_ali_'+lang,ALI,'ALI',SC,{sad:t>=s(7)&&!hook})}
+    {fig(MX,FY,'chili_mia_'+lang,MIA,(L as any)[lang].nm?.[0]||'MIA',SC,{grin:t>=s(6)&&!(t>=s(9)&&t<s(15))})}
+    {fig(AX,FY,'chili_ali_'+lang,ALI,(L as any)[lang].nm?.[1]||'ALI',SC,{sad:t>=s(7)&&!hook})}
     {aliRed>0&&<g><circle cx={ahx} cy={ahy} r={46} fill="#ff2a1a" opacity={.7*aliRed}/>
       {[0,1].map(i=><path key={'st'+i} d={`M${ahx-25+i*50} ${ahy-60-((t*80+i*40)%60)} q-12 -16 0 -30 q12 -14 0 -28`} stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" opacity={aliRed*.9}/>)}
       {[0,1,2].map(i=><path key={i} d={`M${ahx-60-i*18} ${ahy+10+i*16} q-20 -10 -34 4`} stroke="#fff" strokeWidth={7} fill="none" strokeLinecap="round" opacity={aliRed*(.5+.5*Math.sin(t*14+i))}/>)}
@@ -125,3 +126,4 @@ export const ChiliHQDE:React.FC=()=><ChiliHQ lang="de"/>;
 export const ChiliHQEN:React.FC=()=><ChiliHQ lang="en"/>;
 export const ChiliHQES:React.FC=()=><ChiliHQ lang="es"/>;
 export const ChiliHQPT:React.FC=()=><ChiliHQ lang="pt"/>;
+export const ChiliHQFR:React.FC=()=><ChiliHQ lang="fr"/>;

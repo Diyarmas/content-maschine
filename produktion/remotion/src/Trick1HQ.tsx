@@ -1,13 +1,14 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,P,PB,FONT,CAST,sents,cards,countdown,stamp,fig,cam,flash,vign,bubble} from './kit';
-import WD from './w_trick1_de.json'; import WE from './w_trick1_en.json'; import WS from './w_trick1_es.json'; import WP from './w_trick1_pt.json';
+import WD from './w_trick1_de.json'; import WE from './w_trick1_en.json'; import WS from './w_trick1_es.json'; import WF from './w_trick1_fr.json'; import WP from './w_trick1_pt.json';
 // 15-s-Trickfrage #1: Gehört dir, andere benutzen es öfter -> dein Name. 0 Hook,1 Hinweis,2 Frage,3-5 Countdown,6 Antwort,7 Outro
 const L:any={
  de:{W:WD,done:'DEIN NAME!',badge:'HALLO, ICH HEISSE',cards:{0:['NUR 3','SEKUNDEN!'],1:['GEHÖRT DIR,','ANDERE NUTZEN ES'],2:['WAS IST','ES?']}},
  en:{W:WE,done:'YOUR NAME!',badge:'HELLO, MY NAME IS',cards:{0:['ONLY 3','SECONDS!'],1:['YOURS, BUT','OTHERS USE IT'],2:['WHAT IS','IT?']}},
  es:{W:WS,done:'¡TU NOMBRE!',badge:'HOLA, ME LLAMO',cards:{0:['¡SOLO 3','SEGUNDOS!'],1:['ES TUYO, PERO','LO USAN OTROS'],2:['¿QUÉ','ES?']}},
  pt:{W:WP,done:'O SEU NOME!',badge:'OLÁ, MEU NOME É',cards:{0:['SÓ 3','SEGUNDOS!'],1:['É SEU, MAS','OS OUTROS USAM'],2:['O QUE','É?']}},
+ fr:{W:WF,done:'TON PRÉNOM !',badge:"BONJOUR, JE M'APPELLE",cards:{0:['SEULEMENT','3 SECONDES !'],1:["C'EST À TOI, MAIS","LES AUTRES L'UTILISENT"],2:["QU'EST-CE","QUE C'EST ?"]}},
 };
 const TrickHQ:React.FC<{lang:'de'|'en'|'es'|'pt'}>=({lang})=>{
   const f=useCurrentFrame(),t=f/30,X=L[lang],S=sents(X.W),s=(k:number)=>S[k].a;const dur=(X.W as any).duration;
@@ -56,3 +57,4 @@ export const Trick1HQDE:React.FC=()=><TrickHQ lang="de"/>;
 export const Trick1HQEN:React.FC=()=><TrickHQ lang="en"/>;
 export const Trick1HQES:React.FC=()=><TrickHQ lang="es"/>;
 export const Trick1HQPT:React.FC=()=><TrickHQ lang="pt"/>;
+export const Trick1HQFR:React.FC=()=><TrickHQ lang="fr"/>;
