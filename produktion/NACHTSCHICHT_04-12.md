@@ -48,3 +48,9 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - 01:30 FR Do–Sa live eingeplant: Do 10. 08 Quiz (454911166) / 19 Coq (454911182); Fr 11. 08 Œuf (454911192) / 19 Glaçons (454911208); Sa 12. 08 Prénom (454911228) / 19 Quiz 2 (454911235). FR damit Sa 05.–Sa 12.12. komplett (16 Posts). Fehlende SFX (clink/pour/drip/riser/hit/win) → tap/whoosh/pop/whoosh/stamp/success gemappt. Hahn-Keksdose zeigte „BOLACHAS“ → FR „BISCUITS“ (Komponente fix).
 - 02:00 Diyar fragte nach TikTok-LIVE mit KI → Regeln: keine KI-Stimme/Aufnahmen im LIVE, 1.000 Follower + 18 nötig (KZ 450). Rätsel-Bühne (DE, 30 Rätsel, Timer, Auflösung, Bestenliste) gebaut: https://claude.ai/artifact/Lx5eWNZCGWoEW2aioNAvt4 (Kopie produktion/live/).
 - 02:50 Stimmtest (Diyar-Reel „Tone & rhythm“): A aktuell (Pausen auf 0,24 s gekürzt + 1,08× = gehetzt), B = Text in Rhythmus-Gruppen + Tags, Stabilität 0,5/Style 0,6, Pausen auf 0,36 s, kein Speed-up (46 s), C = gleich, Stabilität 0/Style 0,8 (45 s). produktion/stimmtest/. Nichts umgestellt bis Freigabe. ~1.200 Zeichen.
+
+## 03:11–03:32 Veränderungsblindheit kurz LIVE (Diyar-Freigabe 03:11)
+- Zweite Hälfte (Experiment 1998, Hälfte, Wichtige) raus; nach „Veränderungsblindheit“ direkt Teilen-CTA. Hook (Sätze 0–3) per atempo 1,1 schneller (DE: Hook-Audio aus v3, Rest neu vertont, Satz 8 „Es hat sich…“).
+- Neue Stimmführung (VP_STAB 0.5, VP_GAP 0.36, Style 0.6, Tempo 1.0), alle 5 Sprachen; ~1.600 ElevenLabs-Zeichen. Längen: DE 47 s, EN 42, ES 40, PT 37, FR 37.
+- Eingeplant Sa 05.12. 12:00 (live): KZ 454985513, RT 454985530, ES 454985538, PT 454985550, FR 454985562.
+- Verschoben auf So 06.12.: KZ Hahn 11:30→14:00 (454980466), RT 3 Trickfragen 13:00→11:00 (454980475), ES 3 preguntas trampa 13:00→17:00 (454980481).
