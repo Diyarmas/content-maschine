@@ -266,3 +266,16 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 05.12 05:30/09:00: Quiz 3 „Weihnachts-Fangfragen“ DE/EN/ES/PT (Entwürfe KZ Sa 17:30, RT/ES/PT So 08:00). Duplikat-Check 09:00: Frage 1 (Bär/Nordpol) war schon Story-Video 24.11. → ersetzt durch Zeiger-Wecker (20 Uhr ins Bett, Wecker 9 → 1 Stunde). Weitere Fragen: 5 Plätzchen/3 genommen, Elektrozug ohne Rauch. PRÜFREGEL: Duplikat-Check auch gegen Story-Rätsel-Log in COO.md, nicht nur Quiz-Fragen.
 - 05.12 09:00 Metricool-Stand (1.11.–5.12.): TikTok 192.112 (DE 58.113, EN 50.284, ES 22.793, PT 60.922), YouTube 106.213 (DE 57.694, EN 33.348, ES 15.154, PT 17), Instagram 272.001 (DE 129.059, EN 114.969, ES 19.402, PT 8.571). Gesamt ohne FB 570.326.
 - 05.12 09:10 Diyar sauer („keine Videos online“): REGEL: Ich sorge selbst dafür, dass jede Marke jeden Tag ≥3 Videos LIVE hat (keine Entwürfe als Lückenfüller, Vormittag nie leer). Umgesetzt: Weihnachts-Fangfragen live Sa 09:20/09:30 (alle 4), Bus ES So 10:00 / PT So 11:00 live, Veränderungsblindheit Folge 2 „Weihnachtszimmer“ (Stern gold→silber) live: KZ Sa 17:30 (455166963), RT So 08:00 (455166979), PT Mo 12:00 (455167008), ES Mo 15:00 (455166991). ~1.400 Zeichen.
+
+## FESTER PLAN ab 06.12. (Diyar 05.12. 09:24) – gilt bis Reset 25.12.
+- ElevenLabs Stand 05.12. 09:25: 102.066 / 197.197 → 95.131 übrig bis 25.12. 14:34 (20 Tage ≈ 4.750/Tag).
+- Takt: KZ/RT/ES/PT je 3 Posts/Tag, FR 2/Tag. Davon NEU: KZ/RT/ES/PT je 2, FR 1. Mittlerer Slot = Wiederholung eines Top-Videos (≥14 Tage alt bzw. Top-Video, das in der Sprache schon existiert, 0 Zeichen).
+- Neue Videos kurz halten (35–45 s, ≤500 Zeichen/Sprache). 9 neue Sprachfassungen/Tag × ~450 ≈ 4.050/Tag ≈ 81k → ~14k Reserve. Wöchentlich (So) Verbrauch prüfen; läuft es aus dem Ruder → auf 2 Posts/Tag runter.
+- Slots (fest, Morgen-Slot IMMER belegt):
+  KZ 07:30 neu · 14:00 Wiederholung · 20:00 neu
+  RT 07:00 neu · 13:00 Wiederholung · 19:00 neu
+  ES 08:00 neu · 14:00 Wiederholung · 20:00 neu
+  PT 08:00 neu · 13:00 Wiederholung · 21:00 neu
+  FR 08:00 neu · 19:00 Wiederholung/neu
+- Vorlauf immer ≥2 volle Tage LIVE eingeplant (keine Entwürfe als Lückenfüller). Täglich 09:00 Read-back aller 5 Marken.
+- QC Pflicht: kompletter Kontaktbogen jedes Videos (1 Bild / 2,5 s, alle Sprachen), Duplikat-Check gegen COO.md-Rätsel-Log + Quiz-Fragen. Keine Stichproben.
