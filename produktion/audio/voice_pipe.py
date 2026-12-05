@@ -1,12 +1,12 @@
 """TTS + Straffen + Wortzeiten in einem Schritt (alle Sprachen).
-usage: python3 voice_pipe.py <dir> <lang de|en|es|pt> <voice_id> [style=0.45] [tempo=1.08]
+usage: python3 voice_pipe.py <dir> <lang de|en|es|pt> <voice_id> [style=0.45] [tempo=1.2]
 liest <dir>/voice.txt, schreibt <dir>/voice.mp3, align.json, voice_tight.wav, words.json
 Längere Pause (0,7 s) vor Countdown-Zahlen und vor Sätzen, die mit [pause] markiert sind (Tag wird nicht gesprochen? -> eleven_v3 versteht [pause]).
 API-Key: ELEVEN_KEY oder ~/.secrets/eleven (nie woanders speichern)."""
 import json, os, sys, base64, subprocess, urllib.request, re
 D, LANG, VID = sys.argv[1], sys.argv[2], sys.argv[3]
 STYLE = float(sys.argv[4]) if len(sys.argv) > 4 else 0.45
-TEMPO = float(sys.argv[5]) if len(sys.argv) > 5 else 1.08
+TEMPO = float(sys.argv[5]) if len(sys.argv) > 5 else 1.2
 key = os.environ.get('ELEVEN_KEY') or open(os.path.expanduser('~/.secrets/eleven')).read().strip()
 txt = open(f'{D}/voice.txt').read().strip()
 if not os.path.exists(f'{D}/align.json'):
