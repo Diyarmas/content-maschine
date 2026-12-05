@@ -279,3 +279,5 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   FR 08:00 neu · 19:00 Wiederholung/neu
 - Vorlauf immer ≥2 volle Tage LIVE eingeplant (keine Entwürfe als Lückenfüller). Täglich 09:00 Read-back aller 5 Marken.
 - QC Pflicht: kompletter Kontaktbogen jedes Videos (1 Bild / 2,5 s, alle Sprachen), Duplikat-Check gegen COO.md-Rätsel-Log + Quiz-Fragen. Keine Stichproben.
+- 05.12 09:38 Diyar-REGEL: Was Diyar als Referenz schickt, wird SOFORT gebaut (nicht nur Backlog). Sparformate mit wenig Text (Split Brain ~1.000 Zeichen/5 Sprachen, Sofa/Veränderungsblindheit ~1.600) je 1–2×/Woche, wenn sie gut laufen → spart Credits.
+- 05.12: Split Brain (2 Hütchenspiele oben/unten, Brandt-Zylinder statt Becher) in 5 Sprachen gebaut, SplitBrain.tsx / sb_root.tsx, ~983 Zeichen.
