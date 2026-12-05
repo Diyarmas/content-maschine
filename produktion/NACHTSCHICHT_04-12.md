@@ -45,3 +45,4 @@ Ziel: Knobelzeit (+ RT/ES/PT) zum Million-Views-Kanal machen. Wissen aufsaugen, 
 - Erinnerungen: So 01:10 EN-Upload (umgestellt), Grammatik Mi/Sa vor ES 13.12./PT 20.12./FR 27.12., Upload-Wecker je So 01:10.
 - Chrome ab ~00:45 nicht erreichbar → Kommentarrunde 01:30 entfällt.
 - 01:00 Bus-Rätsel ES/PT/FR fertig: FR live Mi 09.12. 19:00 (454886629); ES So 06.12. 10:00 (Entwurf 454886640), PT So 11:00 (Entwurf 454886655). Credits ~+2,3k Zeichen heute Nacht für FR-Parkplatz + 3× Bus.
+- 01:30 FR Do–Sa live eingeplant: Do 10. 08 Quiz (454911166) / 19 Coq (454911182); Fr 11. 08 Œuf (454911192) / 19 Glaçons (454911208); Sa 12. 08 Prénom (454911228) / 19 Quiz 2 (454911235). FR damit Sa 05.–Sa 12.12. komplett (16 Posts). Fehlende SFX (clink/pour/drip/riser/hit/win) → tap/whoosh/pop/whoosh/stamp/success gemappt. Hahn-Keksdose zeigte „BOLACHAS“ → FR „BISCUITS“ (Komponente fix).
