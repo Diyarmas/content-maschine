@@ -288,3 +288,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Credits-Sparplan (Diyar ok): Hütchen/Split Brain 1×/Woche (neuer Look, ~1.000 Zeichen/5 Sprachen), Sofa-Format 1×/Woche mit neuem Bild (~1.600), 1–2 Reposts pro Woche und Marke (alte Top-Videos, #-Nummern/„Morgen Rätsel #…“ per Overlay überdecken, 0 Zeichen) → spart ~1 Produktionstag/Woche.
 - Diyar-Regel: Wenn Diyar sagt „such jetzt“/„recherchier“, sofort ausführen, nicht auf später verschieben.
 - Repost-Regel (Diyar 05.12 11:21): Wiederholungen nur von Videos, die ≥2–3 Wochen alt sind und in irgendeiner Sprache gute Views hatten – nie etwas von vor ein paar Tagen.
+- 05.12 11:29 Diyar: „Kinder lösen das in 5 Sek.“-Format (Parkplatz/Bus) läuft stark → 1×/Woche ein neues Rätsel dieser Art in dieser Qualität, alle Sprachen. Parkplatz lief Fr 04.12. in allen 4 Sprachen (ES 6.480/4 h, PT 3.794/2,7 h), FR Mi 09.12. 08:00; Bus ES/PT So 06.12. 08:00.
