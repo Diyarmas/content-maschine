@@ -314,3 +314,9 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   WARUM VORHER KOMMENTARE FEHLTEN: (1) Metricool lädt die Instagram-Konversationen erst ~20 s nach YouTube/Facebook – wer vorher liest, sieht IG nicht. (2) Die Liste ist virtuell (nur ~8 Einträge im DOM) – get_page_text/Screenshot zeigt nur einen Ausschnitt. (3) Einzelne Sends gehen still schief (chaossister 02:58 nicht gesendet, YT @JoanneCastellon verschwand) → immer Thread prüfen.
   ABLAUF AB JETZT: Inbox öffnen → warten bis IG geladen (Zähler i>0, stabil) → ganze Liste durchscrollen und sammeln → alle Threads, deren letzte Nachricht vom Nutzer ist, beantworten → nach jedem Senden Thread prüfen → am Ende Liste neu sammeln und gegenprüfen. Pro Marke (blogId per URL).
   TIKTOK: TikTok-Kommentare sind NICHT in Metricool. In Diyars Chrome ist TikTok mit dem FR-Konto eingeloggt (TikTok Studio: 4 FR-Videos mit 0 Aufrufen!). Für KZ/RT/ES/PT-TikTok müsste Diyar sich im Chrome mit dem jeweiligen Konto anmelden (Passwort tippt er selbst), dann antworte ich in TikTok Studio → Kommentare.
+
+## 06.12. 14:50 – Küche „besonders schwer“ (Wandel-Variante 2)
+- Neue Location Küche, Teekanne gelb → oliv (nur halber Farbweg), 20 s Countdown, Hook „ACHTUNG: BESONDERS SCHWER“. Alles andere statisch (Uhr steht, Lampe fix).
+- QC: concurrency 1, glitch_scan 0 in allen 5, Pixel-Diff Countdown-Start vs -Ende → nur Teekanne + Timer-UI, Kontaktbögen alle 5 geprüft.
+- Live: KZ Fr 11.12. 20:00 (456406325), RT Fr 19:00 (456406345), ES Fr 20:00 (456406360), PT Fr 21:00 (456406380), FR So 13.12. 19:00 (456406396).
+- Kommentar-Lösung: TEEKANNE / teapot / tetera / bule / théière (gelb→oliv). Nicht Uhr, nicht Lampe.
