@@ -57,7 +57,7 @@ const room=(t:number,col:string)=> <g>
   <rect x={60} y={468} width={370} height={18} rx={8} fill="#5a3a22"/></g>
  {/* Uhr */}
  <g transform="translate(560 580)"><circle r={62} fill="#fff" stroke={NAVY} strokeWidth={8}/>{[...Array(12)].map((_,i)=><circle key={i} cx={Math.sin(i*Math.PI/6)*46} cy={-Math.cos(i*Math.PI/6)*46} r={4} fill={NAVY}/>)}
-  <line x1={0} y1={0} x2={Math.sin(t*0.4)*40} y2={-Math.cos(t*0.4)*40} stroke="#e4572e" strokeWidth={5} strokeLinecap="round"/><line x1={0} y1={0} x2={22} y2={-18} stroke={NAVY} strokeWidth={8} strokeLinecap="round"/><circle r={6} fill={NAVY}/></g>
+  <line x1={0} y1={0} x2={28} y2={28} stroke="#e4572e" strokeWidth={5} strokeLinecap="round"/><line x1={0} y1={0} x2={22} y2={-18} stroke={NAVY} strokeWidth={8} strokeLinecap="round"/><circle r={6} fill={NAVY}/></g>
  {/* Bild */}
  <g><rect x={700} y={500} width={220} height={170} fill="#fff7e6" stroke="#5a3a22" strokeWidth={12}/><path d="M712 655 L770 585 L810 625 L850 575 L908 655Z" fill="#3d7ea6"/><circle cx={870} cy={540} r={16} fill="#ffc93c"/></g>
  {/* Regal */}
@@ -86,13 +86,13 @@ const xroom=(t:number,col:string)=> <g>
  <rect x={0} y={1240} width={1080} height={280} fill="#c98b55"/>{[...Array(5)].map((_,i)=><line key={'p'+i} x1={0} y1={1280+i*52} x2={1080} y2={1280+i*52} stroke="#a86f40" strokeWidth={5}/>)}
  <rect x={0} y={1228} width={1080} height={22} fill="#f7f0e2" stroke={NAVY} strokeWidth={5}/>
  <g><rect x={100} y={500} width={290} height={350} rx={10} fill="#1f3a68" stroke={NAVY} strokeWidth={8}/><path d="M100 770 Q180 720 250 750 T390 735 L390 850 L100 850Z" fill="#f4f7fb"/><path d="M318 548 A26 26 0 1 0 340 590 A20 20 0 1 1 318 548Z" fill="#ffe8a3"/>
-  {[...Array(14)].map((_,i)=><circle key={i} cx={110+((i*67)%270)} cy={510+(((i*97)+t*40)%250)} r={4} fill="#fff"/>)}
+  {[...Array(14)].map((_,i)=><circle key={i} cx={110+((i*67)%270)} cy={510+((i*97)%250)} r={4} fill="#fff"/>)}
   <line x1={245} y1={500} x2={245} y2={850} stroke="#fff" strokeWidth={10}/><line x1={100} y1={675} x2={390} y2={675} stroke="#fff" strokeWidth={10}/>
   <path d="M70 480 Q110 680 80 880 L140 880 Q150 680 130 480Z" fill="#b23a3a" stroke={NAVY} strokeWidth={6}/><path d="M420 480 Q380 680 410 880 L350 880 Q340 680 360 480Z" fill="#b23a3a" stroke={NAVY} strokeWidth={6}/>
   <rect x={60} y={468} width={370} height={18} rx={8} fill="#5a3a22"/></g>
  <path d="M0 440 Q135 500 270 440 T540 440 T810 440 T1080 440" stroke="#2f7d4a" strokeWidth={22} fill="none"/>{[...Array(8)].map((_,i)=><circle key={'gl'+i} cx={67+i*135} cy={468} r={11} fill={['#e63946','#ffd166','#4cc9f0'][i%3]}/>)}
  <g transform="translate(560 580)"><circle r={62} fill="#fff" stroke={NAVY} strokeWidth={8}/>{[...Array(12)].map((_,i)=><circle key={i} cx={Math.sin(i*Math.PI/6)*46} cy={-Math.cos(i*Math.PI/6)*46} r={4} fill={NAVY}/>)}
-  <line x1={0} y1={0} x2={Math.sin(t*0.4)*40} y2={-Math.cos(t*0.4)*40} stroke="#e4572e" strokeWidth={5} strokeLinecap="round"/><line x1={0} y1={0} x2={22} y2={-18} stroke={NAVY} strokeWidth={8} strokeLinecap="round"/><circle r={6} fill={NAVY}/></g>
+  <line x1={0} y1={0} x2={28} y2={28} stroke="#e4572e" strokeWidth={5} strokeLinecap="round"/><line x1={0} y1={0} x2={22} y2={-18} stroke={NAVY} strokeWidth={8} strokeLinecap="round"/><circle r={6} fill={NAVY}/></g>
  <g><rect x={830} y={1150} width={40} height={80} fill="#6b4226" stroke={NAVY} strokeWidth={5}/>
   {[[1160,190,190],[1000,160,170],[850,120,150]].map(([by,w,h],i)=><path key={i} d={`M${850-w} ${by} L850 ${by-h} L${850+w} ${by}Z`} fill="#2f7d4a" stroke={NAVY} strokeWidth={7} strokeLinejoin="round"/>)}
   {[[780,1120,'#e63946'],[920,1110,'#4cc9f0'],[850,1060,'#ffd166'],[800,960,'#4cc9f0'],[905,975,'#e63946'],[850,880,'#e63946'],[760,1150,'#ffd166'],[945,1150,'#e63946']].map(([x,y,c]:any,i)=><circle key={i} cx={x} cy={y} r={15} fill={c} stroke={NAVY} strokeWidth={4}/>)}
