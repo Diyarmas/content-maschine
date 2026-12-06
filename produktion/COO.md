@@ -342,3 +342,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   - Cover: Rücken 0,263" (Soll ~0,266" bei 118 S. weiß), Barcode-Feld frei.
 - Ergebnis: freigabefähig. Upload heute Nacht als ENTWURF; KI-Angaben nicht ankreuzen ohne Diyars OK, Veröffentlichen erst nach OK. Braucht verbundenes Chrome.
 - Mi 09.12. Mittag: KZ 14:00 Wdh. Döner #041 (456448109), RT 13:00 Wdh. Kebab, Brandt im Abspann überdeckt (456448166). Monster-See/Brücke NICHT wiederholbar (keine Auflösung im Video).
+- 06.12. 22:31 KDP-Upload ES: Chrome-Erweiterung nicht verbunden → Diyar gebeten, Chrome zu öffnen. KDP-Angaben vorbereitet: knobelzeit/buch/kdp/es/KDP_Angaben_ES.md. ES-Taschenbuch bleibt 6,69x9,61 (DE-Layout), 6x9-Sparformat später.
