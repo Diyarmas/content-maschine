@@ -33,7 +33,7 @@ const numc=(x:number,y:number,n:number,hi=false)=><g transform={`translate(${x} 
 const SCOL=['#e63946','#2f7de1','#2ecc71','#ffc93c'];
 const SW=[[0,1],[2,3],[1,0],[3,2],[0,2],[2,1],[3,0],[1,3],[2,0]];// [wort, farbe]
 const P1=(t:number,ans:number,X:any)=>panel(<g>{SW.map(([w,c],k)=>{const x=250+(k%3)*290,y=640+Math.floor(k/3)*190;const len=X.cw[w].length;
- return <g key={k}><text x={x} y={y} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={len>6?62:84} fill={SCOL[c]} stroke="#0b1530" strokeWidth={3} paintOrder="stroke">{X.cw[w]}</text>
+ return <g key={k}><text x={x} y={y} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={len>7?50:len>6?58:84} fill={SCOL[c]} stroke="#0b1530" strokeWidth={3} paintOrder="stroke">{X.cw[w]}</text>
   {t>=ans&&<circle cx={x} cy={y+42} r={18} fill={SCOL[c]} stroke="#fff" strokeWidth={4} opacity={cl((t-ans)/.4)}/>}</g>;})}</g>);
 // P2 Dominantes Auge: Hände-Dreieck + Punkt
 const P2=(t:number,ans:number,X:any)=>panel(<g transform="translate(540 836)"><circle r={26} fill={Y} stroke={N} strokeWidth={6}/>
