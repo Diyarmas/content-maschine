@@ -328,3 +328,17 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - QC v2: glitch 0, Pixel-Diff außerhalb Teekanne 3–15 px (Rauschen), Kontaktbögen alle 5 ok, Metricool-Dateigrößen = lokal.
 - Posts aktualisiert (neue IDs): KZ 456441814, RT 456441841, ES 456441857, PT 456441874, FR 456441898 (uuids unverändert).
 - Diyar 15:19: großer Qualitätssprung der letzten 7 Tage gesehen. Ziel: Niveau nie wieder senken, grafisch nächste Stufe (Plan siehe Antwort an Diyar).
+
+## 06.12. 15:45 – ES-Buch (Hora de Acertijos) Endprüfung vor KDP-Upload heute Nacht
+- Diyar (Voice 15:30): Spanisch zuerst hochladen (Spanien/Mexiko/USA), vorher gründlich prüfen; nächstes Taschenbuch erst eine Woche später (KDP-Wochenlimit).
+- Geprüft: kdp/es/HoraDeAcertijos_Manuskript_KDP_v2.pdf (118 S.) + Cover_KDP_v2.
+  - Quelltext: keine deutschen Reste; Luigi = bewusst italienischer Pizzabäcker. 68 Fälle strukturgleich zu DE.
+  - Namens-Abgleich DE→ES: alle Lösungen zeigen auf die richtige Person (0 Abweichungen).
+  - Zahlen-Abgleich DE↔ES für Fälle/Lösungen/Tipps: identisch bis auf gewollt lokalisierte Codes 29 (Tastenhandy → PUENTE ✓) und 56 (Polybius, Schlüssel BERMUDEZ → FUENTE A LAS CUATRO ✓, falsche Lesart KEBQVB H PHU IEHVCR ✓).
+  - Prüfmarken: Kap.1 QUIENSELLEVOELCUADERNO, Kap.2 PASODESPUESDELASOCHOYDIEZ, Kap.3 ELLADRONUSAMANOZURDA (Länge = Fallzahl), Finale 68 logisch stimmig (Abuela Rosa).
+  - Tipp-Codes: alle 136 gehören zum richtigen Fall.
+  - OCR aller 118 Seiten: kein deutsches Wort. Alle Seiten visuell geprüft: Layout sauber.
+  - QR-Codes S.117: IG horadeacertijos, TikTok @hora.de.acertijos, YT @HoradeAcertijos-c2y (= UCgdqMZ1FOyfUSoHnI7g_7rQ, Metricool-Kanal) ✓.
+  - Cover: Rücken 0,263" (Soll ~0,266" bei 118 S. weiß), Barcode-Feld frei.
+- Ergebnis: freigabefähig. Upload heute Nacht als ENTWURF; KI-Angaben nicht ankreuzen ohne Diyars OK, Veröffentlichen erst nach OK. Braucht verbundenes Chrome.
+- Mi 09.12. Mittag: KZ 14:00 Wdh. Döner #041 (456448109), RT 13:00 Wdh. Kebab, Brandt im Abspann überdeckt (456448166). Monster-See/Brücke NICHT wiederholbar (keine Auflösung im Video).
