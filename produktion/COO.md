@@ -320,3 +320,11 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - QC: concurrency 1, glitch_scan 0 in allen 5, Pixel-Diff Countdown-Start vs -Ende → nur Teekanne + Timer-UI, Kontaktbögen alle 5 geprüft.
 - Live: KZ Fr 11.12. 20:00 (456406325), RT Fr 19:00 (456406345), ES Fr 20:00 (456406360), PT Fr 21:00 (456406380), FR So 13.12. 19:00 (456406396).
 - Kommentar-Lösung: TEEKANNE / teapot / tetera / bule / théière (gelb→oliv). Nicht Uhr, nicht Lampe.
+
+## 06.12. 15:25 – Küche schwer v2 (Diyar-Feedback Hook)
+- Hook jetzt Frage zuerst: „In dieser Küche verändert sich etwas. Findest du es in 20 Sekunden?“ → roter Stempel „BESONDERS SCHWER“ → „Los geht's!“. Hook-Tempo 1.3 (Rest 1.2) via produktion/audio/speed_hook.py.
+- REGEL ab jetzt für alle Formate: Herausforderung/Frage in Sekunde 0–2, Warnung/Verstärker danach. Hook schneller sprechen als den Rest.
+- Bugfix: wandelh_root Länge jetzt aus words.json (vorher fest → bis 4 s tote Endkarte).
+- QC v2: glitch 0, Pixel-Diff außerhalb Teekanne 3–15 px (Rauschen), Kontaktbögen alle 5 ok, Metricool-Dateigrößen = lokal.
+- Posts aktualisiert (neue IDs): KZ 456441814, RT 456441841, ES 456441857, PT 456441874, FR 456441898 (uuids unverändert).
+- Diyar 15:19: großer Qualitätssprung der letzten 7 Tage gesehen. Ziel: Niveau nie wieder senken, grafisch nächste Stufe (Plan siehe Antwort an Diyar).
