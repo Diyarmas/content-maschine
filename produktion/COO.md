@@ -373,4 +373,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Diyar: Split Brain „zieht sich am Anfang voll, bis es losgeht“ (alt: Hütchen erst ab 6,1 s DE). → **Split Brain v2**: kurzer Challenge-Hook („Schaffst du beide Kugeln, oben und unten? Los!“, [excited], stab 0) mit Faktor 1.3, Hütchen starten jetzt ab ~2,5–3 s in allen 5 Sprachen. Dauer in sb_root datengetrieben. Dateien *_SplitBrain_v2.mp4 (für spätere Wiederholungen nur v2 nutzen). Glitch-Scan 0, Kontaktbogen ok.
   - REGEL: Bei Mitmach-Formaten (Hütchen, Suchen, Veränderung) muss die Aktion spätestens bei Sekunde 3 starten.
   - FR Split Brain v2 → So 13.12. 08:00 (457514306). DE/EN/ES/PT v1 liefen heute früh.
-- Uhr 15:15 (Mi 09.12., alle 4 Sprachen) wird mit Stimme C neu gebaut und die Posts werden auf die neuen Dateien umgestellt.
+- Uhr 15:15 v2 mit Stimme C gebaut (Glitch 0, Bögen ok), Mi-Posts umgestellt: KZ 457534949, RT 457534976, ES 457535000, PT 457535025 (Metricool-Datei = Repo-Datei geprüft).
