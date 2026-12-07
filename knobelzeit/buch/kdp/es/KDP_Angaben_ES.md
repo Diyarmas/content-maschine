@@ -1,7 +1,7 @@
 # KDP-Angaben Hora de Acertijos (ES), vorbereitet 06.12.2026
 
 Dateien
-- Taschenbuch: HoraDeAcertijos_Manuskript_KDP_v2.pdf (118 S., 6,69 x 9,61 in, mit Beschnitt, weiß, Farbe Standard) + HoraDeAcertijos_Cover_KDP_v2.pdf
+- Taschenbuch: HoraDeAcertijos_Manuskript_KDP_v3.pdf (118 S., 6,69 x 9,61 in, mit Beschnitt, weiß, Farbe Standard) + HoraDeAcertijos_Cover_KDP_v2.pdf
 - eBook: ../../kindle_neu/HoraDeAcertijos_Kindle_v3.epub (12,4 MB) + HoraDeAcertijos_Kindle_Cover.jpg
 
 Sprache: Español
