@@ -15,7 +15,7 @@ const L:any={
 const fmt=(mm:number,dec:string)=>{let v:number,u:string;if(mm<10){v=mm;u='mm'}else if(mm<1000){v=mm/10;u='cm'}else if(mm<1e6){v=mm/1000;u='m'}else{v=mm/1e6;u='km'};const s=v<10?(dec===','?v.toFixed(1).replace('.',','):v.toFixed(1)):Math.round(v).toLocaleString(dec===','?'de-DE':'en-US');return s+' '+u;};
 export const Seil:React.FC<{lang:string}>=({lang})=>{
  const X=L[lang];const t=useCurrentFrame()/30;const S=sents(X.W);const s=(k:number)=>S[k].a;const D=X.W.duration;
- const ans=s(6)-.05;const cdOn=t>=s(3)-.05&&t<ans;const expl=t>=s(7)-.1&&t<s(14)-.15;const outro=t>=s(14)-.15&&t<D-.5;const loop=t>=D-.5;
+ const ans=s(6)-.05;const e7=Math.max(s(7)-.1,ans+1.6);const cdOn=t>=s(3)-.05&&t<ans;const expl=t>=e7&&t<s(14)-.15;const outro=t>=s(14)-.15&&t<D-.5;const loop=t>=D-.5;
  const seg=(a:number,b:number,n0:number,n1:number)=>n0+(n1-n0)*cl((t-a)/(b-a));
  let n=0;if(t>=s(8))n=seg(s(8),s(9),0,10);if(t>=s(9))n=seg(s(9),s(10),10,20);if(t>=s(10))n=seg(s(10),s(11),20,30);if(t>=s(11))n=seg(s(11),s(12)+1.5,30,42);
  const nn=Math.floor(n);const mm=0.1*Math.pow(2,nn);const Yn=(k:number)=>1430-k/42*930;
@@ -38,11 +38,11 @@ export const Seil:React.FC<{lang:string}>=({lang})=>{
    {flash(t,s(6))}
    {t>=s(12)&&t<s(12)+.6&&<rect width={1080} height={1920} fill="#fff" opacity={.4*(1-(t-s(12))/.6)}/>}
   </svg>
-  {(quiz||loop)&&!cdOn&&!(t>=ans&&t<ans+1.5)&&<div style={{position:'absolute',left:70,right:70,top:150,textAlign:'center',transform:`scale(${PB(t,0,.35)})`}}><span style={{display:'inline-block',background:C,color:N,fontFamily:FONT,fontWeight:700,fontSize:68,lineHeight:1.1,padding:'26px 34px',borderRadius:30,border:`8px solid ${N}`,boxShadow:'0 10px 0 #050a1c'}}>{X.q}</span></div>}
+  {(quiz||loop)&&!cdOn&&!(t>=ans&&t<e7)&&<div style={{position:'absolute',left:70,right:70,top:150,textAlign:'center',transform:`scale(${PB(t,0,.35)})`}}><span style={{display:'inline-block',background:C,color:N,fontFamily:FONT,fontWeight:700,fontSize:68,lineHeight:1.1,padding:'26px 34px',borderRadius:30,border:`8px solid ${N}`,boxShadow:'0 10px 0 #050a1c'}}>{X.q}</span></div>}
   {(quiz||loop)&&<div style={{position:'absolute',left:90,right:90,top:1120,display:'flex',gap:40,justifyContent:'center'}}>
     {[[X.a,s(1)],[X.b,s(2)]].map(([txt,a]:any,k)=>{const win=k===1&&t>=ans&&!loop;const lose=k===0&&t>=ans&&!loop;return <div key={k} style={{flex:1,textAlign:'center',transform:`scale(${loop?1:PB(t,a-.1,.35)})`,opacity:lose?.35:1}}><div style={{background:win?G:'#fff',color:win?'#fff':N,border:`8px solid ${N}`,borderRadius:28,padding:'22px 10px',fontFamily:FONT,fontWeight:700,fontSize:56,whiteSpace:'nowrap'}}><span style={{color:win?'#fff':R}}>{k?'B':'A'}</span> {txt}</div></div>;})}</div>}
   {expl&&<div style={{position:'absolute',left:60,top:330,width:960}}>
-    {[[X.l1,s(7)-.1,Y,96],['1 m ÷ 2π ≈ '+(X.dec===','?'0,16':'0.16')+' m',s(8)-.1,'#fff',70],[X.l3,s(9)-.1,'#7ee0a0',80]].map(([txt,a,c,fs]:any,k)=>t>=a&&<div key={k} style={{fontFamily:FONT,fontWeight:700,fontSize:fs,color:c,lineHeight:1.15,transform:`scale(${PB(t,a,.35)})`,transformOrigin:'0% 50%',textShadow:'0 6px 0 #050a1c'}}>{txt}</div>)}
+    {[[X.l1,e7,Y,96],['1 m ÷ 2π ≈ '+(X.dec===','?'0,16':'0.16')+' m',s(8)-.1,'#fff',70],[X.l3,s(9)-.1,'#7ee0a0',80]].map(([txt,a,c,fs]:any,k)=>t>=a&&<div key={k} style={{fontFamily:FONT,fontWeight:700,fontSize:fs,color:c,lineHeight:1.15,transform:`scale(${PB(t,a,.35)})`,transformOrigin:'0% 50%',textShadow:'0 6px 0 #050a1c'}}>{txt}</div>)}
     {t>=s(10)-.1&&<div style={{marginTop:24,display:'inline-block',background:R,color:'#fff',fontFamily:FONT,fontWeight:700,fontSize:52,padding:'8px 26px',borderRadius:20,border:`6px solid ${N}`,transform:`rotate(-3deg) scale(${PB(t,s(10)-.1,.35)})`}}>{X.eq}</div>}
     {t>=s(11)-.1&&<div style={{marginTop:30,fontFamily:FONT,fontWeight:700,fontSize:56,color:'#fff',transform:`scale(${PB(t,s(11)-.1,.35)})`,transformOrigin:'0% 50%'}}>🎾 {X.tb}</div>}
     {t>=s(13)-.1&&<div style={{marginTop:30,display:'inline-block',background:C,color:N,fontFamily:FONT,fontWeight:700,fontSize:48,padding:'8px 26px',borderRadius:20,border:`6px solid ${N}`,transform:`scale(${PB(t,s(13)-.1,.35)})`}}>{X.real}</div>}
