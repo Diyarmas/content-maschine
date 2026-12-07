@@ -4,11 +4,11 @@ import {N,FONT} from './kit';
 import SDE from './w_sb_de.json';import SEN from './w_sb_en.json';import SES from './w_sb_es.json';import SPT from './w_sb_pt.json';import SFR from './w_sb_fr.json';
 const W='#ffffff',O='#ff8c42',GOLD='#ffc93c';
 const T:any={
- de:{W:SDE,sub:'BEHALTE BEIDE KUGELN IM BLICK',q:'WO SIND DIE KUGELN?',qs:'OBEN ? · UNTEN ?',got:'HATTEST DU BEIDE?',tap:'TIPPE DOPPELT!',go:'LOS!'},
- en:{W:SEN,sub:'TRACK BOTH BALLS AT ONCE',q:'WHERE ARE THE BALLS?',qs:'TOP ? · BOTTOM ?',got:'DID YOU GET BOTH?',tap:'DOUBLE TAP!',go:'GO!'},
- es:{W:SES,sub:'SIGUE LAS DOS BOLAS A LA VEZ',q:'¿DÓNDE ESTÁN LAS BOLAS?',qs:'ARRIBA ? · ABAJO ?',got:'¿ACERTASTE LAS DOS?',tap:'¡TOCA DOS VECES!',go:'¡YA!'},
- pt:{W:SPT,sub:'SEGUE AS DUAS BOLAS AO MESMO TEMPO',q:'ONDE ESTÃO AS BOLAS?',qs:'CIMA ? · BAIXO ?',got:'ACERTASTE AS DUAS?',tap:'TOCA DUAS VEZES!',go:'JÁ!'},
- fr:{W:SFR,sub:'SUIS LES DEUX BALLES EN MÊME TEMPS',q:'OÙ SONT LES BALLES ?',qs:'HAUT ? · BAS ?',got:'TU AS LES DEUX ?',tap:'TAPE DEUX FOIS !',go:'GO !'},
+ de:{W:SDE,sub:'SCHAFFST DU BEIDE KUGELN?',q:'WO SIND DIE KUGELN?',qs:'OBEN ? · UNTEN ?',got:'HATTEST DU BEIDE?',tap:'TIPPE DOPPELT!',go:'LOS!'},
+ en:{W:SEN,sub:'CAN YOU TRACK BOTH BALLS?',q:'WHERE ARE THE BALLS?',qs:'TOP ? · BOTTOM ?',got:'DID YOU GET BOTH?',tap:'DOUBLE TAP!',go:'GO!'},
+ es:{W:SES,sub:'¿PUEDES SEGUIR LAS DOS BOLAS?',q:'¿DÓNDE ESTÁN LAS BOLAS?',qs:'ARRIBA ? · ABAJO ?',got:'¿ACERTASTE LAS DOS?',tap:'¡TOCA DOS VECES!',go:'¡YA!'},
+ pt:{W:SPT,sub:'CONSEGUES SEGUIR AS DUAS?',q:'ONDE ESTÃO AS BOLAS?',qs:'CIMA ? · BAIXO ?',got:'ACERTASTE AS DUAS?',tap:'TOCA DUAS VEZES!',go:'JÁ!'},
+ fr:{W:SFR,sub:'TU SUIS LES DEUX BALLES ?',q:'OÙ SONT LES BALLES ?',qs:'HAUT ? · BAS ?',got:'TU AS LES DEUX ?',tap:'TAPE DEUX FOIS !',go:'GO !'},
 };
 const cl=(x:number)=>Math.max(0,Math.min(1,x));
 const eio=(x:number)=>{x=cl(x);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
