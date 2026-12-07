@@ -12,6 +12,6 @@ if P=='gs':
 else:
     rev=S[8]-0.1;t=0.35
     while t<rev-0.1:
-        ev.append(["tap",0,round(t-S[0],3),0.16]);t+=0.6
+        ev.append(["tap",0,round(t-S[0],3),0.12]);t+=0.7
 ev+=[["tick",4,0,0.6],["tick",5,0,0.6],["tick",6,0,0.7],["stamp",8,-0.1,0.6],["success",8,0.1,0.45],["pop",9,0,0.4],["pop",10,0,0.45]]
 print(json.dumps(ev))
