@@ -401,3 +401,7 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Offen: Fr 11.12. morgens/mittags (KZ/RT/ES/PT).
 - 07.12. 16:40 Diyar: Plätzchen „zu easy, sieht man direkt; man muss sehen, wie es sich rüber bewegt“ + „mehr Felder“. Ursache: andere Plätzchen „ploppten“ beim Springen, das Ziel nicht = Verräter. → Plätzchen v2: 8×10 Felder (A–H, 1–10), 38 Plätzchen (9 Tannenbäume) RUTSCHEN sichtbar von Feld zu Feld (0,45 s Bewegung / 0,7 s Takt), jedes Plätzchen bleibt auch mal 1–2 Takte stehen → nur über Zeit erkennbar, welches NIE wandert. Ziel weiter C5 (Stimme unverändert). Kein Pop mehr. Generator produktion/skripte/plaetzchen/gen_sequenz_v2.py. QC Glitch 0 (5/5). Posts auf *_v2 getauscht: KZ 457958917, RT 457959050, ES 457959109, PT 457959141, FR 457959203.
   - REGEL Suchformate: Das Ziel darf sich nie durch eine fehlende Animation verraten – alle Objekte gleich animieren, Schwierigkeit über Zeit/Beobachtung.
+
+## 08.12. 00:05 Metricool-Fehlermail (Diyar-Screenshot)
+- FR So 07.12. 19:00 „5 tests de vue“ (HeureDesEnigmes_5TestsVue2.mp4, 19,5 MB): TikTok ERROR „content format null, use video/mp4“; FB/IG/YT veröffentlicht. Datei selbst ok (video/mp4, h264/aac). Andere FR-TikToks 05.–07.12. alle PUBLISHED; KZ 04.–07.12. alle PUBLISHED.
+- Nachgeholt: nur TikTok, Di 08.12. 12:30 (458576205), Medien neu über GitHub-raw. → Status nach 12:30 prüfen; falls wieder Fehler: Datei kleiner encodieren (crf höher, <15 MB) und erneut.
