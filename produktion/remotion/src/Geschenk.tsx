@@ -26,7 +26,7 @@ const state=(u:number)=>{let slot=[...Array(12).keys()];const pos:number[][]=slo
  for(const st of STEPS){const a=t0,b=t0+st.d;
   if(u>=b){for(const [p,q] of st.p){const hp=slot[p],hq=slot[q];slot[p]=hq;slot[q]=hp;}t0=b+GAP;continue;}
   if(u>=a){const k=eio((u-a)/st.d);const th=Math.PI*k;for(const [p,q] of st.p){const hp=slot[p],hq=slot[q];const P0=cpos(p),Q0=cpos(q);const mx=(P0[0]+Q0[0])/2,my=(P0[1]+Q0[1])/2;
-    const rot=(X:number[])=>{const dx=X[0]-mx,dy=X[1]-my;return [mx+dx*Math.cos(th)-dy*Math.sin(th),my+dx*Math.sin(th)+dy*Math.cos(th)];};
+    const rot=(X:number[])=>{const dx=X[0]-mx,dy=X[1]-my;const c=Math.cos(th),sn=Math.sin(th)*.42;return [mx+dx*c-dy*sn,my+dy*c+dx*sn];};
     pos[hp]=rot(P0);pos[hq]=rot(Q0);tilt[hp]=Math.sin(th)*22;tilt[hq]=Math.sin(th)*22;}
    // nicht bewegte Geschenke an ihre Slots
    const moving=new Set(st.p.flat().map((s:number)=>slot[s]));slot.forEach((h,s)=>{if(!moving.has(h))pos[h]=cpos(s);});
@@ -84,7 +84,7 @@ const Geschenk:React.FC<{lang:string}>=({lang})=>{
    {/* Nummern */}
    {showNums&&[...Array(12).keys()].map(sl=>{const p=cpos(sl);const hl=revOn&&sl===fin;const k=back((t-shEnd-.1-sl*.03)/.25);return <g key={'n'+sl} transform={`translate(${p[0]} ${p[1]+26}) scale(${k})`} opacity={revOn&&!hl?.35:1}><circle r={34} fill={hl?GREEN:W} stroke={N} strokeWidth={6}/>{txt(String(sl+1),0,15,44,hl?W:N,'none',0)}</g>;})}
    {/* LOS */}
-   {t>=g0-.2&&t<g0+.9&&<g transform={`translate(540 1590) scale(${back((t-g0+.2)/.3)})`} opacity={1-cl((t-g0-.6)/.3)}><rect x={-150} y={-60} width={300} height={120} rx={60} fill={O} stroke={W} strokeWidth={7}/>{txt(c.go,0,26,72,W,'none',0)}</g>}
+   {t>=g0-.2&&t<g0+.9&&<g transform={`translate(540 1690) scale(${back((t-g0+.2)/.3)})`} opacity={1-cl((t-g0-.6)/.3)}><rect x={-150} y={-60} width={300} height={120} rx={60} fill={O} stroke={W} strokeWidth={7}/>{txt(c.go,0,26,72,W,'none',0)}</g>}
    {/* Fortschritt */}
    {t>=sh0&&t<shEnd+.3&&<g><rect x={GX} y={1560} width={COLS*CELL} height={26} rx={13} fill="#ffffff22"/><rect x={GX} y={1560} width={COLS*CELL*cl(st.prog)} height={26} rx={13} fill={O}/></g>}
    {/* Countdown */}
