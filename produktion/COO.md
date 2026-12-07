@@ -377,6 +377,6 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 
 ## 07.12. 14:00 Druckbuch DE angekommen
 - Diyar-Video: Cover-Druck top (Farben, Schärfe). FEHLER: Seite 1 des Innenteils war die komplette Cover-Front (render_v8/render_lang „S.1 Titelseite = Cover-Front“) → gedruckt wirkt das Cover doppelt.
-- Fix: richtiger Innentitel (weiß, Logo-Schild, Brandt im gelben Kreis, Untertitel, Autor) via knobelzeit/buch/tools/titelseite.js → gs (Pfade, exakt 491.04×709.92 pt) → qpdf ersetzt nur S. 1. Seitenzahl bleibt 118, Rücken/Cover unverändert.
+- Fix: „Dieses Buch gehört“-Seite (kleines Logo, Namensfeld + „Detektiv/in seit“, Brandt, Untertitel klein) – Diyar fand auch einen Innentitel zu cover-ähnlich via knobelzeit/buch/tools/titelseite.js → gs (Pfade, exakt 491.04×709.92 pt) → qpdf ersetzt nur S. 1. Seitenzahl bleibt 118, Rücken/Cover unverändert.
 - Neue Manuskripte: DE kdp/Knobelzeit_Manuskript_KDP_v11.pdf · EN en/RiddleTime_Manuskript_KDP_v3.pdf · ES es/…_v3 · PT pt/…_v3 · FR fr/…_v3. ES-Upload nur noch mit v3 (KDP_Angaben_ES.md angepasst).
 - DE (live) + EN müssen bei KDP neu hochgeladen werden → nur mit Diyars OK und seinem KDP-Login.
