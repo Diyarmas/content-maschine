@@ -380,3 +380,11 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Fix: „Dieses Buch gehört“-Seite (kleines Logo, Namensfeld + „Detektiv/in seit“, Brandt, Untertitel klein) – Diyar fand auch einen Innentitel zu cover-ähnlich via knobelzeit/buch/tools/titelseite.js → gs (Pfade, exakt 491.04×709.92 pt) → qpdf ersetzt nur S. 1. Seitenzahl bleibt 118, Rücken/Cover unverändert.
 - Neue Manuskripte: DE kdp/Knobelzeit_Manuskript_KDP_v11.pdf · EN en/RiddleTime_Manuskript_KDP_v3.pdf · ES es/…_v3 · PT pt/…_v3 · FR fr/…_v3. ES-Upload nur noch mit v3 (KDP_Angaben_ES.md angepasst).
 - DE (live) + EN müssen bei KDP neu hochgeladen werden → nur mit Diyars OK und seinem KDP-Login.
+- 07.12. 14:30 KDP (Diyar-Auftrag „schließ es ab“):
+  - DE Taschenbuch: Manuskript v11 hochgeladen, Druckvorschau geprüft (Umschlag → „Dieses Buch gehört“ → Impressum/Inhalt), freigegeben, veröffentlicht → „Live – Aktualisierungen werden geprüft“.
+  - eBooks hatten denselben Fehler (cover.xhtml + p001 = Cover). Fix tools/epub_fix_titel.py: p001 raus, page-spreads neu, nav auf p002. Neue Dateien: kindle_neu/Knobelzeit_Kindle_v3.epub, RiddleTime/HoraDeAcertijos/HoraDaCharada/HeureDesEnigmes_Kindle_v4.epub.
+  - DE eBook: v3 hochgeladen (live lief noch Knobelzeit_Kindle.epub v1), Vorschau Cover → Impressum → Inhalt, KI-/Barrierefreiheits-Angaben unverändert bestätigt, veröffentlicht.
+  - ES eBook: v4 hochgeladen + verarbeitet, Vorschau ok – NOCH NICHT veröffentlicht (Chrome-Verbindung abgerissen). Offen: Bestätigungs-Häkchen (2×), Speichern, „Kindle eBook veröffentlichen“.
+  - ES Taschenbuch: „Wird geprüft“ mit altem Manuskript v2 → nach Abschluss der Prüfung v3 hochladen.
+  - EN eBook „GESPERRT“ → Grund noch prüfen. PT/FR: korrigierte Dateien liegen bereit (Manuskript v3, eBook v4).
+  - LEHRE: In jeder Vorschau die Reihenfolge Umschlag → S. 1 → S. 2 prüfen, nicht nur Einzelseiten.
