@@ -388,3 +388,5 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   - ES Taschenbuch: „Wird geprüft“ mit altem Manuskript v2 → nach Abschluss der Prüfung v3 hochladen.
   - EN eBook „GESPERRT“ → Grund noch prüfen. PT/FR: korrigierte Dateien liegen bereit (Manuskript v3, eBook v4).
   - LEHRE: In jeder Vorschau die Reihenfolge Umschlag → S. 1 → S. 2 prüfen, nicht nur Einzelseiten.
+- 07.12. 14:55 KDP Nachkontrolle: DE Taschenbuch „Live – Aktualisierungen werden veröffentlicht“, DE eBook „Live – Aktualisierungen werden geprüft“. ES eBook v4: 2 Bestätigungen (KI/Barrierefreiheit, Angaben unverändert) + veröffentlicht. ES Taschenbuch weiter „Wird geprüft“ (alt v2) → v3 nachschieben, sobald Prüfung durch.
+  - EN eBook GESPERRT seit 03.12. KDP-Hinweis: „aufgrund einer Urheberrechtsbeschränkung oder blockierter Inhalte nicht bearbeitet – bitte E-Mails prüfen“ → Diyar muss KDP-Mail (diyarmas@web.de) lesen; vermutlich Rechte-Nachweis, weil Inhalte/Bilder mit dem DE-Buch identisch sind. Kein EN-Taschenbuch anlegen, bevor das geklärt ist.
