@@ -362,3 +362,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - ElevenLabs heute: ~1.955 Zeichen (Uhr 4 Sprachen).
 - 07.12. 10:05 Diyar: „Schnittfehler“ KZ Weihnachtszimmer (05.12. 17:30, v2) Sek. 7–9 = fallender Schnee im Fenster springt beim Animations-Loop (Flocken unten→oben). Seit v3 (06.12.) Schnee + Uhr statisch; ES/PT v3 (heute 13/14 Uhr) nachgemessen: Fenster 0 Pixeländerung. KZ-Post bleibt (Löschen nur mit Diyars OK).
   REGEL: Keine Endlos-Loop-Animationen (Schnee, Partikel) in Videos; wenn Bewegung, dann ohne sichtbaren Rücksprung. Bei Veränderungsblindheit: alles außer Zielobjekt statisch.
+- 07.12. 11:15 Views (Metricool, alle Videos ab 01.11.): GESAMT 829.165 · IG 359.024 · TT 205.102 · FB 139.533 · YT 125.506. DE 298.076 · EN 232.452 · ES 207.882 (FB 130.967) · PT 79.218 · FR 11.537. Metricool liefert TikTok-Views jetzt (TKPO07). YT in Metricool hinkt nach (DE 62.948 vs. 69.700 direkt um 00:28), FB-Sofa ES 85.823 vs. ~115.000 laut Diyar → real eher ~860.000+.
