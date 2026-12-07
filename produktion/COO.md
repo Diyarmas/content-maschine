@@ -363,3 +363,14 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 07.12. 10:05 Diyar: „Schnittfehler“ KZ Weihnachtszimmer (05.12. 17:30, v2) Sek. 7–9 = fallender Schnee im Fenster springt beim Animations-Loop (Flocken unten→oben). Seit v3 (06.12.) Schnee + Uhr statisch; ES/PT v3 (heute 13/14 Uhr) nachgemessen: Fenster 0 Pixeländerung. KZ-Post bleibt (Löschen nur mit Diyars OK).
   REGEL: Keine Endlos-Loop-Animationen (Schnee, Partikel) in Videos; wenn Bewegung, dann ohne sichtbaren Rücksprung. Bei Veränderungsblindheit: alles außer Zielobjekt statisch.
 - 07.12. 11:15 Views (Metricool, alle Videos ab 01.11.): GESAMT 829.165 · IG 359.024 · TT 205.102 · FB 139.533 · YT 125.506. DE 298.076 · EN 232.452 · ES 207.882 (FB 130.967) · PT 79.218 · FR 11.537. Metricool liefert TikTok-Views jetzt (TKPO07). YT in Metricool hinkt nach (DE 62.948 vs. 69.700 direkt um 00:28), FB-Sofa ES 85.823 vs. ~115.000 laut Diyar → real eher ~860.000+.
+
+## 07.12. 11:30–11:50 Stimme & Split Brain
+- Diyar: „Stimme spricht so monoton“ → A/B/C-Test mit Uhr-Text. Diyar: **„Stimme C super“ = NEUER STANDARD für alle neuen Videos (alle Sprachen):**
+  - eleven_v3, **stability 0.0** (VP_STAB=0.0, jetzt Default), style 0.6
+  - **Englische Emotions-Tags im Text** pro Satzgruppe: [curious] Frage · [confident] Falle · [mischievously] Zweifel · [excited] CTA/Lösung · [explaining] Erklärung · [dramatic] Aha-Moment · [playfully] Schluss. Satzgrenzen dabei nicht verändern (Regex [.?!:]$).
+  - **Mehr Luft:** VP_GAP=0.5 (jetzt Default), Körper-Tempo **1.12**, Hook **1.25**: `speed_hook.py <dir> <out> 1.12 <gap> 1.25` (ersetzt 1.2/1.3).
+  - Mix-Kette unverändert.
+- Diyar: Split Brain „zieht sich am Anfang voll, bis es losgeht“ (alt: Hütchen erst ab 6,1 s DE). → **Split Brain v2**: kurzer Challenge-Hook („Schaffst du beide Kugeln, oben und unten? Los!“, [excited], stab 0) mit Faktor 1.3, Hütchen starten jetzt ab ~2,5–3 s in allen 5 Sprachen. Dauer in sb_root datengetrieben. Dateien *_SplitBrain_v2.mp4 (für spätere Wiederholungen nur v2 nutzen). Glitch-Scan 0, Kontaktbogen ok.
+  - REGEL: Bei Mitmach-Formaten (Hütchen, Suchen, Veränderung) muss die Aktion spätestens bei Sekunde 3 starten.
+  - FR Split Brain v2 → So 13.12. 08:00 (457514306). DE/EN/ES/PT v1 liefen heute früh.
+- Uhr 15:15 (Mi 09.12., alle 4 Sprachen) wird mit Stimme C neu gebaut und die Posts werden auf die neuen Dateien umgestellt.
