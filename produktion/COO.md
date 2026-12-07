@@ -349,3 +349,14 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   - LEARNING: Thread-Suche nur nach Text-Fragment trifft auch eigene Antworten (enthalten z. B. „87“) → exakte Vorschau prüfen. YT-Einträge haben keine Initialen-Zeile → Name per indexOf suchen. Gelesene, unbeantwortete Threads (fontWeight 400, Vorschau = User-Text) immer mitprüfen.
   - ES-FB Sofa-Video: viele „reloj“-Antworten → immer Kissen links (amarillo→verde menta), Uhr nie als Fehler zugeben.
 - 07.12. 01:35 KDP-Upload ES: kdp.amazon.com in der Chrome-Seitenleiste blockiert (navigate schlägt fehl, andere Seiten gehen) → Diyar gebeten, KDP selbst im Tab zu öffnen/zu erlauben. Offen.
+
+## 07.12. 08:48–09:35 Tagesrunde (Mo)
+- Vorlauf: Mi 09.12. jetzt KOMPLETT bei allen 5 Marken.
+  - NEU Uhrzeiger-Winkel 15:15 (7,5°), Uhr.tsx, Frage-zuerst-Hook (Tempo 1.3), CTA_TT-Overlay, glitch 0, Kontaktbögen ok: KZ 07:30 (457363638), RT 07:00 (457363690), ES 08:00 (457363729), PT 08:00 (457363766).
+  - ES 14:00 CuerdaTierra_v2 (457333089), PT 13:00 CordaTerra_v2 (457333115): Seil-Video, nie in ES/PT gepostet; Bugfix Stempel/Überschrift-Überlappung + Frage-Karten-Flackern (Seil.tsx e7).
+  - Flugzeug-Fangfrage verworfen: lief schon in „3 neue Fangfragen“ (quiz2).
+- Offen für Do 10.12.: Morgen + Mittag KZ/RT/ES/PT (morgen bauen).
+- Follower 06./07.12. (Metricool): KZ 703 (TT 464, IG 149, YT 89, FB 1) · RT 125 (35/63/27/0) · ES 634 (44/29/84/477!) · PT 199 (182/11/3/3) · FR 5 → gesamt 1.666 (05.12.: 1.177, +489, davon ES-FB +423).
+- FB-Reels ES: Sofa/Veränderungsblindheit 85.823 Views, Zahnräder Teil 3 37.065, Sevilla 2.333, Bus 2.175. FB ist für ES der Wachstumskanal → ES-FB-Formate: Veränderungsblindheit + Zahnrad-Logik priorisieren.
+- Chrome (Seitenleiste) nicht verbunden → Kommentarrunde + KDP-Upload ES offen.
+- ElevenLabs heute: ~1.955 Zeichen (Uhr 4 Sprachen).
