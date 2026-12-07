@@ -360,3 +360,5 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - FB-Reels ES: Sofa/Veränderungsblindheit 85.823 Views, Zahnräder Teil 3 37.065, Sevilla 2.333, Bus 2.175. FB ist für ES der Wachstumskanal → ES-FB-Formate: Veränderungsblindheit + Zahnrad-Logik priorisieren.
 - Chrome (Seitenleiste) nicht verbunden → Kommentarrunde + KDP-Upload ES offen.
 - ElevenLabs heute: ~1.955 Zeichen (Uhr 4 Sprachen).
+- 07.12. 10:05 Diyar: „Schnittfehler“ KZ Weihnachtszimmer (05.12. 17:30, v2) Sek. 7–9 = fallender Schnee im Fenster springt beim Animations-Loop (Flocken unten→oben). Seit v3 (06.12.) Schnee + Uhr statisch; ES/PT v3 (heute 13/14 Uhr) nachgemessen: Fenster 0 Pixeländerung. KZ-Post bleibt (Löschen nur mit Diyars OK).
+  REGEL: Keine Endlos-Loop-Animationen (Schnee, Partikel) in Videos; wenn Bewegung, dann ohne sichtbaren Rücksprung. Bei Veränderungsblindheit: alles außer Zielobjekt statisch.
