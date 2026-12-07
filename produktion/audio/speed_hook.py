@@ -4,7 +4,7 @@ D,OUT,F,SEC,F1=sys.argv[1],sys.argv[2],float(sys.argv[3]),float(sys.argv[4]),flo
 M=json.load(open(f'{D}/words.json'));W=M['words'];si=0;cut=idx=None
 for i,w in enumerate(W):
     if re.search(r'[.?!:]$',w['w']):
-        if si==3: cut,idx=w['e']+0.25,i+1;break
+        if si==int(os.environ.get('HK','3')): cut,idx=w['e']+0.25,i+1;break
         si+=1
 A=cut/F1;wa=[dict(w,s=round(w["s"]/F1,3),e=round(min(w["e"],cut)/F1,3)) for w in W[:idx]]
 wb=[dict(w,s=round((w['s']-cut)/F+A+SEC,3),e=round((w['e']-cut)/F+A+SEC,3)) for w in W[idx:]]

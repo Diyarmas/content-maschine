@@ -1,0 +1,1 @@
+[excited] Tu retrouveras le cadeau doré à la fin? Suis-le! [curious] Quel numéro est le cadeau doré? [excited] Écris le numéro en commentaire! Trois. Deux. Un. La solution: [excited] Numéro huit! [playfully] Tu l'as eu? Alors tape deux fois!
