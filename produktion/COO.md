@@ -422,3 +422,6 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - ElevenLabs: 110.400 / 197.197 (Linie 11.12. ≤ 130.000).
 - Kommentar-Lösungen neu: Wichtel = nur Grün/Green/Verde/Vert · Alibi PT = Duarte (3) · Chests = Truhe 2 · Sanduhr = beide starten, bei 4 kleine umdrehen, bei 7 große umdrehen → bei 8 ist 1 Min. gelaufen, große wieder umdrehen → 9.
 - Nächste Tagesrunde Mi 09.12. 08:47 gesetzt (trig_01Y2XUKMGBu65ZWnK54dRthM).
+- 08.12. 10:35 Fehler-Scan 05.–08.12. (alle 5 Marken, Diyar: „mehr scheiternde Posts“): Einzige Fehler = heute früh YouTube bei KZ 07:30, ES 08:00, PT 08:00 (Kreise 2581) und FR 08:00 („Es-tu honnête“): „Quota exceeded … Video Uploads per day“ – Tageslimit des Google-API-Projekts von Metricool (gemeinsam für alle Metricool-Kunden, nicht unser Konto); Reset 00:00 Pacific = 09:00 Berlin. RT 07:00 YouTube ging noch durch. FB/IG/TikTok dieser Posts alle veröffentlicht. Plus FR-TikTok 07.12. (content format null, Nachholpost 12:30).
+  Nachgeholt nur YouTube: KZ 11:30 (459048530), ES 11:35 (459048543), PT 11:40 (459048554), FR 11:45 (459048566). Prüfung zusammen mit dem 12:45-Check.
+  Muster: Morgens vor 09:00 Berlin ist das Metricool-YouTube-Kontingent am knappsten → falls es sich wiederholt, YouTube-Slots auf ≥09:15 legen.
