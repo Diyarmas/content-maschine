@@ -279,6 +279,13 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   FR 08:00 neu · 19:00 Wiederholung/neu
 - Vorlauf immer ≥2 volle Tage LIVE eingeplant (keine Entwürfe als Lückenfüller). Täglich 09:00 Read-back aller 5 Marken.
 - QC Pflicht: kompletter Kontaktbogen jedes Videos (1 Bild / 2,5 s, alle Sprachen), Duplikat-Check gegen COO.md-Rätsel-Log + Quiz-Fragen. Keine Stichproben.
+- QC-SZENEN-CHECK (Diyar 08.12. 17:07, Pflicht bei jedem Video, vor dem Einplanen): Kontaktbogen nicht nur auf Glitches, sondern auf Logik der Szene prüfen:
+  1. Stehen/gehen alle Figuren dort, wo die Geschichte sie hinstellt (Brücke, Boden, Stuhl)? Nichts schwebt, nichts steht im Nichts, nichts läuft durch Wände.
+  2. Bleibt die Szene der Vorlage/des Hooks das ganze Video erhalten (kein Kulissenwechsel nur fürs Layout)?
+  3. Größenverhältnisse/Perspektive stimmig (Köpfe über Körpern, Hände am Objekt, nichts abgeschnitten, Safe-Zone x 140–940, y 260–1400).
+  4. Texte: nichts läuft über den Rand, keine Karte verdeckt Figuren oder Lösungs-Hinweise, Text = Bild = Sprecher.
+  5. Lösung ist im Bild nachvollziehbar und stimmt mit dem gesprochenen Text überein.
+  Jeden Punkt im Log-Eintrag mit „Szenen-Check ok“ bestätigen. Fehler, die Diyar findet, als neuen Punkt hier ergänzen.
 - 05.12 09:38 Diyar-REGEL: Was Diyar als Referenz schickt, wird SOFORT gebaut (nicht nur Backlog). Sparformate mit wenig Text (Split Brain ~1.000 Zeichen/5 Sprachen, Sofa/Veränderungsblindheit ~1.600) je 1–2×/Woche, wenn sie gut laufen → spart Credits.
 - 05.12: Split Brain (2 Hütchenspiele oben/unten, Brandt-Zylinder statt Becher) in 5 Sprachen gebaut, SplitBrain.tsx / sb_root.tsx, ~983 Zeichen.
 - 05.12 09:50 Montag 07.12 komplett LIVE: KZ 07:30 Split Brain (455185248) · 14:00 Wdh. Fackel #030 (455180483) · 20:00 5 Prüfungen (455179237). RT 07:00 Split Brain (455185263) · 13:00 3 Trickfragen (455179247) · 19:00 5 Tests (455179250). ES 08:00 Split Brain (455185285) · 14:00 Weihnachtszimmer (455179261) · 20:00 5 pruebas (455179267); 3 preguntas trampa → Di 14:00 (455179257). PT 08:00 Split Brain (455185303) · 13:00 Weihnachtszimmer (455179279) · 21:00 5 testes (455179290). FR Mo 08/19 unverändert; Split Brain FR liegt bereit (heuredesenigmes/HeureDesEnigmes_SplitBrain.mp4).
