@@ -1,12 +1,17 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,C,cl,eio,PB,FONT,sents,cards,countdown,stamp,tag,cam,flash,vign} from './kit';
-import WD from './w_fi_de.json';
+import D1 from './w_fi2_de.json';import D2 from './w_fi2_en.json';import D3 from './w_fi2_es.json';import D4 from './w_fi2_pt.json';import D5 from './w_fi2_fr.json';
 // „Wo ist dein Fisch?“ – Ziel: roter Fisch mit Herz (Fisch 0, Start Platz 0). Tausche siehe ROUNDS; Ende Platz 7 = Nummer 8.
 // Sätze: 0 Merk dir · 1 Der rote · 2 nicht aus den Augen (2 bunte Tausche) · 3 Tintenfisch · 4 gleich · 5 Und los (danach 12 Runden) · 6 Wo? · 7 Kommentare · 8-10 Countdown · 11 Lösung: · 12 Nummer acht · 13 Weg · 14-15 CTA
 const INK='#1d2540';
-const L:any={de:{W:WD,sol:'LÖSUNG',ans:'NUMMER 8!',mine:'DEIN FISCH',blink:'NICHT BLINZELN!',heart:'TIPPE DOPPELT!',
- cards:{0:['MERK DIR','DIESEN FISCH!'],1:['DER ROTE','MIT DEM HERZ'],2:['NICHT AUS DEN','AUGEN LASSEN!'],3:['ACHTUNG!'],4:['JETZT SEHEN ALLE','GLEICH AUS'],6:['WO IST','DEIN FISCH?'],7:['NUMMER IN DIE','KOMMENTARE!'],13:['SO IST ER','GESCHWOMMEN'],14:['HATTEST DU IHN?']}}};
+const L:any={
+ de:{W:D1,sol:'LÖSUNG',blink:'NICHT BLINZELN!',heart:'TIPPE DOPPELT!',lock:'MERKEN!',cards:{0:['SUCH DIR','EINEN FISCH AUS!'],1:['MERK IHN','DIR GUT!'],2:['NICHT AUS DEN','AUGEN LASSEN!'],3:['ACHTUNG!'],4:['JETZT SEHEN ALLE','GLEICH AUS'],6:['WO IST','DEIN FISCH?'],7:['NUMMER IN DIE','KOMMENTARE!'],12:['SO SIND ALLE','GESCHWOMMEN'],13:['FISCH GEFUNDEN?']}},
+ en:{W:D2,sol:'ANSWER',blink:"DON'T BLINK!",heart:'DOUBLE TAP!',lock:'LOCK IN!',cards:{0:['PICK','A FISH!'],1:['REMEMBER','IT WELL!'],2:["DON'T LOSE","SIGHT OF IT!"],3:['WATCH OUT!'],4:['NOW THEY ALL','LOOK THE SAME'],6:['WHERE IS','YOUR FISH?'],7:['COMMENT','ITS NUMBER!'],12:['THIS IS HOW','THEY SWAM'],13:['FOUND YOUR FISH?']}},
+ es:{W:D3,sol:'SOLUCIÓN',blink:'¡NO PARPADEES!',heart:'¡TOCA DOS VECES!',lock:'¡MEMORÍZALO!',cards:{0:['¡ELIGE','UN PEZ!'],1:['¡MEMORÍZALO','BIEN!'],2:['¡NO LO PIERDAS','DE VISTA!'],3:['¡CUIDADO!'],4:['AHORA TODOS','SON IGUALES'],6:['¿DÓNDE ESTÁ','TU PEZ?'],7:['¡ESCRIBE','SU NÚMERO!'],12:['ASÍ NADARON','TODOS'],13:['¿LO ENCONTRASTE?']}},
+ pt:{W:D4,sol:'SOLUÇÃO',blink:'NÃO PISQUES!',heart:'TOCA DUAS VEZES!',lock:'MEMORIZA!',cards:{0:['ESCOLHE','UM PEIXE!'],1:['MEMORIZA','BEM!'],2:['NÃO O PERCAS','DE VISTA!'],3:['CUIDADO!'],4:['AGORA SÃO','TODOS IGUAIS'],6:['ONDE ESTÁ','O TEU PEIXE?'],7:['ESCREVE','O NÚMERO!'],12:['ASSIM NADARAM','TODOS'],13:['ENCONTRASTE?']}},
+ fr:{W:D5,sol:'SOLUTION',blink:'NE CLIGNE PAS !',heart:'TAPE DEUX FOIS !',lock:'RETIENS-LE !',cards:{0:['CHOISIS','UN POISSON !'],1:['RETIENS-LE','BIEN !'],2:['NE LE QUITTE','PAS DES YEUX !'],3:['ATTENTION !'],4:['ILS SE RESSEMBLENT','TOUS'],6:['OÙ EST','TON POISSON ?'],7:['ÉCRIS SON','NUMÉRO !'],12:['VOILÀ COMMENT','ILS ONT NAGÉ'],13:['TU L\'AS TROUVÉ ?']}},
+};
 const SX=[250,540,830],SY=[690,920,1150,1380];
 const slotXY=(k:number):[number,number]=>[SX[k%3],SY[Math.floor(k/3)]];
 const FISH=[
@@ -16,7 +21,9 @@ const FISH=[
  {c:'#ffd23f',p:'stripes'},{c:'#ff8c1a',p:'clown'},{c:'#8fd3f4',p:'dots'}];
 type Rd={t:number;d:number;sw:[number,number][]};
 const COLR:[number,number][][]=[[[0,4]],[[1,2]]];
-const DARKR:[number,number][][]=[[[4,7]],[[3,5],[7,8]],[[8,11],[0,1]],[[10,11]],[[6,10],[2,5]],[[6,3]],[[3,4],[9,10]],[[1,4]],[[1,2],[7,8]],[[2,5]],[[5,8],[0,3]],[[8,7]]];
+const DARKR:[number,number][][]=(()=>{let z=7;const rnd=()=>{z=(z*1103515245+12345)%2147483648;return z/2147483648;};const R:[number,number][][]=[];
+ for(let i=0;i<16;i++){const used=new Set<number>();const pr:[number,number][]=[];let g=0;while(pr.length<2&&g<200){g++;const a=Math.floor(rnd()*12);const r=Math.floor(a/3),c=a%3;const dr=Math.floor(rnd()*3)-1,dc=Math.floor(rnd()*3)-1;const r2=r+dr,c2=c+dc;
+  if((dr===0&&dc===0)||r2<0||r2>3||c2<0||c2>2)continue;const b=r2*3+c2;if(used.has(a)||used.has(b))continue;used.add(a);used.add(b);pr.push([a,b]);}R.push(pr);}return R;})();
 // Positionen aller Fische zur Zeit t; liefert auch Spur des Ziel-Fischs
 const state=(t:number,rounds:Rd[])=>{const occ=[...Array(12)].map((_,i)=>i);const pos:[number,number][]=occ.map((_,i)=>slotXY(i));const trail:[number,number][]=[slotXY(0)];
  for(const r of rounds){if(t>=r.t+r.d){for(const [a,b] of r.sw){const fa=occ[a],fb=occ[b];occ[a]=fb;occ[b]=fa;}
@@ -54,17 +61,17 @@ const Squid=({x,y,p}:{x:number;y:number;p:number})=><g transform={`translate(${x
  <path d="M-70 40 Q-80 -110 0 -120 Q80 -110 70 40Z" fill="#ff7eb6" stroke={INK} strokeWidth={7}/>
  <circle cx={-26} cy={-10} r={24} fill="#fff" stroke={INK} strokeWidth={5}/><circle cx={26} cy={-10} r={24} fill="#fff" stroke={INK} strokeWidth={5}/><circle cx={-22} cy={-6} r={10} fill={INK}/><circle cx={30} cy={-6} r={10} fill={INK}/>
  <ellipse cx={0} cy={26} rx={12} ry={16} fill={INK}/></g>;
-const Fisch:React.FC<{lang:'de'}>=({lang})=>{
+const Fisch:React.FC<{lang:'de'|'en'|'es'|'pt'|'fr'}>=({lang})=>{
  const f=useCurrentFrame(),t=f/30,X=L[lang],S=sents(X.W),s=(k:number)=>S[k].a;const dur=(X.W as any).duration;
- const d0=s(5)+.6;const RD:Rd[]=[{t:s(2)+.15,d:.75,sw:COLR[0]},{t:s(2)+1.0,d:.75,sw:COLR[1]},...DARKR.map((sw,i)=>({t:d0+i*.8,d:.72,sw}))];
+ const d0=s(5)+.6;const RD:Rd[]=[{t:s(2)+.15,d:.75,sw:COLR[0]},{t:s(2)+1.0,d:.75,sw:COLR[1]},...DARKR.map((sw,i)=>({t:d0+i*.55,d:.5,sw}))];
  // Replay (schnell)
- const rp0=s(13),rk=.22;const RP:Rd[]=RD.map((r,i)=>({t:rp0+i*rk,d:rk*.9,sw:r.sw}));
- const replay=t>=s(13)&&t<s(15);
- const stt=replay?state(t,RP):t>=s(13)?state(1e9,RD):state(t,RD);
+ const rp0=s(12),rk=.16;const RP:Rd[]=RD.map((r,i)=>({t:rp0+i*rk,d:rk*.9,sw:r.sw}));
+ const replay=t>=s(12)&&t<s(12)+RD.length*rk+.2;const after=t>=s(12);
+ const stt=after?state(t,RP):state(t,RD);
  const inkA=s(3)+.45,dark=t>=inkA+.6;const inkP=t<inkA?0:t<inkA+.6?eio((t-inkA)/.6):1-eio((t-inkA-1.0)/.9);
  const sqP=t>=s(3)&&t<s(4)+.6?PB(t,s(3),.35)*(1-cl((t-s(4)-.2)/.4)):0;
  const numsOn=t>=s(6)&&t<s(11);
- const solved=t>=s(12);
+ const solved=after;
  const bubbles=[...Array(14)].map((_,i)=>{const x=(i*173)%1000+40,sp=60+(i*37)%60;const y=1900-((t*sp+i*211)%1500);return <circle key={'bb'+i} cx={x+Math.sin(t*2+i)*10} cy={y} r={6+(i%4)*3} fill="none" stroke="#e8fbff" strokeWidth={3} opacity={cl((y-420)/300)*.8}/>;});
  return <AbsoluteFill style={{background:'#2a9fd6'}}>
   <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position:'absolute'}}>
@@ -81,17 +88,10 @@ const Fisch:React.FC<{lang:'de'}>=({lang})=>{
     {[[70,1580],[130,1590],[960,1580],[1020,1590]].map(([x,y],i)=><path key={'sw'+i} d={`M${x} ${y} Q${x+30*Math.sin(t*1.5+i)} ${y-180} ${x+10*Math.sin(t*1.5+i+1)} ${y-360}`} stroke="#2f9e44" strokeWidth={22} fill="none" strokeLinecap="round"/>)}
     {bubbles}
     {/* Fische */}
-    {[...Array(12)].map((_,fi)=>{const [x,y]=stt.pos[fi];const isT=fi===0;const dk=dark&&!(isT&&(solved||replay));const glow=isT&&(t<s(3)||solved&&!replay&&t<s(13)||(replay));
-      return <g key={'f'+fi} opacity={(replay||solved)&&!isT&&t<s(14)?.55:1}><Fish x={x} y={y} f={fi} dark={dk} t={t} glow={glow&&(t<s(3)||t>=s(12))}/></g>;})}
-    {/* Spur im Replay */}
-    {replay&&stt.trail.length>1&&<polyline points={stt.trail.map(p=>p.join(',')).join(' ')} fill="none" stroke={Y} strokeWidth={10} strokeDasharray="6 16" strokeLinecap="round"/>}
-    {/* Ziel-Fisch obenauf neu zeichnen, damit er sichtbar bleibt */}
-    {(t<s(3)||t>=s(12))&&(()=>{const [x,y]=stt.pos[0];return <Fish x={x} y={y} f={0} dark={false} t={t}/>;})()}
+    {[...Array(12)].map((_,fi)=>{const [x,y]=stt.pos[fi];return <g key={'f'+fi}><Fish x={x} y={y} f={fi} dark={dark&&!solved} t={t}/></g>;})}
     {/* Nummern */}
     {numsOn&&[...Array(12)].map((_,k)=>{const [x,y]=slotXY(k);const p=PB(t,s(6)+k*.06,.3);return <g key={'n'+k} transform={`translate(${x-12} ${y+4}) scale(${p})`}><circle r={40} fill="#fff" stroke={INK} strokeWidth={6}/><text y={17} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={48} fill={INK}>{k+1}</text></g>;})}
-    {solved&&!replay&&t<s(13)&&(()=>{const [x,y]=slotXY(7);return <g transform={`translate(${x} ${y-110}) scale(${PB(t,s(12),.3)})`}><circle r={44} fill="#2f9e44" stroke={INK} strokeWidth={7}/><text y={19} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={54} fill="#fff">8</text></g>;})()}
-    {/* Pfeil auf Ziel */}
-    {t<s(3)&&(()=>{const [x,y]=slotXY(0);const b=Math.sin(t*6)*10;return <g opacity={PB(t,.1,.3)}><g transform={`translate(${x} ${y-150+b})`}><path d="M-22 -60 L22 -60 L22 -14 L46 -14 L0 34 L-46 -14 L-22 -14Z" fill={Y} stroke={INK} strokeWidth={6} strokeLinejoin="round"/></g>{tag(x+170,y-150+b,X.mine,R,'#fff',34)}</g>;})()}
+    {solved&&!replay&&[...Array(12)].map((_,k)=>{const [x,y]=slotXY(k);const p=PB(t,s(12)+RD.length*rk+.2+k*.04,.3);return <g key={'m'+k} transform={`translate(${x+70} ${y-60}) scale(${p})`}><circle r={30} fill="#fff" stroke={INK} strokeWidth={5}/><text y={13} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={36} fill={INK}>{k+1}</text></g>;})}
     {/* Tintenfisch + Tinte */}
     {inkP>0&&<g opacity={inkP}>{[[540,1030,620],[300,860,380],[800,900,380],[350,1260,360],[760,1250,380],[540,700,340]].map(([x,y,r],i)=><circle key={'ik'+i} cx={x+Math.sin(t*3+i)*12} cy={y} r={r*(.6+.4*inkP)} fill="url(#ink)"/>)}
       {[[400,900],[700,1100],[500,1300]].map(([x,y],i)=><path key={'swl'+i} d={`M${x} ${y} q40 -40 80 0 q-40 40 -80 0`} stroke="#7a5ab8" strokeWidth={8} fill="none" opacity={.8}/>)}</g>}
@@ -99,16 +99,17 @@ const Fisch:React.FC<{lang:'de'}>=({lang})=>{
    </g>
    {vign}
    {t<s(5)&&!(t>=s(3)&&t<s(4))&&cards(t,S,X.cards,[0])}
+   {t<s(2)&&(()=>{const u=cl(t/s(2));return <g transform="translate(540 500)"><rect x={-300} y={-26} width={600} height={52} rx={26} fill="#1d3557" stroke={INK} strokeWidth={6}/><rect x={-294} y={-20} width={588*(1-u)} height={40} rx={20} fill={Y}/>{tag(0,-70,X.lock,'#fff',INK,36)}</g>;})()}
    {t>=s(3)&&t<s(4)&&cards(t,S,X.cards,[3])}
    {t>=s(5)&&t<s(6)&&t>d0-.3&&<g>{tag(540,300,X.blink,Y,N,56)}</g>}
    {t>=s(6)&&t<s(8)&&cards(t,S,X.cards,[6])}
    {countdown(t,S,[8,9,10])}
    {stamp(t,s(11),Math.max(.9,s(12)-s(11)),X.sol)}
-   {t>=s(12)&&t<s(13)&&(()=>{const p=PB(t,s(12),.35);const w=X.ans.length*100*.6+140;return <g transform={`translate(540 300) rotate(-5) scale(${p})`}><rect x={-w/2} y={-100} width={w} height={200} rx={28} fill="#2f9e44" stroke={N} strokeWidth={12}/><text y={38} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={100} fill="#fff">{X.ans}</text></g>;})()}
+   
    {flash(t,s(12))}
-   {t>=s(13)&&t<s(15)&&cards(t,S,X.cards,[])}
-   {t>=s(15)&&(()=>{const p=PB(t,s(15),.35);return <g transform={`translate(540 330) scale(${p})`}><path d="M0 70 C-120 -10 -90 -110 0 -50 C90 -110 120 -10 0 70Z" fill={R} stroke={N} strokeWidth={8}/>{tag(0,150,X.heart,C,N,52)}</g>;})()}
+   {t>=s(12)&&t<s(14)&&cards(t,S,X.cards,[])}
+   {t>=s(14)&&(()=>{const p=PB(t,s(14),.35);return <g transform={`translate(540 330) scale(${p})`}><path d="M0 70 C-120 -10 -90 -110 0 -50 C90 -110 120 -10 0 70Z" fill={R} stroke={N} strokeWidth={8}/>{tag(0,150,X.heart,C,N,52)}</g>;})()}
   </svg>
  </AbsoluteFill>;
 };
-export const FI:React.FC<{lang:'de'}>=({lang})=><Fisch lang={lang}/>;
+export const FI:React.FC<{lang:'de'|'en'|'es'|'pt'|'fr'}>=({lang})=><Fisch lang={lang}/>;
