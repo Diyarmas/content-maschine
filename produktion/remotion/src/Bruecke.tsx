@@ -34,40 +34,32 @@ const Bruecke:React.FC<{lang:'de'}>=({lang})=>{
  const inU=eio(t/1.5);
  // Mini-Figuren auf der Brücke: Keyframes [Zeit, Plätze L,T,M,B]
  const mid13=(s(13)+e(13))/2;
- const KF:[number,(number|null)[]][]=[[s(12),[2,null,null,1]],[s(13)+.3,[2,4,3,1]],[mid13,[3,4,1,2]],[s(15),[4,2,1,3]]];
- const miniOn=t>=s(12)&&t<s(17);
- const pos=(i:number)=>{let cur:number|null=null,prev:number|null=null,ta=0;for(const [tk,sl] of KF){if(t>=tk){prev=cur;cur=sl[i];ta=tk;}}
-   if(cur===null)return null;const u=prev===null?1:eio((t-ta)/.7);const x0=prev===null?SLOT[cur]:SLOT[prev];const x=x0+(SLOT[cur]-x0)*u;const mov=u<1&&prev!==null&&prev!==cur;
-   const app=KF.find(k=>k[1][i]!==null)![0];return {x,mov,p:PB(t,app,.35)};};
+ const INIT=[580,455,705,830]; // Tim, Lena, Max, Brandt von links (vorne = rechts)
+ const KF:[number,number[]][]=[[0,INIT],[s(12),[SLOT[2],SLOT[4],SLOT[3],SLOT[1]]],[mid13,[SLOT[3],SLOT[4],SLOT[1],SLOT[2]]],[s(15),[SLOT[4],SLOT[2],SLOT[1],SLOT[3]]]];
+ const miniOn=true;const numOn=t>=s(12)&&t<s(17);
+ const pos=(i:number)=>{let k=0;for(let j=0;j<KF.length;j++)if(t>=KF[j][0])k=j;
+   if(k===0){const x=INIT[i]-(1-inU)*130;return {x,mov:inU<1,p:1};}
+   const u=eio((t-KF[k][0])/.7);const x0=KF[k-1][1][i],x1=KF[k][1][i];return {x:x0+(x1-x0)*u,mov:u<1&&x0!==x1,p:1};};
  const tX=t>=s(13)+.3&&t<s(15); // Tim ganz hinten markieren
- const zu=eio((t-(s(12)-.5))/.8)*(1-eio((t-(s(17)-.2))/.6));
+ const zu=1;
  const okAll=t>=s(16)&&t<s(17);
  return <AbsoluteFill style={{background:'#0b1433'}}>
   <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position:'absolute'}}>
    <g transform={cam(t,dur,s(11),540,1000)}><g transform={`translate(${-100*zu+640} ${280*zu+620}) scale(${1+.6*zu}) translate(-640 -620)`}>
     <Backdrop tw={tw}/>
     {/* Platz-Nummern unter der Brücke (Lösungsteil) */}
-    {miniOn&&[1,2,3,4].map(n=><g key={'n'+n} opacity={PB(t,s(12),.3)}>{num(SLOT[n],deckY(SLOT[n])+SHIFT+62,n,n===1,26)}</g>)}
-    {miniOn&&<g opacity={PB(t,s(12),.3)}>{tag(SLOT[1],deckY(SLOT[1])+SHIFT+128,X.vorne+' →',Y,N,30)}</g>}
+    {numOn&&[1,2,3,4].map(n=><g key={'n'+n} opacity={PB(t,s(12),.3)}>{num(SLOT[n],deckY(SLOT[n])+SHIFT+62,n,n===1,26)}</g>)}
+    {numOn&&<g opacity={PB(t,s(12),.3)}>{tag(SLOT[1],deckY(SLOT[1])+SHIFT+128,X.vorne+' →',Y,N,30)}</g>}
     {/* Mini-Figuren */}
     {miniOn&&[0,1,2,3].map(i=>{const q=pos(i);if(!q)return null;const fy=deckY(q.x)+SHIFT+4;const st=q.mov?Math.sin(t*14)*.6:0;const F:any=FIG[i];
-      const bad=tX&&i===1;const top=fy-205;
-      return <g key={'m'+i}>
+      const bad=tX&&i===1;const top=fy-205;const dim=hi!==null&&!hi.includes(i);
+      return <g key={'m'+i} opacity={dim?.4:1}>
        {i===3&&<circle cx={q.x+40} cy={fy-118} r={110*(1+tw)} fill="url(#torch)"/>}
        <g transform={`translate(${q.x} ${fy}) scale(${.52*q.p}) translate(${-q.x} ${-fy})`}><Hiker x={q.x} y={fy} {...F} step={st} face={6}/></g>
        {i===3&&q.p>.9&&<Flame x={q.x+40} y={fy-117} s={.5} tw={tw}/>}
        <g opacity={q.p}>{tag(q.x,top-10,X.nm[i],F.col,'#fff',20)}</g>
        {bad&&<g transform={`translate(${q.x} ${fy-90})`} opacity={PB(t,s(13)+.5,.3)}><circle r={92} fill="none" stroke={R} strokeWidth={10}/>{t>=s(14)&&<path d="M-50 -50 L50 50 M50 -50 L-50 50" stroke={R} strokeWidth={14} strokeLinecap="round"/>}</g>}
        {okAll&&<g transform={`translate(${q.x} ${top-52}) scale(${PB(t,s(16)+i*.1,.3)})`}><circle r={20} fill="#2f9e44" stroke={N} strokeWidth={4}/><path d="M-9 0 L-2 8 L10 -8" stroke="#fff" strokeWidth={5} fill="none" strokeLinecap="round"/></g>}
-      </g>;})}
-    {/* Vordergrund-Wanderer */}
-    {[0,1,2,3].map(i=>{const F:any=FIG[i];const x=FX[i]-(1-inU)*520;const st=inU<1?Math.sin(t*14)*.6:0;const dim=hi!==null&&!hi.includes(i);const big=hi!==null&&hi.includes(i)&&t>=s(11);
-      const sc=FS*(big?1.12:1);
-      return <g key={'f'+i} opacity={dim?.42:1}>
-       {i===3&&<circle cx={x+76*sc} cy={FY-226*sc} r={230*(1+tw)} fill="url(#torch)"/>}
-       <g transform={`translate(${x} ${FY}) scale(${sc}) translate(${-x} ${-FY})`}><Hiker x={x} y={FY} {...F} step={st} face={4}/></g>
-       {i===3&&<Flame x={x+76*sc} y={FY-226*sc} s={sc} tw={tw}/>}
-       {tag(x,FY+68,X.nm[i],F.col,'#fff',40)}
       </g>;})}
    </g></g>
    {vign}
@@ -77,9 +69,9 @@ const Bruecke:React.FC<{lang:'de'}>=({lang})=>{
       {num(-350,-2,i+1,false,26)}<text x={30} y={14} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={42} fill={N}>{c}</text></g>;})}
    {t<s(2)&&cards(t,S,X.cards,[0])}
    {t>=s(12)&&!(t>=s(14)-.05&&t<s(15))&&cards(t,S,X.cards,[16])}
-   {t>=s(5)&&t<s(6)&&banner(X.q5,840,PB(t,s(5),.3))}
-   {t>=s(6)&&t<s(7)&&banner(X.q6,840,PB(t,s(6),.3),C)}
-   <g transform="translate(0 540)">{countdown(t,S,[7,8,9])}</g>
+   {t>=s(5)&&t<s(6)&&banner(X.q5,1290,PB(t,s(5),.3))}
+   {t>=s(6)&&t<s(7)&&banner(X.q6,1290,PB(t,s(6),.3),C)}
+   <g transform="translate(0 1000)">{countdown(t,S,[7,8,9])}</g>
    {stamp(t,s(10),Math.max(.9,s(11)-s(10)),X.sol)}
    {t>=s(11)&&t<s(12)&&(()=>{const p=PB(t,s(11),.35);const w=X.ans.length*110*.6+140;return <g transform={`translate(540 300) rotate(-5) scale(${p})`}><rect x={-w/2} y={-100} width={w} height={200} rx={28} fill="#2f9e44" stroke={N} strokeWidth={12}/><text y={40} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={110} fill="#fff">{X.ans}</text></g>;})()}
    {flash(t,s(11))}
