@@ -2,7 +2,7 @@ import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,C,cl,eio,PB,FONT,sents,cards,countdown,stamp,tag,num,cam,flash,vign} from './kit';
 import {Hiker,Backdrop,Flame,deckY,SHIFT} from './BrueckeArt';
-import WD from './w_br_de.json';
+import WD from './w_br_de.json';import WE from './w_br_en.json';import WS from './w_br_es.json';import WP from './w_br_pt.json';
 // Reihenfolge-Rätsel: (1) Brandt direkt vor Lena (2) Max irgendwo vor Tim (3) Tim nicht ganz hinten.
 // Block BL auf 1-2 oder 2-3 -> Tim auf 4 (verboten). Also BL auf 3-4, M 1, T 2. Lösung: Max vorne.
 // Sätze: 0 Frage · 1 Setting · 2-4 Hinweise · 5 Wer vorne · 6 Kommentare · 7-9 Countdown · 10 Lösung: · 11 Max · 12 BL zusammen · 13 vorne/mitte->Tim hinten · 14 verboten · 15 beide hinten · 16 Tim, Max vorne · 17 Richtig? · 18 Tippe doppelt
@@ -10,6 +10,16 @@ const L:any={
  de:{W:WD,nm:['LENA','TIM','MAX','BRANDT'],sol:'LÖSUNG',ans:'MAX!',verb:'VERBOTEN!',vorne:'VORNE',heart:'TIPPE DOPPELT!',
   clues:['BRANDT DIREKT VOR LENA','MAX IRGENDWO VOR TIM','TIM NICHT GANZ HINTEN'],q5:['WER GEHT','GANZ VORNE?'],q6:['NAMEN IN DIE','KOMMENTARE!'],
   cards:{0:['WER GEHT','GANZ VORNE?'],1:['VIER WANDERER,','EINE FACKEL'],12:['BRANDT + LENA:','IMMER ZUSAMMEN'],13:['VORNE ODER MITTE','→ TIM GANZ HINTEN'],15:['DIE BEIDEN','GANZ HINTEN'],16:['GANZ VORNE:','MAX!'],17:['RICHTIG GELÖST?']}},
+ en:{W:WE,nm:['LENA','TIM','MAX','OWEN'],sol:'ANSWER',ans:'MAX!',verb:'NOT ALLOWED!',vorne:'FRONT',heart:'DOUBLE TAP!',
+  alt:{jacket:'#3a8f4a',jacketD:'#2a6b36',hat:'cap',hatC:'#6b4a2e',hair:'#3b2a20',torch:true,col:'#3a8f4a'},
+  clues:['OWEN JUST AHEAD OF LENA','MAX SOMEWHERE AHEAD OF TIM','TIM IS NOT LAST'],q5:['WHO IS','AT THE FRONT?'],q6:['COMMENT','THE NAME!'],
+  cards:{0:['WHO WALKS','AT THE FRONT?'],1:['FOUR HIKERS,','ONE TORCH'],12:['OWEN + LENA:','ALWAYS TOGETHER'],13:['FRONT OR MIDDLE','→ TIM IS LAST'],15:['THOSE TWO','AT THE BACK'],16:['AT THE FRONT:','MAX!'],17:['DID YOU GET IT?']}},
+ es:{W:WS,nm:['LENA','TIM','MAX','BRANDT'],sol:'SOLUCIÓN',ans:'¡MAX!',verb:'¡PROHIBIDO!',vorne:'DELANTE',heart:'¡TOCA DOS VECES!',
+  clues:['BRANDT JUSTO DELANTE DE LENA','MAX VA ANTES QUE TIM','TIM NO VA EL ÚLTIMO'],q5:['¿QUIÉN VA','PRIMERO?'],q6:['¡ESCRIBE','EL NOMBRE!'],
+  cards:{0:['¿QUIÉN VA','PRIMERO?'],1:['4 EXCURSIONISTAS,','1 ANTORCHA'],12:['BRANDT + LENA:','SIEMPRE JUNTOS'],13:['DELANTE O EN MEDIO','→ TIM EL ÚLTIMO'],15:['ESOS DOS','AL FINAL'],16:['EL PRIMERO:','¡MAX!'],17:['¿LO ACERTASTE?']}},
+ pt:{W:WP,nm:['LENA','TIM','MAX','BRANDT'],sol:'SOLUÇÃO',ans:'MAX!',verb:'PROIBIDO!',vorne:'FRENTE',heart:'TOCA DUAS VEZES!',
+  clues:['BRANDT LOGO À FRENTE DA LENA','MAX ALGURES À FRENTE DO TIM','TIM NÃO VAI EM ÚLTIMO'],q5:['QUEM VAI','À FRENTE?'],q6:['ESCREVE','O NOME!'],
+  cards:{0:['QUEM VAI','À FRENTE?'],1:['4 CAMINHANTES,','1 TOCHA'],12:['BRANDT + LENA:','SEMPRE JUNTOS'],13:['À FRENTE OU NO MEIO','→ TIM EM ÚLTIMO'],15:['ESSES DOIS','NO FIM'],16:['À FRENTE:','O MAX!'],17:['ACERTASTE?']}},
 };
 // Figuren: 0 Lena 1 Tim 2 Max 3 Brandt
 const FIG=[
@@ -23,7 +33,7 @@ const SLOT=[0,830,705,580,455]; // Platz 1 (vorne) rechts
 const banner=(lines:string[],y:number,p:number,bg=Y)=>{const sz=62;const w=Math.max(...lines.map(l=>l.length))*sz*.62+90,h=lines.length*sz*1.12+40;
  return <g transform={`translate(540 ${y}) rotate(-2) scale(${p})`}><rect x={-w/2+8} y={-h/2+10} width={w} height={h} rx={28} fill="#000" opacity={.3}/><rect x={-w/2} y={-h/2} width={w} height={h} rx={28} fill={bg} stroke={N} strokeWidth={9}/>
   {lines.map((l,i)=><text key={i} y={-h/2+20+sz*.95+i*sz*1.12} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={sz} fill={N}>{l}</text>)}</g>;};
-const Bruecke:React.FC<{lang:'de'}>=({lang})=>{
+const Bruecke:React.FC<{lang:'de'|'en'|'es'|'pt'}>=({lang})=>{
  const f=useCurrentFrame(),t=f/30,X=L[lang],S=sents(X.W),s=(k:number)=>S[k].a,e=(k:number)=>S[k].b;const dur=(X.W as any).duration;
  const tw=Math.sin(t*9)*.04+Math.sin(t*23)*.03;
  // Hervorhebung im Vordergrund
@@ -51,7 +61,7 @@ const Bruecke:React.FC<{lang:'de'}>=({lang})=>{
     {numOn&&[1,2,3,4].map(n=><g key={'n'+n} opacity={PB(t,s(12),.3)}>{num(SLOT[n],deckY(SLOT[n])+SHIFT+62,n,n===1,26)}</g>)}
     {numOn&&<g opacity={PB(t,s(12),.3)}>{tag(SLOT[1],deckY(SLOT[1])+SHIFT+128,X.vorne+' →',Y,N,30)}</g>}
     {/* Mini-Figuren */}
-    {miniOn&&[0,1,2,3].map(i=>{const q=pos(i);if(!q)return null;const fy=deckY(q.x)+SHIFT+4;const st=q.mov?Math.sin(t*14)*.6:0;const F:any=FIG[i];
+    {miniOn&&[0,1,2,3].map(i=>{const q=pos(i);if(!q)return null;const fy=deckY(q.x)+SHIFT+4;const st=q.mov?Math.sin(t*14)*.6:0;const F:any=(i===3&&X.alt)?X.alt:FIG[i];
       const bad=tX&&i===1;const top=fy-205;const dim=hi!==null&&!hi.includes(i);
       return <g key={'m'+i} opacity={dim?.4:1}>
        {i===3&&<circle cx={q.x+40} cy={fy-118} r={110*(1+tw)} fill="url(#torch)"/>}
@@ -66,7 +76,7 @@ const Bruecke:React.FC<{lang:'de'}>=({lang})=>{
    {/* Hinweis-Tafel */}
    {t>=s(2)&&t<s(10)&&X.clues.map((c:string,i:number)=>{if(t<s(2+i))return null;const p=PB(t,s(2+i),.35);const act=t>=s(2+i)&&t<e(2+i)+.3;const y=250+i*92;
      return <g key={'c'+i} transform={`translate(540 ${y}) scale(${p})`}><rect x={-392} y={-36} width={800} height={80} rx={20} fill="#000" opacity={.3}/><rect x={-400} y={-42} width={800} height={80} rx={20} fill={act?Y:C} stroke={N} strokeWidth={6}/>
-      {num(-350,-2,i+1,false,26)}<text x={30} y={14} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={42} fill={N}>{c}</text></g>;})}
+      {num(-350,-2,i+1,false,26)}<text x={36} y={14} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={Math.min(42,680/(c.length*.6))} fill={N}>{c}</text></g>;})}
    {t<s(2)&&cards(t,S,X.cards,[0])}
    {t>=s(12)&&!(t>=s(14)-.05&&t<s(15))&&cards(t,S,X.cards,[16])}
    {t>=s(5)&&t<s(6)&&banner(X.q5,1290,PB(t,s(5),.3))}
@@ -80,4 +90,4 @@ const Bruecke:React.FC<{lang:'de'}>=({lang})=>{
   </svg>
  </AbsoluteFill>;
 };
-export const BR:React.FC<{lang:'de'}>=({lang})=><Bruecke lang={lang}/>;
+export const BR:React.FC<{lang:'de'|'en'|'es'|'pt'}>=({lang})=><Bruecke lang={lang}/>;
