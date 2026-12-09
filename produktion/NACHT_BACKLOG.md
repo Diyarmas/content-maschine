@@ -14,5 +14,6 @@ Einplanen: freie Slots aus Metricool (getScheduledPosts), nie Entwürfe als Lüc
 6. [ ] Wochenformate KW2 (11.–17.01.): Split Brain L6 (neue Objekte, Stimme wiederverwenden), Gläser v5, Kinder 5 Sek. #5, Sofa-Szene #5
 7. [ ] Wochenformate KW3 (18.–24.01.): Split Brain L7, Gläser v6, Kinder #6, Sofa #6, Zahnrad v5
 8. [ ] Weitere Varianten nach Wochen-Review-Trends (FR-TikTok-Hits in andere Sprachen)
+UNTERTITEL-TEST (Diyar OK 09.12., 2 Wochen ab Neuauflagen): nur Story-Rätsel; je Marke abwechselnd 1 mit / 1 ohne Untertitel (groß, 2–4 Wörter, aktives Wort gelb, unten im Safe-Zone-Bereich, nie über Hinweisen). Visuelle Formate (Split Brain, Gläser, Sofa, Frosch, Kinder 5 Sek.) bleiben ohne. Dateiname-Suffix _UT. Auswertung nach 2 Wochen: Ø Wiedergabezeit + Views je Plattform (Metricool), Ergebnis an Diyar.
 REGEL (Diyar 09.12.): Max. 3 Reposts pro Woche und Marke, nie mehr. Lücken lieber mit Neuauflagen/neuen Formaten füllen. Reposts 1:1 nur sparsam.
 Gesperrt: Königsberg-Sprachversionen (wartet auf Diyars OK), Buch-Spot (wartet auf Freigabe gedrucktes Buch), 5 Prüfungen nur mit verbundenem Browser.
