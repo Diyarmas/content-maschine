@@ -7,7 +7,7 @@ Einplanen: freie Slots aus Metricool (getScheduledPosts), nie Entwürfe als Lüc
 
 ## Backlog (Priorität von oben)
 1. [x] 09.12.: Repost-Lücken 13.–19.12. – nach Diyars Feedback auf je 3 Reposts KZ/RT, 3 ES, 2 PT reduziert (Rest als Entwurf geparkt, nicht gelöscht)
-2. [ ] NEUAUFLAGEN statt Reposts: alte Top-Rätsel (Brücke Wächter, Verlies 3 Türen, Truhen, Mias Handy, Kuchen, Wolf/Ziege/Kohl, Zündschnüre, Bär, Schiff, Hut, Hotel ∞, Fluss, Monk) im NEUEN Stil neu bauen: neue Story, neue Figuren/Namen, neue Szene, neuer Hook, gleiche Logik; 5 Sprachen; QC wie immer. Zuerst die freien Slots 13.–19.12. (KZ/RT morgens+abends, ES/PT/FR) füllen, dann 20.12.–10.01.
+2. [in Arbeit] Erledigt 09./10.12. 23:30-Runde: #1 Kuchen→Plätzchendose (Dose.tsx, 5 Sprachen, UT bei KZ/ES/FR, eingeplant KZ 15.12. 20:00, RT 15.12. 19:00, ES 16.12. 14:00, PT 16.12. 08:00, FR 18.12. 08:00). Nächste: Brücke Wächter, Verlies 3 Türen, Truhen, Mias Handy, Bär, Hut, Hotel ∞. NEUAUFLAGEN statt Reposts: alte Top-Rätsel (Brücke Wächter, Verlies 3 Türen, Truhen, Mias Handy, Kuchen, Wolf/Ziege/Kohl, Zündschnüre, Bär, Schiff, Hut, Hotel ∞, Fluss, Monk) im NEUEN Stil neu bauen: neue Story, neue Figuren/Namen, neue Szene, neuer Hook, gleiche Logik; 5 Sprachen; QC wie immer. Zuerst die freien Slots 13.–19.12. (KZ/RT morgens+abends, ES/PT/FR) füllen, dann 20.12.–10.01.
 3. [ ] Schwere Logikrätsel #1 + #2 (neu, 5 Sprachen) → KW52
 4. [ ] Schwere Logikrätsel #3 + #4 → KW53
 5. [ ] Schwere Logikrätsel #5 + #6 → KW1
