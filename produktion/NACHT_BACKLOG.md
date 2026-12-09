@@ -6,7 +6,7 @@ Credits ElevenLabs: Stopp bei 167k/197k (85 %), Reset 25.12. Max. 2 Renders para
 Einplanen: freie Slots aus Metricool (getScheduledPosts), nie Entwürfe als Lückenfüller, nie gleiche Mechanik direkt hintereinander, cmp-Check nach jedem Upload, KI-Flags immer true.
 
 ## Backlog (Priorität von oben)
-1. [ ] Lücken 13.–19.12. füllen: je Marke 2 Slots/Tag (FR: Fr 18. 08:00, Sa 19. 19:00) mit Reposts (≥3 Wochen alt, Top-Performer laut Metricool), Mittags-Slots bevorzugt
+1. [x] (09.12. Runde 1: KZ 14 + RT 14 + ES 7 + PT 4 Reposts, alle cmp=SAME; FR keine Repost-fähigen Videos ≥2 Wo.) Lücken 13.–19.12. füllen: je Marke 2 Slots/Tag (FR: Fr 18. 08:00, Sa 19. 19:00) mit Reposts (≥3 Wochen alt, Top-Performer laut Metricool), Mittags-Slots bevorzugt
 2. [ ] Lücken 20.12.–10.01. füllen (gleiche Regel), soweit Reposts reichen
 3. [ ] Schwere Logikrätsel #1 + #2 (neu, 5 Sprachen) → KW52
 4. [ ] Schwere Logikrätsel #3 + #4 → KW53

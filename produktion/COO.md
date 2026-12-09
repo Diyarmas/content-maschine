@@ -475,3 +475,10 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 09.12. 15:40 Diyar: „Mach die auch in Metricool rein“ → komplettes 4-Wochen-Paket eingeplant: 70 Posts (KW52–KW1, alle 5 Marken), alle cmp=SAME. Damit stehen bis 09.01. die Wochenformate; Lücken (je Marke 2 Slots/Tag) füllt die Nachtproduktion (Backlog produktion/NACHT_BACKLOG.md) bzw. Tagesrunde.
 - Nachtproduktion beauftragt (Diyar 15:29): send_later-Runden 09./10./11.12. je 21:30, 23:30, 01:30, 03:30 (12 Runden) bis Sa 12.12. 05:00. Credits-Stopp 167k.
 - 09.12. 19:29 Diyar-Screenshot: TikTok FR (L'Heure des Énigmes) „Erster Verweis – Sound-Verstoß, Originalton“, Video vom 09.12. ~08:03, 0:37 = sehr wahrscheinlich Parking5s (37,5 s). Ton = ElevenLabs-Stimme + ElevenLabs-SFX (m9/sfx), keine fremde Musik → vermutlich Fehlalarm. Empfehlung an Diyar: optionale Richtlinienschulung (entfernt Verweis) + ggf. Einspruch. Beobachten: bei 2. Sound-Meldung FR-TikTok pausieren und SFX-Set tauschen.
+
+## 09.12. Nachtrunde 1 (21:30) – Repost-Lücken 13.–19.12.
+- KZ 14 Reposts (Mönch, Truhen, Bär, Kuchen, Streichhölzer, HotelUnendlich, WolfZiegeKohl, Zündschnüre, Fahrrad, Schiff, Hut, 6 Gläser, FlussBreite, Wasserkrüge) → KZ jetzt 3/Tag 13.–19.12. (IDs 461456661–461457822)
+- RT 14 Reposts (Monk, Doors, Bear, Cake, Match, InfHotel, Number, Coins, Hotel-Lügner, Ship, Hats, Dungeon, RiverWidth, Crates) → RT 3/Tag (IDs 461458498–461459614)
+- ES 7 (Coartada, Engranajes, Loro, Retrato, Caballos, Velas, Hielo) 14:00 bzw. 13.12. 08:00; PT 4 (Engrenagens, Cavalos, Domingo, Retrato) 13:00 14.–17.12.
+- QC: Kontaktbögen, #-Pills ausgeschlossen (Verlies, Zug/Handy, Angeln, Schließfach, Brücke), „morgen“-Endkarten ausgeschlossen (Schornstein, Chimney, Spoon), Zimmer_v2 ohne Auflösung am Ende ausgeschlossen, Rechen-Trick BusDriver ausgelassen. Alle 39 Uploads cmp=SAME, KI-Flags gesetzt, neue Captions mit Trigger.
+- Offen: ES/PT/FR haben noch Lücken (zu wenig ≥2 Wo. alte Videos) → neue Inhalte (Backlog 3+).
