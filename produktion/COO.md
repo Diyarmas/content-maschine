@@ -466,4 +466,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Split-Brain-Lösungen: Becher oben 1/unten 3 · Kisten 3/2 · Geschenke 3/3 · Eimer 1/1.
 - Plan + Captions: produktion/PLAN_4W.md, produktion/plan_4w.json (Generator skripte/plan_4w.py). TAGESRUNDE: Einträge der nächsten 3 Tage aus plan_4w.json einplanen (raw-URL, danach cmp-Check), Rest-Slots mit Reposts/Schwer-Rätseln/5 Prüfungen füllen.
 - Eingeplant 09.12.: SB Becher Di 15.12. KZ 07:30 (460517224), RT 07:00 (460517267), ES 08:00 (460517288), PT 08:00 (460517322), FR Sa 19.12. 08:00 (460517353) · Kinder 1=5 KZ Mo 14.12. 07:30 (460518088) · Gläser verstopft Mi 16.12. KZ 20:00 (460518121), RT 19:00 (460518157), ES 20:00 (460518196). Alle cmp=SAME.
-- Credits ElevenLabs: ~145k/197k verbraucht nach Paket (Reset 25.12.).
+- Credits ElevenLabs: 131k/197k verbraucht nach Paket (Paket ≈ 15,5k) (Reset 25.12.).
