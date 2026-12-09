@@ -74,7 +74,7 @@ def posts():
             if l=='fr':
                 dd,ss=FRD.get(it,(d,'am' if sl=='am' else 'pm'))
             fn,T=F[it];title,cap,fc=T[l]
-            out.append(dict(item=it,lang=l,blog=B[l][0],date=dd,time=SLOT[l][ss],file=f'{B[l][1]}_{fn}.mp4',title=title,text=f'{cap}\n\n{HT[l]}',fc=fc,tags=TAGS[l]))
+            out.append(dict(item=it,lang=l,blog=B[l][0],date=dd,time=SLOT[l][ss],file=f'{B[l][1]}_{fn}.mp4',title=title,text=(f'{cap}' if it.startswith('sb_') else f'{title} {cap}')+f'\n\n{HT[l]}',fc=fc,tags=TAGS[l]))
     return out
 if __name__=='__main__':
     ps=posts();json.dump(ps,open('/home/claude/plan/posts.json','w'),ensure_ascii=False,indent=0)
