@@ -1,6 +1,7 @@
 # 4-Wochen-Plan Wochenformate (KW51–KW1)
 
 Erstellt 09.12.2026. Dateien im Repo, Captions in produktion/plan_4w.json. Tagesrunde: Einträge der nächsten 3 Tage einplanen (Upload-Check cmp!), dann hier abhaken.
+STATUS 09.12. 15:40: ALLE 18 Einträge in Metricool eingeplant (KW51–KW1, alle Marken).
 
 | Datum | Slot | Format | Datei-Suffix |
 |---|---|---|---|

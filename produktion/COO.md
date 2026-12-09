@@ -472,3 +472,5 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 11:55 Paket komplett: 94 Videos (SB 20, Gläser 20, Kinder 20, Sofa 20, Zahnrad 10, Frosch-Sprachen 4), alle Glitch-Scan 0, Stichproben-Kontaktbögen je Format + Sprachen-Check (Buchstaben je Sprache korrekt, FR-Titel passt). Zahnrad DE mit größeren Naben neu gerendert.
 - Frosch eingeplant Do 17.12.: RT 19:00 (460615821), ES 20:00 (460615879), PT 21:00 (460615919), FR 19:00 (460615971), cmp=SAME.
 - KW51 Paket vollständig eingeplant. Offen KW51 je Marke: restliche Slots (Mo/Di 2 pro Marke, Do–So) → Tagesrunde mit Reposts / Schwer-Rätseln / 5 Prüfungen füllen. KW52–KW1 aus plan_4w.json (Tagesrunde, 3 Tage Vorlauf).
+- 09.12. 15:40 Diyar: „Mach die auch in Metricool rein“ → komplettes 4-Wochen-Paket eingeplant: 70 Posts (KW52–KW1, alle 5 Marken), alle cmp=SAME. Damit stehen bis 09.01. die Wochenformate; Lücken (je Marke 2 Slots/Tag) füllt die Nachtproduktion (Backlog produktion/NACHT_BACKLOG.md) bzw. Tagesrunde.
+- Nachtproduktion beauftragt (Diyar 15:29): send_later-Runden 09./10./11.12. je 21:30, 23:30, 01:30, 03:30 (12 Runden) bis Sa 12.12. 05:00. Credits-Stopp 167k.
