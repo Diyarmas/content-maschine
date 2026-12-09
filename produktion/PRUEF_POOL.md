@@ -9,6 +9,10 @@ Regel: Keine Prüfung doppelt. Jede Folge = 2 Logik/Wahrnehmung + 1 Doppeltipp/H
 
 - Teil 4 (Mo 14.12., Pruef4.tsx): Welcher Schlüssel passt (2) · Spiegeluhr 10 → echt 2 Uhr · Augen zu 3 s („Wer das liest, hat geschummelt“) · Nachteule oder Frühaufsteher (Kommentar) · Müller-Lyer gleich lang
 
+## FESTER BAUSTEIN ab Teil 5 (Diyar 09.12.)
+- Jede Folge enthält wieder einen Emoji-Gag: „Kommentar-Button gedrückt halten → Emoji wählen“ (Teil 1: PT 51k / ES 13,5k TikTok-Views, 500–1000 Kommentare). Jedes Mal mit neuer Pointe, z. B. Emoji, das dein Ergebnis zeigt · dein Tier-Emoji · Emoji, das du NICHT nehmen darfst · Emoji-Duell Team A vs. Team B.
+- Zusätzlich: Teil 1 als Neuauflage im neuen Stil (neue Bilder/Story, gleiche Prüfungen) für FR + als Sonderfolge DE/EN.
+
 ## Ideen für Teil 5+ (vor Bau Logik prüfen)
 - Welches Zahnrad dreht sich NICHT? → Vorsicht, Zahnrad-Rätsel gab es schon 3×, nur als Mini-Test
 - Spiegelschrift: Welches Wort steht im Spiegel? (pro Sprache eigenes Wort)
