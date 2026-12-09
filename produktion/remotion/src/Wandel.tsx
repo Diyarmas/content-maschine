@@ -2,6 +2,8 @@ import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,FONT,fig,CAST} from './kit';
 import WD from './w_wandel_de.json';
+import {SCN} from './WandelV';
+import {VW} from './wvvoices';
 import KDE from './w_wandel_k_de.json';import XDE from './w_wandel_x_de.json';import XEN from './w_wandel_x_en.json';import XES from './w_wandel_x_es.json';import XPT from './w_wandel_x_pt.json';import KEN from './w_wandel_k_en.json';import KES from './w_wandel_k_es.json';import KPT from './w_wandel_k_pt.json';import KFR from './w_wandel_k_fr.json';import HDE from './w_wandel_h_de.json';import HEN from './w_wandel_h_en.json';import HES from './w_wandel_h_es.json';import HPT from './w_wandel_h_pt.json';import HFR from './w_wandel_h_fr.json';
 // Veränderungsblindheit: Sessel wechselt in 15 s unbemerkt von Rot zu Blau. Danach Simons & Levin 1998 (Tür-Experiment).
 // Sätze: 0 Hook,1 nicht sehen,2 15 s,3 schau hin,[15 s Countdown],4 Und?,5 gesehen?,6 rot,7 blau,8 langsam,9 Begriff,10 1998,11 Mann fragt,12 Tür,13 ausgetauscht,14 Hälfte,15 Gehirn,16 Rest,17 schick,18 findet er es?
@@ -21,6 +23,28 @@ L.kpt={W:KPT,short:1,h0:[['NESTA IMAGEM',0],['ALGO ESTÁ',0],['A MUDAR',0]],h1:[
  h4:[['E ENTÃO?',0],['VISTE?',1]],before:'ANTES: AMARELO',now:'AGORA: MENTA',bar:'15 SEGUNDOS · MUITO DEVAGAR',h9:[['CEGUEIRA',0],['À MUDANÇA',1]],h17:[['ENVIA A',0],['UM AMIGO',1]],pill:'15 SEG.',find:'Ele encontra?'};
 L.kfr={W:KFR,short:1,h0:[['SUR CETTE IMAGE',0],['QUELQUE CHOSE',0],['CHANGE',0]],h1:[['TU NE VAS PAS',0],['LE VOIR',1]],sek:'SECONDES',badge:['Commente dès que','tu le vois\u00a0!'],
  h4:[["TU L'AS",0],['VU\u00a0?',1]],before:'AVANT\u00a0: JAUNE',now:'APRÈS\u00a0: MENTHE',bar:'15 SECONDES · TRÈS LENTEMENT',h9:[['CÉCITÉ AU',0],['CHANGEMENT',1]],h17:[['ENVOIE ÇA',0],['À UN AMI',1]],pill:'15 SEC.',find:'Il le trouve\u00a0?'};
+
+// Neue Szenen KW51-KW1
+L['lampede']={...L.kde,W:VW['lampe_de'],sv:SCN['lampe'],before:'VORHER: ROT',now:'JETZT: BLAU'};
+L['lampeen']={...L.ken,W:VW['lampe_en'],sv:SCN['lampe'],before:'BEFORE: RED',now:'NOW: BLUE'};
+L['lampees']={...L.kes,W:VW['lampe_es'],sv:SCN['lampe'],before:'ANTES: ROJA',now:'AHORA: AZUL'};
+L['lampept']={...L.kpt,W:VW['lampe_pt'],sv:SCN['lampe'],before:'ANTES: VERMELHO',now:'AGORA: AZUL'};
+L['lampefr']={...L.kfr,W:VW['lampe_fr'],sv:SCN['lampe'],before:'AVANT : ROUGE',now:'APRÈS : BLEU'};
+L['tuerde']={...L.kde,W:VW['tuer_de'],sv:SCN['tuer'],before:'VORHER: BLAU',now:'JETZT: GRÜN'};
+L['tueren']={...L.ken,W:VW['tuer_en'],sv:SCN['tuer'],before:'BEFORE: BLUE',now:'NOW: GREEN'};
+L['tueres']={...L.kes,W:VW['tuer_es'],sv:SCN['tuer'],before:'ANTES: AZUL',now:'AHORA: VERDE'};
+L['tuerpt']={...L.kpt,W:VW['tuer_pt'],sv:SCN['tuer'],before:'ANTES: AZUL',now:'AGORA: VERDE'};
+L['tuerfr']={...L.kfr,W:VW['tuer_fr'],sv:SCN['tuer'],before:'AVANT : BLEUE',now:'APRÈS : VERTE'};
+L['tassede']={...L.kde,W:VW['tasse_de'],sv:SCN['tasse'],before:'VORHER: ORANGE',now:'JETZT: LILA'};
+L['tasseen']={...L.ken,W:VW['tasse_en'],sv:SCN['tasse'],before:'BEFORE: ORANGE',now:'NOW: PURPLE'};
+L['tassees']={...L.kes,W:VW['tasse_es'],sv:SCN['tasse'],before:'ANTES: NARANJA',now:'AHORA: MORADA'};
+L['tassept']={...L.kpt,W:VW['tasse_pt'],sv:SCN['tasse'],before:'ANTES: LARANJA',now:'AGORA: ROXA'};
+L['tassefr']={...L.kfr,W:VW['tasse_fr'],sv:SCN['tasse'],before:'AVANT : ORANGE',now:'APRÈS : VIOLETTE'};
+L['handtuchde']={...L.kde,W:VW['handtuch_de'],sv:SCN['handtuch'],before:'VORHER: PINK',now:'JETZT: TÜRKIS'};
+L['handtuchen']={...L.ken,W:VW['handtuch_en'],sv:SCN['handtuch'],before:'BEFORE: PINK',now:'NOW: TURQUOISE'};
+L['handtuches']={...L.kes,W:VW['handtuch_es'],sv:SCN['handtuch'],before:'ANTES: ROSA',now:'AHORA: TURQUESA'};
+L['handtuchpt']={...L.kpt,W:VW['handtuch_pt'],sv:SCN['handtuch'],before:'ANTES: ROSA',now:'AGORA: TURQUESA'};
+L['handtuchfr']={...L.kfr,W:VW['handtuch_fr'],sv:SCN['handtuch'],before:'AVANT : ROSE',now:'APRÈS : TURQUOISE'};
 const cl=(x:number)=>Math.max(0,Math.min(1,x));
 const ease=(x:number)=>{x=cl(x);return 1-Math.pow(1-x,3)};
 const back=(x:number)=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
@@ -162,7 +186,7 @@ const kroom=(t:number,col:string)=> <g>
 const person=(x:number,y:number,c:string,sc=1)=> <g transform={`translate(${x} ${y}) scale(${sc})`}><circle cx={0} cy={-80} r={34} fill="#f1c7a3" stroke={W} strokeWidth={6}/><path d="M-46 0 Q-46 -46 0 -46 Q46 -46 46 0Z" fill={c} stroke={W} strokeWidth={6}/></g>;
 const Wandel:React.FC<{lang:string}>=({lang})=>{
  const f=useCurrentFrame(),t=f/30,c=L[lang];const SW=sentsW(c.W);const s=(k:number)=>SW[k][0].s,e=(k:number)=>SW[k][SW[k].length-1].e;
- const g0=(c.W as any).gap[0],g1=(c.W as any).gap[1];const u=cl((t-g0)/(g1-g0));const CC=c.hd?hCol:c.xm?starCol:chairCol;const RM=c.hd?kroom:c.xm?xroom:room;const col=CC(t<g0?0:u);
+ const g0=(c.W as any).gap[0],g1=(c.W as any).gap[1];const u=cl((t-g0)/(g1-g0));const CC=c.sv?c.sv.col:c.hd?hCol:c.xm?starCol:chairCol;const RM=c.sv?c.sv.room:c.hd?kroom:c.xm?xroom:room;const col=CC(t<g0?0:u);
  const FS=c.short?10:17;const scene=t<s(4)-.1?'A':t<s(10)-.1?'B':c.short?'F':t<s(14)-.1?'C':t<s(15)-.1?'D':t<s(17)-.1?'E':'F';
  // Untertitel
  const cur=SW.findIndex((ws,k)=>t>=ws[0].s-.05&&t<=(SW[k+1]?SW[k+1][0].s-.05:ws[ws.length-1].e+.6));
@@ -183,8 +207,8 @@ const Wandel:React.FC<{lang:string}>=({lang})=>{
    {scene==='B'&&<g>{RM(t,CC(1))}<rect width={1080} height={1920} fill="#0b1024" opacity={.62}/>
      {t<s(9)-.05?head(c.h4,150,92):head(c.h9,150,92,back((t-s(9))/.35))}
      {[[290,0,c.before,s(6)],[790,1,c.now,s(7)]].map(([x,v,lab,a]:any,i)=>{const p=back((t-(i?s(7):s(5)))/.35);return <g key={i} transform={`translate(${x} 860) scale(${p})`}>
-       <rect x={-230} y={-260} width={460} height={480} rx={30} fill="#f3e3c3" stroke={W} strokeWidth={8}/>{c.hd?teapot(0,40,CC(v),2.1):c.xm?star(0,0,CC(v),3.2):cushion(0,0,chairCol(v),2.4)}
-       {t>=a-.05&&<g transform={`translate(0 290) scale(${back((t-a)/.3)})`}><rect x={-210} y={-44} width={420} height={88} rx={22} fill={c.hd?(v?'#7d8a32':'#d9b21c'):c.xm?(v?'#8e9aab':'#d4a017'):(v?'#3fae86':'#e2b21c')} stroke={W} strokeWidth={6}/><text x={0} y={17} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={46} fill={W}>{lab}</text></g>}</g>})}
+       <rect x={-230} y={-260} width={460} height={480} rx={30} fill="#f3e3c3" stroke={W} strokeWidth={8}/>{c.sv?c.sv.zoom(CC(v)):c.hd?teapot(0,40,CC(v),2.1):c.xm?star(0,0,CC(v),3.2):cushion(0,0,chairCol(v),2.4)}
+       {t>=a-.05&&<g transform={`translate(0 290) scale(${back((t-a)/.3)})`}><rect x={-210} y={-44} width={420} height={88} rx={22} fill={c.sv?c.sv.tag[v]:c.hd?(v?'#7d8a32':'#d9b21c'):c.xm?(v?'#8e9aab':'#d4a017'):(v?'#3fae86':'#e2b21c')} stroke={W} strokeWidth={6}/><text x={0} y={17} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={46} fill={W}>{lab}</text></g>}</g>})}
      {t>=s(7)&&<path d="M505 860 L575 860 M555 835 L580 860 L555 885" stroke={W} strokeWidth={12} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={ease((t-s(7))/.3)}/>}
      {t>=s(8)-.05&&<g transform={`translate(540 1300) scale(${back((t-s(8))/.35)})`}><rect x={-440} y={-50} width={880} height={100} rx={50} fill={W}/><text x={0} y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={46} fill={NAVY}>{c.bar}</text></g>}
    </g>}

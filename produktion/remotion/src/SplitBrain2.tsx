@@ -1,0 +1,87 @@
+import React from 'react';
+import {useCurrentFrame, AbsoluteFill} from 'remotion';
+import {N,FONT} from './kit';
+import SDE from './w_sb_de.json';import SEN from './w_sb_en.json';import SES from './w_sb_es.json';import SPT from './w_sb_pt.json';import SFR from './w_sb_fr.json';
+// Split Brain Varianten (gleiche Stimme wie v2, nur Bild neu): Becher, Schatzkisten (4), Geschenke, Eimer (4)
+const W='#ffffff',O='#ff8c42',GOLD='#ffc93c';
+const T:any={
+ de:{W:SDE,sub:'SCHAFFST DU BEIDE KUGELN?',q:'WO SIND DIE KUGELN?',qs:'OBEN ? · UNTEN ?',got:'HATTEST DU BEIDE?',tap:'TIPPE DOPPELT!',go:'LOS!',lvl:'LEVEL'},
+ en:{W:SEN,sub:'CAN YOU TRACK BOTH BALLS?',q:'WHERE ARE THE BALLS?',qs:'TOP ? · BOTTOM ?',got:'DID YOU GET BOTH?',tap:'DOUBLE TAP!',go:'GO!',lvl:'LEVEL'},
+ es:{W:SES,sub:'¿PUEDES SEGUIR LAS DOS BOLAS?',q:'¿DÓNDE ESTÁN LAS BOLAS?',qs:'ARRIBA ? · ABAJO ?',got:'¿ACERTASTE LAS DOS?',tap:'¡TOCA DOS VECES!',go:'¡YA!',lvl:'NIVEL'},
+ pt:{W:SPT,sub:'CONSEGUES SEGUIR AS DUAS?',q:'ONDE ESTÃO AS BOLAS?',qs:'CIMA ? · BAIXO ?',got:'ACERTASTE AS DUAS?',tap:'TOCA DUAS VEZES!',go:'JÁ!',lvl:'NÍVEL'},
+ fr:{W:SFR,sub:'TU SUIS LES DEUX BALLES ?',q:'OÙ SONT LES BALLES ?',qs:'HAUT ? · BAS ?',got:'TU AS LES DEUX ?',tap:'TAPE DEUX FOIS !',go:'GO !',lvl:'NIVEAU'},
+};
+type V={n:number,obj:string,bt:[string,string],bb:[string,string],ct:string,cb:string,dt:number,gt:number,db:number,gb:number,seed:number,ballT:number,ballB:number,lvl:number};
+export const VARS:Record<string,V>={
+ cup:{n:3,obj:'cup',bt:['#6b2a2a','#230c0c'],bb:['#1f4f7a','#0a1a2c'],ct:'#e63946',cb:'#4cc9f0',dt:.42,gt:.2,db:.4,gb:.24,seed:11,ballT:2,ballB:0,lvl:2},
+ chest:{n:4,obj:'chest',bt:['#2f5a3a','#0d2214'],bb:['#5a3d1f','#1f1408'],ct:'#8a5a36',cb:'#6b4226',dt:.46,gt:.22,db:.44,gb:.26,seed:23,ballT:1,ballB:3,lvl:3},
+ gift:{n:3,obj:'gift',bt:['#7a1f2b','#2a0a10'],bb:['#1f5f4a','#0a2219'],ct:'#e63946',cb:'#2a9d8f',dt:.36,gt:.17,db:.35,gb:.2,seed:37,ballT:0,ballB:1,lvl:4},
+ bucket:{n:4,obj:'bucket',bt:['#3a3f6b','#111329'],bb:['#6b4a1f','#231806'],ct:'#9aa7b8',cb:'#c0c8d4',dt:.38,gt:.17,db:.37,gb:.2,seed:51,ballT:3,ballB:0,lvl:5},
+};
+const cl=(x:number)=>Math.max(0,Math.min(1,x));
+const eio=(x:number)=>{x=cl(x);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
+const back=(x:number)=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+type Wd={w:string;s:number;e:number};
+const sentsW=(Wj:any)=>{const S:Wd[][]=[];let cur:Wd[]=[];for(const x of Wj.words){cur.push(x);if(/[.?!:]$/.test(x.w)){S.push(cur);cur=[];}}return S;};
+const rng=(seed:number)=>{let s=seed;return ()=>{s=(s*16807)%2147483647;return s/2147483647;}};
+// Tauschliste: Länge aus fester Lücke (10,5 s in allen Sprachen) -> gleiche Lösung in allen Sprachen
+export const swaps=(n:number,seed:number,cnt:number)=>{const r=rng(seed);const L:[number,number][]=[];let prev='';while(L.length<cnt){const i=Math.floor(r()*n);let j=Math.floor(r()*n);if(i===j)continue;const a=Math.min(i,j),b=Math.max(i,j);if(`${a}${b}`===prev)continue;prev=`${a}${b}`;L.push([a,b]);}return L;};
+export const plan=(v:V)=>{const avail=10.5-.25-.45;const ct=Math.floor(avail/(v.dt+v.gt)),cb=Math.floor((avail-.35)/(v.db+v.gb));
+ const LT=swaps(v.n,v.seed,ct),LB=swaps(v.n,v.seed+101,cb);
+ const fin=(L:[number,number][],ball:number)=>{let slot=[...Array(v.n).keys()];for(const [i,j] of L){const x=slot[i];slot[i]=slot[j];slot[j]=x;}return slot.indexOf(ball);};
+ return {LT,LB,ft:fin(LT,v.ballT),fb:fin(LB,v.ballB)};};
+const rowState=(n:number,XS:number[],t:number,t0:number,dur:number,gap:number,list:[number,number][])=>{
+ let slot=[...Array(n).keys()];const pos=[...XS];const dy=Array(n).fill(0);
+ for(let k=0;k<list.length;k++){const a=t0+k*(dur+gap);const [i,j]=list[k];const hi=slot[i],hj=slot[j];
+  if(t>=a+dur){slot=[...slot];slot[i]=hj;slot[j]=hi;continue;}
+  if(t>=a){const u=eio((t-a)/dur);pos[hi]=XS[i]+(XS[j]-XS[i])*u;pos[hj]=XS[j]+(XS[i]-XS[j])*u;const amp=Math.min(110,40+Math.abs(j-i)*45);dy[hi]=-Math.sin(u*Math.PI)*amp;dy[hj]=Math.sin(u*Math.PI)*amp;
+   slot.forEach((h,s)=>{if(h!==hi&&h!==hj)pos[h]=XS[s]});return {pos,dy,slot};}
+  break;}
+ slot.forEach((h,s)=>{pos[h]=XS[s]});return {pos,dy,slot};};
+const shadow=(lift:number,rx:number)=><ellipse cx={0} cy={lift+12} rx={rx*(1-cl(lift/400)*.3)} ry={18} fill="#000" opacity={.35}/>;
+const OBJ:Record<string,(col:string)=>JSX.Element>={
+ cup:(c)=><g><path d="M-95 0 L-70 -230 L70 -230 L95 0Z" fill={c} stroke={W} strokeWidth={5} strokeLinejoin="round"/><path d="M-98 -6 L98 -6 L96 6 L-96 6Z" fill="#fff" opacity={.9}/><path d="M-80 -150 L80 -150 M-86 -90 L86 -90" stroke="#00000033" strokeWidth={8}/><ellipse cx={0} cy={-230} rx={70} ry={14} fill="#fff" opacity={.85}/><path d="M-60 -200 Q-56 -110 -70 -30" stroke={W} strokeWidth={9} opacity={.25} fill="none" strokeLinecap="round"/></g>,
+ chest:(c)=><g><rect x={-100} y={-150} width={200} height={150} rx={10} fill={c} stroke={W} strokeWidth={5}/><path d="M-100 -150 Q0 -240 100 -150Z" fill="#a0693d" stroke={W} strokeWidth={5}/><rect x={-100} y={-160} width={200} height={20} fill="#ffc93c" stroke={N} strokeWidth={3}/><rect x={-70} y={-150} width={16} height={150} fill="#ffc93c" opacity={.85}/><rect x={54} y={-150} width={16} height={150} fill="#ffc93c" opacity={.85}/><rect x={-18} y={-120} width={36} height={44} rx={6} fill="#ffc93c" stroke={N} strokeWidth={4}/><circle cx={0} cy={-102} r={6} fill={N}/></g>,
+ gift:(c)=><g><rect x={-100} y={-190} width={200} height={190} rx={8} fill={c} stroke={W} strokeWidth={5}/><rect x={-112} y={-220} width={224} height={44} rx={8} fill={c} stroke={W} strokeWidth={5}/><rect x={-14} y={-220} width={28} height={220} fill="#ffc93c"/><rect x={-100} y={-112} width={200} height={26} fill="#ffc93c"/><path d="M0 -222 Q-60 -290 -70 -240 Q-66 -214 0 -222Z M0 -222 Q60 -290 70 -240 Q66 -214 0 -222Z" fill="#ffc93c" stroke={N} strokeWidth={4}/></g>,
+ bucket:(c)=><g><path d="M-100 0 L-78 -200 L78 -200 L100 0Z" fill={c} stroke={W} strokeWidth={5} strokeLinejoin="round"/><ellipse cx={0} cy={-200} rx={78} ry={14} fill="#7d8796" stroke={W} strokeWidth={4}/><path d="M-90 -60 L90 -60 M-84 -130 L84 -130" stroke="#5c6675" strokeWidth={8}/><path d="M-96 -20 Q0 90 96 -20" stroke="#5c6675" strokeWidth={8} fill="none"/><path d="M-58 -180 Q-60 -100 -76 -30" stroke={W} strokeWidth={10} opacity={.3} fill="none" strokeLinecap="round"/></g>,
+};
+const ball=(x:number,y:number,hl=false)=> <g transform={`translate(${x} ${y})`}><circle r={hl?42:36} fill={GOLD} stroke={N} strokeWidth={6}/><circle cx={-11} cy={-12} r={10} fill="#fff" opacity={.6}/></g>;
+const txt=(s:string,x:number,y:number,size:number,fill=W,stroke=N,sw=14)=><text x={x} y={y} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={size} fill={fill} stroke={stroke} strokeWidth={sw} paintOrder="stroke" strokeLinejoin="round">{s}</text>;
+const SplitBrain2:React.FC<{lang:string,v:string}>=({lang,v})=>{
+ const f=useCurrentFrame(),t=f/30,c=T[lang],V=VARS[v];const SW=sentsW(c.W);const s=(k:number)=>SW[k][0].s,e=(k:number)=>SW[k][SW[k].length-1].e;
+ const g0=(c.W as any).gap[0];
+ const n=V.n,XS=n===3?[230,540,850]:[165,395,625,855],sc=n===3?1:.78;
+ const P=plan(V);
+ const top=rowState(n,XS,t,g0+.25,V.dt,V.gt,P.LT),bot=rowState(n,XS,t,g0+.6,V.db,V.gb,P.LB);
+ const yT=760,yB=1520;
+ const introLift=t<g0?Math.min(cl((t-.2)/.35),1-cl((t-(g0-.7))/.4))*150:0;
+ const revLift=t>=s(7)-.05?back((t-s(7)+.05)/.45)*170:0;const lift=Math.max(introLift,revLift);
+ const showNums=t>=s(2)-.1;
+ const cd=[4,5,6].findIndex((k,i)=>t>=s(k)-.05&&t<(i<2?s([4,5,6][i+1])-.05:e(6)+.5));
+ const row=(st:any,y:number,col:string,ballObj:number,fin:number,id:string)=> <g>
+   {lift>20&&ball(st.pos[ballObj],y-12,t>=s(7))}
+   {[...Array(n).keys()].map(h=><g key={id+h} transform={`translate(${st.pos[h]} ${y+st.dy[h]*.6-lift}) scale(${sc})`}>{shadow(lift/sc,120)}{OBJ[V.obj](col)}</g>)}
+   {showNums&&[...Array(n).keys()].map(i=>{const hl=t>=s(7)&&i===fin;return <g key={id+'n'+i} transform={`translate(${XS[i]} ${y+95})`}><circle r={34} fill={hl?'#3fae86':'#ffffff22'} stroke={W} strokeWidth={4}/>{txt(String(i+1),0,16,44,W,'none',0)}</g>})}
+ </g>;
+ return <AbsoluteFill>
+  <svg viewBox="0 0 1080 1920" width="100%" height="100%">
+   <defs><radialGradient id="gt" cx="50%" cy="45%" r="70%"><stop offset="0%" stopColor={V.bt[0]}/><stop offset="100%" stopColor={V.bt[1]}/></radialGradient>
+    <radialGradient id="gb" cx="50%" cy="55%" r="70%"><stop offset="0%" stopColor={V.bb[0]}/><stop offset="100%" stopColor={V.bb[1]}/></radialGradient></defs>
+   <rect width={1080} height={960} fill="url(#gt)"/><rect y={960} width={1080} height={960} fill="url(#gb)"/>
+   <rect y={952} width={1080} height={16} fill={W} opacity={.85}/>
+   {txt('SPLIT BRAIN',540,200,112,W,N,18)}
+   <g transform="translate(890 960)"><rect x={-95} y={-30} width={190} height={60} rx={30} fill={O} stroke={W} strokeWidth={5}/>{txt(`${c.lvl} ${V.lvl}`,0,16,40,W,'none',0)}</g>
+   {t<s(2)-.1&&txt(c.sub,540,290,c.sub.length>28?40:50,GOLD,N,10)}
+   {row(top,yT,V.ct,V.ballT,P.ft,'t')}
+   {row(bot,yB,V.cb,V.ballB,P.fb,'b')}
+   {t>=g0-.2&&t<g0+1&&<g transform={`translate(540 960) scale(${back((t-g0+.2)/.3)})`} opacity={1-cl((t-g0-.7)/.3)}><rect x={-150} y={-60} width={300} height={120} rx={60} fill={O} stroke={W} strokeWidth={7}/>{txt(c.go,0,26,72,W,'none',0)}</g>}
+   {t>=s(2)-.1&&t<s(7)-.1&&<g>
+     <g transform="translate(540 290)">{txt(c.q,0,0,c.q.length>20?58:68,W,N,14)}{txt(c.qs,0,70,46,GOLD,N,10)}</g>
+     {cd>=0&&<g transform={`translate(540 960) scale(${back((t-s([4,5,6][cd]))/.25)})`}><circle r={86} fill={O} stroke={W} strokeWidth={8}/>{txt(String(3-cd),0,40,118,W,'none',0)}</g>}
+   </g>}
+   {t>=s(8)-.1&&<g transform={`translate(540 290) scale(${back((t-s(8))/.3)})`}>{txt(c.got,0,0,c.got.length>18?58:66,W,N,14)}</g>}
+   {t>=s(9)-.1&&<g transform={`translate(540 960) scale(${back((t-s(9))/.3)})`}><rect x={-300} y={-62} width={600} height={124} rx={62} fill="#e63946" stroke={W} strokeWidth={7}/>{txt('❤ '+c.tap,0,24,56,W,'none',0)}</g>}
+  </svg>
+ </AbsoluteFill>;
+};
+export const SB2:React.FC<{lang:string,v:string}>=(p)=><SplitBrain2 {...p}/>;

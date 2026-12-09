@@ -1,0 +1,11 @@
+import kette_de from './w_z4kette_de.json';
+import kette_en from './w_z4kette_en.json';
+import kette_es from './w_z4kette_es.json';
+import kette_pt from './w_z4kette_pt.json';
+import kette_fr from './w_z4kette_fr.json';
+import riemen_de from './w_z4riemen_de.json';
+import riemen_en from './w_z4riemen_en.json';
+import riemen_es from './w_z4riemen_es.json';
+import riemen_pt from './w_z4riemen_pt.json';
+import riemen_fr from './w_z4riemen_fr.json';
+export const VZ:any={kette_de,kette_en,kette_es,kette_pt,kette_fr,riemen_de,riemen_en,riemen_es,riemen_pt,riemen_fr};
