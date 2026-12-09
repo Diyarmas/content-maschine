@@ -1,10 +1,14 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,C,cl,eio,PB,FONT,sents,cards,stamp,tag,cam,flash} from './kit';
-import WD from './w_fr_de.json';
+import WD from './w_fr_de.json';import WEN from './w_fr_en.json';import WES from './w_fr_es.json';import WPT from './w_fr_pt.json';import WFR from './w_fr_fr.json';
 // „Welcher Frosch springt nicht?“ – 6×8 Seerosen (A–F, 1–8). Stiller Frosch: E3 (Spalte 4, Reihe 2). Alle anderen hüpfen zeitversetzt.
 // Sätze: 0 Hook · 1 Regel · 2 15 s (Lücke) · 3 Zeit um · 4 Kommentare · 5 Lösung: · 6 F3 · 7 nie bewegt · 8-9 CTA
-const L:any={de:{W:WD,t1:'WELCHER FROSCH',t2:'SPRINGT NICHT?',sol:'LÖSUNG',up:'ZEIT IST UM!',heart:'DRÜCK AUF SPEICHERN!',cards:{4:['KOORDINATE IN DIE','KOMMENTARE!'],7:['KEIN EINZIGES MAL','BEWEGT!'],8:['HATTEST DU IHN?']}}};
+const L:any={de:{W:WD,t1:'WELCHER FROSCH',t2:'SPRINGT NICHT?',sol:'LÖSUNG',up:'ZEIT IST UM!',heart:'DRÜCK AUF SPEICHERN!',cards:{4:['KOORDINATE IN DIE','KOMMENTARE!'],7:['KEIN EINZIGES MAL','BEWEGT!'],8:['HATTEST DU IHN?']}},
+ en:{W:WEN,t1:'WHICH FROG',t2:"DOESN'T JUMP?",sol:'ANSWER',up:"TIME'S UP!",heart:'HIT SAVE!',cards:{4:['COMMENT THE','COORDINATE!'],7:['NOT A SINGLE','MOVE!'],8:['DID YOU GET IT?']}},
+ es:{W:WES,t1:'¿QUÉ RANA',t2:'NO SALTA?',sol:'SOLUCIÓN',up:'¡SE ACABÓ!',heart:'¡GUÁRDALO!',cards:{4:['¡COORDENADA EN LOS','COMENTARIOS!'],7:['¡NO SE MOVIÓ','NI UNA VEZ!'],8:['¿LA TENÍAS?']}},
+ pt:{W:WPT,t1:'QUAL SAPO',t2:'NÃO SALTA?',sol:'SOLUÇÃO',up:'ACABOU O TEMPO!',heart:'GUARDA O VÍDEO!',cards:{4:['COORDENADA NOS','COMENTÁRIOS!'],7:['NÃO SE MEXEU','NEM UMA VEZ!'],8:['ACERTASTE?']}},
+ fr:{W:WFR,fs:72,t1:'QUELLE GRENOUILLE',t2:'NE SAUTE PAS\u00a0?',sol:'SOLUTION',up:'TEMPS ÉCOULÉ\u00a0!',heart:'ENREGISTRE-LA\u00a0!',cards:{4:['ÉCRIS LA COORDONNÉE','EN COMMENTAIRE\u00a0!'],7:['PAS BOUGÉ','UNE SEULE FOIS\u00a0!'],8:["TU L'AVAIS\u00a0?"]}}};
 const INK='#10241f';
 const COLS=6,ROWS=7,X0=238,DX=134,Y0=690,DY=112;const TC=4,TR=2;
 const pos=(c:number,r:number):[number,number]=>[X0+c*DX,Y0+r*DY];
@@ -27,7 +31,7 @@ const Pad=({x,y,i,h,lab}:{x:number;y:number;i:number;h:number;lab:string})=>{con
   <g transform={`translate(${x} ${y+8+h*4}) rotate(${a})`}><ellipse rx={r} ry={r*.86} fill="#3f8f55" stroke="#1c4a2e" strokeWidth={3}/><path d={`M0 0 L${r+4} -9 L${r+4} 9Z`} fill="#17615c"/>
    {[30,100,170,240,310].map(k=><line key={k} x1={0} y1={0} x2={Math.cos(k*Math.PI/180)*r*.85} y2={Math.sin(k*Math.PI/180)*r*.72} stroke="#2f7344" strokeWidth={2}/>)}</g>
  </g>;};
-const Frosch:React.FC<{lang:'de'}>=({lang})=>{
+const Frosch:React.FC<{lang:string}>=({lang})=>{
  const f=useCurrentFrame(),t=f/30,X=L[lang],S=sents(X.W),s=(k:number)=>S[k].a;const dur=(X.W as any).duration;
  const tA=S[2].b+.3,tB=s(3);const timer=t>=tA-.2&&t<tB+.2;const left=Math.min(15,Math.max(0,Math.ceil(15*(1-(t-tA)/(tB-tA)))));
  const freeze=t>=s(5);const solved=t>=s(6);
@@ -52,8 +56,8 @@ const Frosch:React.FC<{lang:'de'}>=({lang})=>{
    </g>
    {/* Titel fest */}
    <g transform="translate(540 300)">
-    <text y={-20} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={92} fill="#fff" stroke={INK} strokeWidth={16} paintOrder="stroke">{X.t1}</text>
-    <text y={84} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={92} fill={Y} stroke={INK} strokeWidth={16} paintOrder="stroke">{X.t2}</text>
+    <text y={-20} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={X.fs||92} fill="#fff" stroke={INK} strokeWidth={16} paintOrder="stroke">{X.t1}</text>
+    <text y={84} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={X.fs||92} fill={Y} stroke={INK} strokeWidth={16} paintOrder="stroke">{X.t2}</text>
    </g>
    {timer&&(()=>{const u=cl((t-tA)/(tB-tA));const circ=2*Math.PI*48;return <g transform={`translate(540 500) scale(${PB(t,tA-.2,.3)})`}><circle r={60} fill={C} stroke={N} strokeWidth={7}/><circle r={48} fill="none" stroke={u>.66?R:Y} strokeWidth={12} strokeDasharray={`${circ*(1-u)} ${circ}`} transform="rotate(-90)" strokeLinecap="round"/><text y={22} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={62} fill={N}>{left}</text></g>;})()}
    {t>=s(3)&&t<s(4)&&stamp(t,s(3),s(4)-s(3),X.up,700,96)}
@@ -65,4 +69,4 @@ const Frosch:React.FC<{lang:'de'}>=({lang})=>{
   </svg>
  </AbsoluteFill>;
 };
-export const FR:React.FC<{lang:'de'}>=({lang})=><Frosch lang={lang}/>;
+export const FR:React.FC<{lang:string}>=({lang})=><Frosch lang={lang}/>;
