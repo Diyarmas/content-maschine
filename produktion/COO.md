@@ -520,3 +520,14 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Uploads >3,8 MB IMMER selbst per GitHub-raw-fetch + DataTransfer ins file-input (funktioniert, 74 MB getestet). Nie wieder an Diyar abgeben.
 - Vor jeder Einreichung: Seiten 1–4 rendern + KDP-Vorschau komplett durchsehen (Seite 1 darf nie Cover sein), erst dann einreichen.
 - Offene KDP-Punkte stehen in jeder Tagesrunde ganz oben, bis sie live sind – mit klarem Status, wer dran ist.
+
+## REGEL BUCH-ABSPANN DE (ab 10.12., Diyar: „jedes deutsche Video, das ab jetzt online kommt“)
+- JEDES Knobelzeit-Video (DE) bekommt am Ende den Buch-Abspann. NUR Deutsch – RT/ES/PT/FR ohne.
+- Kein Gewinnspiel (Diyar hat es verworfen).
+- Dateien: produktion/skripte/buchabspann/outro_de.mp4 (8,2 s, mit „perfekte Weihnachtsgeschenk“, für Posts bis 24.12.) und outro_de_b.mp4 (6,1 s, ohne Weihnachten, „67 Krimi- & Logikrätsel“, ab 25.12.).
+- Anhängen: produktion/skripte/buchabspann/append.sh <quelle> knobelzeit/mit_abspann/KZ_<id>.mp4 [outro] → push → updateScheduledPost (Media = raw-URL, Rest unverändert) → cmp.
+- Caption-Zeile vor den Hashtags: „📚 Das Knobelzeit-Buch gibt's jetzt auf Amazon – Link in der Bio“. TikTok commercialContentOwnBrand=true (Eigenwerbung kennzeichnen).
+- Neue KZ-Videos in Nachtrunden: Abspann VOR dem Einplanen anhängen. Entwürfe (draft) erst beim Aktivieren.
+- 10.12. 12:30 Werbespot (Knobelzeit_Buch_Spot_DE.mp4) auf allen 4 KZ-Plattformen eingeplant (462174405) – Diyar pinnt an.
+- 10.12. 11:30–12:00: 42 geplante KZ-Posts (10.12.–9.1.) mit Abspann versehen, alle cmp SAME, Glitch 0, Audio-Decode 0 Fehler.
+- Nebenfund: Knobelzeit_Kinder5Sek_EinsGleichFuenf.mp4 hatte ab Sek. 17 kaputten Ton (parallele Mixe teilten /tmp/mix.m4a). Neu gemischt aus /home/claude/k5, mix.py nutzt jetzt eigene Temp-Datei. QC-Ergänzung: Audio-Decode-Check (ffmpeg -v error -map 0:a) vor jedem Upload.
