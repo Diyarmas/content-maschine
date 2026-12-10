@@ -1,3 +1,5 @@
+> **PFLICHT ab 10.12. (Diyar):** Jedes neue Knobelzeit-Video (DE) VOR dem Einplanen mit Buch-Abspann versehen: `produktion/skripte/buchabspann/append.sh <datei> knobelzeit/mit_abspann/<name>.mp4 [outro]` – bis 24.12. outro_de.mp4, ab 25.12. outro_de_b.mp4. Caption-Zeile „📚 Das Knobelzeit-Buch gibt's jetzt auf Amazon – Link in der Bio“, TikTok commercialContentOwnBrand=true. Nur DE. Zusätzlich Audio-Decode-Check (`ffmpeg -v error -i f -map 0:a -f null -` muss leer sein).
+
 # Nachtproduktion 09.–12.12.2026 (Diyar-Auftrag 09.12. 15:29)
 
 Ziel: so viel wie möglich vorproduzieren, Qualität unverändert (Glitch-Scan, Kontaktbogen, Szenen-Check, Sprachen-Stichprobe), alles doppelt prüfen.

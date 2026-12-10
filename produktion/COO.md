@@ -531,3 +531,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 10.12. 12:30 Werbespot (Knobelzeit_Buch_Spot_DE.mp4) auf allen 4 KZ-Plattformen eingeplant (462174405) – Diyar pinnt an.
 - 10.12. 11:30–12:00: 42 geplante KZ-Posts (10.12.–9.1.) mit Abspann versehen, alle cmp SAME, Glitch 0, Audio-Decode 0 Fehler.
 - Nebenfund: Knobelzeit_Kinder5Sek_EinsGleichFuenf.mp4 hatte ab Sek. 17 kaputten Ton (parallele Mixe teilten /tmp/mix.m4a). Neu gemischt aus /home/claude/k5, mix.py nutzt jetzt eigene Temp-Datei. QC-Ergänzung: Audio-Decode-Check (ffmpeg -v error -map 0:a) vor jedem Upload.
+- Hinweis: Geplante Aufgabe „KDP-Upload ES“ (13.12. 01:10) ist überholt – ES-eBook live, ES-Taschenbuch v3 am 10.12. eingereicht. Beim Auslösen nur Status prüfen, NICHTS neu hochladen (Prompt nennt noch v2).
