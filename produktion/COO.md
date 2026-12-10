@@ -533,3 +533,9 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Nebenfund: Knobelzeit_Kinder5Sek_EinsGleichFuenf.mp4 hatte ab Sek. 17 kaputten Ton (parallele Mixe teilten /tmp/mix.m4a). Neu gemischt aus /home/claude/k5, mix.py nutzt jetzt eigene Temp-Datei. QC-Ergänzung: Audio-Decode-Check (ffmpeg -v error -map 0:a) vor jedem Upload.
 - Hinweis: Geplante Aufgabe „KDP-Upload ES“ (13.12. 01:10) ist überholt – ES-eBook live, ES-Taschenbuch v3 am 10.12. eingereicht. Beim Auslösen nur Status prüfen, NICHTS neu hochladen (Prompt nennt noch v2).
 - 10.12. 12:15 Bios: YouTube KZ hatte Buch-Link schon (Links + Beschreibung). Facebook KZ: Link „Knobelzeit – das Buch“ war schon unter Links; Bio neu (kaputtes Zeichen ersetzt + „📚 Das Knobelzeit-Buch gibt's jetzt auf Amazon: amazon.de/dp/B0HTMV796B“, klickbar). TikTok-Bio fehlt noch (nicht angefragt).
+
+### Kommentarrunde 10.12. ~14:40 (alle 5 Inboxen neu geladen + gescrollt)
+- KZ: 12 YT-Antworten (Goldgeschenk 8 ×10, Split Brain „3 2“ ✔, svenlegende „7“ korrigiert). Buch-Hinweis in 4 von 12 DE-Antworten (jeffreylenke, GertrudWeidenauer, ErikaGloss, AmraBogdanic) – Dosierung ~1/3, nur DE, nur bei richtigen Antworten.
+- RT: 10 FB-Antworten Goldgeschenk 8. ES: nichts Neues. PT: j.victor2013 (IG Plätzchen). FR: najatkheir7873 (3 Fangfragen, 2/3).
+- Ausrutscher: 22nili-Antwort erwähnt „Level 2“ (Verweis auf kommendes Video – Regel!). svenlegende: Erklärung „am Ende nochmal getauscht“ nicht gegen das Video geprüft. Künftig: Erklärungen nur mit geprüfter Lösung.
+- Regel Buch in Kommentaren: nur DE, ca. jede 3. Antwort, nur wenn jemand richtig lag/Spaß hatte, nie bei Korrekturen oder Kritik.
