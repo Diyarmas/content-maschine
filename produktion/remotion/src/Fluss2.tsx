@@ -7,11 +7,11 @@ import WD from './w_fl2_de.json'; import WE from './w_fl2_en.json'; import WS fr
 // 16 Sätze: 0 Frage · 1 Boot Platz: · 2 Fuchs/Gans/Sack · 3 Fuchs frisst Gans · 4 Gans frisst Körner · 5 Kommentare · 6-8 Countdown
 // 9 Gans rüber · 10 Fuchs rüber + Gans zurück · 11 Körner rüber · 12 Gans rüber · 13 alle drüben · 14 Trick? · 15 tippe doppelt
 const L:any={
- de:{W:WD,sol:'LÖSUNG',cards:{0:['WIE KOMMEN','ALLE RÜBER?'],1:['IM BOOT: OPA','+ NUR EINE SACHE'],3:['FUCHS FRISST','DIE GANS!'],4:['GANS FRISST','DIE KÖRNER!'],5:['DEINE LÖSUNG IN','DIE KOMMENTARE!'],9:['1. GANS RÜBER'],10:['2. FUCHS RÜBER –','GANS ZURÜCK!'],11:['3. KÖRNER RÜBER'],12:['4. GANS RÜBER'],13:['ALLE DRÜBEN!'],14:['HATTEST DU','DEN TRICK?']},emo:'GEDRÜCKT HALTEN → EMOJI'},
- en:{W:WE,sol:'SOLUTION',cards:{0:['HOW DO ALL THREE','GET ACROSS?'],1:['BOAT: GRANDPA','+ ONLY ONE THING'],3:['FOX EATS','THE GOOSE!'],4:['GOOSE EATS','THE GRAIN!'],5:['COMMENT YOUR','ANSWER!'],9:['1. GOOSE ACROSS'],10:['2. FOX ACROSS –','GOOSE BACK!'],11:['3. GRAIN ACROSS'],12:['4. GOOSE ACROSS'],13:['EVERYONE MADE IT!'],14:['DID YOU GET','THE TRICK?']},emo:'PRESS & HOLD → EMOJI'},
- es:{W:WS,sol:'SOLUCIÓN',cards:{0:['¿CÓMO CRUZAN','LOS TRES?'],1:['BARCA: ABUELO','+ UNA SOLA COSA'],3:['¡EL ZORRO SE','COME EL GANSO!'],4:['¡EL GANSO SE','COME EL MAÍZ!'],5:['¡ESCRIBE TU','SOLUCIÓN!'],9:['1. CRUZA EL GANSO'],10:['2. CRUZA EL ZORRO,','¡GANSO DE VUELTA!'],11:['3. CRUZA EL MAÍZ'],12:['4. CRUZA EL GANSO'],13:['¡TODOS CRUZARON!'],14:['¿PILLASTE','EL TRUCO?']},emo:'MANTÉN PULSADO → EMOJI'},
- pt:{W:WP,sol:'SOLUÇÃO',cards:{0:['COMO PASSAM','OS TRÊS?'],1:['BARCO: AVÔ','+ SÓ UMA COISA'],3:['A RAPOSA COME','O GANSO!'],4:['O GANSO COME','O MILHO!'],5:['ESCREVE A TUA','SOLUÇÃO!'],9:['1. PASSA O GANSO'],10:['2. PASSA A RAPOSA,','GANSO DE VOLTA!'],11:['3. PASSA O MILHO'],12:['4. PASSA O GANSO'],13:['TODOS PASSARAM!'],14:['APANHASTE','O TRUQUE?']},emo:'SEGURA → EMOJI'},
- fr:{W:WF,sol:'SOLUTION',cards:{0:['COMMENT PASSER','LES TROIS ?'],1:['BARQUE : PAPI','+ UNE SEULE CHOSE'],3:['LE RENARD MANGE',"L'OIE !"],4:["L'OIE MANGE",'LES GRAINS !'],5:['ÉCRIS TA','SOLUTION !'],9:["1. L'OIE TRAVERSE"],10:['2. LE RENARD PASSE,',"L'OIE REVIENT !"],11:['3. LES GRAINS PASSENT'],12:["4. L'OIE TRAVERSE"],13:['TOUT LE MONDE','EST PASSÉ !'],14:['TU AVAIS','LE TRUC ?']},emo:'RESTE APPUYÉ → EMOJI'},
+ de:{cap1:'OPA + 1',W:WD,sol:'LÖSUNG',cards:{0:['WIE KOMMEN','ALLE RÜBER?'],1:['IM BOOT: OPA','+ NUR EINE SACHE'],3:['FUCHS FRISST','DIE GANS!'],4:['GANS FRISST','DIE KÖRNER!'],5:['DEINE LÖSUNG IN','DIE KOMMENTARE!'],9:['1. GANS RÜBER'],10:['2. FUCHS RÜBER –','GANS ZURÜCK!'],11:['3. KÖRNER RÜBER'],12:['4. GANS RÜBER'],13:['ALLE DRÜBEN!'],14:['HATTEST DU','DEN TRICK?']},emo:'GEDRÜCKT HALTEN → EMOJI'},
+ en:{cap1:'GRANDPA + 1',W:WE,sol:'SOLUTION',cards:{0:['HOW DO ALL THREE','GET ACROSS?'],1:['BOAT: GRANDPA','+ ONLY ONE THING'],3:['FOX EATS','THE GOOSE!'],4:['GOOSE EATS','THE GRAIN!'],5:['COMMENT YOUR','ANSWER!'],9:['1. GOOSE ACROSS'],10:['2. FOX ACROSS –','GOOSE BACK!'],11:['3. GRAIN ACROSS'],12:['4. GOOSE ACROSS'],13:['EVERYONE MADE IT!'],14:['DID YOU GET','THE TRICK?']},emo:'PRESS & HOLD → EMOJI'},
+ es:{cap1:'ABUELO + 1',W:WS,sol:'SOLUCIÓN',cards:{0:['¿CÓMO CRUZAN','LOS TRES?'],1:['BARCA: ABUELO','+ UNA SOLA COSA'],3:['¡EL ZORRO SE','COME EL GANSO!'],4:['¡EL GANSO SE','COME EL MAÍZ!'],5:['¡ESCRIBE TU','SOLUCIÓN!'],9:['1. CRUZA EL GANSO'],10:['2. CRUZA EL ZORRO,','¡GANSO DE VUELTA!'],11:['3. CRUZA EL MAÍZ'],12:['4. CRUZA EL GANSO'],13:['¡TODOS CRUZARON!'],14:['¿PILLASTE','EL TRUCO?']},emo:'MANTÉN PULSADO → EMOJI'},
+ pt:{cap1:'AVÔ + 1',W:WP,sol:'SOLUÇÃO',cards:{0:['COMO PASSAM','OS TRÊS?'],1:['BARCO: AVÔ','+ SÓ UMA COISA'],3:['A RAPOSA COME','O GANSO!'],4:['O GANSO COME','O MILHO!'],5:['ESCREVE A TUA','SOLUÇÃO!'],9:['1. PASSA O GANSO'],10:['2. PASSA A RAPOSA,','GANSO DE VOLTA!'],11:['3. PASSA O MILHO'],12:['4. PASSA O GANSO'],13:['TODOS PASSARAM!'],14:['APANHASTE','O TRUQUE?']},emo:'SEGURA → EMOJI'},
+ fr:{cap1:'PAPI + 1',W:WF,sol:'SOLUTION',cards:{0:['COMMENT PASSER','LES TROIS ?'],1:['BARQUE : PAPI','+ UNE SEULE CHOSE'],3:['LE RENARD MANGE',"L'OIE !"],4:["L'OIE MANGE",'LES GRAINS !'],5:['ÉCRIS TA','SOLUTION !'],9:["1. L'OIE TRAVERSE"],10:['2. LE RENARD PASSE,',"L'OIE REVIENT !"],11:['3. LES GRAINS PASSENT'],12:["4. L'OIE TRAVERSE"],13:['TOUT LE MONDE','EST PASSÉ !'],14:['TU AVAIS','LE TRUC ?']},emo:'RESTE APPUYÉ → EMOJI'},
 };
 const OPA={jacket:'#c0392b',jacketD:'#8e2a20',hat:'beanie' as const,hatC:'#2f7d4f',hair:'#d8d8d8',glasses:true,skin:'#f1c29c'};
 const TY=700,BY=1380,BX=540,DOCKN=BY-10,DOCKF=TY+70,D=.85;
@@ -97,7 +97,7 @@ const Fluss2:React.FC<{lang:'de'|'en'|'es'|'pt'|'fr';cap?:boolean}>=({lang,cap})
    </g>
    {order.map(draw)}
    {/* Kapazitäts-Hinweis */}
-   {t>=s(1)&&t<s(3)&&<g transform={`translate(${BX} ${BY-170}) scale(${PB(t,s(1)+.2,.35)})`}><rect x={-120} y={-44} width={240} height={88} rx={44} fill={Y} stroke={N} strokeWidth={6}/><text y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={50} fill={N}>OPA + 1</text></g>}
+   {t>=s(1)&&t<s(3)&&<g transform={`translate(${BX} ${BY-170}) scale(${PB(t,s(1)+.2,.35)})`}><rect x={-(X.cap1.length*16+40)} y={-44} width={X.cap1.length*32+80} height={88} rx={44} fill={Y} stroke={N} strokeWidth={6}/><text y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={50} fill={N}>{X.cap1}</text></g>}
    {/* Fahrt-Zähler in der Lösung */}
    {t>=s(9)&&!done&&<g transform="translate(900 1040)"><rect x={-110} y={-46} width={220} height={92} rx={46} fill="#2f9e44" stroke={N} strokeWidth={6}/><text y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={48} fill="#fff">⛵ {Math.min(7,trips.filter(x=>t>=x.a).length)}/7</text></g>}
    {/* Gans zurück: Pfeil-Highlight */}
@@ -107,7 +107,7 @@ const Fluss2:React.FC<{lang:'de'|'en'|'es'|'pt'|'fr';cap?:boolean}>=({lang,cap})
    {vign}
    {t<s(6)-.05&&cards(t,S,X.cards,[5])}
    {t>=s(9)&&cards(t,S,X.cards,[10])}
-   {countdown(t,S,[6,7,8])}
+   {t<s(9)-.05&&countdown(t,S,[6,7,8])}
   </svg>
   {cap&&<Caps W={X.W} t={t}/>}
   {t>=s(14)-.1&&<div style={{position:'absolute',left:0,right:0,top:1500,textAlign:'center'}}><span style={{display:'inline-block',background:Y,color:N,fontFamily:FONT,fontWeight:700,fontSize:46,padding:'14px 30px',borderRadius:40,border:`6px solid ${N}`,transform:`scale(${PB(t,s(14)-.1,.35)*(1+.04*Math.sin(t*7))})`}}>💬 {X.emo} 🦊 / 🪿</span></div>}
