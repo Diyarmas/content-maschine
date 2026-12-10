@@ -559,3 +559,6 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Bei Threads mit gleichem Nutzernamen (z. B. 6× pedrohenryquelimada) nach Antwort prüfen, ob jede Antwort am richtigen Video hängt (geprüft, alles korrekt).
 
 - 10.12. 19:55 Buchwerbung: Diyar will in JEDEM DE-Video „Link in der Bio ODER auf Amazon nach Knobelzeit suchen“ (TikTok hat bis 1.000 Follower keinen Link). Alle 10 geplanten KZ-Videos 10.–13.12. umgebaut: gelbe Pill im Schlussbild „LINK IN DER BIO / oder auf Amazon ‚Knobelzeit‘ suchen“ (knobelzeit/buchwerbung/*_LinkBio.mp4), Captions angepasst, in Metricool getauscht. OFFEN: gesprochener Satz am Ende sagt noch „…gibt's jetzt auf Amazon…“ – neu einsprechen braucht ELEVEN_KEY (in Cloud-Sitzung nicht vorhanden). Ab nächster Produktion Sprechtext Schluss: „Link in der Bio oder auf Amazon nach Knobelzeit suchen“.
+### TikTok-Kommentarrunde 10.12. ~20:00 (auf Diyars ausdrückliche Anweisung direkt in TikTok Studio)
+- Vorgabe Diyar: höchstens 2 Antworten pro Minute, ca. 10 Minuten. Ohne diese ausdrückliche Anweisung gilt weiter: TikTok nicht direkt kommentieren.
+- Konto knobelzeit_ (Chrome, TikTok Studio > Kommentare), alle 19 offenen Kommentare beantwortet (Plätzchen-Video, Lösung C5); 3× Buch-Hinweis „auf Amazon nach Knobelzeit suchen“ (kein Bio-Link auf TikTok). karolina31.05 (Kommentar ohne Text) ausgelassen.
