@@ -1,7 +1,7 @@
 #!/bin/bash
 # usage: append.sh <video-url-or-file> <out.mp4>   -> hängt Buch-Abspann (DE) an
 set -e
-SRC="$1"; OUT="$2"; OUTRO=/home/claude/content-maschine/produktion/skripte/buchabspann/outro_de.mp4
+SRC="$1"; OUT="$2"; OUTRO=${3:-/home/claude/content-maschine/produktion/skripte/buchabspann/outro_de.mp4}
 T=$(mktemp -d /tmp/ap.XXXX)
 if [[ "$SRC" == http* ]]; then curl -s -o $T/in.mp4 "$SRC"; else cp "$SRC" $T/in.mp4; fi
 D=$(ffprobe -v error -select_streams v:0 -show_entries stream=duration -of default=nw=1:nk=1 $T/in.mp4 | head -1)
