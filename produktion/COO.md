@@ -543,3 +543,12 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 
 ## REGEL KOMMENTARE NUR ÜBER METRICOOL (Diyar 10.12. 15:36)
 - Kommentarrunden ausschließlich über die Metricool-Inbox. TikTok NICHT direkt kommentieren (kein TikTok Studio / Chrome). Die heutige TikTok-Antwort an tymeo748 (FR) war die Ausnahme vor dieser Regel.
+
+## GEWINNSPIEL KNOBELZEIT-BUCH (Diyar 10.12. 16:48)
+- 5 Bücher, Teilnahme per Kommentar „Buch“ unter DE-Videos bis 17.12.2026 23:59, Ziehung 18.12. (send_later 10:17 gesetzt). DE/AT/CH, ab 18 oder mit OK der Eltern. Versand: Diyar bestellt über Amazon an Gewinner-Adresse. Gewinner melden sich per DM bei @knobelzeit (IG/FB) innerhalb 7 Tagen.
+- Abspann outro_de_g.mp4 (10 s: Amazon + „Kommentiere Buch“ + „5 Bücher zu gewinnen“ + „Infos in der Beschreibung“). Teilnahmebedingungen stehen in jeder Caption.
+- 21 KZ-Posts 10.12. 20:00 – 17.12. 20:00 umgestellt (Original-Media + Gewinnspiel-Abspann, Dateien knobelzeit/mit_gewinnspiel/KZG_<alte id>.mp4), alle cmp SAME, Audio-Decode 0 Fehler. 17.12. 14:00 ist leer (wenn gefüllt: Gewinnspiel-Abspann!).
+- Ab 18.12.: normaler Buch-Abspann (bis 24.12. outro_de, ab 25.12. outro_de_b) – bereits so eingeplant.
+- Neue KZ-Videos, die bis 17.12. live gehen: outro_de_g.mp4 + Gewinnspiel-Caption.
+- Kommentare mit „Buch“ in Runden kurz bestätigen („Du bist im Lostopf 🍀“), keine Gewinnversprechen.
+- TikTok: Kommentare dort sind für mich nicht sichtbar (Metricool-only-Regel). Bei der Ziehung Diyar fragen, ob er TikTok-Teilnehmer beisteuert.
