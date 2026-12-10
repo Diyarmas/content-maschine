@@ -539,3 +539,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - RT: 10 FB-Antworten Goldgeschenk 8. ES: nichts Neues. PT: j.victor2013 (IG Plätzchen). FR: najatkheir7873 (3 Fangfragen, 2/3).
 - Ausrutscher: 22nili-Antwort erwähnt „Level 2“ (Verweis auf kommendes Video – Regel!). svenlegende: Erklärung „am Ende nochmal getauscht“ nicht gegen das Video geprüft. Künftig: Erklärungen nur mit geprüfter Lösung.
 - Regel Buch in Kommentaren: nur DE, ca. jede 3. Antwort, nur wenn jemand richtig lag/Spaß hatte, nie bei Korrekturen oder Kritik.
+- 10.12. ~15:00 Nachrunde: RT Adeline Lim Olesco (8), Delia Abenir (Plätzchen C5 ✔); ES andr3_m5003 (5c ✔); TikTok FR (Chrome, TikTok Studio, einziges eingeloggtes TT-Konto = L'Heure des Énigmes): tymeo748 Bus beantwortet. KZ/PT/FR Metricool nichts Neues. TikTok-Kommentare KZ/RT/ES/PT sind in Metricool-Inbox NICHT sichtbar und in Chrome nicht eingeloggt → Lücke, Diyar informiert. Plätzchen-Lösung = C5.
