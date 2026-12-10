@@ -512,3 +512,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - PT: eroscoura (IG 5 Tests, „a do clipe“ am leichtesten).
 - FR: nichts Neues seit letzter Runde (alles beantwortet).
 - Summe: 12 Antworten, keine Verweise auf kommende Videos, jede mit Engagement-Trigger.
+- 10.12. 10:45 KDP-Check auf Diyars Frage: ES Taschenbuch weiterhin ENTWURF (letzte Änderung 07.12., v3 noch nicht hochgeladen). v3 erneut an Diyar geschickt (78 MB, Upload nur durch ihn). ES eBook live, DE beide live, EN eBook gesperrt.
