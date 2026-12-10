@@ -515,3 +515,8 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 10.12. 10:45 KDP-Check auf Diyars Frage: ES Taschenbuch weiterhin ENTWURF (letzte Änderung 07.12., v3 noch nicht hochgeladen). v3 erneut an Diyar geschickt (78 MB, Upload nur durch ihn). ES eBook live, DE beide live, EN eBook gesperrt.
 - 10.12. 10:55 ES Taschenbuch: v3 per GitHub-raw-fetch + DataTransfer hochgeladen (74 MB), verarbeitet, Druckvorschau 118 S. geprüft (S.1 'Este libro pertenece a', kein Qualitätsproblem), freigegeben, als Entwurf gespeichert. Veröffentlichen blockiert durch Pflicht-Häkchen 'KI-Antworten korrekt' – Bilder-Angabe steht auf 'Ein oder nur wenige' (DE: 'Viele KI-generierte Bilder') → Diyars OK für Korrektur + Häkchen angefragt.
 - 10.12. 11:22 Diyar hat ES Taschenbuch selbst veröffentlicht → Status 'Wird geprüft' (v3). KI-Bilder-Angabe während Prüfung nicht einsehbar; ggf. nach Freigabe auf 'Viele KI-generierte Bilder' angleichen. Nachkontrolle in nächster Tagesrunde.
+
+## REGEL KDP (ab 10.12., nach ES-Verzögerung)
+- Uploads >3,8 MB IMMER selbst per GitHub-raw-fetch + DataTransfer ins file-input (funktioniert, 74 MB getestet). Nie wieder an Diyar abgeben.
+- Vor jeder Einreichung: Seiten 1–4 rendern + KDP-Vorschau komplett durchsehen (Seite 1 darf nie Cover sein), erst dann einreichen.
+- Offene KDP-Punkte stehen in jeder Tagesrunde ganz oben, bis sie live sind – mit klarem Status, wer dran ist.
