@@ -562,3 +562,12 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 ### TikTok-Kommentarrunde 10.12. ~20:00 (auf Diyars ausdrückliche Anweisung direkt in TikTok Studio)
 - Vorgabe Diyar: höchstens 2 Antworten pro Minute, ca. 10 Minuten. Ohne diese ausdrückliche Anweisung gilt weiter: TikTok nicht direkt kommentieren.
 - Konto knobelzeit_ (Chrome, TikTok Studio > Kommentare), alle 19 offenen Kommentare beantwortet (Plätzchen-Video, Lösung C5); 3× Buch-Hinweis „auf Amazon nach Knobelzeit suchen“ (kein Bio-Link auf TikTok). karolina31.05 (Kommentar ohne Text) ausgelassen.
+
+## BUCH-ABSPANN V2 (10.12. 20:20–20:45, Diyar: Stotterer am Ende + „Link in der Bio oder auf Amazon nach Knobelzeit suchen“)
+- Neu eingesprochen mit eleven_v3, Stimme Christian, „[excited]“, stability 0.5, style 0.45, tempo 1.15 – Diyar will die emotionale Stimme wie vorher (eleven_multilingual_v2 war ihm „leblos“ → NICHT verwenden), eher etwas schneller.
+- Texte: G (bis 17.12.) „Übrigens: Das Knobelzeit-Buch gibt's jetzt auf Amazon! Link in der Bio – oder einfach auf Amazon nach Knobelzeit suchen! Kommentiere jetzt „Buch“ und gewinne eins von fünf Exemplaren!“ + Einblendung „ℹ️ Alle Infos in der Beschreibung“; A (18.–24.12.) + „Das perfekte Weihnachtsgeschenk!“; B (ab 25.12.) ohne Zusatz.
+- Bild: rote Pill „🔗 LINK IN DER BIO“ + türkis „🔍 ODER „KNOBELZEIT“ SUCHEN“; beim Gewinnspiel oben „🔗 BIO-LINK · AMAZON „KNOBELZEIT““.
+- Dateien: produktion/skripte/buchabspann/outro_de_g.mp4 (13,3 s), outro_de.mp4 (10,0 s), outro_de_b.mp4 (8,5 s) – überschrieben, alte Version in git. Stimmen: g2_de/a2_de/b2_de. Skripte: tts2.py (keine Schnitte mitten im Wort, nur atempo), squeeze.py (kürzt nur echte Stillen), rebuild.sh (alten Abspann abschneiden + neuen anhängen), asr.py (faster-whisper small, Transkript-Check gegen Stotterer).
+- Ursache Stotterer alt: voice_pipe hat per aselect Pausen aus der Wortausrichtung geschnitten (ohne Crossfade) → Silben doppelt/abgehackt möglich. Für Abspänne nur noch tts2.py/squeeze.py.
+- Getauscht: 20 Gewinnspiel-Posts 11.–17.12. (knobelzeit/gewinnspiel_v2/) + 19 Posts 18.12.–9.1. (knobelzeit/abspann_v2/), Captions überall „…Link in der Bio oder auf Amazon nach „Knobelzeit“ suchen“. 39/39 cmp SAME, Audio-Decode 0, Übergänge per Kontaktbogen geprüft.
+- 10.12. 20:12 TikTok: arina (user4423237814032) fragte unter Plätzchen nach dem Preis → beantwortet: Taschenbuch 12,99 €, eBook 6,99 € (KDP-Bücherregal), amazon.de/dp/B0HTMV796B.
