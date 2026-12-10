@@ -552,3 +552,8 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Neue KZ-Videos, die bis 17.12. live gehen: outro_de_g.mp4 + Gewinnspiel-Caption.
 - Kommentare mit „Buch“ in Runden kurz bestätigen („Du bist im Lostopf 🍀“), keine Gewinnversprechen.
 - TikTok: Kommentare dort sind für mich nicht sichtbar (Metricool-only-Regel). Bei der Ziehung Diyar fragen, ob er TikTok-Teilnehmer beisteuert.
+
+### Kommentarrunde 10.12. ~19:20 (vollständig, nach Diyars Hinweis)
+- Ursache für verpasste Kommentare: Metricool-Inbox lädt die Liste nur stückweise (Lazy Loading). Frühere Runden haben nur den oberen Teil gelesen. Ab jetzt PFLICHT: Tab „All“, Liste bis zum Ende scrollen, bis die Zeilenzahl stabil bleibt (loadAll), erst dann unbeantwortete Threads filtern (letzte Nachricht ist vom Nutzer). Jede Marke einzeln (KZ, RT, ES, PT, FR), alle Netzwerke (FB, IG, YT) in der Liste.
+- Beantwortet: KZ 23, RT 34 (FB 19, IG 15), ES 1, PT 6, FR 0 (nichts offen). TikTok nicht (Regel: nur Metricool).
+- Bei Threads mit gleichem Nutzernamen (z. B. 6× pedrohenryquelimada) nach Antwort prüfen, ob jede Antwort am richtigen Video hängt (geprüft, alles korrekt).
