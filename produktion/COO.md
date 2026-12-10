@@ -571,3 +571,8 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Ursache Stotterer alt: voice_pipe hat per aselect Pausen aus der Wortausrichtung geschnitten (ohne Crossfade) → Silben doppelt/abgehackt möglich. Für Abspänne nur noch tts2.py/squeeze.py.
 - Getauscht: 20 Gewinnspiel-Posts 11.–17.12. (knobelzeit/gewinnspiel_v2/) + 19 Posts 18.12.–9.1. (knobelzeit/abspann_v2/), Captions überall „…Link in der Bio oder auf Amazon nach „Knobelzeit“ suchen“. 39/39 cmp SAME, Audio-Decode 0, Übergänge per Kontaktbogen geprüft.
 - 10.12. 20:12 TikTok: arina (user4423237814032) fragte unter Plätzchen nach dem Preis → beantwortet: Taschenbuch 12,99 €, eBook 6,99 € (KDP-Bücherregal), amazon.de/dp/B0HTMV796B.
+
+## AMAZON ADS (10.12. 21:15, Diyar: 5 €/Tag, 14 Tage)
+- Entwurf „Knobelzeit DE Auto Weihnachten 2026“ (advertising.amazon.de, Draft A04739672RL8JHRGT0ACI): Sponsored Products, Taschenbuch B0HTMV796B + eBook B0HTRC5R71, automatisches Targeting, Standardgebot 0,30 € (Vorschlag 0,28), „Dynamische Gebote – nur senken“, keine Platzierungs-Aufschläge, Regel „Gebote an Tagen mit hohem Traffic erhöhen“ AUS, Budget 5 €/Tag, 10.12.–24.12.
+- Start blockiert: Rechnungsadresse/Zahlungsmittel fehlt → Diyar trägt selbst ein, dann starte ich nach seinem OK. Nach 7 Tagen Suchbegriff-Bericht auswerten (gute Begriffe → manuelle Kampagne, schlechte → negativ).
+- PREIS: Taschenbuch auf amazon.de 13,90 € inkl. MwSt. (KDP zeigt 12,99 € netto!), eBook 6,99 €. Korrektur an arina auf TikTok gepostet.
