@@ -74,7 +74,56 @@ const bath=(t:number,col:string)=><g>
  <g transform="translate(560 600)"><rect x={-26} y={0} width={52} height={60} rx={8} fill="#c8553d" stroke={NV} strokeWidth={4}/>{[[-18,-30],[0,-46],[18,-30]].map(([dx,dy],i)=><ellipse key={i} cx={dx} cy={dy} rx={14} ry={30} fill="#4f9d5b" stroke={NV} strokeWidth={4}/>)}<rect x={-70} y={60} width={140} height={14} rx={6} fill="#fff" stroke={NV} strokeWidth={4}/></g>
  <ellipse cx={420} cy={1400} rx={180} ry={48} fill="#e5989b" stroke={NV} strokeWidth={6}/>
 </g>;
+
+// ---------- Flur: Jacke gelb -> blau ----------
+const jacket=(x:number,y:number,col:string,sc=1)=><g transform={`translate(${x} ${y}) scale(${sc})`}><circle cx={0} cy={-8} r={12} fill="#8a5a36" stroke={NV} strokeWidth={4}/>
+ <path d="M-62 20 Q-40 4 -20 6 L0 34 L20 6 Q40 4 62 20 L96 150 L70 160 L58 96 L60 250 L-60 250 L-58 96 L-70 160 L-96 150Z" fill={col} stroke={NV} strokeWidth={7} strokeLinejoin="round"/>
+ <path d="M-20 6 L0 34 L20 6 L12 0 L0 16 L-12 0Z" fill="#f3e3c3" stroke={NV} strokeWidth={4}/><line x1={0} y1={34} x2={0} y2={250} stroke={NV} strokeWidth={5}/>
+ <rect x={-48} y={170} width={34} height={28} rx={6} fill="none" stroke={NV} strokeWidth={4}/><rect x={14} y={170} width={34} height={28} rx={6} fill="none" stroke={NV} strokeWidth={4}/>
+ <path d="M-40 40 L-40 150" stroke="#fff" strokeWidth={9} opacity={.28} strokeLinecap="round"/></g>;
+const hall=(t:number,col:string)=><g>
+ <rect x={0} y={420} width={1080} height={830} fill="#f1e2c6"/><rect x={0} y={900} width={1080} height={350} fill="#d9c09a"/><rect x={0} y={890} width={1080} height={16} fill="#a0693d" stroke={NV} strokeWidth={4}/>
+ {planks(1250,1520,'#9c6f4f','#80583e')}<rect x={0} y={1236} width={1080} height={18} fill="#f7f0e2" stroke={NV} strokeWidth={4}/>
+ <g><rect x={720} y={470} width={260} height={760} rx={8} fill="#7a4a2a" stroke={NV} strokeWidth={8}/><rect x={750} y={500} width={200} height={300} rx={6} fill="none" stroke="#5e381e" strokeWidth={7}/><rect x={750} y={840} width={200} height={360} rx={6} fill="none" stroke="#5e381e" strokeWidth={7}/><circle cx={750} cy={860} r={13} fill="#ffc93c" stroke={NV} strokeWidth={4}/></g>
+ <g><rect x={430} y={500} width={200} height={300} rx={100} fill="#cfe8f5" stroke="#c9a26b" strokeWidth={16}/><path d="M480 600 Q500 570 520 610" stroke="#fff" strokeWidth={10} fill="none" opacity={.7}/></g>
+ <g><rect x={460} y={840} width={140} height={110} fill="#ffffff" stroke={NV} strokeWidth={6}/><path d="M472 938 L510 880 L540 910 L560 890 L590 938Z" fill="#6a994e"/><circle cx={570} cy={870} r={12} fill="#ffb347"/></g>
+ <g><rect x={60} y={560} width={340} height={26} rx={10} fill="#8a5a36" stroke={NV} strokeWidth={6}/>{[110,230,350].map((x,i)=><circle key={i} cx={x} cy={600} r={12} fill="#8a5a36" stroke={NV} strokeWidth={4}/>)}
+  {jacket(230,610,col,1)}
+  <g transform="translate(110 612)"><path d="M0 0 Q-34 20 -30 120 L30 120 Q34 20 0 0Z" fill="#6d597a" stroke={NV} strokeWidth={6}/><path d="M-30 120 L30 120" stroke={NV} strokeWidth={5}/></g>
+  <g transform="translate(350 612)"><path d="M-16 0 L16 0 L22 150 L-22 150Z" fill="#e63946" stroke={NV} strokeWidth={6}/>{[30,70,110].map(y=><line key={y} x1={-20} y1={y} x2={20} y2={y} stroke="#fff" strokeWidth={8}/>)}</g></g>
+ <g><rect x={60} y={1060} width={380} height={170} rx={10} fill="#a0693d" stroke={NV} strokeWidth={7}/><line x1={60} y1={1140} x2={440} y2={1140} stroke={NV} strokeWidth={5}/><circle cx={250} cy={1100} r={7} fill="#ffc93c"/><circle cx={250} cy={1180} r={7} fill="#ffc93c"/>
+  <g transform="translate(130 1010)"><rect x={-26} y={-10} width={52} height={60} rx={8} fill="#c8553d" stroke={NV} strokeWidth={4}/>{[[-16,-36],[0,-52],[16,-36]].map(([dx,dy],i)=><ellipse key={i} cx={dx} cy={dy} rx={13} ry={28} fill="#4f9d5b" stroke={NV} strokeWidth={4}/>)}</g>
+  <g transform="translate(330 1040)"><rect x={-40} y={-24} width={80} height={44} rx={8} fill="#3d7ea6" stroke={NV} strokeWidth={4}/><circle cx={0} cy={-36} r={10} fill="#ffc93c" stroke={NV} strokeWidth={3}/></g></g>
+ <g transform="translate(560 1170)"><rect x={-40} y={-90} width={80} height={140} rx={12} fill="#2a9d8f" stroke={NV} strokeWidth={6}/><path d="M-12 -90 L-24 -190 M8 -90 L14 -200" stroke={NV} strokeWidth={8} strokeLinecap="round"/><path d="M14 -200 Q30 -214 34 -196" stroke={NV} strokeWidth={8} fill="none" strokeLinecap="round"/></g>
+ {[[180,1300],[300,1300]].map(([x,y],i)=><g key={i}><path d={`M${x-50} ${y+20} Q${x-50} ${y-14} ${x-10} ${y-14} L${x+30} ${y-6} Q${x+56} ${y} ${x+56} ${y+20}Z`} fill={['#264653','#8d5524'][i]} stroke={NV} strokeWidth={5}/></g>)}
+ <ellipse cx={720} cy={1420} rx={300} ry={56} fill="#c8553d" stroke={NV} strokeWidth={6}/><ellipse cx={720} cy={1420} rx={230} ry={36} fill="none" stroke="#e9c46a" strokeWidth={8}/>
+</g>;
+// ---------- Esszimmer: Kerze grün -> rot ----------
+const candle=(x:number,y:number,col:string,sc=1)=><g transform={`translate(${x} ${y}) scale(${sc})`}><ellipse cx={0} cy={0} rx={50} ry={14} fill="#d4a017" stroke={NV} strokeWidth={5}/><rect x={-14} y={-26} width={28} height={26} fill="#d4a017" stroke={NV} strokeWidth={5}/>
+ <rect x={-24} y={-190} width={48} height={166} rx={6} fill={col} stroke={NV} strokeWidth={6}/><path d="M-12 -176 L-12 -40" stroke="#fff" strokeWidth={7} opacity={.3} strokeLinecap="round"/>
+ <line x1={0} y1={-190} x2={0} y2={-206} stroke={NV} strokeWidth={4}/><path d="M0 -250 Q16 -222 10 -210 Q0 -200 -10 -210 Q-16 -222 0 -250Z" fill="#ffc93c" stroke="#f77f00" strokeWidth={4}/></g>;
+const dining=(t:number,col:string)=><g>
+ <rect x={0} y={420} width={1080} height={830} fill="#e7d3c1"/>{[...Array(9)].map((_,i)=><rect key={i} x={i*130+20} y={420} width={60} height={830} fill="#dcc4ae" opacity={.6}/>)}
+ {planks(1240,1520,'#8d6e63','#74584e')}<rect x={0} y={1226} width={1080} height={18} fill="#f7f0e2" stroke={NV} strokeWidth={4}/>
+ <g><rect x={90} y={470} width={380} height={330} rx={10} fill="#2b3a67" stroke={NV} strokeWidth={8}/>{[[150,540],[260,600],[380,520],[200,700],[420,690],[320,740]].map(([x,y],i)=><circle key={i} cx={x} cy={y} r={7} fill="#fff"/>)}
+  <path d="M90 760 Q200 730 290 760 Q380 735 470 760 L470 800 L90 800Z" fill="#fff"/><line x1={280} y1={470} x2={280} y2={800} stroke="#f7f0e2" strokeWidth={10}/><line x1={90} y1={635} x2={470} y2={635} stroke="#f7f0e2" strokeWidth={10}/>
+  <rect x={70} y={800} width={420} height={20} rx={6} fill="#f7f0e2" stroke={NV} strokeWidth={5}/></g>
+ <g><rect x={620} y={500} width={320} height={230} rx={8} fill="#fff" stroke="#c9a26b" strokeWidth={14}/><circle cx={780} cy={600} r={60} fill="#f4a261"/><path d="M640 712 L720 650 L780 690 L850 630 L920 712Z" fill="#2a9d8f"/></g>
+ <g><rect x={640} y={790} width={300} height={14} fill="#a0693d" stroke={NV} strokeWidth={4}/>{[['#e63946',30,70],['#3d7ea6',26,80],['#e9c46a',34,64],['#6a994e',28,76]].map(([c,w,h]:any,i)=><rect key={i} x={660+i*40} y={790-h} width={w} height={h} rx={4} fill={c} stroke={NV} strokeWidth={4}/>)}
+  <g transform="translate(880 790)"><path d="M-22 0 Q-30 -40 -12 -60 L12 -60 Q30 -40 22 0Z" fill="#8ecae6" stroke={NV} strokeWidth={4}/>{[[-10,-80],[8,-92],[18,-74]].map(([dx,dy],i)=><circle key={i} cx={dx} cy={dy} r={13} fill={['#ff8fab','#ffc93c','#ff8fab'][i]} stroke={NV} strokeWidth={3}/>)}</g></g>
+ <g><rect x={90} y={1040} width={900} height={40} rx={10} fill="#8a5a36" stroke={NV} strokeWidth={7}/><path d="M120 1040 L960 1040 L940 1110 L140 1110Z" fill="#f1faee" stroke={NV} strokeWidth={5}/>{[...Array(8)].map((_,i)=><path key={i} d={`M${160+i*100} 1110 l50 22 l50 -22`} fill="#f1faee" stroke={NV} strokeWidth={4}/>)}
+  <rect x={150} y={1110} width={28} height={140} fill="#6b4226"/><rect x={900} y={1110} width={28} height={140} fill="#6b4226"/>
+  {[300,780].map((x,i)=><g key={i}><ellipse cx={x} cy={1030} rx={80} ry={18} fill="#fff" stroke={NV} strokeWidth={5}/><ellipse cx={x} cy={1028} rx={50} ry={10} fill="#e9ecef"/><path d={`M${x-110} 1000 L${x-110} 1040 M${x-120} 1000 L${x-120} 1018 M${x-100} 1000 L${x-100} 1018`} stroke="#b0b8c4" strokeWidth={5}/><path d={`M${x+110} 996 L${x+110} 1040`} stroke="#b0b8c4" strokeWidth={8} strokeLinecap="round"/></g>)}
+  {candle(540,1036,col,1)}
+  <g transform="translate(430 1010)"><path d="M-20 -50 L20 -50 L14 10 L-14 10Z" fill="#cfe8f5" stroke={NV} strokeWidth={4} opacity={.9}/><rect x={-16} y={-24} width={32} height={30} fill="#9d0208" opacity={.75}/></g>
+  <g transform="translate(660 1022)"><ellipse cx={0} cy={0} rx={46} ry={14} fill="#c9a26b" stroke={NV} strokeWidth={4}/>{[[-20,-10],[0,-16],[20,-10],[-8,-22],[10,-24]].map(([dx,dy],i)=><circle key={i} cx={dx} cy={dy} r={12} fill={['#e63946','#ffb703','#e63946','#6a994e','#ffb703'][i]} stroke={NV} strokeWidth={3}/>)}</g></g>
+ {[230,850].map((x,i)=><g key={i}><rect x={x-70} y={1000} width={140} height={22} rx={6} fill="#6b4226" stroke={NV} strokeWidth={5} opacity={0}/><path d={`M${x-60} 1150 L${x+60} 1150 L${x+60} 1180 L${x-60} 1180Z`} fill="#a0693d" stroke={NV} strokeWidth={5}/><rect x={x-56} y={1180} width={16} height={80} fill="#6b4226"/><rect x={x+40} y={1180} width={16} height={80} fill="#6b4226"/></g>)}
+ <g transform="translate(980 1330)"><ellipse cx={0} cy={0} rx={60} ry={30} fill="#6c757d" stroke={NV} strokeWidth={5}/><circle cx={-52} cy={-18} r={24} fill="#6c757d" stroke={NV} strokeWidth={5}/><path d="M-70 -36 L-66 -60 L-54 -40Z M-46 -40 L-36 -60 L-32 -36Z" fill="#6c757d" stroke={NV} strokeWidth={3}/><path d="M-60 -18 q4 4 8 0 M-46 -18 q4 4 8 0" stroke={NV} strokeWidth={3} fill="none"/><path d="M56 4 Q90 10 70 -24" stroke="#6c757d" strokeWidth={12} fill="none" strokeLinecap="round"/></g>
+ <ellipse cx={540} cy={1430} rx={360} ry={56} fill="#457b9d" stroke={NV} strokeWidth={6}/><ellipse cx={540} cy={1430} rx={280} ry={36} fill="none" stroke="#a8dadc" strokeWidth={8}/>
+</g>;
 export const SCN:any={
+ jacke:{col:hsl(48,215,78,55),room:hall,zoom:(c:string)=>jacket(0,-150,c,1.5),tag:['#e0b416','#3b6fd1']},
+ kerze:{col:hsl(130,0,62,50),room:dining,zoom:(c:string)=>candle(0,150,c,1.5),tag:['#3fa35a','#d94848']},
  lampe:{col:hsl(362,222),room:bedroom,zoom:(c:string)=>shade(0,40,c,2.2),tag:['#d94848','#3b6fd1']},
  tuer:{col:hsl(215,130),room:garden,zoom:(c:string)=>door(0,0,c,1.35),tag:['#3d7ec9','#3fa35a']},
  tasse:{col:hsl(28,-80,70,56),room:office,zoom:(c:string)=>mug(0,30,c,3),tag:['#e8862a','#8e4fd1']},

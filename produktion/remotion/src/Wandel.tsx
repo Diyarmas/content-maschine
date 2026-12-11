@@ -45,6 +45,16 @@ L['handtuchen']={...L.ken,W:VW['handtuch_en'],sv:SCN['handtuch'],before:'BEFORE:
 L['handtuches']={...L.kes,W:VW['handtuch_es'],sv:SCN['handtuch'],before:'ANTES: ROSA',now:'AHORA: TURQUESA'};
 L['handtuchpt']={...L.kpt,W:VW['handtuch_pt'],sv:SCN['handtuch'],before:'ANTES: ROSA',now:'AGORA: TURQUESA'};
 L['handtuchfr']={...L.kfr,W:VW['handtuch_fr'],sv:SCN['handtuch'],before:'AVANT : ROSE',now:'APRÈS : TURQUOISE'};
+L['jackede']={...L.kde,W:VW['jacke_de'],sv:SCN['jacke'],before:'VORHER: GELB',now:'JETZT: BLAU'};
+L['jackeen']={...L.ken,W:VW['jacke_en'],sv:SCN['jacke'],before:'BEFORE: YELLOW',now:'NOW: BLUE'};
+L['jackees']={...L.kes,W:VW['jacke_es'],sv:SCN['jacke'],before:'ANTES: AMARILLA',now:'AHORA: AZUL'};
+L['jackept']={...L.kpt,W:VW['jacke_pt'],sv:SCN['jacke'],before:'ANTES: AMARELO',now:'AGORA: AZUL'};
+L['jackefr']={...L.kfr,W:VW['jacke_fr'],sv:SCN['jacke'],before:'AVANT\u00a0: JAUNE',now:'APRÈS\u00a0: BLEUE'};
+L['kerzede']={...L.kde,W:VW['kerze_de'],sv:SCN['kerze'],before:'VORHER: GRÜN',now:'JETZT: ROT'};
+L['kerzeen']={...L.ken,W:VW['kerze_en'],sv:SCN['kerze'],before:'BEFORE: GREEN',now:'NOW: RED'};
+L['kerzees']={...L.kes,W:VW['kerze_es'],sv:SCN['kerze'],before:'ANTES: VERDE',now:'AHORA: ROJA'};
+L['kerzept']={...L.kpt,W:VW['kerze_pt'],sv:SCN['kerze'],before:'ANTES: VERDE',now:'AGORA: VERMELHA'};
+L['kerzefr']={...L.kfr,W:VW['kerze_fr'],sv:SCN['kerze'],before:'AVANT\u00a0: VERTE',now:'APRÈS\u00a0: ROUGE'};
 const cl=(x:number)=>Math.max(0,Math.min(1,x));
 const ease=(x:number)=>{x=cl(x);return 1-Math.pow(1-x,3)};
 const back=(x:number)=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
@@ -208,7 +218,7 @@ const Wandel:React.FC<{lang:string}>=({lang})=>{
      {t<s(9)-.05?head(c.h4,150,92):head(c.h9,150,92,back((t-s(9))/.35))}
      {[[290,0,c.before,s(6)],[790,1,c.now,s(7)]].map(([x,v,lab,a]:any,i)=>{const p=back((t-(i?s(7):s(5)))/.35);return <g key={i} transform={`translate(${x} 860) scale(${p})`}>
        <rect x={-230} y={-260} width={460} height={480} rx={30} fill="#f3e3c3" stroke={W} strokeWidth={8}/>{c.sv?c.sv.zoom(CC(v)):c.hd?teapot(0,40,CC(v),2.1):c.xm?star(0,0,CC(v),3.2):cushion(0,0,chairCol(v),2.4)}
-       {t>=a-.05&&<g transform={`translate(0 290) scale(${back((t-a)/.3)})`}><rect x={-210} y={-44} width={420} height={88} rx={22} fill={c.sv?c.sv.tag[v]:c.hd?(v?'#7d8a32':'#d9b21c'):c.xm?(v?'#8e9aab':'#d4a017'):(v?'#3fae86':'#e2b21c')} stroke={W} strokeWidth={6}/><text x={0} y={17} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={46} fill={W}>{lab}</text></g>}</g>})}
+       {t>=a-.05&&<g transform={`translate(0 290) scale(${back((t-a)/.3)})`}><rect x={-210} y={-44} width={420} height={88} rx={22} fill={c.sv?c.sv.tag[v]:c.hd?(v?'#7d8a32':'#d9b21c'):c.xm?(v?'#8e9aab':'#d4a017'):(v?'#3fae86':'#e2b21c')} stroke={W} strokeWidth={6}/><text x={0} y={17} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={Math.min(46,370/(String(lab).length*.6))} fill={W}>{lab}</text></g>}</g>})}
      {t>=s(7)&&<path d="M505 860 L575 860 M555 835 L580 860 L555 885" stroke={W} strokeWidth={12} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={ease((t-s(7))/.3)}/>}
      {t>=s(8)-.05&&<g transform={`translate(540 1300) scale(${back((t-s(8))/.35)})`}><rect x={-440} y={-50} width={880} height={100} rx={50} fill={W}/><text x={0} y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={46} fill={NAVY}>{c.bar}</text></g>}
    </g>}
