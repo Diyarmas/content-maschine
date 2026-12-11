@@ -1,3 +1,4 @@
+> **PFLICHT VOR JEDEM VERTONEN: Dublettencheck** (Dateinamen aller 5 Marken, COO.md, SPECS_*.md, Buchfälle cases_final.json). 11.12. 01:30 zwei Rätsel umsonst vertont (Schalter, Glatze).
 > **LÜCKENPLAN BIS 25.12. (Diyar 10.12. 22:06: „Du musst diese Slots füllen“, Bildveränderung/Zahnräder/Reposts im neuen Stil, kaum Zeichen):**
 > Erledigt 22:20: Bildveränderung Tasse (20.12.) + Handtuch (22.12.) alle Marken, FR Tasse 25.12. 19:00; Reposts KZ/RT/ES/PT: Zahnrad-Dreieck 17.12. (KZ/RT), Parkplatz 19.12. (ES/PT), Chili 21.12., Zauberhahn 23.12., Weihnachtszimmer 25.12. abends. ES-Loro-Dublette 15.12. auf Entwurf.
 > ERLEDIGT 22:45: Split Brain L7 Glocken 14.12. abends + L6 Mützen 24.12. morgens (alle 4), Fluss-Kurzrätsel Fuchs/Gans 22.12. morgens (alle 4; FR-Datei für Januar), ES-Loro-Dublette 15.12. Entwurf, Januar-Dubletten Tasse/Handtuch 2.1./9.1. Entwurf. Credits 158,5k.
