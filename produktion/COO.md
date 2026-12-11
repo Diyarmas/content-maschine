@@ -605,3 +605,15 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Eingeplant (Entwürfe reaktiviert, neue IDs): 2.1. Jacke KZ 20:00 463348358, RT 19:00 463348395, ES 20:00 463348423, PT 21:00 463348459, FR 19:00 463348493 · 9.1. Kerze KZ 20:00 463348377, RT 19:00 463348410, ES 20:00 463348439, PT 21:00 463348476. cmp 9/9 SAME. FR Kerze-Datei frei für spätere Januar-Lücke.
 - Kommentar-Lösungen: JACKE / jacket / chaqueta / casaco / veste (gelb→blau) · KERZE / candle / vela / vela / bougie (grün→rot).
 - Credits 163515/197.197.
+
+## 11.12. 08:47–10:05 Tagesrunde (Fr)
+- Messung Metricool (alle Videos ab 01.11.): GESAMT 1.008.115 Views (erstmals > 1 Mio; +29.841 ggü. 10.12. 21:25) · IG 389.657 · FB 239.209 · TT 230.093 · YT 149.156 (YT hängt in Metricool). KZ 329.994 · ES 285.319 · RT 265.359 (+12.885, v. a. RT-FB) · PT 86.047 · FR 41.396. Follower 2.086 (+66): KZ 743 (TT 487 · IG 152 · YT 103 · FB 1), ES 927 (FB 760 · YT 91 · TT 47 · IG 29), PT 223 (TT 204), RT 140 (IG 66 · TT 39 · YT 27 · FB 8), FR 53. Rohdaten /home/claude/stats1112.
+- Diyar 09:04: Buch-Abspann zu lang (Watchtime). Neu: Kurzabspann = Schlussbild bleibt stehen + Overlay (Cover + Pills) + 1 kurzer Satz. v2: Gewinnspiel +2,3 s („Kommentier ‚Buch‘ und gewinn eins!“), normal +3,1 s („Das Buch dazu: auf Amazon, Knobelzeit!“), Bio-Link/Amazon-Suche nur im Bild. Dateien: BookOutroS.tsx, /home/claude/outro_s_S{G,A,B}.mov, skripte/buchabspann/append_s.sh <in> <out> g|a|b, k_g/k_a Stimmen. Diyar will erst sehen → Vorschau v2 geschickt, WARTET AUF OK. Vorbereitet: 11 KZ-Posts 11.–14.12. in knobelzeit/kurzabspann/KZ_<postId>.mp4 (alter Abspann per Bildvergleich erkannt+abgeschnitten) – müssen nach OK mit v2 neu gebaut werden (/home/claude/ka/proc.sh).
+- Neu gebaut + geprüft (ASR, Glitch 0, Audio 0, Kontaktbogen, cmp SAME):
+  · Fangfragen #4 „Die 3 fiesesten Fangfragen“ (QuizHQ.tsx ep 4xx, fq4_root.tsx): Hahn-Ei, Witwe, Handtuch. ES 1× neu eingesprochen („¿Puedo“→„¿Puede“). PT 13.12. 08:00 (463568469), ES 15.12. 14:00 (463568505), RT 20.12. 07:00 (463568546). KZ (20.12. 07:30) wartet auf Abspann-OK, FR Januar.
+  · Schneemann „Sachen in der Pfütze“ (Schneemann.tsx/sm_root.tsx, UT RT/PT): RT 24.12. 13:00 (463590216), ES 24.12. 14:00 (463590244), PT 24.12. 13:00 (463590265). KZ 24.12. 14:00 wartet, FR Januar.
+  · Schwarze Katze ohne Licht → es war Tag (Katze.tsx/kt_root.tsx, UT KZ/ES/FR, Himmel im Rätsel neutral grau = fair): ES 20.12. 08:00 (463606609), PT 20.12. 08:00 (463606633), RT 21.12. 19:00 (463606660). KZ 21.12. 20:00 wartet, FR Januar.
+- PANNE (behoben): Arbeitsordner /home/claude/kt war schon belegt (KeksTest) → voice_pipe nahm alte align.json, src/w_kt_de.json überschrieben → per git zurückgeholt, Katze neu unter Präfix ktz. REGEL: Arbeitsordner immer neu + eindeutig, vorher `ls` prüfen.
+- Kommentarrunde AUSGEFALLEN: eingebauter Browser in dieser Sitzung nicht verfügbar.
+- Credits 166.2k/197.197 (+ Katze ~1,8k).
+- LÜCKEN BIS 25.12. jetzt nur noch 25.12. morgens + mittags (KZ/RT/ES/PT) + die 3 KZ-Videos, die auf den Abspann warten.
