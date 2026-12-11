@@ -17,7 +17,7 @@ for i,ch in enumerate(c):
     if ch==']':dep=0
 c=[c[i] for i in keep];s=[s[i] for i in keep];e=[e[i] for i in keep]
 while c and c[0].isspace(): c,s,e=c[1:],s[1:],e[1:]
-t0=max(0,s[0]-0.05);t1=e[-1]+0.3
+t0=max(0,s[0]-float(os.environ.get('PRE','0.05')));t1=e[-1]+0.3
 words=[];w='';ws=we=None
 for i,ch in enumerate(c):
     if ch.isspace():

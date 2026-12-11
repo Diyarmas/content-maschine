@@ -5,10 +5,21 @@ import Q1D from './w_quiz1_de.json'; import Q1E from './w_quiz1_en.json'; import
 import Q1F from './w_quiz1_fr.json';
 import Q3D from './w_quiz3_de.json'; import Q3E from './w_quiz3_en.json'; import Q3S from './w_quiz3_es.json'; import Q3P from './w_quiz3_pt.json'; import Q2F from './w_quiz2_fr.json';
 import Q2D from './w_quiz2_de.json'; import Q2E from './w_quiz2_en.json'; import Q2S from './w_quiz2_es.json'; import Q2P from './w_quiz2_pt.json';
+import Q4D from './w_fq4_de.json'; import Q4E from './w_fq4_en.json'; import Q4S from './w_fq4_es.json'; import Q4P from './w_fq4_pt.json'; import Q4F from './w_fq4_fr.json';
 // „3 Fangfragen“: pro Frage Satzindizes {s:Start(„Frage 1“), q:[Fragesätze], cd:[3,2,1], a:Antwort, x:Erklärung}; Outro o:[...]
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
 type Q={s:number;q:number[];cd:number[];a:number;x:number;txt:string;ans:string;exp:string};
 const EP:any={
+ '4de':{W:Q4D,xmas:1,title:'DIE 3 FIESESTEN FANGFRAGEN',sub:'NUR 5 % SCHAFFEN ALLE',lbl:'FRAGE',sol:'RICHTIG:',end:['WIE VIELE', 'HATTEST DU?'],endS:'🧠 = 3 · 🥔 = 0',name:'KOMMISSAR BRANDT',
+  Q:[{s:2,q:[3,4],cd:[5,6,7],a:8,x:9,txt:'Ein Hahn legt ein Ei genau auf die Spitze vom Scheunendach. Auf welche Seite rollt es?',ans:'AUF KEINE',exp:'Hähne legen keine Eier.'},{s:10,q:[11],cd:[12,13,14],a:15,x:16,txt:'Darf ein Mann die Schwester seiner Witwe heiraten?',ans:'NEIN',exp:'Wer eine Witwe hinterlässt, ist tot.'},{s:17,q:[18],cd:[19,20,21],a:22,x:23,txt:'Was wird nasser, je mehr es trocknet?',ans:'EIN HANDTUCH',exp:'Es trocknet dich ab – und wird selbst nass.'}],o:24},
+ '4en':{W:Q4E,xmas:1,title:'THE 3 NASTIEST TRICK QUESTIONS',sub:'ONLY 5% GET ALL 3',lbl:'QUESTION',sol:'ANSWER:',end:['HOW MANY', 'DID YOU GET?'],endS:'🧠 = 3 · 🥔 = 0',name:'INSPECTOR BRADLEY',
+  Q:[{s:2,q:[3,4],cd:[5,6,7],a:8,x:9,txt:'A rooster lays an egg right on the peak of the barn roof. Which side does it roll down?',ans:'NEITHER SIDE',exp:"Roosters don't lay eggs."},{s:10,q:[11],cd:[12,13,14],a:15,x:16,txt:"Can a man marry his widow's sister?",ans:'NO',exp:"If he left a widow, he's dead."},{s:17,q:[18],cd:[19,20,21],a:22,x:23,txt:'What gets wetter the more it dries?',ans:'A TOWEL',exp:'It dries you off – and gets wet itself.'}],o:24},
+ '4es':{W:Q4S,xmas:1,title:'LAS 3 PREGUNTAS TRAMPA MÁS CRUELES',sub:'SOLO EL 5 % ACIERTA TODAS',lbl:'PREGUNTA',sol:'RESPUESTA:',end:['¿CUÁNTAS', 'ACERTASTE?'],endS:'🧠 = 3 · 🥔 = 0',name:'INSPECTOR BERMÚDEZ',
+  Q:[{s:2,q:[3,4],cd:[5,6,7],a:8,x:9,txt:'Un gallo pone un huevo justo en la punta del tejado del granero. ¿Hacia qué lado rueda?',ans:'HACIA NINGUNO',exp:'Los gallos no ponen huevos.'},{s:10,q:[11],cd:[12,13,14],a:15,x:16,txt:'¿Puede un hombre casarse con la hermana de su viuda?',ans:'NO',exp:'Si deja una viuda, está muerto.'},{s:17,q:[18],cd:[19,20,21],a:22,x:23,txt:'¿Qué se moja más cuanto más seca?',ans:'UNA TOALLA',exp:'Te seca a ti… y se moja ella.'}],o:24},
+ '4pt':{W:Q4P,xmas:1,title:'AS 3 PERGUNTAS RASTEIRAS MAIS CRUÉIS',sub:'SÓ 5 % ACERTAM TODAS',lbl:'PERGUNTA',sol:'RESPOSTA:',end:['QUANTAS', 'ACERTASTE?'],endS:'🧠 = 3 · 🥔 = 0',name:'INSPETOR BARBOSA',
+  Q:[{s:2,q:[3,4],cd:[5,6,7],a:8,x:9,txt:'Um galo põe um ovo mesmo no topo do telhado do celeiro. Para que lado rola?',ans:'PARA NENHUM',exp:'Os galos não põem ovos.'},{s:10,q:[11],cd:[12,13,14],a:15,x:16,txt:'Um homem pode casar com a irmã da sua viúva?',ans:'NÃO',exp:'Se deixou uma viúva, está morto.'},{s:17,q:[18],cd:[19,20,21],a:22,x:23,txt:'O que fica mais molhado quanto mais seca?',ans:'UMA TOALHA',exp:'Seca-te a ti… e fica ela molhada.'}],o:24},
+ '4fr':{W:Q4F,xmas:1,title:'LES 3 QUESTIONS PIÈGES LES PLUS VICIEUSES',sub:'SEULS 5 % TROUVENT TOUT',lbl:'QUESTION',sol:'RÉPONSE :',end:['COMBIEN', 'EN AS-TU ?'],endS:'🧠 = 3 · 🥔 = 0',name:'COMMISSAIRE BERNARD',
+  Q:[{s:2,q:[3,4],cd:[5,6,7],a:8,x:9,txt:'Un coq pond un œuf pile sur le faîte du toit de la grange. De quel côté roule-t-il ?',ans:"D'AUCUN CÔTÉ",exp:"Les coqs ne pondent pas d'œufs."},{s:10,q:[11],cd:[12,13,14],a:15,x:16,txt:'Un homme peut-il épouser la sœur de sa veuve ?',ans:'NON',exp:"S'il laisse une veuve, il est mort."},{s:17,q:[18],cd:[19,20,21],a:22,x:23,txt:"Qu'est-ce qui est de plus en plus mouillé à mesure qu'il sèche ?",ans:'UNE SERVIETTE',exp:'Elle te sèche… et se mouille elle-même.'}],o:24},
  '3de':{W:Q3D,xmas:1,title:'3 WEIHNACHTS-FANGFRAGEN',sub:'NUR 5 % SCHAFFEN ALLE',lbl:'FRAGE',sol:'RICHTIG:',end:['WIE VIELE','HATTEST DU?'],endS:'0 · 1 · 2 · 3 👇',name:'KOMMISSAR BRANDT',
   Q:[{s:1,q:[2,3,4,5],cd:[6,7,8],a:9,x:10,txt:'Heiligabend: Du gehst um 20 Uhr ins Bett und stellst deinen alten Zeiger-Wecker auf 9 Uhr. Wie viele Stunden schläfst du?',ans:'1 STUNDE',exp:'Er klingelt schon um 21 Uhr.'},{s:11,q:[12,13,14],cd:[15,16,17],a:18,x:19,txt:'Auf dem Teller liegen 5 Plätzchen. Du nimmst 3 weg. Wie viele hast du?',ans:'DU HAST 3',exp:'Die 3, die du genommen hast.'},{s:20,q:[21,22,23],cd:[24,25,26],a:27,x:28,txt:'Der Weihnachtsexpress ist ein Elektrozug. Er fährt nach Norden, der Wind weht nach Süden. Wohin zieht der Rauch?',ans:'NIRGENDWOHIN',exp:'Ein Elektrozug macht keinen Rauch.'}],o:29},
  '3en':{W:Q3E,xmas:1,title:'3 CHRISTMAS TRICK QUESTIONS',sub:'ONLY 5% GET ALL 3',lbl:'QUESTION',sol:'ANSWER:',end:['HOW MANY','DID YOU GET?'],endS:'0 · 1 · 2 · 3 👇',name:'INSPECTOR BRADLEY',
@@ -115,3 +126,8 @@ export const QuizHQ2ES:React.FC=()=><QuizHQ ep="2es"/>;
 export const QuizHQ2PT:React.FC=()=><QuizHQ ep="2pt"/>;
 export const QuizHQ1FR:React.FC=()=><QuizHQ ep="1fr"/>;
 export const QuizHQ2FR:React.FC=()=><QuizHQ ep="2fr"/>;
+export const QuizHQ4DE:React.FC=()=><QuizHQ ep="4de"/>;
+export const QuizHQ4EN:React.FC=()=><QuizHQ ep="4en"/>;
+export const QuizHQ4ES:React.FC=()=><QuizHQ ep="4es"/>;
+export const QuizHQ4PT:React.FC=()=><QuizHQ ep="4pt"/>;
+export const QuizHQ4FR:React.FC=()=><QuizHQ ep="4fr"/>;
