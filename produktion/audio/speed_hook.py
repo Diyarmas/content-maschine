@@ -9,11 +9,17 @@ for i,w in enumerate(W):
             import numpy as np
             raw=subprocess.run(['ffmpeg','-v','error','-i',f'{D}/voice_tight.wav','-ac','1','-ar','16000','-f','s16le','-'],capture_output=True).stdout
             a=np.frombuffer(raw,np.int16).astype(np.float32);r=np.sqrt((a[:len(a)//160*160].reshape(-1,160)**2).mean(1));th=0.1*r.max()
-            e0=int(w['e']*100)+3;on=None
-            for k in range(e0,min(len(r),e0+60)):
-                if r[k]>th: on=k/100;break
-            cut=min(w['e']+0.25,on-0.03) if on else w['e']+0.25
-            cut=max(cut,w['e']+0.01);idx=i+1;break
+            # leiseste Stelle (echte Pause) zwischen Satzende-0,2 s und +0,45 s suchen und dort schneiden
+            lo=max(0,int(w['e']*100)-20);hi=min(len(r)-1,int(w['e']*100)+45)
+            win=r[lo:hi+1];thq=0.05*r.max();best=None;run=0;bs=0
+            for k,v in enumerate(win):
+                if v<thq:
+                    run+=1
+                    if best is None or run>best[1]: best=(k-run+1,run)
+                else: run=0
+            if best and best[1]>=3: cut=(lo+best[0]+best[1]/2)/100
+            else: cut=(lo+int(np.argmin(win)))/100
+            idx=i+1;break
         si+=1
 A=cut/F1;wa=[dict(w,s=round(w["s"]/F1,3),e=round(min(w["e"],cut)/F1,3)) for w in W[:idx]]
 wb=[dict(w,s=round((w['s']-cut)/F+A+SEC,3),e=round((w['e']-cut)/F+A+SEC,3)) for w in W[idx:]]
