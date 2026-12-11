@@ -4,7 +4,16 @@ D,OUT,F,SEC,F1=sys.argv[1],sys.argv[2],float(sys.argv[3]),float(sys.argv[4]),flo
 M=json.load(open(f'{D}/words.json'));W=M['words'];si=0;cut=idx=None
 for i,w in enumerate(W):
     if re.search(r'[.?!:]$',w['w']):
-        if si==int(os.environ.get('HK','3')): cut,idx=w['e']+0.25,i+1;break
+        if si==int(os.environ.get('HK','3')):
+            # Schnitt NIE ins nächste Wort setzen (11.12.: Stotterer „Nu… r“): Einsatz des nächsten Worts im Audio suchen, 30 ms davor schneiden
+            import numpy as np
+            raw=subprocess.run(['ffmpeg','-v','error','-i',f'{D}/voice_tight.wav','-ac','1','-ar','16000','-f','s16le','-'],capture_output=True).stdout
+            a=np.frombuffer(raw,np.int16).astype(np.float32);r=np.sqrt((a[:len(a)//160*160].reshape(-1,160)**2).mean(1));th=0.1*r.max()
+            e0=int(w['e']*100)+3;on=None
+            for k in range(e0,min(len(r),e0+60)):
+                if r[k]>th: on=k/100;break
+            cut=min(w['e']+0.25,on-0.03) if on else w['e']+0.25
+            cut=max(cut,w['e']+0.01);idx=i+1;break
         si+=1
 A=cut/F1;wa=[dict(w,s=round(w["s"]/F1,3),e=round(min(w["e"],cut)/F1,3)) for w in W[:idx]]
 wb=[dict(w,s=round((w['s']-cut)/F+A+SEC,3),e=round((w['e']-cut)/F+A+SEC,3)) for w in W[idx:]]
