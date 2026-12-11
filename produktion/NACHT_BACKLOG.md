@@ -42,3 +42,4 @@ Gesperrt: Königsberg-Sprachversionen (wartet auf Diyars OK), Buch-Spot (wartet 
 - Credits bis max. ~190k (Stand 23:00: 172.030/197.197, Reset 25.12.).
 - Formatregel neu: 5 Prüfungen mit Emoji-Button wieder erlaubt; verboten nur Tasse/Schatten-Test und „dreht es sich?“-Test.
 - Trend-Ansicht (7-Tage-Ø pro Tag, nach Sprache/Plattform): Skript /home/claude/trend1112/t.py; TT=TKEV02 (Views nach Veröffentlichungstag), IG=IGEV05, YT=YTEV02, FB=FBEV22.
+- Zusatz 23:02: Selbstkontrolle je Video – Ton per ASR „anhören“, Viralitäts-Score (1–10) mit kurzer Begründung schätzen (Hook 0–2 s, Neugier, Schwierigkeit, Kommentar-Trigger, Loop), nur ≥7 einplanen, sonst nachbessern. Immer maximale Viralität anstreben.
