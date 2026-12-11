@@ -2,7 +2,7 @@
 # append_s.sh <in.mp4|url> <out.mp4> <g|a|b>  -> KURZ-Abspann: Schlussbild bleibt stehen, Buch-Overlay + kurzer Satz (Diyar 11.12., Watchtime)
 set -e
 SRC="$1"; OUT="$2"; V="$3"; H=/home/claude/content-maschine/produktion/skripte/buchabspann
-case $V in g) OV=/home/claude/outro_s_SG.mov; A=$H/k_g/voice_sq.wav;; a) OV=/home/claude/outro_s_SA.mov; A=$H/k_a/voice_sq.wav;; b) OV=/home/claude/outro_s_SB.mov; A=$H/k_a/voice_sq.wav;; esac
+case $V in g) OV=/home/claude/outro_s_SG.mov; A=$H/d_g/voice_tight.wav;; a) OV=/home/claude/outro_s_SB.mov; A=$H/d_b/voice_tight.wav;; b) OV=/home/claude/outro_s_SB.mov; A=$H/d_b/voice_tight.wav;; esac
 T=$(mktemp -d /tmp/as.XXXX)
 if [[ "$SRC" == http* ]]; then curl -s -o $T/in.mp4 "$SRC"; else cp "$SRC" $T/in.mp4; fi
 D=$(ffprobe -v error -select_streams v:0 -show_entries stream=duration -of default=nw=1:nk=1 $T/in.mp4 | head -1)
