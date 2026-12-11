@@ -12,8 +12,8 @@ const O:React.FC<{v:'g'|'a'|'b'}>=({v})=>{
  const W:any=v==='g'?WG:WA;const f=useCurrentFrame(),t=f/30;
  const wt=(k:string)=>{const x=W.words.find((w:any)=>w.w.replace(/[„“]/g,'').startsWith(k));return x?x.s:0};
  const bg=cl(t/.25),pb=back((t-.05)/.4),bob=Math.sin(t*2)*6;
- const rows:[string,number,string,string?][]=v==='g'?[['💬 KOMMENTIERE „BUCH“',0,'#e63946'],['🎁 5 BÜCHER ZU GEWINNEN',wt('gewinn'),'#2a9d8f'],['🔗 LINK IN DER BIO',wt('Link'),'#ffc93c','#1d2540'],['🔍 AMAZON: „KNOBELZEIT“',wt('Amazon'),'#3d5a80']]
-  :[['📚 DAS KNOBELZEIT-BUCH',0,'#ffc93c','#1d2540'],['🔗 LINK IN DER BIO',wt('Link'),'#e63946'],['🔍 AMAZON: „KNOBELZEIT“',wt('Amazon'),'#2a9d8f'],...(v==='a'?[['🎄 PERFEKTES GESCHENK',wt('Knobelzeit'),'#3d5a80'] as [string,number,string]]:[])];
+ const rows:[string,number,string,string?][]=v==='g'?[['💬 KOMMENTIERE „BUCH“',0,'#e63946'],['🎁 5 BÜCHER ZU GEWINNEN',.15,'#2a9d8f'],['🔗 LINK IN DER BIO',.3,'#ffc93c','#1d2540'],['🔍 AMAZON: „KNOBELZEIT“',.45,'#3d5a80']]
+  :[['📚 DAS KNOBELZEIT-BUCH',0,'#ffc93c','#1d2540'],['🔗 LINK IN DER BIO',.15,'#e63946'],['🔍 AMAZON: „KNOBELZEIT“',.3,'#2a9d8f'],...(v==='a'?[['🎄 PERFEKTES GESCHENK',.45,'#3d5a80'] as [string,number,string]]:[])];
  return <AbsoluteFill>
   <div style={{position:'absolute',left:0,right:0,top:1020,bottom:0,background:'linear-gradient(180deg, rgba(20,12,8,0) 0%, rgba(20,12,8,.82) 22%, rgba(20,12,8,.92) 100%)',opacity:bg}}/>
   <div style={{position:'absolute',left:60,top:1170+bob,width:300,height:433,transform:`scale(${pb}) rotate(${-4+Math.sin(t*1.5)*1.5}deg)`,boxShadow:'0 18px 40px rgba(0,0,0,.6)',borderRadius:8,overflow:'hidden',border:'5px solid #1d2540'}}>
@@ -22,8 +22,8 @@ const O:React.FC<{v:'g'|'a'|'b'}>=({v})=>{
  </AbsoluteFill>;
 };
 const R:React.FC=()=><>
- <Composition id="OutroSG" component={O as any} defaultProps={{v:'g'}} durationInFrames={Math.ceil(((WG as any).duration+.45)*30)} fps={30} width={1080} height={1920}/>
- <Composition id="OutroSA" component={O as any} defaultProps={{v:'a'}} durationInFrames={Math.ceil(((WA as any).duration+.45)*30)} fps={30} width={1080} height={1920}/>
- <Composition id="OutroSB" component={O as any} defaultProps={{v:'b'}} durationInFrames={Math.ceil(((WA as any).duration+.45)*30)} fps={30} width={1080} height={1920}/>
+ <Composition id="OutroSG" component={O as any} defaultProps={{v:'g'}} durationInFrames={Math.ceil(((WG as any).duration+.3)*30)} fps={30} width={1080} height={1920}/>
+ <Composition id="OutroSA" component={O as any} defaultProps={{v:'a'}} durationInFrames={Math.ceil(((WA as any).duration+.3)*30)} fps={30} width={1080} height={1920}/>
+ <Composition id="OutroSB" component={O as any} defaultProps={{v:'b'}} durationInFrames={Math.ceil(((WA as any).duration+.3)*30)} fps={30} width={1080} height={1920}/>
 </>;
 registerRoot(R);
