@@ -35,3 +35,10 @@ Einplanen: freie Slots aus Metricool (getScheduledPosts), nie Entwürfe als Lüc
 UNTERTITEL-TEST (Diyar OK 09.12., 2 Wochen ab Neuauflagen): nur Story-Rätsel; je Marke abwechselnd 1 mit / 1 ohne Untertitel (groß, 2–4 Wörter, aktives Wort gelb, unten im Safe-Zone-Bereich, nie über Hinweisen). Visuelle Formate (Split Brain, Gläser, Sofa, Frosch, Kinder 5 Sek.) bleiben ohne. Dateiname-Suffix _UT. Auswertung nach 2 Wochen: Ø Wiedergabezeit + Views je Plattform (Metricool), Ergebnis an Diyar.
 REGEL (Diyar 09.12.): Max. 3 Reposts pro Woche und Marke, nie mehr. Lücken lieber mit Neuauflagen/neuen Formaten füllen. Reposts 1:1 nur sparsam.
 Gesperrt: Königsberg-Sprachversionen (wartet auf Diyars OK), Buch-Spot (wartet auf Freigabe gedrucktes Buch), 5 Prüfungen nur mit verbundenem Browser.
+
+## NACHTPRODUKTION 12.12. 01:00–05:00 (Diyar 11.12. 23:00, Voice)
+- „so viel wie du kannst“, Fokus Formate mit wenig ElevenLabs-Zeichen (Split Brain, Zahnrad), in neuen Varianten/Ideen – „sei kreativ, mach mal was anderes“: neuer Hook, geile Grafiken, doppelt checken, auf Stimme achten (emotional, nicht monoton), keine Fuck-Ups.
+- Weit vorplanen (Jan → Feb/März/April, so weit es geht), nie 2× gleiche Mechanik hintereinander, freie Slots zuerst.
+- Credits bis max. ~190k (Stand 23:00: 172.030/197.197, Reset 25.12.).
+- Formatregel neu: 5 Prüfungen mit Emoji-Button wieder erlaubt; verboten nur Tasse/Schatten-Test und „dreht es sich?“-Test.
+- Trend-Ansicht (7-Tage-Ø pro Tag, nach Sprache/Plattform): Skript /home/claude/trend1112/t.py; TT=TKEV02 (Views nach Veröffentlichungstag), IG=IGEV05, YT=YTEV02, FB=FBEV22.
