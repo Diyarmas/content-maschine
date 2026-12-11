@@ -617,3 +617,6 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Kommentarrunde AUSGEFALLEN: eingebauter Browser in dieser Sitzung nicht verfügbar.
 - Credits 166.2k/197.197 (+ Katze ~1,8k).
 - LÜCKEN BIS 25.12. jetzt nur noch 25.12. morgens + mittags (KZ/RT/ES/PT) + die 3 KZ-Videos, die auf den Abspann warten.
+- 10:10 Diyar diktiert Abspann-Text: „So ein Rätsel gibt es auch im Knobelzeit-Buch, jetzt auf Amazon, Link in der Videobeschreibung. Kommentier ‚Buch‘, um eins von fünf zu gewinnen.“ (schnell gesprochen). v3 gebaut: d_g (bis 17.12., 7,8 s) / d_b (ab 18.12., 4,8 s), append_s.sh g|b. Vorschau geschickt, OK + Amazon-Link (amazon.de/dp/B0HTMV796B) in Beschreibungen angefragt. proc.sh: Schnitt jetzt 0,05 s vor altem Abspann (sonst 1 Frame Alt-Abspann als Standbild).
+- Weihnachtsrätsel „Was bin ich?“ (QuizHQ ep 5xx, wq5_root.tsx; Tannenbaum/Pullover/Kerze; FR-Hook ohne Prozentzahl neu eingesprochen): RT 25.12. 07:00 (463630884), ES 25.12. 08:00 (463630931), PT 25.12. 08:00 (463630986), cmp SAME. KZ 25.12. 07:30 wartet auf Abspann, FR Januar.
+- Rest-Lücke bis 25.12.: nur 25.12. mittags (KZ 14 · RT 13 · ES 14 · PT 13).
