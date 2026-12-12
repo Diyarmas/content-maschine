@@ -1,6 +1,7 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill} from 'remotion';
 import {N,Y,R,G,C,cl,PB,FONT,sents,countdown,stamp,fig,flash,vign} from './kit';
+import {cam,camTransform} from './phase2/kamera';
 import WD from './w_p7_de.json'; import WE from './w_p7_en.json'; import WS from './w_p7_es.json'; import WP from './w_p7_pt.json';
 // „5 Prüfungen – Teil 5 v3“ (Diyar 12.12.: Emoji-Challenge zuerst, Seile nicht sofort lösbar, schneller Countdown, kein „Ich heiße“, Zahnrad im Zahnrad-Video-Look)
 // v2: (8 Seile, Name, Pizza/Burger-Emoji, Zahnrad-Kette, Doppelwort-Schild) – Diyar-Feedback 11.12.: schwerer, Emoji-Gag statt Teilen. Gleiches 37-Satz-Gerüst wie Pruef2.
@@ -87,7 +88,7 @@ const P5=(t:number,ans:number,X:any)=>{const u=t>=ans?cl((t-ans-.1)/.4):0;const 
 const Caps:React.FC<{W:any;t:number}>=({W,t})=>{const w=W.words as {w:string;s:number;e:number}[];let i=w.findIndex(x=>t>=x.s-.05&&t<x.e+.25);if(i<0)return null;
  let a=i;while(a>0&&!/[.?!:]$/.test(w[a-1].w)&&i-a<2)a--;const seg=w.slice(a,Math.min(w.length,a+4));
  return <div style={{position:'absolute',left:60,right:60,top:1300,textAlign:'center',fontFamily:FONT,fontWeight:700,fontSize:60,lineHeight:1.1,whiteSpace:'nowrap',color:'#fff',WebkitTextStroke:`12px ${N}`,paintOrder:'stroke fill'}}>{seg.map((x,k)=><span key={k} style={{display:'inline-block',margin:'0 .2em',color:a+k===i?Y:'#fff',transform:a+k===i?'scale(1.08)':'none'}}>{x.w.replace(/[¿¡]/g,'')}</span>)}</div>;};
-export const Pruef7:React.FC<{lang:string;cap?:boolean}>=({lang,cap})=>{
+export const Pruef7:React.FC<{lang:string;cap?:boolean;p2?:boolean}>=({lang,cap,p2})=>{
  const X=L[lang];const t=useCurrentFrame()/30;const S=sents(X.W);const s=(k:number)=>S[k].a;const D=X.W.duration;
  let cur=PH.findIndex((p,i)=>t>=s(p.s)-(i===0?9:.15)&&t<s(p.end)-.15);const outro=t>=s(31)-.15;if(outro)cur=-1;
  const done=(i:number)=>t>=s(PH[i].a);const ph=cur>=0?PH[cur]:null;const ansT=ph?s(ph.a)-.05:99;
@@ -112,7 +113,7 @@ export const Pruef7:React.FC<{lang:string;cap?:boolean}>=({lang,cap})=>{
    </defs>
    <rect width={1080} height={1920} fill="url(#bgp)"/>
    {[...Array(14)].map((_,i)=><circle key={i} cx={(rnd(i)*1080+t*8*(i%3-1))%1080} cy={rnd(i+40)*1900} r={40+rnd(i+9)*90} fill="#9cc3ff" opacity={.06+.04*Math.sin(t+i)} filter="url(#bk)"/>)}
-   {stage&&<g transform={`translate(540 836) scale(${loop?1:.96+.04*pop}) translate(-540 -836)`}>{stage}</g>}
+   {stage&&<g transform={p2&&!loop?camTransform(cam(t,{beats:PH.flatMap(p=>[s(p.s)-.2,...(p.cd.length?[s(p.cd[0])]:[]),s(p.a)]),kicks:PH.map(p=>s(p.a))}),540,836):`translate(540 836) scale(${loop?1:.96+.04*pop}) translate(-540 -836)`}>{stage}</g>}
    {/* Fortschritt */}
    {[0,1,2,3,4].map(i=>{const ok=done(i);const act=cur===i;return <g key={i} transform={`translate(${430+i*120} 1560)`}><circle r={46} fill={ok?G:act?Y:'#2e4a78'} stroke={N} strokeWidth={7}/><text y={19} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={50} fill={ok?'#fff':N}>{ok?'✓':i+1}</text></g>;})}
    <ellipse cx={200} cy={1870} rx={150} ry={26} fill="#000" opacity={.4}/>
@@ -142,6 +143,6 @@ export const Pruef7:React.FC<{lang:string;cap?:boolean}>=({lang,cap})=>{
   {cap&&<Caps W={X.W} t={t}/>}
  </AbsoluteFill>;
 };
-export const Pruef7DE:React.FC=()=><Pruef7 lang="de"/>; export const Pruef7EN:React.FC=()=><Pruef7 lang="en"/>;
+export const Pruef7DE:React.FC=()=><Pruef7 lang="de"/>; export const Pruef7DEp2:React.FC=()=><Pruef7 lang="de" p2/>; export const Pruef7EN:React.FC=()=><Pruef7 lang="en"/>;
 export const Pruef7ES:React.FC=()=><Pruef7 lang="es"/>; export const Pruef7PT:React.FC=()=><Pruef7 lang="pt"/>;
 

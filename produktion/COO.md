@@ -697,3 +697,11 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - TESTFORMATE (je 1/Woche/Marke, nach 2 Wochen auswerten): Wahlfrage ohne Lösung, Ultrakurz 10–15 s, Figuren-Duell.
 - ERSTE NACHBAUTEN: Streichholz-Quadrat, 9 Punkte/4 Linien, T aus 4 Teilen, Ziegel oder Federn, Missionare & Kannibalen, Geburtstagswette.
 - Rechenrätsel bleiben draußen bis Diyar-Freigabe.
+
+## 12.12. 18:47–20:15 – PHASE 2: Research virale Videos + Grafik mit Claude (Diyar, Voice)
+- Doc: https://claude.ai/artifact/6W21JoBiR3CdaCwUMeov43 · Standards: produktion/STANDARDS_PHASE2.md (verbindlich).
+- Kernlehren: Algorithmen belohnen Sehdauer/Abschluss + Shares/Sends; Hook = Bild+Satz+Text gleich; „aber/deshalb“; Ende direkt nach Pointe; Claude MESSEN lassen statt urteilen (Mr omi-Workflow: Referenz vs. eigene Frames in Zahlen); Kamera gleitet/creept statt Standbild; heller/gesättigter; Ton geschichtet; YouTube demonetarisiert Vorlagen-Look.
+- Neu: produktion/skripte/qc/video_metrics.py (eigenes Tool). Ist-Messung: 5 Prüfungen 60 % stehend, Ziegen/T-Shirt 65–67 %, T-Shirt Standbild 66 f, Drei Türen 82 f, Split Brain LRA 17,6 / 18 Stille-Lücken / 97 f Standbild; True Peak −0,5 (Ziel ≤ −1).
+- Neu: src/phase2/kamera.ts (Creep, Gleiten, Wackler) – Test Pruef7DEp2: stehend 60 % → 39 %, nicht eingeplant.
+- 3D-Machbarkeit: three.js + @remotion/three rendert headless (produktion/pilot3d/, Test-Standbild Türen).
+- Auto-Mode blockte das Ausführen eines fremden QA-Skripts aus GitHub → eigenes Tool geschrieben, fremden Code nur gelesen.
