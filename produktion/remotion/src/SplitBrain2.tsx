@@ -25,6 +25,10 @@ export const VARS:Record<string,V>={
  flowerpot:{n:4,obj:'flowerpot',bt:['#2f5a2a','#0d1f0b'],bb:['#6b4a2a','#241808'],ct:'#c8643c',cb:'#d9824f',dt:.25,gt:.1,db:.25,gb:.1,seed:179,ballT:1,ballB:0,lvl:12},
  beehive:{n:4,obj:'beehive',bt:['#6b5a1a','#231c06'],bb:['#2a4f6b','#0a1824'],ct:'#e9b949',cb:'#f2c75c',dt:.24,gt:.09,db:.24,gb:.1,seed:191,ballT:2,ballB:3,lvl:13},
  tent:{n:4,obj:'tent',bt:['#1f4a3a','#071a12'],bb:['#5a3a1a','#1f1206'],ct:'#e76f51',cb:'#3d7ea6',dt:.23,gt:.09,db:.23,gb:.09,seed:211,ballT:2,ballB:0,lvl:14},
+ cone:{n:4,obj:'cone',bt:['#1f3a5a','#071322'],bb:['#3a3a3a','#101010'],ct:'#ff7a1a',cb:'#ff9f1c',dt:.22,gt:.09,db:.22,gb:.09,seed:223,ballT:3,ballB:1,lvl:15},
+ mushroom:{n:4,obj:'mushroom',bt:['#2a5a2a','#0b1f0b'],bb:['#5a2a4a','#1f0a19'],ct:'#e63946',cb:'#8a4fff',dt:.22,gt:.08,db:.22,gb:.09,seed:239,ballT:1,ballB:2,lvl:16},
+ lampshade:{n:5,obj:'lampshade',bt:['#4a2a1a','#180b05'],bb:['#1a2f4a','#060f19'],ct:'#2a9d8f',cb:'#e76f51',dt:.27,gt:.1,db:.27,gb:.11,seed:251,ballT:2,ballB:4,lvl:17},
+ crown:{n:4,obj:'crown',bt:['#5a1a2a','#1f070d'],bb:['#1a3a5a','#06121f'],ct:'#ffc93c',cb:'#d9dee5',dt:.21,gt:.08,db:.21,gb:.08,seed:263,ballT:0,ballB:3,lvl:18},
  bucket:{n:4,obj:'bucket',bt:['#3a3f6b','#111329'],bb:['#6b4a1f','#231806'],ct:'#9aa7b8',cb:'#c0c8d4',dt:.38,gt:.17,db:.37,gb:.2,seed:51,ballT:3,ballB:0,lvl:5},
 };
 const cl=(x:number)=>Math.max(0,Math.min(1,x));
@@ -61,6 +65,10 @@ const OBJ:Record<string,(col:string)=>JSX.Element>={
  flowerpot:(c)=><g><path d="M-70 -200 L70 -200 L100 -20 L-100 -20Z" fill={c} stroke={W} strokeWidth={5} strokeLinejoin="round"/><rect x={-112} y={-28} width={224} height={30} rx={8} fill={c} stroke={W} strokeWidth={5}/><path d="M-60 -150 L60 -150" stroke="#00000030" strokeWidth={8}/><circle cx={0} cy={-205} r={10} fill="#3a2414"/></g>,
  beehive:(c)=><g><path d="M-105 0 Q-110 -150 0 -225 Q110 -150 105 0Z" fill={c} stroke={W} strokeWidth={5}/><path d="M-104 -45 Q0 -60 104 -45 M-100 -95 Q0 -112 100 -95 M-82 -145 Q0 -160 82 -145 M-50 -190 Q0 -200 50 -190" stroke="#8a5a1a" strokeWidth={6} fill="none"/><path d="M-26 0 Q-26 -40 0 -40 Q26 -40 26 0Z" fill="#3a2414"/></g>,
  tent:(c)=><g><path d="M-115 0 L0 -215 L115 0Z" fill={c} stroke={W} strokeWidth={5} strokeLinejoin="round"/><path d="M0 -215 L-40 0 M0 -215 L40 0" stroke="#00000035" strokeWidth={6}/><path d="M-34 0 L0 -120 L34 0Z" fill="#1d2540" stroke={W} strokeWidth={4} strokeLinejoin="round"/><path d="M0 -215 L0 -250" stroke={W} strokeWidth={6}/><path d="M0 -250 L34 -238 L0 -226Z" fill="#ffc93c" stroke={W} strokeWidth={3}/></g>,
+ cone:(c)=><g><rect x={-110} y={-22} width={220} height={24} rx={6} fill={c} stroke={W} strokeWidth={5}/><path d="M-75 -20 L-18 -235 L18 -235 L75 -20Z" fill={c} stroke={W} strokeWidth={5} strokeLinejoin="round"/><path d="M-58 -85 L58 -85 L47 -125 L-47 -125Z M-38 -160 L38 -160 L30 -190 L-30 -190Z" fill="#fff"/></g>,
+ mushroom:(c)=><g><path d="M-55 0 Q-62 -60 -48 -110 L48 -110 Q62 -60 55 0Z" fill="#f3ead8" stroke={W} strokeWidth={5}/><path d="M-125 -95 Q-120 -235 0 -240 Q120 -235 125 -95 Q0 -120 -125 -95Z" fill={c} stroke={W} strokeWidth={5} strokeLinejoin="round"/><circle cx={-60} cy={-165} r={20} fill="#fff"/><circle cx={15} cy={-205} r={16} fill="#fff"/><circle cx={70} cy={-150} r={22} fill="#fff"/><circle cx={-10} cy={-140} r={12} fill="#fff"/></g>,
+ lampshade:(c)=><g><path d="M-110 0 L-65 -190 L65 -190 L110 0Z" fill={c} stroke={W} strokeWidth={5} strokeLinejoin="round"/><path d="M-108 -4 L108 -4" stroke="#ffc93c" strokeWidth={14}/><path d="M-64 -190 L64 -190" stroke="#ffc93c" strokeWidth={10}/><path d="M0 -192 L0 -232" stroke={W} strokeWidth={8}/><circle cx={0} cy={-240} r={14} fill="#ffc93c" stroke={W} strokeWidth={4}/><path d="M-42 -150 L-64 -40" stroke="#fff" strokeOpacity={.4} strokeWidth={14} strokeLinecap="round"/></g>,
+ crown:(c)=><g><path d="M-100 0 L-110 -170 L-55 -100 L0 -200 L55 -100 L110 -170 L100 0Z" fill={c} stroke={W} strokeWidth={5} strokeLinejoin="round"/><rect x={-104} y={-38} width={208} height={36} rx={6} fill="#00000025"/><circle cx={-55} cy={-20} r={11} fill="#e63946"/><circle cx={0} cy={-20} r={11} fill="#3a86ff"/><circle cx={55} cy={-20} r={11} fill="#2a9d8f"/><circle cx={-110} cy={-180} r={13} fill={c} stroke={W} strokeWidth={4}/><circle cx={0} cy={-212} r={13} fill={c} stroke={W} strokeWidth={4}/><circle cx={110} cy={-180} r={13} fill={c} stroke={W} strokeWidth={4}/></g>,
  bucket:(c)=><g><path d="M-100 0 L-78 -200 L78 -200 L100 0Z" fill={c} stroke={W} strokeWidth={5} strokeLinejoin="round"/><ellipse cx={0} cy={-200} rx={78} ry={14} fill="#7d8796" stroke={W} strokeWidth={4}/><path d="M-90 -60 L90 -60 M-84 -130 L84 -130" stroke="#5c6675" strokeWidth={8}/><path d="M-96 -20 Q0 90 96 -20" stroke="#5c6675" strokeWidth={8} fill="none"/><path d="M-58 -180 Q-60 -100 -76 -30" stroke={W} strokeWidth={10} opacity={.3} fill="none" strokeLinecap="round"/></g>,
 };
 const ball=(x:number,y:number,hl=false)=> <g transform={`translate(${x} ${y})`}><circle r={hl?42:36} fill={GOLD} stroke={N} strokeWidth={6}/><circle cx={-11} cy={-12} r={10} fill="#fff" opacity={.6}/></g>;
@@ -68,7 +76,7 @@ const txt=(s:string,x:number,y:number,size:number,fill=W,stroke=N,sw=14)=><text 
 const SplitBrain2:React.FC<{lang:string,v:string}>=({lang,v})=>{
  const f=useCurrentFrame(),t=f/30,c=T[lang],V=VARS[v];const SW=sentsW(c.W);const s=(k:number)=>SW[k][0].s,e=(k:number)=>SW[k][SW[k].length-1].e;
  const g0=(c.W as any).gap[0];
- const n=V.n,XS=n===3?[230,540,850]:[165,395,625,855],sc=n===3?1:.78;
+ const n=V.n,XS=n===3?[230,540,850]:n===5?[130,335,540,745,950]:[165,395,625,855],sc=n===3?1:n===5?.66:.78;
  const P=plan(V);
  const top=rowState(n,XS,t,g0+.25,V.dt,V.gt,P.LT),bot=rowState(n,XS,t,g0+.6,V.db,V.gb,P.LB);
  const yT=760,yB=1520;
