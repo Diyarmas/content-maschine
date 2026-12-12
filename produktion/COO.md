@@ -645,4 +645,11 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   · Stand 02:45: Split Brain L15 Pylon 16.1. · L16 Pilz 18.1. · L17 Lampenschirm (5er Boss) 20.1. · L18 Krone 22.1. · L19 Pyramide 24.1. · L20 Rakete (5er) 26.1. · L21 Vogelhaus 28.1. · L22 Cupcake (3er Turbo) 30.1. · L23 Fass 1.2. · L25 Herz 5.2. – alle mittags (FR 19:00), 5 Marken, cmp SAME. Antworten (oben/unten): L15 1/3, L16 2/3, L17 1/3, L18 4/2, L19 2/3, L20 4/5, L21 4/2, L22 3/2, L23 1/2, L25 4/4.
   · Zahnrad „Kreuzriemen“ 13.1. abends, „Linkshänger“ 15.1. abends (KZ 20 · RT 19 · ES 20 · PT 21 · FR 19), cmp SAME. Eigene Erst-Kommentare mit Fallen-Hinweis („Wer den gekreuzten Riemen übersieht …“).
   · QC-Hinweis: ASR (Whisper) nie parallel zu 4 Renderern – 2× OOM-Kill (kreuz ES/PT, links ES neu gerendert). Kurze ASR-Ausschnitte erkennen „Eimer“ als „einmal“ (Kontextfehler, auch bei bereits ok geprüftem sechs) → nur Volltext-ASR werten.
+  · Stand 04:00 (Ende Nachtproduktion): 33 neue Videos × 5 Marken = 165 Posts eingeplant, alle cmp SAME, KI-Flags, KZ mit Kurzabspann b + Amazon-Zeile + Eigenmarke.
+    Split Brain L9–L34 (L26 UFO 7.2. … L34 Roboter 23.2., jeden 2. Tag mittags; FR 19:00). Weitere Antworten: L24 2/3, L26 4/2, L27 1/4, L28 4/1, L29 1/1, L30 2/2, L31 2/1, L32 4/2, L33 2/4, L34 4/3.
+    Zahnrad abends (KZ 20 · RT 19 · ES 20 · PT 21 · FR 19): Sechs 11.1. (hoch) · Kreuzriemen 13.1. (runter) · Linkshänger 15.1. (hoch) · Riesenrad 17.1. (runter) · Doppelriemen 19.1. (runter) · Zweikreuz 21.1. (hoch) · Zwei Eimer 23.1. (Eimer A).
+    Zahn4-Engine erweitert: belts[] (offen/gekreuzt, Label pro Riemen), left, drop, arrowB, bk[] (mehrere Eimer mit Buchstaben, Frage „Welcher Eimer geht hoch?“, Stempel „EIMER A!“), 7 Zahnradfarben.
+    Neu vertont: zweieimer PT (erste Version verschluckte „Cada“ und „balde“ – laut Alignment 0 ms), links DE/ES testweise neu (ASR-Ausreißer waren Erkennungsfehler, Original behalten).
+    Credits 183.628/197.197 (Reset 25.12.).
+    LÜCKE: ab 11.1. nur 1 Post/Tag/Marke (SB/Zahnrad abwechselnd bis 24.1.), danach SB nur jeden 2. Tag bis 23.2. → nächste Produktionsrunden müssen Morgen-/Mittag-/Abend-Slots mit anderen Formaten füllen.
 
