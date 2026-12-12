@@ -43,3 +43,6 @@ Gesperrt: Königsberg-Sprachversionen (wartet auf Diyars OK), Buch-Spot (wartet 
 - Formatregel neu: 5 Prüfungen mit Emoji-Button wieder erlaubt; verboten nur Tasse/Schatten-Test und „dreht es sich?“-Test.
 - Trend-Ansicht (7-Tage-Ø pro Tag, nach Sprache/Plattform): Skript /home/claude/trend1112/t.py; TT=TKEV02 (Views nach Veröffentlichungstag), IG=IGEV05, YT=YTEV02, FB=FBEV22.
 - Zusatz 23:02: Selbstkontrolle je Video – Ton per ASR „anhören“, Viralitäts-Score (1–10) mit kurzer Begründung schätzen (Hook 0–2 s, Neugier, Schwierigkeit, Kommentar-Trigger, Loop), nur ≥7 einplanen, sonst nachbessern. Immer maximale Viralität anstreben.
+- ERGEBNIS Nacht 12.12. (01:00–04:30): Split Brain L9–L30 (22 neue Objekte, 3er-Turbo, 4er, 5er-Boss) + Zahnrad sechs/kreuz/links/riesen/doppel/zweikreuz (+ zweieimer, L31–34 in Arbeit) → je 5 Marken eingeplant, cmp SAME.
+  OFFEN (nächste Runden, Priorität): (1) Ab 11.1. nur ~1 Post/Tag/Marke (SB jeden 2. Tag mittags, Zahnrad ungerade Tage abends bis 23.1.) → Morgen-/Mittag-/Abend-Slots mit ANDEREN Formaten füllen (kein SB/Zahnrad direkt hintereinander). (2) Ab 24.1. nur SB alle 2 Tage. (3) Zahnrad-Engine kann jetzt: belts[] (offen/gekreuzt), left, drop, arrowB, bk[] (mehrere Eimer, Frage „Welcher Eimer?“) → weitere Varianten billig (~1,4k Zeichen je 5 Sprachen).
+

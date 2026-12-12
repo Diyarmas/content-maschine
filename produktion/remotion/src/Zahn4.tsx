@@ -4,14 +4,15 @@ import {N,Y,R,G,cl,eio,PB,FONT,sents,cards,stamp,cam,flash,vign} from './kit';
 import {VZ} from './z4voices';
 // Zahnrad v4 (Kette 5 Räder / Riemen). Sätze: 0 Frage,1 Rad1 CW,2 Aufbau,3 Kommentar,[10 s],4 Zeit um,5 Lösung:,6 Regel,7 Kette,8 rechte Seite,9 Antwort,10 Hattest du,11 Speichern
 const LZ:any={
- de:{q:['HOCH ODER','RUNTER?'],r1:['RAD 1 DREHT','IM UHRZEIGERSINN'],com:['HOCH ODER RUNTER?','AB IN DIE KOMMENTARE!'],up:['ZEIT IST UM!'],sol:'LÖSUNG',ans:['RUNTER!','HOCH!'],save:'DRÜCK AUF SPEICHERN!',r1c:['RAD 1 DREHT','GEGEN DEN UHRZEIGERSINN'],belt:'RIEMEN',xbelt:'GEKREUZTER RIEMEN'},
- en:{q:['UP OR','DOWN?'],r1:['GEAR 1 TURNS','CLOCKWISE'],com:['UP OR DOWN?','COMMENT NOW!'],up:["TIME'S UP!"],sol:'ANSWER',ans:['DOWN!','UP!'],save:'HIT SAVE!',r1c:['GEAR 1 TURNS','COUNTERCLOCKWISE'],belt:'BELT',xbelt:'CROSSED BELT'},
- es:{q:['¿SUBE O','BAJA?'],r1:['EL 1 GIRA EN','SENTIDO HORARIO'],com:['¿SUBE O BAJA?','¡A LOS COMENTARIOS!'],up:['¡SE ACABÓ EL TIEMPO!'],sol:'SOLUCIÓN',ans:['¡BAJA!','¡SUBE!'],save:'¡GUÁRDALO!',r1c:['EL 1 GIRA EN','SENTIDO ANTIHORARIO'],belt:'CORREA',xbelt:'CORREA CRUZADA'},
- pt:{q:['SOBE OU','DESCE?'],r1:['A 1 GIRA NO','SENTIDO HORÁRIO'],com:['SOBE OU DESCE?','NOS COMENTÁRIOS!'],up:['ACABOU O TEMPO!'],sol:'SOLUÇÃO',ans:['DESCE!','SOBE!'],save:'GUARDA O VÍDEO!',r1c:['A 1 GIRA NO','SENTIDO ANTI-HORÁRIO'],belt:'CORREIA',xbelt:'CORREIA CRUZADA'},
- fr:{q:['IL MONTE OU','IL DESCEND ?'],r1:["L'ENGRENAGE 1 TOURNE",'DANS LE SENS HORAIRE'],com:['MONTE OU DESCEND ?','EN COMMENTAIRE !'],up:['TEMPS ÉCOULÉ !'],sol:'SOLUTION',ans:['IL DESCEND !','IL MONTE !'],save:'ENREGISTRE-LA !',r1c:["L'ENGRENAGE 1 TOURNE",'DANS LE SENS ANTIHORAIRE'],belt:'COURROIE',xbelt:'COURROIE CROISÉE'},
+ de:{q:['HOCH ODER','RUNTER?'],r1:['RAD 1 DREHT','IM UHRZEIGERSINN'],com:['HOCH ODER RUNTER?','AB IN DIE KOMMENTARE!'],up:['ZEIT IST UM!'],sol:'LÖSUNG',ans:['RUNTER!','HOCH!'],save:'DRÜCK AUF SPEICHERN!',q2:['WELCHER EIMER','GEHT HOCH?'],com2:['A ODER B?','AB IN DIE KOMMENTARE!'],bk:'EIMER',r1c:['RAD 1 DREHT','GEGEN DEN UHRZEIGERSINN'],belt:'RIEMEN',xbelt:'GEKREUZTER RIEMEN'},
+ en:{q:['UP OR','DOWN?'],r1:['GEAR 1 TURNS','CLOCKWISE'],com:['UP OR DOWN?','COMMENT NOW!'],up:["TIME'S UP!"],sol:'ANSWER',ans:['DOWN!','UP!'],save:'HIT SAVE!',q2:['WHICH BUCKET','GOES UP?'],com2:['A OR B?','COMMENT NOW!'],bk:'BUCKET',r1c:['GEAR 1 TURNS','COUNTERCLOCKWISE'],belt:'BELT',xbelt:'CROSSED BELT'},
+ es:{q:['¿SUBE O','BAJA?'],r1:['EL 1 GIRA EN','SENTIDO HORARIO'],com:['¿SUBE O BAJA?','¡A LOS COMENTARIOS!'],up:['¡SE ACABÓ EL TIEMPO!'],sol:'SOLUCIÓN',ans:['¡BAJA!','¡SUBE!'],save:'¡GUÁRDALO!',q2:['¿QUÉ CUBO','SUBE?'],com2:['¿A O B?','¡A LOS COMENTARIOS!'],bk:'CUBO',r1c:['EL 1 GIRA EN','SENTIDO ANTIHORARIO'],belt:'CORREA',xbelt:'CORREA CRUZADA'},
+ pt:{q:['SOBE OU','DESCE?'],r1:['A 1 GIRA NO','SENTIDO HORÁRIO'],com:['SOBE OU DESCE?','NOS COMENTÁRIOS!'],up:['ACABOU O TEMPO!'],sol:'SOLUÇÃO',ans:['DESCE!','SOBE!'],save:'GUARDA O VÍDEO!',q2:['QUE BALDE','SOBE?'],com2:['A OU B?','NOS COMENTÁRIOS!'],bk:'BALDE',r1c:['A 1 GIRA NO','SENTIDO ANTI-HORÁRIO'],belt:'CORREIA',xbelt:'CORREIA CRUZADA'},
+ fr:{q:['IL MONTE OU','IL DESCEND ?'],r1:["L'ENGRENAGE 1 TOURNE",'DANS LE SENS HORAIRE'],com:['MONTE OU DESCEND ?','EN COMMENTAIRE !'],up:['TEMPS ÉCOULÉ !'],sol:'SOLUTION',ans:['IL DESCEND !','IL MONTE !'],save:'ENREGISTRE-LA !',q2:['QUEL SEAU','MONTE ?'],com2:['A OU B ?','EN COMMENTAIRE !'],bk:'SEAU',r1c:["L'ENGRENAGE 1 TOURNE",'DANS LE SENS ANTIHORAIRE'],belt:'COURROIE',xbelt:'COURROIE CROISÉE'},
 };
 type Gr={x:number,y:number,r:number,d:number};
-const ZV:Record<string,{g:Gr[],belt?:[number,number],cross?:boolean,belts?:[number,number,boolean][],left?:boolean,drop?:number,arrowB?:boolean,down:boolean}>={
+const ZV:Record<string,{g:Gr[],belt?:[number,number],cross?:boolean,belts?:[number,number,boolean][],left?:boolean,drop?:number,arrowB?:boolean,bk?:{g:number,left:boolean,down:boolean,l:string,drop:number}[],down:boolean}>={
+ zweieimer:{down:false,bk:[{g:2,left:true,down:false,l:'A',drop:230},{g:4,left:false,down:true,l:'B',drop:150}],g:[{x:300,y:620,r:80,d:1},{x:426,y:692,r:75,d:-1},{x:456,y:839,r:85,d:1},{x:592,y:790,r:70,d:-1},{x:722,y:865,r:90,d:1}]},
  zweikreuz:{down:false,left:true,drop:230,belts:[[1,2,true],[2,3,true]],g:[{x:220,y:620,r:85,d:1},{x:295,y:750,r:80,d:-1},{x:560,y:640,r:75,d:1},{x:820,y:780,r:80,d:-1},{x:745,y:910,r:85,d:1}]},
  doppel:{down:true,drop:120,arrowB:true,belts:[[1,2,false],[3,4,true]],g:[{x:230,y:600,r:80,d:1},{x:307,y:716,r:75,d:-1},{x:610,y:650,r:80,d:-1},{x:610,y:800,r:85,d:1},{x:870,y:950,r:75,d:-1},{x:748,y:1020,r:80,d:1}]},
  links:{down:false,left:true,drop:250,g:[{x:787,y:737,r:124,d:-1},{x:666,y:898,r:98,d:1},{x:478,y:1015,r:143,d:-1},{x:290,y:875,r:111,d:1}]},
@@ -30,7 +31,7 @@ const Zahn4:React.FC<{lang:string,v:string}>=({lang,v})=>{
  const ang=(g:Gr)=>g.d*tau*45*r0/g.r;
  const last=V.g[V.g.length-1];const rx=V.left?last.x-last.r*.9:last.x+last.r*.9;const by=last.y+(V.drop||150)+(V.down?1:-1)*Math.min(100,tau*28);
  const tl=Math.max(0,Math.min(Math.round(gap[1]-gap[0]),Math.ceil(gap[1]-t-1e-6)));
- const nA=V.g.length;const BL:[number,number,boolean][]=V.belts??(V.belt?[[V.belt[0],V.belt[1],!!V.cross]]:[]);const aAt=(k:number)=>s(7)+k*Math.max(.5,(e(7)-s(7))/nA);
+ const BK=V.bk?V.bk.map(b=>{const G=V.g[b.g];const x=b.left?G.x-G.r*.9:G.x+G.r*.9;return {x,y0:G.y,y:G.y+b.drop+(b.down?1:-1)*Math.min(100,tau*28),l:b.l,down:b.down,left:b.left};}):[{x:rx,y0:last.y,y:by,l:'',down:V.down,left:!!V.left}];const nA=V.g.length;const BL:[number,number,boolean][]=V.belts??(V.belt?[[V.belt[0],V.belt[1],!!V.cross]]:[]);const aAt=(k:number)=>s(7)+k*Math.max(.5,(e(7)-s(7))/nA);
  return <AbsoluteFill style={{background:'#2e2a27'}}>
   <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position:'absolute'}}>
    <defs>
@@ -48,8 +49,8 @@ const Zahn4:React.FC<{lang:string,v:string}>=({lang,v})=>{
     <rect x={90} y={500} width={900} height={850} rx={24} fill="url(#zb)" stroke="#3b2414" strokeWidth={9}/>
     <rect x={108} y={518} width={864} height={814} rx={16} fill="url(#zp)"/>
     {/* Seil + Eimer */}
-    <line x1={rx} y1={last.y} x2={rx} y2={by} stroke="#d8c3a0" strokeWidth={8}/>
-    <g transform={`translate(${rx} ${by})`}><path d="M-34 -6 Q0 -40 34 -6" stroke="#5f6b77" strokeWidth={6} fill="none"/><path d="M-46 0 L46 0 L36 96 L-36 96Z" fill="#9aa7b3" stroke={N} strokeWidth={6}/><line x1={-42} y1={30} x2={42} y2={30} stroke="#5f6b77" strokeWidth={5}/></g>
+    {BK.map((b,bi)=><g key={'bk'+bi}><line x1={b.x} y1={b.y0} x2={b.x} y2={b.y} stroke="#d8c3a0" strokeWidth={8}/>
+    <g transform={`translate(${b.x} ${b.y})`}><path d="M-34 -6 Q0 -40 34 -6" stroke="#5f6b77" strokeWidth={6} fill="none"/><path d="M-46 0 L46 0 L36 96 L-36 96Z" fill="#9aa7b3" stroke={N} strokeWidth={6}/><line x1={-42} y1={30} x2={42} y2={30} stroke="#5f6b77" strokeWidth={5}/>{b.l&&<text y={78} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={44} fill={N}>{b.l}</text>}</g></g>)}
     {V.g.map((g,i)=><g key={i} transform={`translate(${g.x} ${g.y}) rotate(${ang(g)+i*7})`} filter="url(#zds)"><path d={gearPath(g.r)} fill={`url(#zg${i})`} stroke="#1e1712" strokeWidth={6} strokeLinejoin="round"/><circle r={g.r*.6} fill="none" stroke="#1e1712" strokeWidth={4} opacity={.5}/>{[0,1,2,3,4,5].map(k=><circle key={k} cx={Math.cos(k*Math.PI/3)*g.r*.4} cy={Math.sin(k*Math.PI/3)*g.r*.4} r={g.r*.09} fill="#1e1712" opacity={.5}/>)}</g>)}
     {BL.map(([ia,ib,cr],bi)=>{const A=V.g[ia],B=V.g[ib];const rr=48;const hl=t>=s(2)&&t<e(2)+.5||t>=s(6)&&t<e(6);return <g key={'belt'+bi}>
       {[A,B].map((q,k)=><circle key={k} cx={q.x} cy={q.y} r={rr} fill="#5f6b77" stroke={N} strokeWidth={6}/>)}
@@ -60,13 +61,13 @@ const Zahn4:React.FC<{lang:string,v:string}>=({lang,v})=>{
     {V.g.map((g,i)=><g key={'h'+i}><circle cx={g.x} cy={g.y} r={36} fill="url(#zbr)" stroke="#1e1712" strokeWidth={5}/><text x={g.x} y={g.y+15} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={44} fill={N}>{i+1}</text></g>)}
     {t>=s(1)&&t<s(4)&&arrow(V.g[0].x,V.g[0].y-V.g[0].r-40,V.g[0].d>0,PB(t,s(1),.3))}
     {V.g.map((g,i)=>t>=aAt(i)&&<g key={'a'+i}>{arrow(g.x,g.y-Math.max(g.r*.62,58),g.d>0,PB(t,aAt(i),.3)*.95)}</g>)}
-    {t>=s(8)&&<g transform={`translate(${V.arrowB?rx-85:V.left?rx-60:rx+60} ${V.arrowB?by+40:last.y+20}) scale(${PB(t,s(8),.3)})`}><path d={V.down?'M0 -50 L0 40 M-26 14 L0 44 L26 14':'M0 50 L0 -40 M-26 -14 L0 -44 L26 -14'} stroke={Y} strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round"/></g>}
+    {t>=s(8)&&(V.bk?BK.map((b,bi)=><g key={'ar'+bi} transform={`translate(${b.left?b.x-75:b.x+75} ${b.y+40}) scale(${PB(t,s(8),.3)})`}><path d={b.down?'M0 -50 L0 40 M-26 14 L0 44 L26 14':'M0 50 L0 -40 M-26 -14 L0 -44 L26 -14'} stroke={Y} strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round"/></g>):<g transform={`translate(${V.arrowB?rx-85:V.left?rx-60:rx+60} ${V.arrowB?by+40:last.y+20}) scale(${PB(t,s(8),.3)})`}><path d={V.down?'M0 -50 L0 40 M-26 14 L0 44 L26 14':'M0 50 L0 -40 M-26 -14 L0 -44 L26 -14'} stroke={Y} strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round"/></g>)}
    </g>
    {vign}
-   {cards(t,S,{0:X.q,1:V.g[0].d>0?X.r1:X.r1c,3:X.com,4:X.up},[0])}
+   {cards(t,S,{0:V.bk?X.q2:X.q,1:V.g[0].d>0?X.r1:X.r1c,3:V.bk?X.com2:X.com,4:X.up},[0])}
    {t>=gap[0]&&t<gap[1]+.2&&<g transform={`translate(540 300) scale(${PB(t,gap[0],.3)})`}><circle r={92} fill="#fff" stroke={N} strokeWidth={8}/><circle r={78} fill="none" stroke={R} strokeWidth={12} strokeDasharray={`${2*Math.PI*78*cl((gap[1]-t)/(gap[1]-gap[0]))} 999`} transform="rotate(-90)"/><text y={38} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={104} fill={N}>{tl}</text></g>}
    {stamp(t,sol,1.0,X.sol)}
-   {stamp(t,s(9),Math.max(1.6,s(10)-s(9)+.2),X.ans[V.down?0:1],620,110)}
+   {stamp(t,s(9),Math.max(1.6,s(10)-s(9)+.2),V.bk?`${X.bk} ${(V.bk.find(b=>!b.down)||{l:'?'}).l}!`:X.ans[V.down?0:1],620,110)}
    {t>=s(11)-.1&&<g transform={`translate(540 300) scale(${PB(t,s(11)-.1,.3)})`}><rect x={-330} y={-60} width={660} height={120} rx={60} fill="#e63946" stroke="#fff" strokeWidth={7}/><text y={20} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={X.save.length>16?46:54} fill="#fff">{X.save}</text></g>}
    {flash(t,sol)}
   </svg>
