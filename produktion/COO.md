@@ -677,3 +677,11 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Fehler: 11.1. „1=5“ und 13.1. „Unendliches Hotel“ haben noch den Gewinnspiel-Satz im Abspann (Gewinnspiel endet 17.12.) → nach Freigabe neuer Abspann austauschen.
 - Schwachpunkt: 32 Split-Brain-Videos mit identischem Sprechtext (24.1.–3.3. nur Split Brain, jeden 2. Tag), dazu 7 Zahnrad-Videos im Wechsel 11.–23.1. → zu eintönig, Reused-Content-Risiko. Empfehlung: max. 1–2 Split Brain/Woche, Rest nach ElevenLabs-Reset (25.12.) durch neue Rätsel ersetzen.
 - 22 unterschiedliche Videos an Diyar geschickt.
+
+## 12.12. 16:20–17:00 – Diyar-Feedback Teil 5 + Abstand
+- REGEL (Diyar): Ähnliche Formate mit Abstand planen – Split Brain und Zahnrad je höchstens alle 4 Tage (Glas/Veränderung ebenso ≥4 Tage). „5 Prüfungen“-Format weiter mit neuen Rätseln, Emoji-Challenge („Kommentar-Button gedrückt halten → Emoji“, ohne vorgegebene Emojis) immer als PRÜFUNG 1. Countdown 3-2-1 schnell (produktion/audio/cdfast.py), Lösung darf vor dem Countdown nicht sichtbar sein, keine Hinweistexte, die die Antwort verraten (kein „Ich heiße“).
+- Teil 5 v3 (Pruef7.tsx, Ordner /home/claude/pf7): Emoji zuerst, 8 gleichfarbige Seile, Fragezeichen statt Namensschild, Zahnrad im Zahn4-Look. QC glitch 0, Audio 0, cut_scan OK, ASR ok (medium). 27.12. ersetzt: KZ 465319472 (Abspann b) · RT 465319520 · ES 465319562 · PT 465319608, cmp 4/4 SAME.
+- Abspann b (ohne Gewinnspiel) existierte schon: „1=5“ KZ 11.1. ersetzt (465320013, cmp SAME). „Unendliches Hotel“ KZ 13.1. (465033956): Austausch vom Auto-Modus blockiert → Diyar gefragt; Datei knobelzeit/kurzabspann/KZ_neu_HotelUnendlich_b.mp4.
+- ABSTAND-UMPLANUNG (Plan in produktion/abstand_moves_1212.jsonl): SB jede 2. Folge nach hinten (30.12→7.3, 3.1→11.3, 7.1→15.3, 12.1→19.3, 16.1→23.3, 20.1→27.3, 24.1→31.3, 28.1→4.4, 1.2→8.4, 5.2→12.4, 9.2→16.4, 13.2→20.4, 17.2→24.4, 21.2→28.4, 25.2→2.5, 1.3→6.5), Zahnrad 11.1→25.1, 15.1→29.1, 19.1→2.2, 23.1→6.2 (gleiche Uhrzeit).
+  ERLEDIGT: KZ bis einschl. 24.1. (SB 30.12/3.1/7.1/12.1/16.1/20.1/24.1, Zahnrad 11./15./19./23.1.).
+  OFFEN: RT/ES/PT/FR dieselben Schritte; KZ + alle SB ab 28.1.
