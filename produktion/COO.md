@@ -688,3 +688,12 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 12.12. 17:30 YOUTUBE-BEFUND (Metricool, Aufrufe/Tag bis 9.12., Abos aktuell): DE stabil 1,7–4,5k/Tag, Abos 57→107 · FR neu 2,6–3,4k/Tag, Abos 0→30 · ES Hit 2.–5.12. (bis 8,2k/Tag) dann <100/Tag, Abos 91 stehen seit 10.12. · EN von 4k/Tag (20.11.) auf 20–60/Tag, Abos 27 stehen seit 3.12. · PT nie angelaufen (2–30/Tag, 3 Abos). Uploads technisch ok (RT 10./11.12. alle YT „Published“). Diyar „OK“ zum Plan:
   NÄCHSTE RUNDE: (1) Pro-Video-Auswertung YT für EN/ES/PT (welche Shorts bekommen Aufrufe), (2) Test: auf YT EN/ES/PT nur 1–2 Shorts/Tag mit stärksten Formaten (Veränderung, 5 Prüfungen, Emoji-Hook), TT/IG/FB bleiben 3/Tag, (3) Diyar prüft YouTube Studio EN/PT auf Einschränkungen.
   Hotel KZ 13.1. nach Diyar-OK ausgetauscht (465403857, Abspann b, cmp SAME).
+
+## 12.12. 18:25–20:00 – Research Rätselvideo-Playbook + 30 virale Videos (Diyar, Voice)
+- Doc: https://claude.ai/artifact/59L9W4MTiEcumYqy4XEJQK (Aufbau Sek. für Sek. als Diagramm, Hooks, Schnitt/Tempo, Grafik, 30 Videos, Änderungen, Quellen).
+- Daten: 70 YouTube-Suchen (Shorts-Filter, DE/EN/ES/PT/FR), ~1.700 Treffer, Stats über /shorts/ID-HTML, Frame0 + hq1–3 angesehen.
+- Schnellste Hits (Views/Tag): Zack Streichholz 694k, Door Verse „Welche Tür“ 505k, Monster-Bodyguard-Wahl 487k, VoxPop Fehler finden 422k, Zack Gestohlenes Geld 410k, A+A+A 378k.
+- NEUE PRODUKTIONSSTANDARDS ab Runde nach 25.12.: Frame-0-Check (Frage+Bild in Bild 1), Einsatz/Gefahr in jedem Rätsel, falsche Lösung zuerst mit rotem X, Safe-Zone-Overlay im Kontaktbogen (oben 250, unten 20 %, rechts 200), Bildwechsel ~2 s, Countdown 3 s, 0 s bis Lösung, Ziel 25–45 s, Loop Pflicht, Serien „Teil N“.
+- TESTFORMATE (je 1/Woche/Marke, nach 2 Wochen auswerten): Wahlfrage ohne Lösung, Ultrakurz 10–15 s, Figuren-Duell.
+- ERSTE NACHBAUTEN: Streichholz-Quadrat, 9 Punkte/4 Linien, T aus 4 Teilen, Ziegel oder Federn, Missionare & Kannibalen, Geburtstagswette.
+- Rechenrätsel bleiben draußen bis Diyar-Freigabe.
