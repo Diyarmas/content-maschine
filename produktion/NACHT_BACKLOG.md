@@ -46,3 +46,9 @@ Gesperrt: Königsberg-Sprachversionen (wartet auf Diyars OK), Buch-Spot (wartet 
 - ERGEBNIS Nacht 12.12. (01:00–04:30): Split Brain L9–L30 (22 neue Objekte, 3er-Turbo, 4er, 5er-Boss) + Zahnrad sechs/kreuz/links/riesen/doppel/zweikreuz (+ zweieimer, L31–34 in Arbeit) → je 5 Marken eingeplant, cmp SAME.
   OFFEN (nächste Runden, Priorität): (1) Ab 11.1. nur ~1 Post/Tag/Marke (SB jeden 2. Tag mittags, Zahnrad ungerade Tage abends bis 23.1.) → Morgen-/Mittag-/Abend-Slots mit ANDEREN Formaten füllen (kein SB/Zahnrad direkt hintereinander). (2) Ab 24.1. nur SB alle 2 Tage. (3) Zahnrad-Engine kann jetzt: belts[] (offen/gekreuzt), left, drop, arrowB, bk[] (mehrere Eimer, Frage „Welcher Eimer?“) → weitere Varianten billig (~1,4k Zeichen je 5 Sprachen).
 
+
+## Ideen aus Instinct-Scan 12.12. (eigene Umsetzung, nichts übernehmen) – für Plan ab 11.1.
+- Zwei Schilder/Türen, genau eins sagt die Wahrheit; eins behauptet „beide lügen“ → kann nicht wahr sein. Eigene Szene (z. B. Berghütte im Schnee), kurze Fallprüfung.
+- Löffel-Tausch (z. B. Kakao ↔ Milch): ist mehr Kakao in der Milch oder mehr Milch im Kakao? → gleich viel (gleiche Menge). Ohne Rechnung erklärbar, gute Kommentar-Spaltung.
+- Alltagsdetektiv mit Tatortwissen: Verdächtiger nennt ein Detail, das niemand ihm erzählt hat. Wiederkehrende Figur.
+- NICHT: Schnecke im Brunnen, Bruchketten, Münzsummen (Rechnen), Lösung im Kommentar (immer im Video).

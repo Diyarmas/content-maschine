@@ -656,3 +656,9 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 12.12. 08:47 TAGESRUNDE: Messung Metricool (alle Videos ab 01.11.): GESAMT 1.043.893 Views (+35.778 ggü. 11.12.) · IG 401.071 · FB 252.399 · TT 236.403 · YT 154.020. KZ 335.367 · ES 299.270 · RT 277.273 · PT 87.609 · FR 44.374. Follower 2.180 (+94): KZ 749 (TT 488 · IG 153 · YT 107 · FB 1), ES 988 (FB 817 · YT 91 · TT 48 · IG 32), PT 234 (TT 215), RT 144 (IG 70 · TT 39 · YT 27 · FB 8), FR 65 (FB 31 · YT 30). Rohdaten /home/claude/stats1212. 7-Tage-Schnitt (Veröffentlichungstag): DE 6k→14k/Tag, FR 0→6k, EN stabil ~10k, ES/PT fallen nach den Ausreißern (02./05.12.) zurück.
   Vorlauf: alle 5 Marken lückenlos 3/Tag bis 10.1. (Ziel 2 Tage weit übererfüllt), danach SB/Zahnrad 1/Tag bis 24.1., SB bis 3.3. Videos: Nachtproduktion 37 Videos (siehe oben), heute keine weiteren nötig. Kommentarrunde AUSGEFALLEN: Chrome-Erweiterung nicht verbunden, eingebauter Browser in dieser Sitzung nicht verfügbar.
 
+
+- 12.12. 09:30 INSTINCT-TAGESSCAN 11./12.12. ausgewertet (qualitativ, nur Tonspur). Eigene Prüfung der offenen Punkte an den Repo-Dateien:
+  - Uhr 15:15 v2: Grafik zeigt Stundenzeiger korrekt ein Stück hinter der 3 Richtung 4, Keil + „30° : 4 = 7,5°“ → ok.
+  - Goldenes Geschenk: Shuffle aus gs_seq.json nachsimuliert, Geschenk-ID 4 endet in Slot 7 = „NUMMER 8“ → Auflösung stimmt mit Bild überein.
+  - Seh-Tests 2 (heute Abend live): schwarzes Feld bei „Welches Tier?“ ist der gewollte „Nur Schwarz 😂“-Gag → ok.
+  - NEUE REGELN: (1) Detektiv-/Lügner-Rätsel: der entscheidende Hinweis muss beweisen (Tatortwissen, das nur der Täter haben kann), nicht nur verdächtig machen (Schwäche Papagei). (2) Lügner-Rätsel: Herleitung als kurze Fallprüfung auf dem Bildschirm („Wenn A → 2 Lügner ✗“), max. 3 Zeilen (Döner war umständlich). (3) Annahmen, die die Lösung braucht, kurz im Video nennen (z. B. „gleichmäßig angehoben“, „beliebig oft gefaltet“), damit Kommentare nicht zu Recht widersprechen.
