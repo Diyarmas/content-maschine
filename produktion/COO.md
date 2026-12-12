@@ -642,3 +642,7 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   · Neue SB-Objekte: Pylon (L15), Pilz (L16), Lampenschirm als 5er-„Boss-Level“ (L17), Krone (L18).
   · Zahnrad neu: „sechs“ (6 Räder, hoch), „kreuz“ (gekreuzter Riemen, runter), „links“ (Rad 1 gegen Uhrzeigersinn, Eimer links, hoch), „riesen“ (7 Räder mit Riesenrad als Ablenkung, runter). FIX: Zahn4 hatte nur 5 Farben → Rad 6/7 ohne Füllung; Farbpalette auf 7 erweitert, sechs DE/EN/ES/PT neu gerendert.
   · Nach 10.1. war der Plan komplett leer (alle 5 Marken) – Januar muss in den nächsten Produktionsrunden gefüllt werden (Ziel 3/Tag).
+  · Stand 02:45: Split Brain L15 Pylon 16.1. · L16 Pilz 18.1. · L17 Lampenschirm (5er Boss) 20.1. · L18 Krone 22.1. · L19 Pyramide 24.1. · L20 Rakete (5er) 26.1. · L21 Vogelhaus 28.1. · L22 Cupcake (3er Turbo) 30.1. · L23 Fass 1.2. · L25 Herz 5.2. – alle mittags (FR 19:00), 5 Marken, cmp SAME. Antworten (oben/unten): L15 1/3, L16 2/3, L17 1/3, L18 4/2, L19 2/3, L20 4/5, L21 4/2, L22 3/2, L23 1/2, L25 4/4.
+  · Zahnrad „Kreuzriemen“ 13.1. abends, „Linkshänger“ 15.1. abends (KZ 20 · RT 19 · ES 20 · PT 21 · FR 19), cmp SAME. Eigene Erst-Kommentare mit Fallen-Hinweis („Wer den gekreuzten Riemen übersieht …“).
+  · QC-Hinweis: ASR (Whisper) nie parallel zu 4 Renderern – 2× OOM-Kill (kreuz ES/PT, links ES neu gerendert). Kurze ASR-Ausschnitte erkennen „Eimer“ als „einmal“ (Kontextfehler, auch bei bereits ok geprüftem sechs) → nur Volltext-ASR werten.
+
