@@ -12,6 +12,7 @@ const LZ:any={
 };
 type Gr={x:number,y:number,r:number,d:number};
 const ZV:Record<string,{g:Gr[],belt?:[number,number],cross?:boolean,belts?:[number,number,boolean][],left?:boolean,drop?:number,arrowB?:boolean,down:boolean}>={
+ zweikreuz:{down:false,left:true,drop:230,belts:[[1,2,true],[2,3,true]],g:[{x:220,y:620,r:85,d:1},{x:295,y:750,r:80,d:-1},{x:560,y:640,r:75,d:1},{x:820,y:780,r:80,d:-1},{x:745,y:910,r:85,d:1}]},
  doppel:{down:true,drop:120,arrowB:true,belts:[[1,2,false],[3,4,true]],g:[{x:230,y:600,r:80,d:1},{x:307,y:716,r:75,d:-1},{x:610,y:650,r:80,d:-1},{x:610,y:800,r:85,d:1},{x:870,y:950,r:75,d:-1},{x:748,y:1020,r:80,d:1}]},
  links:{down:false,left:true,drop:250,g:[{x:787,y:737,r:124,d:-1},{x:666,y:898,r:98,d:1},{x:478,y:1015,r:143,d:-1},{x:290,y:875,r:111,d:1}]},
  riesen:{down:true,g:[{x:215,y:590,r:60,d:1},{x:278,y:674,r:60,d:-1},{x:461,y:788,r:170,d:1},{x:654,y:693,r:60,d:-1},{x:754,y:768,r:80,d:1},{x:778,y:886,r:55,d:-1},{x:847,y:978,r:75,d:1}]},
@@ -54,7 +55,7 @@ const Zahn4:React.FC<{lang:string,v:string}>=({lang,v})=>{
       {[A,B].map((q,k)=><circle key={k} cx={q.x} cy={q.y} r={rr} fill="#5f6b77" stroke={N} strokeWidth={6}/>)}
       {[-1,1].map(sg=>{const yb=cr?-sg:sg;return <g key={sg}><line x1={A.x} y1={A.y+sg*rr} x2={B.x} y2={B.y+yb*rr} stroke={hl?Y:'#2b2b2b'} strokeWidth={16}/>{run&&<line x1={A.x} y1={A.y+sg*rr} x2={B.x} y2={B.y+yb*rr} stroke="#777" strokeWidth={6} strokeDasharray="20 20" strokeDashoffset={sg*tau*90*A.d}/>}</g>;})}
       <path d={`M${A.x} ${A.y-rr} A${rr} ${rr} 0 0 0 ${A.x} ${A.y+rr}`} fill="none" stroke={hl?Y:'#2b2b2b'} strokeWidth={16}/><path d={`M${B.x} ${B.y-rr} A${rr} ${rr} 0 0 1 ${B.x} ${B.y+rr}`} fill="none" stroke={hl?Y:'#2b2b2b'} strokeWidth={16}/>
-      {hl&&<g transform={`translate(${(A.x+B.x)/2} ${Math.min(A.y,B.y)-rr-44})`}><rect x={cr?-190:-110} y={-30} width={cr?380:220} height={60} rx={16} fill={Y} stroke={N} strokeWidth={5}/><text y={14} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={cr?30:36} fill={N}>{cr?X.xbelt:X.belt}</text></g>}
+      {hl&&<g transform={`translate(${(A.x+B.x)/2} ${bi%2?Math.max(A.y,B.y)+rr+44:Math.min(A.y,B.y)-rr-44})`}><rect x={cr?-190:-110} y={-30} width={cr?380:220} height={60} rx={16} fill={Y} stroke={N} strokeWidth={5}/><text y={14} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={cr?30:36} fill={N}>{cr?X.xbelt:X.belt}</text></g>}
     </g>;})}
     {V.g.map((g,i)=><g key={'h'+i}><circle cx={g.x} cy={g.y} r={36} fill="url(#zbr)" stroke="#1e1712" strokeWidth={5}/><text x={g.x} y={g.y+15} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={44} fill={N}>{i+1}</text></g>)}
     {t>=s(1)&&t<s(4)&&arrow(V.g[0].x,V.g[0].y-V.g[0].r-40,V.g[0].d>0,PB(t,s(1),.3))}
