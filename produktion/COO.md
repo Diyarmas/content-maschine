@@ -671,3 +671,9 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   OFFEN/HINWEIS: (1) Abspann b sagt „Kommentier ‚Buch‘, um 1 von 5 zu gewinnen“ – alle KZ-Posts nach 17.12. haben damit einen veralteten Gewinnspiel-Satz → neue Abspann-Version ohne Gewinnspiel nötig, erst Diyar zeigen. (2) Missionare & Kannibalen + Aufzug-Neuauflage nach Credit-Reset 25.12. (3) ElevenLabs danach ~10k Zeichen übrig.
 - 12.12. Routine „Buch-Grammatikrunde 2 ES“: nicht ausgeführt – ES Taschenbuch v3 wurde am 10.12. von Diyar veröffentlicht (in Prüfung), ein Neubau würde vom hochgeladenen Stand abweichen; Runde 1 (09.12.) fand 0 Fehler.
 - Kommentarrunde 12.12. 15:20–15:45 (eingebauter Browser, alle 5 Inboxen neu geladen, je bis zu 90 s Ladezeit, Filter FB/IG/YT einzeln geprüft): KZ 11 (YT Geschenk 8, 1× falsch 9 korrigiert, Krokodil-Lösung erklärt), RT 15 (FB Teekanne, Brücke Owen→Max korrigiert, Krokodil teilweise richtig ergänzt, IG Kekse C5, Bild A), ES 0 neu, PT 2 (Brücke Max/Tim/Brandt/Lena), FR 1 (ton prénom). = 29. Keine Verweise auf kommende Videos.
+
+## 12.12. 16:30 – Review Plan ab 26.12. (KZ, 53 Videos, Metricool-Dateien geladen)
+- Technik: Ton-Decode 53/53 OK, Kontaktbögen ohne Grafikfehler, ASR ohne Versprecher; Lösungen stichprobengeprüft (28 Tage=12, Quadrate=14, 1=5→5=1).
+- Fehler: 11.1. „1=5“ und 13.1. „Unendliches Hotel“ haben noch den Gewinnspiel-Satz im Abspann (Gewinnspiel endet 17.12.) → nach Freigabe neuer Abspann austauschen.
+- Schwachpunkt: 32 Split-Brain-Videos mit identischem Sprechtext (24.1.–3.3. nur Split Brain, jeden 2. Tag), dazu 7 Zahnrad-Videos im Wechsel 11.–23.1. → zu eintönig, Reused-Content-Risiko. Empfehlung: max. 1–2 Split Brain/Woche, Rest nach ElevenLabs-Reset (25.12.) durch neue Rätsel ersetzen.
+- 22 unterschiedliche Videos an Diyar geschickt.
