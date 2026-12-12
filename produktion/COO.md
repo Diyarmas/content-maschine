@@ -652,4 +652,5 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
     Neu vertont: zweieimer PT (erste Version verschluckte „Cada“ und „balde“ – laut Alignment 0 ms), links DE/ES testweise neu (ASR-Ausreißer waren Erkennungsfehler, Original behalten).
     Credits 183.628/197.197 (Reset 25.12.).
     LÜCKE: ab 11.1. nur 1 Post/Tag/Marke (SB/Zahnrad abwechselnd bis 24.1.), danach SB nur jeden 2. Tag bis 23.2. → nächste Produktionsrunden müssen Morgen-/Mittag-/Abend-Slots mit anderen Formaten füllen.
+  · 04:15 Nachtrag: Split Brain L35 Pinguin 25.2. · L36 Kaktus 27.2. · L37 Glas (5er) 1.3. · L38 Tresor 3.3. (Antworten 4/4, 4/4, 1/2, 3/3), cmp 20/20 SAME. Gesamt Nacht: 37 neue Videos × 5 = 185 Posts (+5 ersetzt L8). Split Brain jetzt durchgeplant bis 3.3.
 
