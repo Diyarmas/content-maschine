@@ -11,7 +11,8 @@ const LZ:any={
  fr:{q:['IL MONTE OU','IL DESCEND ?'],r1:["L'ENGRENAGE 1 TOURNE",'DANS LE SENS HORAIRE'],com:['MONTE OU DESCEND ?','EN COMMENTAIRE !'],up:['TEMPS ÉCOULÉ !'],sol:'SOLUTION',ans:['IL DESCEND !','IL MONTE !'],save:'ENREGISTRE-LA !',r1c:["L'ENGRENAGE 1 TOURNE",'DANS LE SENS ANTIHORAIRE'],belt:'COURROIE',xbelt:'COURROIE CROISÉE'},
 };
 type Gr={x:number,y:number,r:number,d:number};
-const ZV:Record<string,{g:Gr[],belt?:[number,number],cross?:boolean,left?:boolean,drop?:number,down:boolean}>={
+const ZV:Record<string,{g:Gr[],belt?:[number,number],cross?:boolean,belts?:[number,number,boolean][],left?:boolean,drop?:number,arrowB?:boolean,down:boolean}>={
+ doppel:{down:true,drop:120,arrowB:true,belts:[[1,2,false],[3,4,true]],g:[{x:230,y:600,r:80,d:1},{x:307,y:716,r:75,d:-1},{x:610,y:650,r:80,d:-1},{x:610,y:800,r:85,d:1},{x:870,y:950,r:75,d:-1},{x:748,y:1020,r:80,d:1}]},
  links:{down:false,left:true,drop:250,g:[{x:787,y:737,r:124,d:-1},{x:666,y:898,r:98,d:1},{x:478,y:1015,r:143,d:-1},{x:290,y:875,r:111,d:1}]},
  riesen:{down:true,g:[{x:215,y:590,r:60,d:1},{x:278,y:674,r:60,d:-1},{x:461,y:788,r:170,d:1},{x:654,y:693,r:60,d:-1},{x:754,y:768,r:80,d:1},{x:778,y:886,r:55,d:-1},{x:847,y:978,r:75,d:1}]},
  sechs:{down:false,g:[{x:290,y:780,r:80,d:1},{x:393,y:867,r:70,d:-1},{x:537,y:814,r:100,d:1},{x:611,y:943,r:65,d:-1},{x:746,y:907,r:90,d:1},{x:796,y:1044,r:72,d:-1}]},
@@ -28,7 +29,7 @@ const Zahn4:React.FC<{lang:string,v:string}>=({lang,v})=>{
  const ang=(g:Gr)=>g.d*tau*45*r0/g.r;
  const last=V.g[V.g.length-1];const rx=V.left?last.x-last.r*.9:last.x+last.r*.9;const by=last.y+(V.drop||150)+(V.down?1:-1)*Math.min(100,tau*28);
  const tl=Math.max(0,Math.min(Math.round(gap[1]-gap[0]),Math.ceil(gap[1]-t-1e-6)));
- const nA=V.g.length;const aAt=(k:number)=>s(7)+k*Math.max(.5,(e(7)-s(7))/nA);
+ const nA=V.g.length;const BL:[number,number,boolean][]=V.belts??(V.belt?[[V.belt[0],V.belt[1],!!V.cross]]:[]);const aAt=(k:number)=>s(7)+k*Math.max(.5,(e(7)-s(7))/nA);
  return <AbsoluteFill style={{background:'#2e2a27'}}>
   <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position:'absolute'}}>
    <defs>
@@ -49,16 +50,16 @@ const Zahn4:React.FC<{lang:string,v:string}>=({lang,v})=>{
     <line x1={rx} y1={last.y} x2={rx} y2={by} stroke="#d8c3a0" strokeWidth={8}/>
     <g transform={`translate(${rx} ${by})`}><path d="M-34 -6 Q0 -40 34 -6" stroke="#5f6b77" strokeWidth={6} fill="none"/><path d="M-46 0 L46 0 L36 96 L-36 96Z" fill="#9aa7b3" stroke={N} strokeWidth={6}/><line x1={-42} y1={30} x2={42} y2={30} stroke="#5f6b77" strokeWidth={5}/></g>
     {V.g.map((g,i)=><g key={i} transform={`translate(${g.x} ${g.y}) rotate(${ang(g)+i*7})`} filter="url(#zds)"><path d={gearPath(g.r)} fill={`url(#zg${i})`} stroke="#1e1712" strokeWidth={6} strokeLinejoin="round"/><circle r={g.r*.6} fill="none" stroke="#1e1712" strokeWidth={4} opacity={.5}/>{[0,1,2,3,4,5].map(k=><circle key={k} cx={Math.cos(k*Math.PI/3)*g.r*.4} cy={Math.sin(k*Math.PI/3)*g.r*.4} r={g.r*.09} fill="#1e1712" opacity={.5}/>)}</g>)}
-    {V.belt&&(()=>{const A=V.g[V.belt[0]],B=V.g[V.belt[1]];const rr=48;const hl=t>=s(2)&&t<e(2)+.5||t>=s(6)&&t<e(6);return <g>
+    {BL.map(([ia,ib,cr],bi)=>{const A=V.g[ia],B=V.g[ib];const rr=48;const hl=t>=s(2)&&t<e(2)+.5||t>=s(6)&&t<e(6);return <g key={'belt'+bi}>
       {[A,B].map((q,k)=><circle key={k} cx={q.x} cy={q.y} r={rr} fill="#5f6b77" stroke={N} strokeWidth={6}/>)}
-      {[-1,1].map(sg=>{const yb=V.cross?-sg:sg;return <g key={sg}><line x1={A.x} y1={A.y+sg*rr} x2={B.x} y2={B.y+yb*rr} stroke={hl?Y:'#2b2b2b'} strokeWidth={16}/>{run&&<line x1={A.x} y1={A.y+sg*rr} x2={B.x} y2={B.y+yb*rr} stroke="#777" strokeWidth={6} strokeDasharray="20 20" strokeDashoffset={sg*tau*90*A.d}/>}</g>;})}
+      {[-1,1].map(sg=>{const yb=cr?-sg:sg;return <g key={sg}><line x1={A.x} y1={A.y+sg*rr} x2={B.x} y2={B.y+yb*rr} stroke={hl?Y:'#2b2b2b'} strokeWidth={16}/>{run&&<line x1={A.x} y1={A.y+sg*rr} x2={B.x} y2={B.y+yb*rr} stroke="#777" strokeWidth={6} strokeDasharray="20 20" strokeDashoffset={sg*tau*90*A.d}/>}</g>;})}
       <path d={`M${A.x} ${A.y-rr} A${rr} ${rr} 0 0 0 ${A.x} ${A.y+rr}`} fill="none" stroke={hl?Y:'#2b2b2b'} strokeWidth={16}/><path d={`M${B.x} ${B.y-rr} A${rr} ${rr} 0 0 1 ${B.x} ${B.y+rr}`} fill="none" stroke={hl?Y:'#2b2b2b'} strokeWidth={16}/>
-      {hl&&<g transform={`translate(${(A.x+B.x)/2} ${A.y-rr-44})`}><rect x={V.cross?-190:-110} y={-30} width={V.cross?380:220} height={60} rx={16} fill={Y} stroke={N} strokeWidth={5}/><text y={14} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={V.cross?30:36} fill={N}>{V.cross?X.xbelt:X.belt}</text></g>}
-    </g>;})()}
+      {hl&&<g transform={`translate(${(A.x+B.x)/2} ${Math.min(A.y,B.y)-rr-44})`}><rect x={cr?-190:-110} y={-30} width={cr?380:220} height={60} rx={16} fill={Y} stroke={N} strokeWidth={5}/><text y={14} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={cr?30:36} fill={N}>{cr?X.xbelt:X.belt}</text></g>}
+    </g>;})}
     {V.g.map((g,i)=><g key={'h'+i}><circle cx={g.x} cy={g.y} r={36} fill="url(#zbr)" stroke="#1e1712" strokeWidth={5}/><text x={g.x} y={g.y+15} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={44} fill={N}>{i+1}</text></g>)}
     {t>=s(1)&&t<s(4)&&arrow(V.g[0].x,V.g[0].y-V.g[0].r-40,V.g[0].d>0,PB(t,s(1),.3))}
     {V.g.map((g,i)=>t>=aAt(i)&&<g key={'a'+i}>{arrow(g.x,g.y-Math.max(g.r*.62,58),g.d>0,PB(t,aAt(i),.3)*.95)}</g>)}
-    {t>=s(8)&&<g transform={`translate(${V.left?rx-60:rx+60} ${last.y+20}) scale(${PB(t,s(8),.3)})`}><path d={V.down?'M0 -50 L0 40 M-26 14 L0 44 L26 14':'M0 50 L0 -40 M-26 -14 L0 -44 L26 -14'} stroke={Y} strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round"/></g>}
+    {t>=s(8)&&<g transform={`translate(${V.arrowB?rx-85:V.left?rx-60:rx+60} ${V.arrowB?by+40:last.y+20}) scale(${PB(t,s(8),.3)})`}><path d={V.down?'M0 -50 L0 40 M-26 14 L0 44 L26 14':'M0 50 L0 -40 M-26 -14 L0 -44 L26 -14'} stroke={Y} strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round"/></g>}
    </g>
    {vign}
    {cards(t,S,{0:X.q,1:V.g[0].d>0?X.r1:X.r1c,3:X.com,4:X.up},[0])}
