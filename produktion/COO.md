@@ -712,3 +712,6 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 ## 12.12. ~23:15 Kommentarrunde (Metricool-Inbox, alle 5 Marken, FB/IG/YT)
 - 23 Antworten: KZ 3 (YT: Sehtest "Oben" x2, Brücke "Tim" → Max erklärt), RT 11 (FB Teekanne/Brücke, IG Teekanne; Marley "schon gesehen" → Zähl-Challenge), ES 6 (Brücke inkl. 2 Erklärungen, Krokodil-Schlange, Natacha "Uhr" → Kissen), PT 1 (Brücke Reihenfolge rückwärts), FR 2 (YT).
 - Keine Hinweise auf kommende Videos, Buch nur DE (hier nicht nötig). KZ-FB und FR-FB zeigen in der Inbox keine neuen Threads.
+
+## 12.12. 23:55 A/B-Tests freigegeben (Diyar: „Passt“)
+- Ab nächster Produktionsrunde: Tests 1 (Länge), 2 (Stimme ja/nein), 3 (Countdown), 6 (CTA) aus produktion/AB_TESTS.md einplanen, ohne neue ElevenLabs-Zeichen. Auswertung jeden Sonntag im Wochen-Review.
