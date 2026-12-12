@@ -143,6 +143,6 @@ export const Pruef7:React.FC<{lang:string;cap?:boolean;p2?:boolean}>=({lang,cap,
   {cap&&<Caps W={X.W} t={t}/>}
  </AbsoluteFill>;
 };
-export const Pruef7DE:React.FC=()=><Pruef7 lang="de"/>; export const Pruef7DEp2:React.FC=()=><Pruef7 lang="de" p2/>; export const Pruef7EN:React.FC=()=><Pruef7 lang="en"/>;
-export const Pruef7ES:React.FC=()=><Pruef7 lang="es"/>; export const Pruef7PT:React.FC=()=><Pruef7 lang="pt"/>;
+export const Pruef7DE:React.FC=()=><Pruef7 lang="de" p2/>; export const Pruef7DEp2:React.FC=()=><Pruef7 lang="de" p2/>; export const Pruef7EN:React.FC=()=><Pruef7 lang="en" p2/>;
+export const Pruef7ES:React.FC=()=><Pruef7 lang="es" p2/>; export const Pruef7PT:React.FC=()=><Pruef7 lang="pt" p2/>;
 

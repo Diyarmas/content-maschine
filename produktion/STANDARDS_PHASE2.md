@@ -38,6 +38,7 @@ Standbild-Bewertung mit Punkten. Unter Zielwert = nachbessern, nicht einplanen.
 - Große Momente: geschichtete Effekte (tief + mittel + hoch), nicht ein einzelner Sound.
 - Ein Sound-Stil pro Marke; Effekt 0–3 Frames vor dem Wort.
 - Musik 8–10 dB unter der Stimme, Mittenbereich für die Stimme frei.
+- Stimme NIE zusätzlich time-stretchen (atempo/cdfast-Beschleunigung klang am 12.12. nach Echo + Zeitlupe, Diyar-Feedback). Tempo nur über Pausen kürzen: `produktion/audio/gapfit.py IN OUT 0.2 0.35`.
 - Master: −14 bis −15 LUFS integriert, LRA ≤ 5 LU, True Peak ≤ −1,0 dBTP, ≤ 1 Stille-Lücke > 0,4 s.
 
 ## QC (zusätzlich zur bisherigen Kette glitch_scan / Kontaktbogen / Audio-Decode / ASR / cut_scan / cmp)
