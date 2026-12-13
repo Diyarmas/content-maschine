@@ -78,3 +78,8 @@
 
 ## 05.12. Signal „Kinder lösen das in 5 Sekunden“
 - Parkplatz-Rätsel (Umdrehen) in ES/PT stark (ES 6,5k in 4 h), DE/EN schwach. Hypothese: ES/PT-Publikum liebt schnelle Visual-Tricks mit „Kinder vs. Erwachsene“-Hook. Nächste: Bus-Richtung (ES/PT/FR), weitere 5-Sek.-Visualtricks nur für ES/PT/FR priorisieren; DE/EN lieber Paradoxe/Selbsttests.
+
+## 13.12. Diyar-Erkenntnis (bestätigt durch Fisch-Hit)
+- Die Videos, die Diyar als virale Vorlage schickt (Fisch „Where is your fish“, 5 Prüfungen/PT-Hit), sind unsere viralsten. → Viral-Research (YouTube Shorts, IG Reels, TikTok nach Views) ist der wichtigste Hebel, nicht eigene Rätselideen.
+- Kürzere Videos laufen allgemein besser (Fisch 34 s). → Standard ab jetzt 20–40 s, Hook in Sekunde 1, Auflösung im selben Video; lange Story-Rätsel nur noch als Ausnahme/A-B-Test.
+- Regel: Jede Produktionsrunde mindestens die Hälfte der Videos = eigene Neuauflage einer nachweislich viralen Mechanik (eigener Look, eigene Figuren, keine Kopie), Research vor jeder Runde, Quelle + Views im COO-Log notieren.
