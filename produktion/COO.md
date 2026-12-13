@@ -729,3 +729,11 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 ### 13.12. ~11:45 – A+ ES (Amazon.es)
 - Basic A+ „Hora de Acertijos Vistazo al libro“ (ES Spanisch) als Entwurf gespeichert: 4× Standard-Bildheader, nur Bild (es/aplus1–4), spanische Alt-Texte, wie DE. ASIN B0HV2Q7127 (übergeordnete ASIN) angewendet. Einreichen wartet auf Diyars OK.
 - 13.12. 12:06: A+ ES nach OK von Diyar zur Genehmigung eingereicht (Prüfung bis 7 Werktage).
+
+### 13.12. 12:15–13:00 – Spanisches Buch: Werbung (Diyar-OK)
+- KDP-Status: ES eBook B0HV2Q7127 + Taschenbuch B0HVWYJ4N8 (seit 13.12.) LIVE. EN eBook seit 3.12. GESPERRT (Urheberrechts-Hinweis, KDP-Mail an web.de – Diyar muss sie lesen/weiterleiten). Nächste Buchsprache (COO): Französisch (Dateien fertig).
+- Facebook HdA: Bio + Link „📚 Libro Hora de Acertijos en Amazon“ (amazon.es/dp/B0HVWYJ4N8). Kommentar als Seite unter viralem Reel 1170356105530624 (Veränderung/Kissen, 215k Aufrufe) mit Buch-Link (Reels: kein Anpinnen möglich). YouTube HdA: Beschreibung + Link „📚 Libro en Amazon“ veröffentlicht. Instagram: Link nur per App → Diyar.
+- ES-Kurzabspann (Diyar-OK 12:26): produktion/skripte/buchabspann/append_es.sh <in> <out> (Overlay /home/claude/outro_s_ES.mov aus remotion/src/BookOutroES.tsx, Stimme es/voice_es.wav 4,6 s „Hay acertijos como este en el libro Hora de Acertijos. ¡Ya en Amazon! Enlace en la descripción.“). ES-Cover: remotion/public/book_es/front.png.
+- Rollout-Pipeline /home/claude/esroll (lib.py payload: Amazon-Zeile vor Hashtags, TikTok commercialContentOwnBrand, KI-Flags; build.sh; ready.sh; cmpm.sh). Dateien horadeacertijos/libro/ES_<uuid>.mp4. 98 ES-Posts (13.12.–31.3.) – Stand 13:00: 19 umgestellt, alle cmp SAME.
+- Werbespot ES: horadeacertijos/HoraDeAcertijos_Libro_Spot_ES.mp4 (BookPromo.tsx lang es, promo_es_root.tsx, Stimme /home/claude/esab/promo2). Wartet auf Diyars OK (Vorschlag: 14.12. 12:00 alle 4 Kanäle).
+- Regel ab jetzt: Buch-Hinweis in Kommentarrunden auch auf Spanisch (ab und zu, ~1/3, nur bei passenden Antworten).
