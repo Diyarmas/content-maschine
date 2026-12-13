@@ -725,3 +725,6 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Kommentarrunde: letzte am 12.12. 23:15 (23 Antworten), nächste in der Mittagsrunde.
 - 13.12. 09:28 Diyar: Zahlensuche auf drehenden Ringen als KONZENTRATIONSTEST freigegeben (gilt nicht als Suchrätsel). Pilot ohne Sprecher (0 Credits), A/B kurz vs. lang, eigener Look, 5 Sprachen nur Texttausch.
 - 13.12. 10:15–10:45 Kommentarrunde (eingebauter Browser, Metricool-Inbox): KZ 0 neu (kein „Buch“-Kommentar auf FB/IG/YT), RT 9 (Teekanne, Abt/Tenzin, Glas 5, goldenes Geschenk 8, Türchen 24 = Max, Brücke-Reihenfolge), ES 1, PT 2 (3 Fangfragen), FR 10 (Split Brain v2 = oben 3, unten 2). = 22. Keine Verweise auf kommende Videos.
+
+### 13.12. ~11:45 – A+ ES (Amazon.es)
+- Basic A+ „Hora de Acertijos Vistazo al libro“ (ES Spanisch) als Entwurf gespeichert: 4× Standard-Bildheader, nur Bild (es/aplus1–4), spanische Alt-Texte, wie DE. ASIN B0HV2Q7127 (übergeordnete ASIN) angewendet. Einreichen wartet auf Diyars OK.
