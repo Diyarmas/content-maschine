@@ -728,3 +728,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 
 ### 13.12. ~11:45 – A+ ES (Amazon.es)
 - Basic A+ „Hora de Acertijos Vistazo al libro“ (ES Spanisch) als Entwurf gespeichert: 4× Standard-Bildheader, nur Bild (es/aplus1–4), spanische Alt-Texte, wie DE. ASIN B0HV2Q7127 (übergeordnete ASIN) angewendet. Einreichen wartet auf Diyars OK.
+- 13.12. 12:06: A+ ES nach OK von Diyar zur Genehmigung eingereicht (Prüfung bis 7 Werktage).
