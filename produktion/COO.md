@@ -716,3 +716,10 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 ## 12.12. 23:55 A/B-Tests freigegeben (Diyar: „Passt“)
 - Ab nächster Produktionsrunde: Tests 1 (Länge), 2 (Stimme ja/nein), 3 (Countdown), 6 (CTA) aus produktion/AB_TESTS.md einplanen, ohne neue ElevenLabs-Zeichen. Auswertung jeden Sonntag im Wochen-Review.
 - 13.12. 01:10 Geplante Aufgabe „KDP-Upload ES“ ausgelöst → wie vermerkt überholt, NICHTS hochgeladen. Stand laut Log: ES-eBook live (B0HV2Q7127), ES-Taschenbuch v3 seit 10.12. von Diyar eingereicht („Wird geprüft“). Live-Nachkontrolle in der nächsten Tagesrunde (KDP geht nur über Chrome-Erweiterung).
+
+## 13.12. 08:50 COO-Tagesrunde (Routine)
+- Vorlauf: alle 5 Marken bis 24.12. lückenlos 3/Tag (FR 2). Ab 26.12. Lücken (u. a. 26./27./29.12. morgens/abends), Januar dünn (1–2/Tag) → nach ElevenLabs-Reset 25.12. füllen. ElevenLabs: 7.944 Zeichen übrig.
+- ABSTAND-FIX (20 Verschiebungen, nichts gelöscht): Split Brain L2 lag 15.12. morgens direkt nach L7 (14.12. abends) → KZ: L2 auf 17.12. 07:30 ⇄ Konzertkarten auf 15.12. (beide vor Gewinnspiel-Ende, Caption-Block bleibt gültig); RT/ES/PT: L2 auf 18.12. morgens ⇄ Brücke (Ruby/Carla/Rita) auf 15.12.; FR: L2 19.12. → 17.12. ⇄ T-Shirt auf 19.12. „Veränderung“ 24.+25.12. direkt hintereinander → Weihnachtszimmer auf 26.12. abends ⇄ Glas auf 25.12. abends (alle 5 Marken).
+- Abstand jetzt: Split Brain ≥2,5 Tage (meist 3–4), Veränderung ≥2 Tage (Top-Format), Glas/Zahnrad ≥4 Tage. Noch offen: KZ/RT/ES/PT Veränderung 18.12. abends → 20.12. mittags (1,75 Tage).
+- Drafts im Plan (alte Versionen, z. B. Schatz, Bär, Wolf/Ziege/Kohl, 45 Min): bleiben Entwürfe, werden NICHT veröffentlicht (Duplikate der neuen Fassungen).
+- Kommentarrunde: letzte am 12.12. 23:15 (23 Antworten), nächste in der Mittagsrunde.
