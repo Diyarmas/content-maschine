@@ -21,5 +21,11 @@
 | 9 | Caption | Frage | Zahl/Prozent | nein | geplant |
 | 10 | Uhrzeit | Slot A | Slot B, gleicher Inhalt | nein | geplant |
 
+## Start KW 51 (in den neuen Wochenplan eingebaut, Diyar 13.12. 17:43)
+- Läuft parallel im normalen Plan, keine Extra-Slots: max. 2 Tests gleichzeitig.
+- KW 51: Test 1 Länge (Hinschau-Reihe: Fisch-Variante als 25-s-Schnitt vs. 40-s-Version, A/B über Sprachen, Folgewoche getauscht) + Test 6 CTA (Caption/erster Kommentar: „Nummer kommentieren“ vs. Emoji-Challenge).
+- KW 52: Test 3 Countdown + Test 10 Uhrzeit. Ab 26.12. (Credits): Test 4 Hook, Test 5 Loop-Ende.
+- Auswertung jeden Sonntag im Wochen-Review (48-h-Views, Kommentare/1.000 Views, Retention).
+
 ## Ergebnisse
 (noch keine)
