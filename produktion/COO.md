@@ -715,3 +715,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 
 ## 12.12. 23:55 A/B-Tests freigegeben (Diyar: „Passt“)
 - Ab nächster Produktionsrunde: Tests 1 (Länge), 2 (Stimme ja/nein), 3 (Countdown), 6 (CTA) aus produktion/AB_TESTS.md einplanen, ohne neue ElevenLabs-Zeichen. Auswertung jeden Sonntag im Wochen-Review.
+- 13.12. 01:10 Geplante Aufgabe „KDP-Upload ES“ ausgelöst → wie vermerkt überholt, NICHTS hochgeladen. Stand laut Log: ES-eBook live (B0HV2Q7127), ES-Taschenbuch v3 seit 10.12. von Diyar eingereicht („Wird geprüft“). Live-Nachkontrolle in der nächsten Tagesrunde (KDP geht nur über Chrome-Erweiterung).
