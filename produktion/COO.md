@@ -723,3 +723,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Abstand jetzt: Split Brain ≥2,5 Tage (meist 3–4), Veränderung ≥2 Tage (Top-Format), Glas/Zahnrad ≥4 Tage. Noch offen: KZ/RT/ES/PT Veränderung 18.12. abends → 20.12. mittags (1,75 Tage).
 - Drafts im Plan (alte Versionen, z. B. Schatz, Bär, Wolf/Ziege/Kohl, 45 Min): bleiben Entwürfe, werden NICHT veröffentlicht (Duplikate der neuen Fassungen).
 - Kommentarrunde: letzte am 12.12. 23:15 (23 Antworten), nächste in der Mittagsrunde.
+- 13.12. 09:28 Diyar: Zahlensuche auf drehenden Ringen als KONZENTRATIONSTEST freigegeben (gilt nicht als Suchrätsel). Pilot ohne Sprecher (0 Credits), A/B kurz vs. lang, eigener Look, 5 Sprachen nur Texttausch.
