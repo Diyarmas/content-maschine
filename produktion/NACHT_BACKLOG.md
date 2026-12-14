@@ -52,3 +52,10 @@ Gesperrt: Königsberg-Sprachversionen (wartet auf Diyars OK), Buch-Spot (wartet 
 - Löffel-Tausch (z. B. Kakao ↔ Milch): ist mehr Kakao in der Milch oder mehr Milch im Kakao? → gleich viel (gleiche Menge). Ohne Rechnung erklärbar, gute Kommentar-Spaltung.
 - Alltagsdetektiv mit Tatortwissen: Verdächtiger nennt ein Detail, das niemand ihm erzählt hat. Wiederkehrende Figur.
 - NICHT: Schnecke im Brunnen, Bruchketten, Münzsummen (Rechnen), Lösung im Kommentar (immer im Video).
+
+## Aus Feedback-Scan 13./14.12. (Diyar weitergeleitet, nur Einschätzung)
+- NEU Format „Springer auf 3×3“ (Vorlage bubupip0 „Pix und die Ladestation“, dort Auflösung erst im nächsten Video – bei uns IM SELBEN Clip): Roboter springt wie ein Springer (2+1), Start A1 → Ziel C3, „mit wie vielen Sprüngen am schnellsten?“ Lösung 4 (A1→C2→A3→B1→C3 bzw. A1→B3→C1→A2→C3; Mitte unerreichbar, 8er-Kreis). Weg eingezeichnet, Countdown. Eigene Figur/Look. Nach Credit-Reset, Abstand zu anderen Raster-Videos ≥4 Tage.
+- Kandidaten Klassiker (vorher Duplikat-Check): Bücherwurm im Regal (Lösung hängt an Buchausrichtung → Bild muss sie klar zeigen), anderthalb Hühner/Eier (gleiche Rate explizit sagen).
+- NICHT übernehmen: „2/3 des Durchschnitts“ (Rundungsregel unklar).
+- Qualität: EN-Eisrätsel bei Wiederholung Satz „The lion is made of stone. Look at the pedestal.“ einsprechen (aktuell nur Overlay). Logik dichter machen: Papagei-Typ („ungefragter Hinweis verrät ihn“) künftig mit Zusatzprämisse, die Alternativen ausschließt; Eiswürfel-Typ: „niemand hat nachgefüllt“ als Prämisse nennen.
+- Bestätigt als Standard: Veränderungs-Rätsel immer mit Vorher/Nachher nebeneinander auflösen. „Eins bleibt stehen“-Reihe (Plätzchen/Frosch/Kugeln) weiterführen, vor Export Zielposition + Bewegung aller anderen prüfen.
