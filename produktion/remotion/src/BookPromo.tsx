@@ -3,7 +3,9 @@ import {useCurrentFrame, AbsoluteFill, Img, staticFile} from 'remotion';
 import {FONT} from './kit';
 import PDE from './w_promo_de.json';
 import PES from './w_promo_es.json';
+import PEN from './w_promo_en.json';
 const T:any={de:{W:PDE,top:'NEU: DAS KNOBELZEIT-BUCH',c1:'67 KRIMI- & LOGIKRÄTSEL',c2:'+ DER GROSSE MEISTERFALL',c3:'2 TIPPS PRO RÄTSEL · PUNKTESYSTEM',c4:'DETEKTIV-URKUNDE',c5:'DAS PERFEKTE WEIHNACHTSGESCHENK 🎄',c6:'JETZT AUF AMAZON',c7:'LINK IM PROFIL'},
+ en:{W:PEN,dir:'book_en',topSize:64,top:'THE RIDDLE TIME BOOK',c1:'67 MYSTERY & LOGIC RIDDLES',s1:44,c2:'+ THE GRAND MASTER CASE',c3:'2 CLUES PER CASE · POINTS SYSTEM',s3:40,c4:'DETECTIVE CERTIFICATE',c5:'THE PERFECT CHRISTMAS GIFT 🎄',s5:42,c6:'NOW ON AMAZON',c7:'LINK IN THE DESCRIPTION',s7:50},
  es:{W:PES,dir:'book_es',topSize:58,top:'EL LIBRO HORA DE ACERTIJOS',c1:'67 ENIGMAS POLICIACOS Y DE LÓGICA',s1:38,c2:'+ EL GRAN CASO FINAL',c3:'2 PISTAS POR CASO · SISTEMA DE PUNTOS',s3:36,c4:'CERTIFICADO DE DETECTIVE',c5:'EL REGALO PERFECTO PARA NAVIDAD 🎄',s5:38,c6:'YA EN AMAZON',c7:'ENLACE EN LA DESCRIPCIÓN',s7:50}};
 const cl=(x:number)=>Math.max(0,Math.min(1,x));
 const eio=(x:number)=>{x=cl(x);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
