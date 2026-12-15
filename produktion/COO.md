@@ -807,3 +807,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 
 ## 16.12. 00:45 – Vorschau „Welche Zahl fehlt?“ (KZ, nur Vorschau)
 - Diyars Auftrag (Ref. Dg8f_I7A3hv). remotion/src/Fehlzahl.tsx, 8 s, 10×10-Raster, eigene Musik, keine Stimme/Credits, keine Auflösung. Fehlende Zahl intern: 68. NICHT eingeplant.
+- 16.12. 00:53: „Welche Zahl fehlt?“ in allen 5 Sprachen für 16.12. 09:30 eingeplant (Zusatzslot). KZ: IG/YT/FB mit Abspann c + Gewinnspieltext (470360907), TikTok ohne Buch/Label (470360923). ES: IG/YT/FB mit ES-Abspann (470360940), TikTok ohne (470360963). RT 470360985, PT 470361010, FR 470361036 (ohne Abspann). Fehlende Zahl 68.
