@@ -769,3 +769,7 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   - ES (amazon.es) noch kein Partnerkonto.
 - 15.12. 11:40 Facebook KZ (auf Diyars Wunsch): Bio + Link „Knobelzeit – das Buch (Werbelink)“ → Partnerlink ?tag=knobelzeit-21, gespeichert + Seite neu geladen geprüft. Chrome steht danach als Seite „Knobelzeit“ (Profilwechsel). Instagram-Bio macht Diyar per App.
 - 15.12. 11:44 Instagram KZ: Diyar hat Partnerlink in die Bio gesetzt → alle Bio-Links (IG/YT/FB) mit knobelzeit-21.
+- 15.12. 13:05 AMAZON AFILIADOS (ES): Diyar angemeldet, Partner-ID **horadeacertij-21** (gekürzt! Chrome-Übersetzung zeigte „Rätselstunde-21“ – echte ID per fetch geprüft). Link: https://www.amazon.es/dp/B0HVWYJ4N8?tag=horadeacertij-21, Kennzeichnung „(afiliado)“.
+  - YouTube HdA: Link „📚 Libro en Amazon (afiliado)“ → Partnerlink, veröffentlicht + live geprüft (Beschreibungstext enthält noch alte URL ohne Tag). Chrome-YouTube steht jetzt auf Konto riddletimespain/HdA.
+  - Facebook HdA: Bio + Link „Libro Hora de Acertijos en Amazon (afiliado)“ → Partnerlink, gespeichert + geprüft. Chrome-FB steht als Seite HdA.
+  - Instagram HdA + TikTok HdA (>1.000 Follower, Bio-Link möglich): Diyar per App.
