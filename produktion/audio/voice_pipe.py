@@ -11,7 +11,7 @@ key = os.environ.get('ELEVEN_KEY') or open(os.path.expanduser('~/.secrets/eleven
 txt = open(f'{D}/voice.txt').read().strip()
 if not os.path.exists(f'{D}/align.json'):
     body = json.dumps({'text': txt, 'model_id': 'eleven_v3', 'language_code': LANG,
-                       'voice_settings': {'stability': float(os.environ.get('VP_STAB', 0.0)), 'similarity_boost': 0.8, 'style': STYLE}}).encode()
+                       'voice_settings': {'stability': float(os.environ.get('VP_STAB', 0.0)), 'similarity_boost': 0.8, 'style': STYLE, **({'speed': float(os.environ['VP_SPEED'])} if os.environ.get('VP_SPEED') else {})}}).encode()
     r = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{VID}/with-timestamps?output_format=mp3_44100_128',
                                data=body, headers={'xi-api-key': key, 'Content-Type': 'application/json'})
     d = json.loads(urllib.request.urlopen(r, timeout=300).read())
