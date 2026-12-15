@@ -23,8 +23,8 @@ const PX=84,PY=486,PW=912,PH_=700;
 const panel=(ch:any,fill='url(#pan)')=><g><rect x={PX} y={PY} width={PW} height={PH_} rx={40} fill="#000" opacity={.3} transform="translate(10 16)"/><rect x={PX} y={PY} width={PW} height={PH_} rx={40} fill={fill} stroke={N} strokeWidth={10}/>{ch}</g>;
 const pill=(x:number,y:number,txt:string,bg:string,fg:string,fs:number,p:number,rot=0)=>{const w=txt.length*fs*.62+70;return <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${p})`}><rect x={-w/2} y={-fs*.95} width={w} height={fs*1.9} rx={fs*.6} fill={bg} stroke={N} strokeWidth={7}/><text y={fs*.36} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={fs} fill={fg}>{txt}</text></g>;};
 // T1 Hände (Seedream-Bild 1024x578), Nummern 1-4, Lösung 3
-const HX=[.195,.383,.594,.81];
-const T1=(t:number,ans:number)=>{const W=860,H=W*578/1024,x0=540-W/2,y0=836-H/2-30;const u=t>=ans?PB(t,ans,.4):0;
+const HX=[.148,.375,.606,.838];
+const T1=(t:number,ans:number)=>{const W=860,H=W*576/1024,x0=540-W/2,y0=836-H/2-30;const u=t>=ans?PB(t,ans,.4):0;
  return panel(<g>
   <clipPath id="hc"><rect x={x0} y={y0} width={W} height={H} rx={24}/></clipPath>
   <g clipPath="url(#hc)"><image href={staticFile('p8/hands.png')} x={x0} y={y0} width={W} height={H}/>{u>0&&[0,1,3].map(i=><rect key={i} x={x0+(HX[i]-.1)*W} y={y0} width={W*.2} height={H} fill="#0b1630" opacity={.45*u}/>)}</g>
