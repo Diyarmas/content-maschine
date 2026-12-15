@@ -790,3 +790,8 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Lösung intern: C10 (nicht im Video, nicht in Captions/Kommentaren verraten). QC: Bewegungs-Std Kopfbereich C10 1,7 vs. nächstkleinster 6,1 → eindeutig, aber subtil.
 - NICHT eingeplant. Mechanik ≈ Frosch (17.12. 20:00) → frühestens ab ~21.12. mit Abstand einplanen, falls Diyar OK gibt.
 - 15.12. 18:22: Santa (mit Abspann c, 19,2 s) eingeplant KZ 23.12. 17:30 als Zusatzslot (id 469840454, uuid 32535706598395534), cmp SAME. Abstand: Frosch 17.12., Küken 20.12.
+
+## 15.12. 19:20 – Vorschau „Finde alle 10 Enten“ (Ententreppe, KZ, nur Vorschau)
+- Diyars Auftrag (Ref.-Reel DfMjtnGgzXF), Hintergrund vom Assistenten (public/ententreppe/bg.png), eigene Enten, eigene Synth-Musik, keine Stimme/Credits, 12,5 s, keine Auflösung.
+- Fundstellen intern: 4 auf der Treppe (inkl. Podest oben), Brüstungskante oben, hinter Topf links (nur Kopf), Hortensie rechts, Fenstersims oben links, vor dem Farn hinten, Gartenweg rechts unten.
+- NICHT eingeplant. Achtung: Suchbild-Mechanik (Diyar-Regel 23.11. „keine Suchbilder“) – auf seinen ausdrücklichen Auftrag gebaut; vor Einplanung OK holen, Abstand zu Santa (23.12.).
