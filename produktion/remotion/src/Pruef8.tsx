@@ -8,13 +8,13 @@ import WD from './w_p8_de.json'; import WE from './w_p8_en.json'; import WS from
 // 27 letzte Prüfung · 28 nur 5 % · 29 wie viele Dreiecke · 30-32 CD · 33 dreizehn · 34 9/3/1 · 35 Kommentare · 36 folge
 const BR={n:'',c:'#b08d57',hair:'short',hc:'#4a3728',skin:'#f1c7a3',h:520};
 const L:any={
- de:{W:WD,lbl:'PRÜFUNG',last:'LETZTE PRÜFUNG',q:['WELCHE HAND GEHÖRT EINER MAMA?','FINDE DIE 8','💬 GEDRÜCKT HALTEN → EMOJI','WELCHE APP KOMMT ZUERST?','WIE VIELE DREIECKE SIEHST DU?'],
+ de:{W:WD,lbl:'PRÜFUNG',last:'LETZTE PRÜFUNG',q:['WELCHE HAND GEHÖRT EINER MAMA?','FINDE DIE 38','💬 GEDRÜCKT HALTEN → EMOJI','WELCHE APP KOMMT ZUERST?','WIE VIELE DREIECKE SIEHST DU?'],
   exp:'HAARGUMMI · PFLASTER · KINDERBILD',tap:'TIPPE 2×',out:'RAUS!',fol:['FOLGEN','JEDEN TAG EIN NEUES RÄTSEL'],save:'SPEICHERN',five:'NUR 5 % SCHAFFEN ES',sm:'9 KLEINE · 3 MITTLERE · 1 GROSSES',com:'WIE VIELE HAST DU GESEHEN? 👇',share:'TEILEN',name:'KOMMISSAR BRANDT'},
- en:{W:WE,lbl:'TEST',last:'FINAL TEST',q:['WHICH HAND BELONGS TO A MOM?','FIND THE 8','PRESS & HOLD 💬 → EMOJI','WHICH APP COMES FIRST?','HOW MANY TRIANGLES DO YOU SEE?'],
+ en:{W:WE,lbl:'TEST',last:'FINAL TEST',q:['WHICH HAND BELONGS TO A MOM?','FIND THE 38','PRESS & HOLD 💬 → EMOJI','WHICH APP COMES FIRST?','HOW MANY TRIANGLES DO YOU SEE?'],
   exp:"HAIR TIE · BAND-AID · KID'S DRAWING",tap:'DOUBLE TAP',out:'OUT!',fol:['FOLLOW','A NEW RIDDLE EVERY DAY'],save:'SAVE',five:'ONLY 5% GET IT',sm:'9 SMALL · 3 MEDIUM · 1 BIG',com:'HOW MANY DID YOU SEE? 👇',share:'SHARE',name:'INSPECTOR BRADLEY'},
- es:{W:WS,lbl:'PRUEBA',last:'ÚLTIMA PRUEBA',q:['¿QUÉ MANO ES DE UNA MADRE?','ENCUENTRA EL 8','MANTÉN PULSADO 💬 → EMOJI','¿QUÉ APP SALE PRIMERO?','¿CUÁNTOS TRIÁNGULOS VES?'],
+ es:{W:WS,lbl:'PRUEBA',last:'ÚLTIMA PRUEBA',q:['¿QUÉ MANO ES DE UNA MADRE?','ENCUENTRA EL 38','MANTÉN PULSADO 💬 → EMOJI','¿QUÉ APP SALE PRIMERO?','¿CUÁNTOS TRIÁNGULOS VES?'],
   exp:'COLETERO · TIRITA · DIBUJO',tap:'TOCA 2 VECES',out:'¡FUERA!',fol:['SEGUIR','UN ACERTIJO NUEVO CADA DÍA'],save:'GUARDAR',five:'SOLO EL 5 % LO CONSIGUE',sm:'9 PEQUEÑOS · 3 MEDIANOS · 1 GRANDE',com:'¿CUÁNTOS VISTE TÚ? 👇',share:'COMPARTIR',name:'INSPECTOR BERMÚDEZ'},
- pt:{W:WP,lbl:'TESTE',last:'ÚLTIMO TESTE',q:['QUAL MÃO É DE UMA MÃE?','ENCONTRE O 8','SEGURE 💬 → EMOJI','QUAL APP APARECE PRIMEIRO?','QUANTOS TRIÂNGULOS VOCÊ VÊ?'],
+ pt:{W:WP,lbl:'TESTE',last:'ÚLTIMO TESTE',q:['QUAL MÃO É DE UMA MÃE?','ENCONTRE O 38','SEGURE 💬 → EMOJI','QUAL APP APARECE PRIMEIRO?','QUANTOS TRIÂNGULOS VOCÊ VÊ?'],
   exp:'ELÁSTICO · CURATIVO · DESENHO',tap:'TOQUE 2 VEZES',out:'FORA!',fol:['SEGUIR','UMA CHARADA NOVA TODO DIA'],save:'SALVAR',five:'SÓ 5 % CONSEGUEM',sm:'9 PEQUENOS · 3 MÉDIOS · 1 GRANDE',com:'QUANTOS VOCÊ VIU? 👇',share:'COMPARTILHAR',name:'DELEGADO BARBOSA'},
 };
 const PH=[{s:0,q:0,cd:[1,2,3],a:4,end:6},{s:6,q:7,cd:[8,9,10],a:11,end:13},{s:13,q:14,cd:[15,16,17],a:18,end:20},{s:20,q:21,cd:[22,23,24],a:25,end:27},{s:27,q:29,cd:[30,31,32],a:33,end:99}];
@@ -32,11 +32,11 @@ const T1=(t:number,ans:number)=>{const W=860,H=W*576/1024,x0=540-W/2,y0=836-H/2-
   {HX.map((f,i)=>{const hi=u>0&&i===2;return <g key={i} transform={`translate(${x0+f*W} ${y0+H+46}) scale(${hi?1+.25*u:1})`}><circle r={40} fill={hi?G:N} stroke="#fff" strokeWidth={5}/><text y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={50} fill="#fff">{i+1}</text></g>;})}
   {u>0&&<ellipse cx={x0+HX[2]*W} cy={y0+H*.48} rx={W*.1*(.9+.1*u)} ry={H*.47} fill="none" stroke={R} strokeWidth={10} strokeDasharray={`${u*1400} 2000`}/>}
  </g>);};
-// T2 Finde die 8 zwischen lauter B (7x7), 8 bei Zeile 4 Spalte 6
-const T2=(t:number,ans:number)=>{const cols=7,rows=7,cw=112,ch=88,x0=540-cols*cw/2,y0=836-rows*ch/2;const hi=t>=ans;
+// T2 Finde die 38 zwischen lauter 88 (8x10), Ziel Zeile 7 Spalte 3
+const T2=(t:number,ans:number)=>{const cols=10,rows=12,cw=84,ch=52,x0=540-cols*cw/2,y0=836-rows*ch/2;const hi=t>=ans;const TR=7,TC=6;
  return panel(<g><rect x={x0-24} y={y0-24} width={cols*cw+48} height={rows*ch+48} rx={26} fill={C} stroke={N} strokeWidth={8}/>
-  {[...Array(rows*cols)].map((_,k)=>{const r=Math.floor(k/cols),c=k%cols;const is8=r===3&&c===5;return <text key={k} x={x0+c*cw+cw/2} y={y0+r*ch+ch/2+26} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={74} fill={hi&&is8?R:N}>{is8?'8':'B'}</text>;})}
-  {hi&&<circle cx={x0+5*cw+cw/2} cy={y0+3*ch+ch/2} r={56+6*Math.sin(t*8)} fill="none" stroke={R} strokeWidth={9} strokeDasharray={`${cl((t-ans)/.4)*360} 400`}/>}</g>);};
+  {[...Array(rows*cols)].map((_,k)=>{const r=Math.floor(k/cols),c=k%cols;const isT=r===TR&&c===TC;return <text key={k} x={x0+c*cw+cw/2} y={y0+r*ch+ch/2+15} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={42} fill={hi&&isT?R:N}>{isT?'38':'88'}</text>;})}
+  {hi&&<circle cx={x0+TC*cw+cw/2} cy={y0+TR*ch+ch/2} r={42+5*Math.sin(t*8)} fill="none" stroke={R} strokeWidth={9} strokeDasharray={`${cl((t-ans)/.4)*330} 400`}/>}</g>);};
 // T3 Emoji: Kommentar-Button gedrückt halten -> Emoji-Leiste; Antwort: 😂 durchgestrichen
 const T3=(t:number,ans:number)=>{const press=.5+.5*Math.sin(t*3.2);const k=Math.floor(t*2.2)%6;
  if(t>=ans){const p=PB(t,ans,.35);return panel(<g transform={`translate(540 836) scale(${p})`}><text y={80} textAnchor="middle" fontSize={260}>😂</text><path d="M-150 -150 L150 150 M150 -150 L-150 150" stroke={R} strokeWidth={34} strokeLinecap="round"/></g>);}
@@ -109,7 +109,7 @@ export const Pruef8:React.FC<{lang:string}>=({lang})=>{
    {vign}
    {cdOn&&countdown(t,S,ph.cd)}
    {cur===0&&stamp(t,ansT,1.6,'3 ✓',420,110)}
-   {cur===1&&stamp(t,ansT,1.4,'8 ✓',420,110)}
+   {cur===1&&stamp(t,ansT,1.4,'38 ✓',440,110)}
    {(cur===2||cur===3)&&t>=ansT&&t<ansT+1.8&&(()=>{const p=PB(t,ansT,.3);return <g transform={`translate(540 300) rotate(-6) scale(${p})`}><rect x={-230} y={-90} width={460} height={180} rx={26} fill={R} stroke={N} strokeWidth={10}/><text y={38} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={100} fill="#fff">{X.out}</text></g>;})()}
    {cur===4&&stamp(t,ansT+2.3,1.8,'13 ✓',420,110)}
    {flash(t,s(ph.a))}
