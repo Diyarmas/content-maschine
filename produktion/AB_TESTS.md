@@ -35,3 +35,9 @@
 - Aufbau: 20.–26.12., KZ + HdA. Jeden 2. Post: TikTok als EIGENER Post (gleiche Zeit) mit Video OHNE Buch-Abspann und commercialContentOwnBrand=false; Haupt-Post (IG/YT/FB) bleibt mit Abspann. Gegenstück: TikTok mit Abspann + Label. Je Sprache mind. 4 vs 4, ähnliche Formate.
 - Messen nach 7 Tagen je Video: TikTok-Views (TKEV02), Durchschauquote, Follower-Zuwachs.
 - Entscheidung: ohne Label klar besser (>20 % Views) → auf TikTok Abspann weglassen, Buch nur über Bio.
+
+## Fahrplan neu (15.12. 17:54, Diyar „Top“) – KW51-Tests waren noch NICHT eingebaut
+- CTA-Test ab 17.12. (Caption/erster Kommentar, beim täglichen Umbau der Posts mit einbauen, je Sprache A/B im Wechsel).
+- Längen-Test 20.–26.12. (25-s-Schnitt vs. normal, über Sprachen getauscht) – beim Abspann-Rollout mitbauen.
+- TikTok-Label-Test 20.–26.12. nur mit Videos außerhalb des Längen-Tests.
+- KW52 danach: Countdown + Uhrzeit; ab 26.12. Hook + Loop-Ende. Auswertung So 20.12. im Wochen-Review.
