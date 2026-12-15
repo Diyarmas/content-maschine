@@ -789,3 +789,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Diyars Auftrag (Inspiration Reel DgGVp_uAQoJ, eigener Look, keine Fremdgrafik/-ton/-countdown). remotion/src/Santa.tsx, 15 s, 150 Santas (A–J × 1–15), eigene Synth-Musik, keine Stimme/Credits.
 - Lösung intern: C10 (nicht im Video, nicht in Captions/Kommentaren verraten). QC: Bewegungs-Std Kopfbereich C10 1,7 vs. nächstkleinster 6,1 → eindeutig, aber subtil.
 - NICHT eingeplant. Mechanik ≈ Frosch (17.12. 20:00) → frühestens ab ~21.12. mit Abstand einplanen, falls Diyar OK gibt.
+- 15.12. 18:22: Santa (mit Abspann c, 19,2 s) eingeplant KZ 23.12. 17:30 als Zusatzslot (id 469840454, uuid 32535706598395534), cmp SAME. Abstand: Frosch 17.12., Küken 20.12.
