@@ -37,7 +37,8 @@ const Duck=({d,t}:{d:D;t:number})=>{
    </g>
   </g>
  </g>;};
-const Ente:React.FC=()=>{
+const T:any={de:{pill:'🦆 ADLERAUGEN-TEST',t1:'FINDE ALLE ',t2:' ENTEN',sub:'SCHAFFST DU ALLE?',cta:"WIE VIELE HAST DU? SCHREIB'S 👇",fs:86,pw:230},es:{pill:'🦆 TEST DE OJO DE ÁGUILA',t1:'ENCUENTRA LOS ',t2:' PATOS',sub:'¿LOS ENCUENTRAS TODOS?',cta:'¿CUÁNTOS ENCONTRASTE? ¡ESCRÍBELO! 👇',fs:74,pw:280}};
+const Ente:React.FC<{lang?:string}>=({lang='de'})=>{const L=T[lang];
  const f=useCurrentFrame(),t=f/30,D=12;
  const left=Math.max(0,Math.ceil(D-t)),u=cl(t/D),circ=2*Math.PI*44;
  return <AbsoluteFill style={{background:'#000'}}>
@@ -51,13 +52,13 @@ const Ente:React.FC=()=>{
    {/* Vordergrund: Topf verdeckt die Ente dahinter */}
    <image href={BG} width={1080} height={1920} clipPath="url(#pot)"/>
    <rect width={1080} height={420} fill="url(#top)"/>
-   <g transform={`translate(540 110) scale(${PB(t,0,.3)})`}><rect x={-230} y={-38} width={460} height={70} rx={35} fill={R} stroke={INK} strokeWidth={6}/><text y={14} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={36} fill="#fff">🦆 ADLERAUGEN-TEST</text></g>
-   <text x={540} y={250} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={86} fill="#fff" stroke={INK} strokeWidth={16} paintOrder="stroke">FINDE ALLE <tspan fill={Y}>10</tspan> ENTEN</text>
-   <text x={540} y={330} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={48} fill={Y} stroke={INK} strokeWidth={11} paintOrder="stroke">SCHAFFST DU ALLE?</text>
+   <g transform={`translate(540 110) scale(${PB(t,0,.3)})`}><rect x={-L.pw} y={-38} width={L.pw*2} height={70} rx={35} fill={R} stroke={INK} strokeWidth={6}/><text y={14} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={36} fill="#fff">{L.pill}</text></g>
+   <text x={540} y={250} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={L.fs} fill="#fff" stroke={INK} strokeWidth={16} paintOrder="stroke">{L.t1}<tspan fill={Y}>10</tspan>{L.t2}</text>
+   <text x={540} y={330} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={48} fill={Y} stroke={INK} strokeWidth={11} paintOrder="stroke">{L.sub}</text>
    <g transform="translate(990 430)"><circle r={56} fill={C} stroke={INK} strokeWidth={6}/><circle r={44} fill="none" stroke={u>.7?R:'#2a9d8f'} strokeWidth={11} strokeDasharray={`${circ*(1-u)} ${circ}`} transform="rotate(-90)" strokeLinecap="round"/><text y={20} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={54} fill={INK}>{left}</text></g>
-   <g transform={`translate(540 1790) scale(${.96+.04*Math.sin(t*5)})`}><rect x={-440} y={-50} width={880} height={100} rx={50} fill={Y} stroke={INK} strokeWidth={7}/><text y={15} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={42} fill={INK}>WIE VIELE HAST DU? SCHREIB'S 👇</text></g>
+   <g transform={`translate(540 1790) scale(${.96+.04*Math.sin(t*5)})`}><rect x={-440} y={-50} width={880} height={100} rx={50} fill={Y} stroke={INK} strokeWidth={7}/><text y={15} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={lang==='es'?36:42} fill={INK}>{L.cta}</text></g>
   </svg>
  </AbsoluteFill>;
 };
-const Root:React.FC=()=><Composition id="EntenDE" component={Ente} durationInFrames={375} fps={30} width={1080} height={1920}/>;
+const Root:React.FC=()=><><Composition id="EntenDE" component={Ente} durationInFrames={375} fps={30} width={1080} height={1920} defaultProps={{lang:'de'}}/><Composition id="EntenES" component={Ente} durationInFrames={375} fps={30} width={1080} height={1920} defaultProps={{lang:'es'}}/></>;
 registerRoot(Root);
