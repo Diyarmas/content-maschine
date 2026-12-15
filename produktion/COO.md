@@ -768,3 +768,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   - REGEL ab sofort: neue KZ-Posts Caption-Zeile „📚 Das Knobelzeit-Buch auf Amazon (Werbelink): https://www.amazon.de/dp/B0HTMV796B?tag=knobelzeit-21“. TODO Tagesrunde: bestehende geplante KZ-Posts der jeweils nächsten 3 Tage auf Partnerlink umstellen (cmp nicht nötig, Media unverändert).
   - ES (amazon.es) noch kein Partnerkonto.
 - 15.12. 11:40 Facebook KZ (auf Diyars Wunsch): Bio + Link „Knobelzeit – das Buch (Werbelink)“ → Partnerlink ?tag=knobelzeit-21, gespeichert + Seite neu geladen geprüft. Chrome steht danach als Seite „Knobelzeit“ (Profilwechsel). Instagram-Bio macht Diyar per App.
+- 15.12. 11:44 Instagram KZ: Diyar hat Partnerlink in die Bio gesetzt → alle Bio-Links (IG/YT/FB) mit knobelzeit-21.
