@@ -29,3 +29,9 @@
 
 ## Ergebnisse
 (noch keine)
+
+## Test: TikTok „Werbeinhalt“-Label / Buch-Abspann (Diyar-OK 15.12. 17:50)
+- Frage: Kostet das TikTok-Label „Werbeinhalt“ (commercialContentOwnBrand) + Buch-Abspann Reichweite?
+- Aufbau: 20.–26.12., KZ + HdA. Jeden 2. Post: TikTok als EIGENER Post (gleiche Zeit) mit Video OHNE Buch-Abspann und commercialContentOwnBrand=false; Haupt-Post (IG/YT/FB) bleibt mit Abspann. Gegenstück: TikTok mit Abspann + Label. Je Sprache mind. 4 vs 4, ähnliche Formate.
+- Messen nach 7 Tagen je Video: TikTok-Views (TKEV02), Durchschauquote, Follower-Zuwachs.
+- Entscheidung: ohne Label klar besser (>20 % Views) → auf TikTok Abspann weglassen, Buch nur über Bio.

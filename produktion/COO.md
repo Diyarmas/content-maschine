@@ -783,3 +783,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   - Umgestellt + cmp 27/27 SAME (Video + Caption ohne Link): KZ 15.–19.12. (14 Posts), HdA 15.–19.12. (13 Posts, inkl. 5 pruebas T6 18:00). Dateien knobelzeit/abspann_bio/, horadeacertijos/abspann_bio/ (Commit db96c03).
   - Vorgehen für Rest (ab 20.12.): Post laden → Tail-Check (Korrelation mit d_b/voice_tight bzw. es/voice_es; alter Abspann 4,7667 s DE / 4,6 s ES) → abschneiden → append neu → git raw-URL → updateScheduledPost (Media + Caption-Zeile „📚 Das Knobelzeit-Buch: Link in der Bio“ / „📚 El libro «Hora de Acertijos»: enlace en la bio“) → cmp. Skripte /tmp/sw/build_kz.sh, build_es.sh als Vorlage.
   - TODO jede Tagesrunde: alle KZ+HdA-Posts bis mind. 4 Tage voraus so umstellen (Stand: erledigt bis 19.12. 20:00). /tmp-Plattenplatz beachten (/tmp/as.* löschen).
+- 15.12. 17:50 A/B-Test TikTok-Label beschlossen (siehe AB_TESTS.md), Umsetzung beim Abspann-Rollout ab 20.12.
