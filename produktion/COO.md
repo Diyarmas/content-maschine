@@ -795,3 +795,10 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Diyars Auftrag (Ref.-Reel DfMjtnGgzXF), Hintergrund vom Assistenten (public/ententreppe/bg.png), eigene Enten, eigene Synth-Musik, keine Stimme/Credits, 12,5 s, keine Auflösung.
 - Fundstellen intern: 4 auf der Treppe (inkl. Podest oben), Brüstungskante oben, hinter Topf links (nur Kopf), Hortensie rechts, Fenstersims oben links, vor dem Farn hinten, Gartenweg rechts unten.
 - NICHT eingeplant. Achtung: Suchbild-Mechanik (Diyar-Regel 23.11. „keine Suchbilder“) – auf seinen ausdrücklichen Auftrag gebaut; vor Einplanung OK holen, Abstand zu Santa (23.12.).
+
+## 15.12. 19:50 – TikTok „Werbeinhalt“-Label reduziert (Diyars Sorge vor Reichweitenverlust)
+- Neue Regel (COO-Entscheidung): TikTok bekommt Buch-Abspann + commercialContentOwnBrand=true nur noch beim 14:00-Video (KZ + ES). Alle anderen TikTok-Posts: Video OHNE Buch-Abspann, Caption ohne Buchzeile, Label aus. IG/YT/FB unverändert (mit Abspann + „Link in der Bio“).
+- Umsetzung: getrennte TikTok-only-Posts (tiktok_ohne_buch/TT_*.mp4, commit 4f93ab5, Abspann am Ende abgeschnitten: DE 4,2 s, ES 5,2 s), Hauptposts ohne TikTok-Provider. cmp 12/12 SAME.
+- ES ab 16.12. (8:00/20:00), KZ ab 18.12. (7:30/20:00; 16./17.12. bleiben wegen Gewinnspiel bis 17.12.). KZ T6 16.12. 17:30 bleibt mit Label (Gewinnspiel).
+- TODO: Ab 20.12. im Abspann-v4-Rollout gleich so bauen. TikTok-Label-A/B-Test 20.–26.12. damit ersetzt durch Vergleich 14:00 (Label) vs. übrige Slots.
+- Fakt (TikTok-Hilfe): Pflicht ist Offenlegung bei Werbung fürs eigene Produkt; NICHT offengelegte Werbung verliert die FYP-Berechtigung. Darum: weniger Werbung statt Label weglassen.
