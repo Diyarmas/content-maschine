@@ -802,3 +802,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - ES ab 16.12. (8:00/20:00), KZ ab 18.12. (7:30/20:00; 16./17.12. bleiben wegen Gewinnspiel bis 17.12.). KZ T6 16.12. 17:30 bleibt mit Label (Gewinnspiel).
 - TODO: Ab 20.12. im Abspann-v4-Rollout gleich so bauen. TikTok-Label-A/B-Test 20.–26.12. damit ersetzt durch Vergleich 14:00 (Label) vs. übrige Slots.
 - Fakt (TikTok-Hilfe): Pflicht ist Offenlegung bei Werbung fürs eigene Produkt; NICHT offengelegte Werbung verliert die FYP-Berechtigung. Darum: weniger Werbung statt Label weglassen.
+- 15.12. 19:56: Auf Diyars Wunsch (Hype bei ~1.950 ES-TikTok-Followern) „Encuentra los 10 patos“ (Ententreppe ES, 12,5 s) für ES 15.12. 20:00 eingeplant: TikTok-only ohne Buch/Label (469981927), IG/YT/FB mit ES-Abspann (469981952). Lebkuchen (uuid 7523195598613008087) → 16.12. 18:00 Zusatzslot (TikTok noch MIT Label, Split ausstehend – Diyar hatte den Split-Post abgebrochen). Camiseta zurück auf 16.12. 08:00 (beide Posts).
