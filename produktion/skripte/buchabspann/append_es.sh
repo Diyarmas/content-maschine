@@ -2,7 +2,7 @@
 # append_es.sh <in.mp4|url> <out.mp4>  (ES-Kurzabspann Hora de Acertijos)  -> KURZ-Abspann: Schlussbild bleibt stehen, Buch-Overlay + kurzer Satz (Diyar 11.12., Watchtime)
 set -e
 SRC="$1"; OUT="$2"; V="$3"; H=/home/claude/content-maschine/produktion/skripte/buchabspann
-OV=/home/claude/outro_s_ES.mov; A=$H/es/voice_es.wav
+if [ "$V" = old ]; then OV=/home/claude/outro_s_ES.mov; A=$H/es/voice_es.wav; else OV=/home/claude/outro_s_ES2.mov; A=$H/es3/voice_tight.wav; fi
 T=$(mktemp -d /tmp/as.XXXX)
 if [[ "$SRC" == http* ]]; then curl -s -o $T/in.mp4 "$SRC"; else cp "$SRC" $T/in.mp4; fi
 D=$(ffprobe -v error -select_streams v:0 -show_entries stream=duration -of default=nw=1:nk=1 $T/in.mp4 | head -1)

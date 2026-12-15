@@ -5,8 +5,8 @@ key=os.environ.get('ELEVEN_KEY') or open(os.path.expanduser('~/.secrets/eleven')
 txt=open(f'{D}/voice.txt').read().strip()
 if not os.path.exists(f'{D}/align.json'):
     vs={'stability':float(os.environ.get('STAB','0.6')),'similarity_boost':0.8,'style':float(os.environ.get('STYLE','0.3')),'use_speaker_boost':True}
-    body=json.dumps({'text':txt,'model_id':MODEL,'language_code':'de','voice_settings':vs}).encode()
-    r=urllib.request.Request('https://api.elevenlabs.io/v1/text-to-speech/NBqeXKdZHweef6y0B67V/with-timestamps?output_format=mp3_44100_128',data=body,headers={'xi-api-key':key,'Content-Type':'application/json'})
+    body=json.dumps({'text':txt,'model_id':MODEL,'language_code':os.environ.get('LANG2','de'),'voice_settings':vs}).encode()
+    r=urllib.request.Request('https://api.elevenlabs.io/v1/text-to-speech/'+os.environ.get('VOICE','NBqeXKdZHweef6y0B67V')+'/with-timestamps?output_format=mp3_44100_128',data=body,headers={'xi-api-key':key,'Content-Type':'application/json'})
     d=json.loads(urllib.request.urlopen(r,timeout=300).read())
     open(f'{D}/voice.mp3','wb').write(base64.b64decode(d['audio_base64']));json.dump(d['alignment'],open(f'{D}/align.json','w'))
 a=json.load(open(f'{D}/align.json'));c,s,e=a['characters'],a['character_start_times_seconds'],a['character_end_times_seconds']
