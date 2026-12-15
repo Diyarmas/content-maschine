@@ -9,7 +9,7 @@ const fonts=['400:normal:Lora-400','500:normal:Lora-500','700:normal:Lora-700','
 let html=`<!doctype html><html><head><meta charset="utf-8"><style>${fonts}
 @page{size:${W}mm ${H}mm;margin:0}*{margin:0;padding:0;box-sizing:border-box}html,body{width:${W}mm;height:${H}mm}
 #c{position:relative;width:${W}mm;height:${H}mm;background:#F6C431;overflow:hidden}
-.back{background:repeating-conic-gradient(from 0deg at 50% 62%,#F6C431 0 7.5deg,#FBD65A 7.5deg 15deg);position:absolute;left:0;top:0;width:${170+3.2}mm;height:${H}mm;padding:${3.2+14}mm 15mm 0 ${3.2+15}mm}
+.back{background:#F6C431;position:absolute;left:0;top:0;width:${170+3.2}mm;height:${H}mm;padding:${3.2+14}mm 15mm 0 ${3.2+15}mm}
 .spine{position:absolute;left:${173.2}mm;top:0;width:${spine}mm;height:${H}mm;background:#1E1E1E}
 .front{position:absolute;left:${173.2+spine}mm;top:0;width:${173.2}mm;height:${H}mm}
 .front svg{width:100%;height:100%;display:block}
@@ -35,10 +35,10 @@ ${VAR==='B'?'<div class="mini"><div class="ml">PROBIER ES AUS</div><div class="m
 <script>window.BW=${bw};window.CV=${JSON.stringify(C)};window.fz=(w,n,max)=>Math.min(max,Math.floor(w/(n*0.78)));</script><script>${S('figs2.js')}</script><script>${S('bg.js')}</script><script>${S('scenes.js')}</script>
 <script>
 const s='<svg viewBox="0 0 1000 1446" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><image href="file:///home/claude/content-maschine/knobelzeit/buch/bilder_neu/batch3/cover_front_B.jpg" x="0" y="0" width="1000" height="1446" preserveAspectRatio="xMidYMid slice"/>'
-+T(500,92,CV.kicker,{s:25,w:700,font:'Poppins',ls:4,c:'#1E1E1E'})
-+'<g transform="rotate(-4 500 255)"><rect x="98" y="132" width="820" height="270" rx="14" fill="#B8860B" opacity=".55"/><rect x="80" y="118" width="820" height="270" rx="14" fill="#1E1E1E"/><rect x="92" y="130" width="796" height="246" rx="8" fill="none" stroke="#F6C431" stroke-width="3"/>'+T(490,248,CV.L1,{s:fz(760,CV.L1.length,140),w:700,font:'Poppins',c:'#fff',ls:6})+T(490,368,CV.L2,{s:fz(760,CV.L2.length,140),w:700,font:'Poppins',c:'#F6C431',ls:CV.L2.length>6?6:26})+'</g>'
++T(500,102,CV.kicker,{s:CV.kicks||25,w:700,font:'Poppins',ls:4,c:'#1E1E1E'})
++'<g transform="translate(0 20)"><g transform="rotate(-4 500 255)"><rect x="98" y="132" width="820" height="270" rx="14" fill="#B8860B" opacity=".55"/><rect x="80" y="118" width="820" height="270" rx="14" fill="#1E1E1E"/><rect x="92" y="130" width="796" height="246" rx="8" fill="none" stroke="#F6C431" stroke-width="3"/>'+T(490,248,CV.L1,{s:fz(760,CV.L1.length,140),w:700,font:'Poppins',c:'#fff',ls:6})+T(490,368,CV.L2,{s:fz(760,CV.L2.length,140),w:700,font:'Poppins',c:'#F6C431',ls:CV.L2.length>6?6:26})+'</g></g>'
 +'<rect x="40" y="1258" width="920" height="126" rx="18" fill="#1E1E1E" opacity=".88"/>'+T(500,1312,CV.sub,{s:CV.subs||40,font:'Lora',italic:1,w:600,c:'#fff'})+T(500,1358,CV.sub2,{s:CV.sub2s||23,font:'Poppins',w:500,c:'#F6C431'})
-+'<g transform="rotate(-8 880 470)"><circle cx="880" cy="470" r="82" fill="#fff" stroke="#1E1E1E" stroke-width="8"/><text x="880" y="439" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="28" fill="#1E1E1E">${C.b1}</text><text x="880" y="494" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="64" fill="#D8503F">10</text><text x="880" y="521" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="${C.b3s||20}" fill="#1E1E1E">${C.b3}</text></g>'+'</svg>';
++'<g transform="rotate(-8 828 478)"><circle cx="828" cy="478" r="82" fill="#fff" stroke="#1E1E1E" stroke-width="8"/><text x="828" y="447" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="28" fill="#1E1E1E">${C.b1}</text><text x="828" y="502" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="64" fill="#D8503F">10</text><text x="828" y="529" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="${C.b3s||20}" fill="#1E1E1E">${C.b3}</text></g>'+'</svg>';
 document.getElementById('front').innerHTML=s;
 </script></body></html>`;
 if(bw)html=grey(html);
