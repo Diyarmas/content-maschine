@@ -804,3 +804,6 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Fakt (TikTok-Hilfe): Pflicht ist Offenlegung bei Werbung fürs eigene Produkt; NICHT offengelegte Werbung verliert die FYP-Berechtigung. Darum: weniger Werbung statt Label weglassen.
 - 15.12. 19:56: Auf Diyars Wunsch (Hype bei ~1.950 ES-TikTok-Followern) „Encuentra los 10 patos“ (Ententreppe ES, 12,5 s) für ES 15.12. 20:00 eingeplant: TikTok-only ohne Buch/Label (469981927), IG/YT/FB mit ES-Abspann (469981952). Lebkuchen (uuid 7523195598613008087) → 16.12. 18:00 Zusatzslot (TikTok noch MIT Label, Split ausstehend – Diyar hatte den Split-Post abgebrochen). Camiseta zurück auf 16.12. 08:00 (beide Posts).
 - 15.12. 19:59: Lebkuchen TikTok-only ohne Buch/Label 16.12. 18:00 (469987080), Hauptpost ohne TikTok (469987101). cmp SAME.
+
+## 16.12. 00:45 – Vorschau „Welche Zahl fehlt?“ (KZ, nur Vorschau)
+- Diyars Auftrag (Ref. Dg8f_I7A3hv). remotion/src/Fehlzahl.tsx, 8 s, 10×10-Raster, eigene Musik, keine Stimme/Credits, keine Auflösung. Fehlende Zahl intern: 68. NICHT eingeplant.
