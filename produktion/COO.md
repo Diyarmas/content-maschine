@@ -784,3 +784,8 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
   - Vorgehen für Rest (ab 20.12.): Post laden → Tail-Check (Korrelation mit d_b/voice_tight bzw. es/voice_es; alter Abspann 4,7667 s DE / 4,6 s ES) → abschneiden → append neu → git raw-URL → updateScheduledPost (Media + Caption-Zeile „📚 Das Knobelzeit-Buch: Link in der Bio“ / „📚 El libro «Hora de Acertijos»: enlace en la bio“) → cmp. Skripte /tmp/sw/build_kz.sh, build_es.sh als Vorlage.
   - TODO jede Tagesrunde: alle KZ+HdA-Posts bis mind. 4 Tage voraus so umstellen (Stand: erledigt bis 19.12. 20:00). /tmp-Plattenplatz beachten (/tmp/as.* löschen).
 - 15.12. 17:50 A/B-Test TikTok-Label beschlossen (siehe AB_TESTS.md), Umsetzung beim Abspann-Rollout ab 20.12.
+
+## 15.12. 18:10 – Vorschau „Ein Weihnachtsmann ist eingefroren“ (KZ, nur Vorschau)
+- Diyars Auftrag (Inspiration Reel DgGVp_uAQoJ, eigener Look, keine Fremdgrafik/-ton/-countdown). remotion/src/Santa.tsx, 15 s, 150 Santas (A–J × 1–15), eigene Synth-Musik, keine Stimme/Credits.
+- Lösung intern: C10 (nicht im Video, nicht in Captions/Kommentaren verraten). QC: Bewegungs-Std Kopfbereich C10 1,7 vs. nächstkleinster 6,1 → eindeutig, aber subtil.
+- NICHT eingeplant. Mechanik ≈ Frosch (17.12. 20:00) → frühestens ab ~21.12. mit Abstand einplanen, falls Diyar OK gibt.
