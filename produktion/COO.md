@@ -821,3 +821,9 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Eigene Clips: Drei Türen (Löwen) ok, aber bekanntes Motiv → Abstand zu weiteren Tür-Rätseln (RT-Entwurf „dungeon three doors“ 19.12. bleibt Entwurf). Fisch: Auflösung mit Nummern + Rückfärbung gut, Prinzip „Wahl im selben Bild prüfbar“ beibehalten. Scherzfragen-Wortspiele je Sprache = gutes Prinzip.
 - BACKLOG (ohne Stimme baubar, keine Credits): 1) „Welcher Stein passt?“ – eigenes Raster, eigene Formen, Drehen ja / Spiegeln nein, Spiegelfalle + „zu lang“-Option, Auflösung setzt Stein ins Raster und erklärt Fehloptionen im Bild. Priorität hoch (kurz, Hinschau, 5 Sprachen nur Text). 2) „Rad rollt um Rad“ (Münzrotations-Paradox: außen (R+r)/r, innen (R−r)/r; R=3r → 4 bzw. 2) – eigenes Design, Text-Erklärung. 3) Tank-Abfluss – nur mit sauber gezeigtem Modell, Risiko Fehlinterpretation → niedrig.
 - 16.12. 10:47: PT-Buch Grammatikrunde 1 erledigt → Manuskript v4 + Kindle v5 (Details BUCH_V2_AENDERUNGEN.md). Upload 20.12.: v4/v5 verwenden.
+
+## 16.12. 11:05–12:00 – Kommentarrunde (Chrome-Seitenleiste, Metricool-Inbox)
+- FILTER-FUND: In der KZ-Inbox war Instagram ausgeschaltet (Netzwerk-Symbole oben sind Schalter: farbig = an, grau = aus). Wieder eingeschaltet. Bei jeder Runde zuerst prüfen: FB, IG, YT alle farbig. KZ-IG: letzter Kommentar 11.12. (laut Liste).
+- KZ 1 (YT Plätzchendose/Jonas), ES 14 (FB Hielo/Sevilla, Patos, Puertas, IG Número 68/5 pruebas), PT 10 (IG Zahl 62, Kekse, Pferde, 5 Tests 13, Brücke), FR 8 (YT/FB 68, Monty Hall, Lutin Vert).
+- RT: 122 Einträge 15./16.12., ~75 offene (FB Fisch-Video viral, T-Shirt, Teekanne, Keksdose Jake, 68, Brücke) → per Muster + must-Check (Video-Titel) beantwortet; Abweichungen (SKIP must) manuell nachziehen.
+- Werkzeug: Helfer neu als /tmp/inj2.js-Variante (__send mit exaktem Text-Match + must-Kontext), Chrome-Tab (Hintergrund-Tabs drosseln Timer!).
