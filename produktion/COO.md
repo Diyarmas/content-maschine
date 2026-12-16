@@ -837,3 +837,9 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Facebook-Reel-Verarbeitungsfehler: RT Three doors 14.12. → FB-only 16.12. 15:30 (470976713, neu encodiert); KZ Drei Türen 14.12. → FB-only 16.12. 16:30 (470976763, Abspann c „Link in der Bio“, Amazon-Link aus Text raus); ES Engranajes 14.12. → FB-only 16.12. 17:00 (470976798, neuer ES-Abspann, Link raus). cmp 3/3 SAME. Dateien fehlerfix_1612/.
 - Keine Konten/Zugangsdaten geändert, keine Links aus Mails geöffnet.
 - Erkenntnis: YT-Quota-Fehler treten bei 07–08-Uhr-Slots auf (vor Quota-Reset 09:00 Berlin = Mitternacht Pacific). Beobachten; ggf. YT-Teil der Morgenslots nach 09:00 legen.
+
+## 16.12. 15:10–16:20 Kommentarrunde (Metricool-Inbox, TikTok ausgenommen)
+- Beantwortet 85: RT 76 (FB Fisch viral, Kerzen IG/FB = 3, T-Shirt, Drei Türen FB-Neupost), KZ 3 (YT Zahl fehlt 68, Kerze 3), ES 2 (Collar/Javier 3), PT 4 (2 FB-Fisch vom 13.12. nachgeholt, eroscoura), FR 0.
+- Befund: PT-Inbox im eingebauten Browser hatte FACEBOOK-Filter AUS (Icon-Opacity 0,5) → eingeschaltet; FB-Kommentare seit 13.12. waren unsichtbar. Filter-Status ist je Browser gespeichert → in jeder Runde per JS prüfen (i.fa-facebook/instagram/youtube opacity <1 = aus).
+- Technik: Chrome-Tab im Hintergrund drosselt Timer stark (~1–2 min/Antwort) → Runde in eingebauten Browser verlegt; Wartezeiten per MessageChannel statt setTimeout (nicht gedrosselt) ≈ 20 s/Antwort. Mehrnamige FB-Nutzer („X and Y“): Suche nur mit ersten 2 Wörtern.
+- Antwort-Router prüft Video im Thread-Kopf (fish/candle/door/holes) – verhindert falsche Zuordnung (z. B. „Team 8“ war T-Shirt, nicht Fisch).
