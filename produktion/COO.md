@@ -809,3 +809,10 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Diyars Auftrag (Ref. Dg8f_I7A3hv). remotion/src/Fehlzahl.tsx, 8 s, 10×10-Raster, eigene Musik, keine Stimme/Credits, keine Auflösung. Fehlende Zahl intern: 68. NICHT eingeplant.
 - 16.12. 00:53: „Welche Zahl fehlt?“ in allen 5 Sprachen für 16.12. 09:30 eingeplant (Zusatzslot). KZ: IG/YT/FB mit Abspann c + Gewinnspieltext (470360907), TikTok ohne Buch/Label (470360923). ES: IG/YT/FB mit ES-Abspann (470360940), TikTok ohne (470360963). RT 470360985, PT 470361010, FR 470361036 (ohne Abspann). Fehlende Zahl 68.
 - 16.12. 08:20: Fehler eingeräumt – Diyars Vorlagen ERSETZEN einen geplanten Slot (verdrängtes Video rutscht nach hinten), nicht Zusatz-Post. Zahl-fehlt 09:30 bleibt ausnahmsweise als Zusatz (Morgenslots schon raus).
+
+## 16.12. 08:48 – COO-Tagesrunde
+- Follower (Metricool 15.12., ES-TikTok jetzt 2.237): KZ 767, RT 208, ES 3.303, PT 289, FR 83 = 4.650.
+- Views 15.12. (TT+IG+FB; YT 0 = Metricool-Lag): KZ 1.622, RT 6.781, ES 24.104, PT 5.878, FR 4.221 = 42.606.
+- Vorlauf: alle 5 Marken mind. bis 18.12. voll (KZ/ES bis 19.12.+). Keine Neubauten nötig.
+- Kommentarrunde: NICHT möglich (Browser der Desktop-App in dieser Sitzung nicht verfügbar).
+- Tagesrunden 17.–23.12. je 08:47 per send_later gesetzt.
