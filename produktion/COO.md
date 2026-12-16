@@ -827,3 +827,5 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - KZ 1 (YT Plätzchendose/Jonas), ES 14 (FB Hielo/Sevilla, Patos, Puertas, IG Número 68/5 pruebas), PT 10 (IG Zahl 62, Kekse, Pferde, 5 Tests 13, Brücke), FR 8 (YT/FB 68, Monty Hall, Lutin Vert).
 - RT: 122 Einträge 15./16.12., ~75 offene (FB Fisch-Video viral, T-Shirt, Teekanne, Keksdose Jake, 68, Brücke) → per Muster + must-Check (Video-Titel) beantwortet; Abweichungen (SKIP must) manuell nachziehen.
 - Werkzeug: Helfer neu als /tmp/inj2.js-Variante (__send mit exaktem Text-Match + must-Kontext), Chrome-Tab (Hintergrund-Tabs drosseln Timer!).
+- 12:15 Runde fertig: KZ 1, ES 14, PT 10, FR 8, RT 83 (75 + 5 Nachzügler aus SKIP must + 3 neue). Gesamt 116 Antworten, 0 Fehler. Offen gelassen: 2 Sammel-Threads (mehrere Nutzer), 1 unklarer Kommentar („Slide“), 1 Datums-Artefakt.
+- KORREKTUR: EN-eBook ist NICHT wegen Urheberrecht gesperrt, sondern wegen KDP-Inhaltsrichtlinie (interaktive Rätselbücher) – siehe 14.12. 11:20.
