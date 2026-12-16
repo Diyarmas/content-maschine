@@ -829,3 +829,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Werkzeug: Helfer neu als /tmp/inj2.js-Variante (__send mit exaktem Text-Match + must-Kontext), Chrome-Tab (Hintergrund-Tabs drosseln Timer!).
 - 12:15 Runde fertig: KZ 1, ES 14, PT 10, FR 8, RT 83 (75 + 5 Nachzügler aus SKIP must + 3 neue). Gesamt 116 Antworten, 0 Fehler. Offen gelassen: 2 Sammel-Threads (mehrere Nutzer), 1 unklarer Kommentar („Slide“), 1 Datums-Artefakt.
 - KORREKTUR: EN-eBook ist NICHT wegen Urheberrecht gesperrt, sondern wegen KDP-Inhaltsrichtlinie (interaktive Rätselbücher) – siehe 14.12. 11:20.
+- 16.12. 10:40 KDP-Mail (Info, via Assistent): DE-Taschenbuch „Knobelzeit“ (B0HTMV796B) veröffentlicht/aktualisiert – letzte eingereichte Fassung ist jetzt live. Kein Auftrag, nichts unternommen. EN-Taschenbuch weiter „Wird geprüft“.
