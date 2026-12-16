@@ -816,3 +816,7 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Vorlauf: alle 5 Marken mind. bis 18.12. voll (KZ/ES bis 19.12.+). Keine Neubauten nötig.
 - Kommentarrunde: NICHT möglich (Browser der Desktop-App in dieser Sitzung nicht verfügbar).
 - Tagesrunden 17.–23.12. je 08:47 per send_later gesetzt.
+
+## 16.12. 09:25 – Feedback-Scan A/B (Info, eigene Entscheidung)
+- Eigene Clips: Drei Türen (Löwen) ok, aber bekanntes Motiv → Abstand zu weiteren Tür-Rätseln (RT-Entwurf „dungeon three doors“ 19.12. bleibt Entwurf). Fisch: Auflösung mit Nummern + Rückfärbung gut, Prinzip „Wahl im selben Bild prüfbar“ beibehalten. Scherzfragen-Wortspiele je Sprache = gutes Prinzip.
+- BACKLOG (ohne Stimme baubar, keine Credits): 1) „Welcher Stein passt?“ – eigenes Raster, eigene Formen, Drehen ja / Spiegeln nein, Spiegelfalle + „zu lang“-Option, Auflösung setzt Stein ins Raster und erklärt Fehloptionen im Bild. Priorität hoch (kurz, Hinschau, 5 Sprachen nur Text). 2) „Rad rollt um Rad“ (Münzrotations-Paradox: außen (R+r)/r, innen (R−r)/r; R=3r → 4 bzw. 2) – eigenes Design, Text-Erklärung. 3) Tank-Abfluss – nur mit sauber gezeigtem Modell, Risiko Fehlinterpretation → niedrig.
