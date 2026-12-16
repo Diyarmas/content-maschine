@@ -848,3 +848,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - (1) Bis „3-2-1“ dauert es zu lange: gemessen Frage→„Drei“ DE 0,4–1,6 s (P2/P5 mit addpause-Denkzeit 1,5 s), EN/ES/PT bis 2,4 s. Regel: Countdown sofort (≤ 0,3 s), keine addpause-Denkzeit vor dem Countdown mehr.
 - (2) Teilen-Test „Mit Instagram bist du raus“ ergibt auf Instagram keinen Sinn → Teilen-Test gestrichen, keine Plattform-/App-Nennungen in Prüfungen (STANDARDS_PHASE2 4/4b).
 - Teil 6 ist überall schon live (ES/PT 15.12., RT 17:00, KZ 17:30 lief gerade) → nicht mehr änderbar. Nächster Teil (Teil 5, 27.12., Entwurf bis Diyars Hör-OK) hat keinen Teilen-Test, Lücke 0,1–0,3 s.
+- 17:37 Diyar: Teilen-Test bleibt, nur anders → plattformneutrale Fassung festgelegt (Kontakt ganz oben in der Teilen-Liste → Video schicken/„Mama/Chef ganz oben = raus“), STANDARDS 4b angepasst. Kommt in den nächsten 5-Prüfungen-Teil (Bau nach ElevenLabs-Reset ~25.12., Teil 5 am 27.12. bleibt unverändert).

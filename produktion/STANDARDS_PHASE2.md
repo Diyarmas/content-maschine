@@ -13,7 +13,7 @@ Standbild-Bewertung mit Punkten. Unter Zielwert = nachbessern, nicht einplanen.
 2. Satz 2 kündigt das Ende an („am Ende siehst du, warum fast alle danebenliegen“).
 3. 2–4 Schritte mit „aber/deshalb“, nie „und dann“; jeder Schritt etwas größer.
 4. Countdown 3 s, 0 s Lücke zur Lösung. „3-2-1“ startet SOFORT nach der Frage (≤ 0,3 s, keine extra Denkzeit davor – der Countdown IST die Denkzeit; Diyar 16.12.).
-4b. Keine Prüfung, die eine Plattform/App nennt oder vom Teilen-Menü abhängt (z. B. „Mit Instagram bist du raus“) – das Video läuft auf IG/FB/YT/TikTok, auf Instagram ergibt das keinen Sinn (Diyar 16.12.). Teilen-Test aus dem 5-Prüfungen-Format gestrichen; Ersatz: plattformneutrale Gags (Emoji halten, Doppeltipp, Speichern).
+4b. Teilen-Test bleibt (Diyar 16.12.: „das Teilen ist geil, nur anders“), aber plattformneutral: nie eine App/Plattform als Antwort nennen. Neue Fassung: „Tipp auf Teilen. Wer steht bei dir ganz oben? Schick ihm/ihr das Video – schafft er/sie weniger Prüfungen als du, hast du gewonnen.“ (funktioniert auf IG/TikTok/FB/YT, erzeugt echte Shares). Varianten erlaubt: „Steht ganz oben dein Chef/deine Mama? Dann bist du raus 😂“ (Kontakt statt App).
 5. Wendepunkt-Wort fest: DE „Der Trick:“ · EN „Here's the trick:“ · ES „El truco:“ · PT „O truque:“ · FR „L'astuce :“.
 6. Ironische Pointe in einem Satz, Kommentar-/Teilen-Satz, dann sofort Ende (jede Sekunde Nachlauf kostet Haltequote).
 7. Sprechtempo 3,3–3,8 Wörter/s, keine Pausen > 0,4 s außer Countdown.
