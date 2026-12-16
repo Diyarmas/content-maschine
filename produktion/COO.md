@@ -843,3 +843,8 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Befund: PT-Inbox im eingebauten Browser hatte FACEBOOK-Filter AUS (Icon-Opacity 0,5) → eingeschaltet; FB-Kommentare seit 13.12. waren unsichtbar. Filter-Status ist je Browser gespeichert → in jeder Runde per JS prüfen (i.fa-facebook/instagram/youtube opacity <1 = aus).
 - Technik: Chrome-Tab im Hintergrund drosselt Timer stark (~1–2 min/Antwort) → Runde in eingebauten Browser verlegt; Wartezeiten per MessageChannel statt setTimeout (nicht gedrosselt) ≈ 20 s/Antwort. Mehrnamige FB-Nutzer („X and Y“): Suche nur mit ersten 2 Wörtern.
 - Antwort-Router prüft Video im Thread-Kopf (fish/candle/door/holes) – verhindert falsche Zuordnung (z. B. „Team 8“ war T-Shirt, nicht Fisch).
+
+## 16.12. 17:30 Diyar-Feedback „5 Prüfungen“ Teil 6
+- (1) Bis „3-2-1“ dauert es zu lange: gemessen Frage→„Drei“ DE 0,4–1,6 s (P2/P5 mit addpause-Denkzeit 1,5 s), EN/ES/PT bis 2,4 s. Regel: Countdown sofort (≤ 0,3 s), keine addpause-Denkzeit vor dem Countdown mehr.
+- (2) Teilen-Test „Mit Instagram bist du raus“ ergibt auf Instagram keinen Sinn → Teilen-Test gestrichen, keine Plattform-/App-Nennungen in Prüfungen (STANDARDS_PHASE2 4/4b).
+- Teil 6 ist überall schon live (ES/PT 15.12., RT 17:00, KZ 17:30 lief gerade) → nicht mehr änderbar. Nächster Teil (Teil 5, 27.12., Entwurf bis Diyars Hör-OK) hat keinen Teilen-Test, Lücke 0,1–0,3 s.
