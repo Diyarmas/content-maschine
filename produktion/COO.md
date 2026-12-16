@@ -830,3 +830,10 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 12:15 Runde fertig: KZ 1, ES 14, PT 10, FR 8, RT 83 (75 + 5 Nachzügler aus SKIP must + 3 neue). Gesamt 116 Antworten, 0 Fehler. Offen gelassen: 2 Sammel-Threads (mehrere Nutzer), 1 unklarer Kommentar („Slide“), 1 Datums-Artefakt.
 - KORREKTUR: EN-eBook ist NICHT wegen Urheberrecht gesperrt, sondern wegen KDP-Inhaltsrichtlinie (interaktive Rätselbücher) – siehe 14.12. 11:20.
 - 16.12. 10:40 KDP-Mail (Info, via Assistent): DE-Taschenbuch „Knobelzeit“ (B0HTMV796B) veröffentlicht/aktualisiert – letzte eingereichte Fassung ist jetzt live. Kein Auftrag, nichts unternommen. EN-Taschenbuch weiter „Wird geprüft“.
+
+## 16.12. 12:25 – Metricool-Fehlermails (6 IDs) geprüft & behoben
+- Abgleich per uuid mit Planner-Status: überall nur EINE Plattform fehlgeschlagen, Rest live → nichts doppelt gepostet.
+- YouTube-Quota (Metricool-API-Tageslimit): ES Camiseta 16.12. → YT-only 16.12. 15:00 (470976812); PT T-shirt 16.12. → YT-only 16.12. 16:00 (470976834); PT 2581 08.12. → YT-only 17.12. 10:30 (470976858). Gleiche Metricool-Medien.
+- Facebook-Reel-Verarbeitungsfehler: RT Three doors 14.12. → FB-only 16.12. 15:30 (470976713, neu encodiert); KZ Drei Türen 14.12. → FB-only 16.12. 16:30 (470976763, Abspann c „Link in der Bio“, Amazon-Link aus Text raus); ES Engranajes 14.12. → FB-only 16.12. 17:00 (470976798, neuer ES-Abspann, Link raus). cmp 3/3 SAME. Dateien fehlerfix_1612/.
+- Keine Konten/Zugangsdaten geändert, keine Links aus Mails geöffnet.
+- Erkenntnis: YT-Quota-Fehler treten bei 07–08-Uhr-Slots auf (vor Quota-Reset 09:00 Berlin = Mitternacht Pacific). Beobachten; ggf. YT-Teil der Morgenslots nach 09:00 legen.
