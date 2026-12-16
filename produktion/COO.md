@@ -849,3 +849,8 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - (2) Teilen-Test „Mit Instagram bist du raus“ ergibt auf Instagram keinen Sinn → Teilen-Test gestrichen, keine Plattform-/App-Nennungen in Prüfungen (STANDARDS_PHASE2 4/4b).
 - Teil 6 ist überall schon live (ES/PT 15.12., RT 17:00, KZ 17:30 lief gerade) → nicht mehr änderbar. Nächster Teil (Teil 5, 27.12., Entwurf bis Diyars Hör-OK) hat keinen Teilen-Test, Lücke 0,1–0,3 s.
 - 17:37 Diyar: Teilen-Test bleibt, nur anders → plattformneutrale Fassung festgelegt (Kontakt ganz oben in der Teilen-Liste → Video schicken/„Mama/Chef ganz oben = raus“), STANDARDS 4b angepasst. Kommt in den nächsten 5-Prüfungen-Teil (Bau nach ElevenLabs-Reset ~25.12., Teil 5 am 27.12. bleibt unverändert).
+
+## 16.12. 18:25 Diyar: „Auf Spanisch mehr Banger bringen, Momentum nutzen (Fisch, 5 Prüfungen), v. a. TikTok → 10k“
+- Daten ES-TikTok (Metricool, 20.11.–16.12.): 5 pruebas T1 (02.12.) 189.975 Views / 20.947 Komm. / 15.343 Shares · Fisch „Elige un pez“ (13.12.) 54.401 · 5 pruebas T6 (15.12.) 21.740 nach 1 Tag · Serpiente/León 13.281 · Parking 6.896 · Collar 3.548 · Rest 200–650. → Banger = 5 pruebas im T1-Aufbau + „Elige un …“-Verfolgung + Lösung-im-Bild. T2–T4 (Zuordnungsquiz/Seh-Tests) liefen ES schlecht (250–330).
+- Umgesetzt: Pollito (Fisch-Reihe T2) ES von 20.12. 17:00 auf 17.12. 18:00 vorgezogen (4 Tage nach Fisch). TikTok separat ohne Abspann/Werbelabel (471540550), IG/FB/YT mit Bio-Abspann, Link aus Caption raus (471540494). cmp 2/2 SAME.
+- Plan ES-TikTok: tägliche Banger-Slot 18:00. 18./19.12. neues 5 pruebas T7 ES (T1-Aufbau, Countdown sofort, Teilen-Test neu, ~700 Zeichen), ~20./21.12. Fisch-Reihe T3 ES „Elige un …“ (~450 Zeichen). Credits ~2.000 bis Reset ~25.12. → ES zuerst, andere Sprachen nach Reset.
