@@ -20,3 +20,12 @@ Build: tools/rb.sh (HTML→PDF), tools/rb2.sh (Ghostscript + Cover), tools/mkepu
 5. EN Kapitel-1-Beweisbuchstaben ergaben noch „WHO TOOK BRANDTS NOTEBOOK“ → neu „WHO HAS TAKEN HIS NOTEBOOK“ (22 Buchstaben, namensneutral).
 6. Figuren-Icons: umbenannter Kommissar (bradley/bermudez/barbosa → Figur „brandt“) und EN „Mum“ werden wieder erkannt.
 7. FR-Buch „L'Heure des Énigmes“ in Arbeit (bk_fr): kompletter Text + UI übersetzt (aus EN), Namen: Commissaire Bernard, Manon, Hugo, Chloé, Mamie Odette, Mamie Simone, Karim/Sami, Camille, Gérard, Julien, Michel, Marcel, Inès, Yasmina/Lina …; Buchstaben-Rätsel neu (Spiegel, Caesar, Handy-Tasten PONT, Zaun DANS LA CABANE, Einkaufsliste STADE, Gitter BERNARD), Beweisbuchstaben QUI A PRIS SON VIEUX CARNET / C'ETAIT APRES VINGT HEURES DIX / LE VOLEUR EST UN GAUCHER. Offen: echter TikTok-Handle für QR (Platzhalter @lheuredesenigmes).
+
+## PT Grammatikrunde 1 (16.12.2026) – Hora da Charada
+Gelesen: alle 68 Fälle, Lösungen, Tipps (+ pyspellchecker pt). Rätsellogik stichprobenartig nachgerechnet (09, 24, 30, 31, 32, 36, 56 ok).
+- Lösung 08: Tippfehler „consorveter“ → „congelador“
+- Fall 38: „primeiro 20 minutos“ → „primeiros 20 minutos“
+- Fall 67: „no poltrona“ → „na poltrona“, „o poltrona“ → „a poltrona“ (Bildbeschreibung)
+- Fall 53 + Lösung: „a três km“ → „a 3 km“ (einheitlich)
+- Wortschatz bleibt bewusst gemischt PT/BR (neutral), keine Umstellung.
+Neu: kdp/pt/HoraDaCharada_Manuskript_KDP_v4.pdf (118 S., S. 1 = „Este livro pertence a“, 491.04×709.92 pt), kindle_neu/HoraDaCharada_Kindle_v5.epub (ohne doppelte Titelseite). Cover unverändert (v2). → Für den Upload 20.12. diese Dateien nehmen (nicht v2/v3 wie im Upload-Auftrag notiert).
