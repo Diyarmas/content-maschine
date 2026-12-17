@@ -931,3 +931,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Spiegel-Uhr (Spiegel.tsx, Antwort 4 Uhr) + IG-Matrix (Matrix.tsx, Antwort B) gebaut, stumm gerendert; Vertonung nach Reset 25.12. (SH-Map wie TPuzzle), dann einplanen.
 - 17.12. 18:20–19:00 Kommentarrunde (Metricool): RT 47/48 (Fisch-Video FB, 1× Buchhinweis je ~9), ES 1/1 (Kerzen, Buchhinweis), KZ 31/34 (5 Prüfungen Emoji + Dreiecke 13; 3 Threads ließen sich nicht öffnen), FR 18/18 (Zahl 68), PT 0 offen. Übersprungen: 2 Pöbel-Kommentare FR, „Runter“ KZ.
 - Sprechertexte für Stroh/Spiegel/Matrix in produktion/VOICE_NACH_RESET.md.
+- 17.12. 19:00 Diyar: Lösung nach jeder Frage. Recherche (Buffer/Mosseri: Karussell wird ab der ersten ungesehenen Folie erneut gezeigt; Quiz-Karussells Standardformat; TikTok-Fotomodus-Quiz üblich) → umgebaut auf 12 Folien (Cover, 5× Frage+Lösung mit Aha-Fakt, Übersicht+CTA). Posts aktualisiert: KZ 473267980, RT 473268019, ES 473268050, PT 473268096, FR 473268143.
