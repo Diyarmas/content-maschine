@@ -27,3 +27,18 @@ Reserve: MindYourLogic Streichholz „Move 1“ (10,6 Mio., QxAZ6ofJQfA) – nur
 
 ## Plan ab 25.12.
 1 Nachbau pro Tag (alle Sprachen), Reihenfolge 1 → 10, sprachfreie zuerst (1, 4, 5, 3), dazwischen Story-Formate (10, 7). Jeweils vorher Original ansehen, eigene Variante entwerfen, QC wie immer.
+
+## Stand 17.12. abends
+- ✅ #1 Kreis-Puzzle → viral/kreis, geplant 24.12. 17:00
+- ✅ #4 Topologie (Strohhalm 0/1/2) → viral/stroh, geplant 26.12. 17:00
+- ✅ #5 T aus vier Teilen → viral/tpuzzle, geplant 22.12. 17:00
+
+## Abläufe für die restlichen Nachbauten (ab 25.12., 1 pro Tag, 17:00-Extra-Slot)
+- **#2 „Rätsel in einer Stunde“ (15 s, Uhr-Rätsel):** Hook „Nur Genies lösen das in 10 Sekunden“ → Uhr zeigt 9:00, Frage „Welche Zeit in 1 Stunde – auf DIESER Uhr?“ (Uhr hängt gespiegelt im Spiegel) → Countdown 5 → Auflösung animiert: Spiegelung zurückdrehen → 2:00 + 1 h = 3:00 ⇒ Spiegeluhr zeigt 9:00 wieder. Ohne Stimme, ~14 s.
+- **#3 „Guess what I am“ (Emoji-/Silhouetten-Raten):** 5 Runden, Silhouette wird in 3 Schritten schärfer, je 2 s Countdown, Kommentar-Trigger „Wie viele hattest du? 0–5“. Ohne Stimme.
+- **#6 IQ-Test (Muster-Matrix):** 3×3-Matrix, letztes Feld fehlt, 4 Antworten A–D, 5-s-Countdown, Auflösung mit markierter Regel (Drehung + Farbe). Wiederholbar als Serie „IQ-Test Level 1–5“.
+- **#7 „Schwierigstes Rätsel“ (Story, Stimme nötig → nach 25.12. Credits):** 3 Türen / 2 Wächter (einer lügt) – klassische Ein-Frage-Lösung, eigene Figuren, 35–45 s.
+- **#8 Vsauce-Stil (Wahrnehmung):** „Welche Linie ist länger?“ / Farbtäuschung – Antwort per Hilfslinien animiert. Ohne Stimme.
+- **#9 Familien-Challenge:** „Papa vs. Kind“ – 3 schnelle Fragen mit Split-Screen-Antworten, Kommentar „Team Papa oder Team Kind“. Ohne Stimme mit Texttafeln.
+- **#10 „Entlarve den Mörder“ (Story, Stimme nötig):** 3 Verdächtige, 1 Detail im Bild verrät den Täter (z. B. nasser Schirm bei trockenem Wetter), Auflösung im selben Video.
+- Reihenfolge: 25.12. #2 · 27.12. #6 · 28.12. #8 · 29.12. #3 · 30.12. #9 · danach #10/#7 mit Stimme.
