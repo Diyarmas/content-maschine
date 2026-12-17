@@ -905,3 +905,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 17.12. 13:07 Kontrolle RT-Schleife NICHT möglich: Verbindung zum Rechner/eingebauten Browser getrennt (Tools weg). Stand zuletzt 12:25: 5/93 OK. Nächste Runde (Tagesrunde 18.12.) filtert über „letzte Nachricht = unsere“ → keine Doppelantworten, Rest wird dann beantwortet.
 - 17.12. 13:07→13:40 RT-Schleife von 12:15 war doch komplett: 93/93 OK.
 - 17.12. 13:40– KOMMENTARRUNDE (Diyar): FR 11/11 (68, YT Split Brain N2 = oben 1/unten 3 laut Becher-Video, „101 dans ta gruine“/„Conerie“ ausgelassen), PT 1/1 (IG), ES 0 neu, KZ 5/5 (YT 5 Prüfungen Emoji 😂 raus, Split Brain L2 1/3, 1× Buch-Hinweis). RT 44 in Schleife (Fisch + Zahnrad „bucket doesn't move“ + Teekanne), 7 mit Buch-Hinweis.
+- 17.12. 14:07 RT-Schleife 2 fertig: 44/44 OK (7 mit Buch-Hinweis). Runde 13:40 komplett: FR 11, PT 1, KZ 5, RT 44.
