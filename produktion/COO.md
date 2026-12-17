@@ -890,3 +890,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Bio-Text (ES/KZ) unverändert mit Direkt-ASIN; Diyar testet Links + Bio in der App.
 - Regel: in FB-„Links“ nur kleinschreibungs-feste URLs (Suche mit Tag), keine ASIN/Kurzlinks.
 - 11:05 ES-FB zusätzlich Action-Button „Mehr dazu“ → https://www.amazon.es/dp/B0HVWYJ4N8?tag=horadeacertij-21 (direkte Buchseite; Test in App durch Diyar offen). „Links“ bleibt Suchlink als Fallback.
+- 17.12. 11:17 Info (KDP-Mail 09:54): EN-Taschenbuch „Riddle Time“ veröffentlicht. Keine ISBN/Cover-/eBook-Angabe. Vorrätig bis 3 Tage .com / 5 Tage andere Marktplätze. Keine Freigabe für Werbung/Kommentare. Nächster Schritt erst nach Diyars OK: EN-Abspann-Vorschau zeigen.
