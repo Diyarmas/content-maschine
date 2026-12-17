@@ -929,3 +929,5 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 ## 17.12. 18:15 – Karussell-Test (Diyars Idee) + Spiegel/Matrix
 - Allgemeinwissen-Karussell (Karussell.tsx, 7 Folien 1080×1350, viral/karussell_wissen1/), 5 Fragen (Oktopus 3 Herzen, Fledermaus, 206 Knochen, Venus, 1.440 Min.). Geplant 18.12. 11:00 (PT 11:30) auf IG (Karussell)/FB/TikTok-Fotomodus (autoAddMusic): KZ 473197939, RT 473198601, ES 473198637, PT 473198682, FR 473198742. IG-Karussell-Musik per API nicht möglich (Metricool nur bei Reels).
 - Spiegel-Uhr (Spiegel.tsx, Antwort 4 Uhr) + IG-Matrix (Matrix.tsx, Antwort B) gebaut, stumm gerendert; Vertonung nach Reset 25.12. (SH-Map wie TPuzzle), dann einplanen.
+- 17.12. 18:20–19:00 Kommentarrunde (Metricool): RT 47/48 (Fisch-Video FB, 1× Buchhinweis je ~9), ES 1/1 (Kerzen, Buchhinweis), KZ 31/34 (5 Prüfungen Emoji + Dreiecke 13; 3 Threads ließen sich nicht öffnen), FR 18/18 (Zahl 68), PT 0 offen. Übersprungen: 2 Pöbel-Kommentare FR, „Runter“ KZ.
+- Sprechertexte für Stroh/Spiegel/Matrix in produktion/VOICE_NACH_RESET.md.
