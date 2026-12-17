@@ -917,3 +917,7 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 ## 17.12. 16:45 – T aus vier Teilen (Viral #5 Nachbau, ohne Stimme)
 - TPuzzle.tsx (16,5 s, 5 Sprachen), silent_mix ev3; QC: Stills ok, glitch 0, −16,4 LUFS. Dateien viral/tpuzzle/ (Commit 518b515).
 - Geplant 22.12. 17:00 (PT 17:30) als Extra-Post: KZ 473057406 (IG/FB/YT + Abspann c) + 473057447 (TT ohne), RT 473057482, ES 473057544 (+ES-Abspann) + 473057596 (TT), PT 473057641, FR 473057678. AI-Flags gesetzt, keine Links, kein Werbelabel. cmp KZ+FR SAME.
+
+## 17.12. 17:00 – Kreis-Puzzle (Viral #1) + Strohhalm-Topologie (Viral #4), ohne Stimme
+- Kreis.tsx: 4 L-Teile in 4×4-Box, 3 drehen → Kreis passt. Geplant 24.12. 17:00 (PT 17:30): KZ 473069343 + TT 473069381, RT 473069411, ES 473069439 + TT 473069469, PT 473069515, FR 473069556. cmp SAME.
+- Stroh.tsx: „Wie viele Löcher hat ein Strohhalm? 0/1/2“ → flachdrücken → 1 Loch. Dateien viral/stroh/.
