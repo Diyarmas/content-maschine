@@ -889,3 +889,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - KZ „Links“ hatte dasselbe Problem (`amazon.de/dp/b0htmv796b`) → jetzt `https://www.amazon.de/s?k=knobelzeit+masyan&tag=knobelzeit-21`.
 - Bio-Text (ES/KZ) unverändert mit Direkt-ASIN; Diyar testet Links + Bio in der App.
 - Regel: in FB-„Links“ nur kleinschreibungs-feste URLs (Suche mit Tag), keine ASIN/Kurzlinks.
+- 11:05 ES-FB zusätzlich Action-Button „Mehr dazu“ → https://www.amazon.es/dp/B0HVWYJ4N8?tag=horadeacertij-21 (direkte Buchseite; Test in App durch Diyar offen). „Links“ bleibt Suchlink als Fallback.
