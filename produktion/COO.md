@@ -913,3 +913,7 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 17.12. 16:30 Messung Metricool (alle Videos ab 01.11., nach Veröffentlichungstag): GESAMT 1.752.801 (15.12.: 1.309.192) · TT 654.331 · IG 520.069 · FB 396.103 · YT 182.298. ES 744.343 · EN 412.982 · DE 366.013 · PT 138.083 · FR 91.380. Hinweis: IG+FB in EINEM Metricool-Aufruf liefern falsche Zeilen → je Netz einzeln abfragen.
 - 17.12. 16:35 NIKOLAUS (Lebkuchenhaus, ohne Stimme, Nikolaus.tsx, silent_mix.py eigene Musik) eingeplant 19.12.: KZ 17:00 IG/FB/YT mit Abspann c (473043114) + TT ohne (473043147); RT 17:00 alle 4 (473043179); ES 17:00 IG/FB/YT mit ES-Abspann (473043225) + TT (473043258); PT 17:30 (473043302); FR 17:00 (473043349). QC: Glitch 0, cmp SAME (KZ, FR).
 - 17.12. 16:40 ZAHL FEHLT v2 (47, MIT Auflösung, Fehlzahl2.tsx, ohne Stimme) eingeplant 20.12. 11:00: KZ IG/FB/YT Abspann c (473046434) + TT (473046465); RT alle 4 (473046514); ES IG/FB/YT ES-Abspann (473046553) + TT (473046587); PT 11:30 (473046632); FR (473046660). Glitch 0, cmp SAME (ES).
+
+## 17.12. 16:45 – T aus vier Teilen (Viral #5 Nachbau, ohne Stimme)
+- TPuzzle.tsx (16,5 s, 5 Sprachen), silent_mix ev3; QC: Stills ok, glitch 0, −16,4 LUFS. Dateien viral/tpuzzle/ (Commit 518b515).
+- Geplant 22.12. 17:00 (PT 17:30) als Extra-Post: KZ 473057406 (IG/FB/YT + Abspann c) + 473057447 (TT ohne), RT 473057482, ES 473057544 (+ES-Abspann) + 473057596 (TT), PT 473057641, FR 473057678. AI-Flags gesetzt, keine Links, kein Werbelabel. cmp KZ+FR SAME.
