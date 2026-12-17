@@ -16,10 +16,11 @@ const PIECES:{pts:[number,number][];col:string;s:[number,number,number]}[]=[
  {pts:[[2.5,0],[3,0],[3,1],[2.5,1]],col:Y,s:[830,1290,62]},
  {pts:[[1,2.5],[2,2.5],[2,4],[1,4]],col:'#8e7dbe',s:[270,1310,-35]}];
 const cen=(p:[number,number][])=>{const n=p.length;return [p.reduce((a,b)=>a+b[0],0)/n,p.reduce((a,b)=>a+b[1],0)/n];};
-const T={cd:2.6,go:7.9,dt:.75,sol:11.0,cta:13.6};
+const SH={"de": [4.32, 3.01], "en": [3.52, 1.25], "es": [2.48, 0.85], "pt": [2.24, 0.37], "fr": [2.24, 0.85]};
+const T0={cd:2.6,go:7.9,dt:.75,sol:11.0,cta:13.6};
 const txt=(x:number,y:number,s:string,size:number,fill:string,op=1,stroke=14)=><text x={x} y={y} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={size} fill={fill} stroke={INK} strokeWidth={stroke} paintOrder="stroke" opacity={op}>{s}</text>;
 const fit=(s:string,max:number,w=1000)=>Math.min(max,w/(s.length*.58));
-const TP:React.FC<{lang?:string}>=({lang='de'})=>{const L=TX[lang];const t=useCurrentFrame()/30;
+const TP:React.FC<{lang?:string}>=({lang='de'})=>{const L=TX[lang];const t=useCurrentFrame()/30;const [A,B]=(SH as any)[lang];const T:any={};for(const k in T0)T[k]=(T0 as any)[k]+(k==='dt'?0:A)+(k==='cta'?B:0);
  const cdN=t>=T.cd&&t<T.go?5-Math.floor(t-T.cd):0;
  return <AbsoluteFill style={{background:'#f3ead8'}}>
   <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position:'absolute'}}>
@@ -45,5 +46,5 @@ const TP:React.FC<{lang?:string}>=({lang='de'})=>{const L=TX[lang];const t=useCu
   </svg>
  </AbsoluteFill>;
 };
-const Root:React.FC=()=><>{['de','en','es','pt','fr'].map(l=><Composition key={l} id={'TP'+l.toUpperCase()} component={TP} durationInFrames={Math.round(D*30)} fps={30} width={1080} height={1920} defaultProps={{lang:l}}/>)}</>;
+const Root:React.FC=()=><>{['de','en','es','pt','fr'].map(l=><Composition key={l} id={'TP'+l.toUpperCase()} component={TP} durationInFrames={Math.round((D+SH[l][0]+SH[l][1])*30)} fps={30} width={1080} height={1920} defaultProps={{lang:l}}/>)}</>;
 registerRoot(Root);

@@ -923,3 +923,4 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Stroh.tsx: „Wie viele Löcher hat ein Strohhalm? 0/1/2“ → flachdrücken → 1 Loch. Dateien viral/stroh/.
 - Stroh geplant 26.12. 17:00 (PT 17:30): KZ 473074717 + TT 473074749, RT 473074777, ES 473074799 + TT 473074844, PT 473074874, FR 473074907.
 - Damit sind Viral #1, #4, #5 schon nachgebaut (24./26./22.12.); Extra-Posts 19./20./22./24./26. um 17:00 (Format-Abstand: T-Puzzle 22. ↔ Kreis 24.).
+- 17.12. 17:40 Diyar: „Da fehlt noch die Stimme“ → T-Puzzle + Kreis mit Stimme nachgebaut (Hook/Frage/Lösung, ~1.435 Zeichen; DE Christian, EN Eric, ES Iván, PT Matheus, FR Nicolas; speed 1.1, kein Stretch). Timeline pro Sprache verschoben (SH in TPuzzle.tsx/Kreis.tsx). Dateien in viral/tpuzzle + viral/kreis überschrieben, Metricool-Medien getauscht. Stroh (26.12.) bekommt Stimme nach Reset 25.12.
