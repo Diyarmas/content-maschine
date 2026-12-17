@@ -873,3 +873,5 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Vorlauf: alle Marken bis 26.12. geplant (Stand gestern), heute 18:00 ES Pollito.
 - YT-Quota-Fehler 07–08 Uhr (5 Posts) gemeldet, Vorschlag YT ≥ 09:30 an Diyar, wartet auf OK.
 - Kommentarrunde: nicht möglich – Diyars Computer/Browser (eingebauter Browser + Chrome) gerade nicht erreichbar.
+- 08:49 Diyar „Passt“ → YT-Regel umgesetzt: (a) heutige 5 YT-Ausfälle nachgeholt als YT-only: RT 10:00 (472403434), KZ 10:20 (472403452, ohne Gewinnspieltext), ES 10:40 (472403465), PT 11:00 (472403476), FR 11:20 (472403489), gleiche Metricool-Medien. (b) 18.12.: YouTube aus allen 5 Morgenposts entfernt (RT 472404153, KZ 472404172, ES 472404192, PT 472404206, FR 472404225) und als YT-only 09:30/09:40/09:50/10:00/10:10 neu (472404161/181/200/218/233). Kontrolle: gestrige YT-Nachholposts 15:00/16:00 sind PUBLISHED → Mittag klappt.
+- NEUE ROUTINE in jeder Tagesrunde: YouTube aus den Morgenposts von MORGEN (07:00–08:30) herauslösen → YT-only ab 09:30 (10-Min-Abstand je Marke). Entwürfe (draft:true) nicht anfassen.
