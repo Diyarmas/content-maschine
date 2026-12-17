@@ -925,3 +925,7 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - Damit sind Viral #1, #4, #5 schon nachgebaut (24./26./22.12.); Extra-Posts 19./20./22./24./26. um 17:00 (Format-Abstand: T-Puzzle 22. ↔ Kreis 24.).
 - 17.12. 17:40 Diyar: „Da fehlt noch die Stimme“ → T-Puzzle + Kreis mit Stimme nachgebaut (Hook/Frage/Lösung, ~1.435 Zeichen; DE Christian, EN Eric, ES Iván, PT Matheus, FR Nicolas; speed 1.1, kein Stretch). Timeline pro Sprache verschoben (SH in TPuzzle.tsx/Kreis.tsx). Dateien in viral/tpuzzle + viral/kreis überschrieben, Metricool-Medien getauscht. Stroh (26.12.) bekommt Stimme nach Reset 25.12.
 - Neue Post-IDs nach Medientausch (Stimme): T-Puzzle KZ 473114135/TT 473114166, RT 473114210, ES 473114254/TT 473114284, PT 473114320, FR 473114344 · Kreis KZ 473114385/TT 473114423, RT 473114465, ES 473114493/TT 473114523, PT 473114551, FR 473114584. cmp KZ-TP + ES-Kreis SAME. ElevenLabs-Rest ~430 Zeichen bis 25.12.
+
+## 17.12. 18:15 – Karussell-Test (Diyars Idee) + Spiegel/Matrix
+- Allgemeinwissen-Karussell (Karussell.tsx, 7 Folien 1080×1350, viral/karussell_wissen1/), 5 Fragen (Oktopus 3 Herzen, Fledermaus, 206 Knochen, Venus, 1.440 Min.). Geplant 18.12. 11:00 (PT 11:30) auf IG (Karussell)/FB/TikTok-Fotomodus (autoAddMusic): KZ 473197939, RT 473198601, ES 473198637, PT 473198682, FR 473198742. IG-Karussell-Musik per API nicht möglich (Metricool nur bei Reels).
+- Spiegel-Uhr (Spiegel.tsx, Antwort 4 Uhr) + IG-Matrix (Matrix.tsx, Antwort B) gebaut, stumm gerendert; Vertonung nach Reset 25.12. (SH-Map wie TPuzzle), dann einplanen.
