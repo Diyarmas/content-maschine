@@ -97,3 +97,11 @@ DURCHGEHEND STARK (Index >3, in den meisten Zellen ≥1,3): Fisch, 5 Prüfungen,
 DURCHGEHEND SCHWACH (Index <0,75, kaum „gut“-Zellen): Hahn-Dieb, Brücke-vorne, Veränderung-allgemein, T-Shirt-Löcher, Seil um Erde, Brücke-überqueren, Scherzfragen-5, Uhr 15:15, 5 Sehtests, Kinder-2581, Drei Türen, Papier-Mond, Goldenes Geschenk, Zahl fehlt (Skip IG 66 %).
 FOLGEN: „Zahl fehlt 47“ (20.12.) auf Entwurf gesetzt. Strohhalm-Topologie (26.12.) ähnelt T-Shirt (schwach) → vor Vertonung neu bewerten. Spiegel-Uhr ähnelt Uhr 15:15 (schwach) → nur mit starkem Hook. Neue Videos bevorzugt aus den starken Mechaniken.
 Weitere Daten: IG Skip-Rate/View-Rate/Ø-Watchtime/Shares/Saves; FB Ø-Watchtime; YT Ø-Wiedergabedauer + Traffic-Quellen; TikTok (Privatkonten) nur Views/Likes/Kommentare/Shares. Swipe-Rate YouTube Shorts und TikTok-Retention nur in YouTube Studio / TikTok-App sichtbar (nicht in Metricool).
+
+## 18.12. 01:15 – Zielgruppen (Metricool-Demografie, Zeitraum 18.11.–17.12.)
+Verfügbar: YouTube Alter/Geschlecht/Land (Zuschauer), Instagram Alter/Geschlecht/Land (nur ab 100 Followern → nur KZ), Facebook nur Land (Alter von Meta abgeschaltet), TikTok nichts (Privatkonten). Alles nur je Kanal, NICHT je Video.
+- KZ: DE 83 % · AT 9 % · CH 6 %. YT-Alter 35–44 29 %, 25–34 17 %, 45–54 17 %, 13–17 13 %, 55+ 19 %; 58 % männlich. IG-Follower 45+ ≈ 42 % → älteste Zielgruppe.
+- RT (EN): YT GB 13 %, Philippinen 11 %, USA 9 %, Malaysia 5 %, Irland 5 %, Australien 5 %, Indien 3 % → global/Asien; YT 13–17 18 % (jüngste), 25–44 52 %.
+- ES: FB Mexiko 43 %, Kolumbien 13 %, Argentinien 5 %, Peru 5 %, Venezuela 4 %, Spanien nur 2 %; YT MX 22 %, ES 19 %, AR 14 % → Lateinamerika. YT 25–44 59 %, 55+ nur 8 %, 50/50 m/w.
+- FR: YT Frankreich 51 %, Elfenbeinküste 7 %, Belgien 5 %, Senegal 4 %, Kanada 3 % → ~25 % frankophones Afrika; 35–44 30 %.
+FOLGEN: (1) ES-Postingzeiten passen nicht: 08/14/20 Uhr Berlin = 01/07/13 Uhr Mexiko → Uhrzeit-Test (AB #10) zuerst bei ES: Slot 02:00–04:00 Berlin (19–21 Uhr Mexiko) gegen bisherige. (2) ES-Namen/Orte lateinamerikanisch (Mexiko/Kolumbien) statt Spanien (Sevilla, „tío Paco“), keine „vosotros“-Formen. (3) RT: Namen international, Uhrzeit-Test UK-Abend/Manila-Morgen. (4) FR: Namen auch afrikanisch-frankophon. (5) KZ-Ton für 35+ (klassische Logik/Familie) beibehalten.
