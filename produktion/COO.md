@@ -954,3 +954,10 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 18.12. 23:30 Diyar (Telefonat): Facebook-Monetarisierung → Content-Monetarisierung ist „nur auf Einladung“; Warteliste („Benachrichtigung erhalten“) für Hora de Acertijos, Riddle Time und L'Heure des Énigmes eingetragen (je „Du bist jetzt auf der Warteliste!“). Keine Bedingungen akzeptiert, keine Daten eingegeben. Sterne: ES 2/3, RT 1/3 Kriterien; Abos 2/3.
 - 18.12. 23:30–00:10 Rest-Runde: KZ +3 (5 Prüfungen: 4/5, Dreiecke 13), PT 1 (Fisch 7 = lila Punkte), FR 14 (Lampe rot→blau, Frosch E3, 68), RT 6 (Lampen-Video IG + KORREKTUR Shruti Nitin Jain: hatte „Lamp“ richtig, ich hatte fälschlich „Teekanne“ geantwortet → Entschuldigung + richtig). ES +58 (Küken-Flut FB, ~60 neue/40 Min.).
 - LERNEN: Vor Antworten auf „Veränderung“-Videos IMMER per Post-Datum prüfen, welche Szene (Küche=Teekanne gelb→oliv, WandelV=Lampe rot→blau / Haustür / Tasse / Handtuch). Kopf-Regex auf Videotext prüfen statt nur „change“.
+
+## 19.12. 08:47 Tagesrunde
+- Vorlauf: alle 5 Marken bis 21.12. voll.
+- Abspann-Rollout 21.12. KZ+ES (alter Abspann + Amazon-Link): KZ 07:30 IG/FB 475592581 + TT 475592111 + YT 09:40 475592183 · 14:00 alle 4 475592604 · 20:00 IG/FB/YT 475592612 + TT 475592134. ES 08:00 IG/FB 475592625 + TT 475592156 + YT 09:50 475592203 · 14:00 alle 4 475592635 · 20:00 IG/FB/YT 475592653 + TT 475592170. cmp 12/12 SAME, Commit 7eb4fb7.
+- YT-Routine: RT/PT/FR Morgenposts 20.+21.12. ohne YT (475593298/475593320 RT, 475593328/475593334 PT, 475593358/475593393 FR), YT-only RT 09:30 (475592971/475592979), PT 10:00 (475592991/475593000), FR 10:10 (475593014/475593023).
+- Kommentarrunde: eingebauter Browser nicht verbunden → nachholen, sobald Desktop-App online.
+- NÄCHSTE RUNDE: Abspann-Rollout + YT-Split für 22.12.
