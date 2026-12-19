@@ -5,7 +5,7 @@ function notesBox(hmm,lbl){return `<div class="notes"><small>${lbl||'AS SUAS NOT
 function chair(x,y,n){return `<g transform="translate(${x} ${y})">`+P('M-60 0 h120 v-130 q0 -30 -30 -30 h-60 q-30 0 -30 30Z',G5,4)+P('M-70 0 h18 v-70 h-18Z M52 0 h18 v-70 h-18Z',G4,3.4)+P('M-52 0 h104 v-36 h-104Z',G4,3.4)+T(0,-86,String(n),{s:44,w:700,font:'Poppins',c:'#fff'})+'</g>'}
 WS['51']=()=>{let s=`<rect width="1000" height="560" fill="${G1}"/>`+hatch(0,0,1000,560,.04)+R(110,34,780,92,'#fff',8,4)+L('M110 126 H890',8,G3)+T(500,98,'TELA',{s:44,w:700,font:'Poppins',c:INK,ls:8});
   for(let i=0;i<6;i++){const x=110+i*156;s+=chair(x,330,i+1)+`<rect x="${x-62}" y="352" width="124" height="46" rx="6" fill="#fff" stroke="${INK}" stroke-width="3"/>`+L(`M${x-48} 384 h96`,2.6,G3)+T(x,440,'Cadeira '+(i+1),{s:19,font:'Poppins',w:700,c:G5})}
-  s+=T(500,520,'Vê as cadeiras por trás. A cadeira 1 fica à esquerda.',{s:23,italic:1,c:G5});
+  s+=T(500,520,'Vista de trás: a cadeira 1 fica à esquerda.',{s:23,italic:1,c:G5});
   return `<div class="h2 sm">O seu mapa de lugares</div>`+wsv(1000,560,s)+`<div class="sub">Escreva um nome debaixo de cada cadeira.</div>`+notesBox(78)};
 WS['55']=()=>{const N={k:[170,150,'Kiosk'],m:[830,150,'Market'],b:[420,360,'Bakery'],h:[760,520,'Station']};
   const E2=[['k','m','10'],['k','b','4'],['k','h','12'],['m','b','8'],['b','h','9'],['m','h','15']];

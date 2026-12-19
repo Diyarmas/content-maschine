@@ -29,3 +29,10 @@ Gelesen: alle 68 Fälle, Lösungen, Tipps (+ pyspellchecker pt). Rätsellogik st
 - Fall 53 + Lösung: „a três km“ → „a 3 km“ (einheitlich)
 - Wortschatz bleibt bewusst gemischt PT/BR (neutral), keine Umstellung.
 Neu: kdp/pt/HoraDaCharada_Manuskript_KDP_v4.pdf (118 S., S. 1 = „Este livro pertence a“, 491.04×709.92 pt), kindle_neu/HoraDaCharada_Kindle_v5.epub (ohne doppelte Titelseite). Cover unverändert (v2). → Für den Upload 20.12. diese Dateien nehmen (nicht v2/v3 wie im Upload-Auftrag notiert).
+
+## PT Grammatikrunde 2 (19.12.2026) – Hora da Charada
+Zweite Lesung: alle 68 Fälle, Lösungen, 136 Tipps, Vorspann/Arbeitsseiten-Texte; pyspellchecker pt (nur Eigennamen/Fachwörter offen); Logik nachgerechnet (22, 25, 27, 33, 51, 55, 56 Gitter BARBOSA, 59, 60, 64, 65, 67). Runde-1-Korrekturen im Build bestätigt.
+- S. 67 (Fall 51, Kino-Arbeitsseite): „Vê as cadeiras por trás.“ (tu-Form, Rest des Buchs siezt) → „Vista de trás: a cadeira 1 fica à esquerda.“
+- Sonst keine Fehler. Wortschatz bleibt bewusst gemischt PT/BR (sorvete, café da manhã, prêmio).
+Neu: kdp/pt/HoraDaCharada_Manuskript_KDP_v5.pdf (118 S., nur S. 67 geändert, Seitenvergleich mit v4), kindle_neu/HoraDaCharada_Kindle_v6.epub (nur p067 getauscht). Cover unverändert (v2). → Upload 20.12.: v5-PDF + Kindle v6.
+Repo-Quellen src_lang/bk_pt mit Arbeitskopie /home/claude/bk_pt synchronisiert (Runde-1-Korrekturen fehlten im Repo).
