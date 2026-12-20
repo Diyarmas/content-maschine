@@ -1,0 +1,587 @@
+[
+ {
+  "datei": "neutral/alors.flac",
+  "text": "Alors?",
+  "asr": "Alors ?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 0.7,
+  "quelle": "wv/lampe_fr"
+ },
+ {
+  "datei": "neutral/alors_enregistre_la_video.flac",
+  "text": "Alors enregistre la vidéo!",
+  "asr": "Alors enregistre la vidéo.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.69,
+  "quelle": "fr/v_fr"
+ },
+ {
+  "datei": "neutral/alors_tape_deux_fois.flac",
+  "text": "Alors tape deux fois !",
+  "asr": "Alors tape deux fois.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.53,
+  "quelle": "kk/a_fr"
+ },
+ {
+  "datei": "neutral/c_est_parti.flac",
+  "text": "C'est parti !",
+  "asr": "C'est parti !",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 0.9,
+  "quelle": "kk/a_fr"
+ },
+ {
+  "datei": "neutral/ca_s_appelle_la_cecite_au_changement.flac",
+  "text": "Ça s'appelle la cécité au changement.",
+  "asr": "Ça s'appelle la cécité au changement.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.43,
+  "quelle": "wv/lampe_fr"
+ },
+ {
+  "datei": "neutral/countdown_3_2_1.flac",
+  "text": "Trois. Deux. Un.",
+  "asr": "3, 2, 1",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 3.16,
+  "quelle": "kk/a_fr"
+ },
+ {
+  "datei": "neutral/ecris_la_coordonnee_en_commentaire.flac",
+  "text": "Écris la coordonnée en commentaire!",
+  "asr": "Écris l'accord de Néan commentaire.",
+  "asr_score": 0.82,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.1,
+  "quelle": "fr/v_fr"
+ },
+ {
+  "datei": "neutral/ecris_son_numero_en_commentaire.flac",
+  "text": "Écris son numéro en commentaire !",
+  "asr": "Écris son numéro en commentaire.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.54,
+  "quelle": "kk/a_fr"
+ },
+ {
+  "datei": "neutral/elle_a_change_tout_le_temps_tres_lentement.flac",
+  "text": "Elle a changé tout le temps… très lentement.",
+  "asr": "Elle a changé tout le temps, très lentement.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.62,
+  "quelle": "wv/handtuch_fr"
+ },
+ {
+  "datei": "neutral/elle_n_a_pas_bouge_une_seule_fois.flac",
+  "text": "Elle n'a pas bougé une seule fois.",
+  "asr": "Elle n'a pas bougé une seule fois.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 2.43,
+  "quelle": "fr/v_fr"
+ },
+ {
+  "datei": "neutral/envoie_ca_a_un_ami.flac",
+  "text": "Envoie ça à un ami.",
+  "asr": "Envoie ça à un ami.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.6,
+  "quelle": "wv/lampe_fr"
+ },
+ {
+  "datei": "neutral/est_ce_qu_il_le_trouve_en_quinze_secondes.flac",
+  "text": "Est-ce qu'il le trouve en quinze secondes?",
+  "asr": "Est-ce qu'il le trouve en 15 secondes ?",
+  "asr_score": 0.89,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.01,
+  "quelle": "wv/lampe_fr"
+ },
+ {
+  "datei": "neutral/il_a_change_tout_le_temps_tres_lentement.flac",
+  "text": "Il a changé tout le temps… très lentement.",
+  "asr": "Il a changé tout le temps, très lentement.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.98,
+  "quelle": "wv/lampe_fr"
+ },
+ {
+  "datei": "neutral/la_solution.flac",
+  "text": "La solution :",
+  "asr": "La solution.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.38,
+  "quelle": "kk/a_fr"
+ },
+ {
+  "datei": "neutral/maintenant_ils_se_ressemblent_tous.flac",
+  "text": "Maintenant, ils se ressemblent tous.",
+  "asr": "Maintenant, il se ressemble tous.",
+  "asr_score": 0.95,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)"
+  ],
+  "dauer_s": 1.67,
+  "quelle": "fi/b_fr"
+ },
+ {
+  "datei": "neutral/mais_tu_ne_vas_pas_le_voir.flac",
+  "text": "Mais tu ne vas pas le voir.",
+  "asr": "Mais tu ne vas pas le voir.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.95,
+  "quelle": "wv/lampe_fr"
+ },
+ {
+  "datei": "neutral/ne_le_quitte_pas_des_yeux.flac",
+  "text": "Ne le quitte pas des yeux !",
+  "asr": "Ne le quitte pas des yeux.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)"
+  ],
+  "dauer_s": 2.08,
+  "quelle": "fi/b_fr"
+ },
+ {
+  "datei": "neutral/regarde_bien.flac",
+  "text": "Regarde bien!",
+  "asr": "Regarde bien.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 0.99,
+  "quelle": "wv/lampe_fr"
+ },
+ {
+  "datei": "neutral/sur_cette_image_quelque_chose_change.flac",
+  "text": "Sur cette image… quelque chose change.",
+  "asr": "Sur cette image, quelque chose change.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 3.03,
+  "quelle": "wv/lampe_fr"
+ },
+ {
+  "datei": "neutral/tape_deux_fois_si_tu_l_as_trouve.flac",
+  "text": "Tape deux fois si tu l'as trouvé !",
+  "asr": "Tâpe deux fois si tu l'as trouvé.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Nur einer lebt / Suchbild mit Koordinate",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.92,
+  "quelle": "/tmp/ne/fr_1"
+ },
+ {
+  "datei": "neutral/temps_ecoule.flac",
+  "text": "Temps écoulé!",
+  "asr": "Temps écoulés",
+  "asr_score": 0.96,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 0.99,
+  "quelle": "fr/v_fr"
+ },
+ {
+  "datei": "neutral/trois_secondes_retiens_le_bien.flac",
+  "text": "Trois secondes, retiens-le bien.",
+  "asr": "Trois secondes, retiens-le bien.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.17,
+  "quelle": "kk/a_fr"
+ },
+ {
+  "datei": "neutral/tu_as_quinze_secondes.flac",
+  "text": "Tu as quinze secondes.",
+  "asr": "Tu as 15 secondes.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.85,
+  "quelle": "wv/lampe_fr"
+ },
+ {
+  "datei": "neutral/tu_l_as_vu.flac",
+  "text": "Tu l'as vu?",
+  "asr": "Tu l'as vu ?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.07,
+  "quelle": "wv/lampe_fr"
+ },
+ {
+  "datei": "neutral/tu_l_avais.flac",
+  "text": "Tu l'avais?",
+  "asr": "Tu l'avais ?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 0.81,
+  "quelle": "fr/v_fr"
+ },
+ {
+  "datei": "neutral/tu_la_trouves_en_quinze_secondes.flac",
+  "text": "Tu la trouves en quinze secondes?",
+  "asr": "Tu la trouves en 15 secondes ?",
+  "asr_score": 0.87,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.71,
+  "quelle": "fr/v_fr"
+ },
+ {
+  "datei": "neutral/tu_le_trouves.flac",
+  "text": "Tu le trouves ?",
+  "asr": "Tu le trouves ?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Nur einer lebt / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.01,
+  "quelle": "/tmp/ne/fr_0"
+ },
+ {
+  "datei": "neutral/un_seul_d_entre_eux_est_vivant.flac",
+  "text": "Un seul d'entre eux est vivant !",
+  "asr": "Un seul d'entre eux est vivant.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Nur einer lebt / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.77,
+  "quelle": "/tmp/ne/fr_0"
+ },
+ {
+  "datei": "frosch/elles_sautent_toutes_une_seule_reste_immobile_to.flac",
+  "text": "Elles sautent toutes, une seule reste immobile tout le temps.",
+  "asr": "Elle saute toute, une seule restit mobile tout le temps.",
+  "asr_score": 0.92,
+  "kategorie": "frosch",
+  "formate": [
+   "Welcher Frosch springt nicht"
+  ],
+  "dauer_s": 3.37,
+  "quelle": "fr/v_fr"
+ },
+ {
+  "datei": "frosch/quelle_grenouille_ne_saute_pas.flac",
+  "text": "Quelle grenouille ne saute pas?",
+  "asr": "Quel grenouille ne saute pas ?",
+  "asr_score": 0.97,
+  "kategorie": "frosch",
+  "formate": [
+   "Welcher Frosch springt nicht"
+  ],
+  "dauer_s": 1.64,
+  "quelle": "fr/v_fr"
+ },
+ {
+  "datei": "nur_einer/il_respire_et_cligne_des_yeux.flac",
+  "text": "Il respire et cligne des yeux.",
+  "asr": "Il respire et cline des yeux.",
+  "asr_score": 0.98,
+  "kategorie": "nur_einer",
+  "formate": [
+   "Nur einer lebt"
+  ],
+  "dauer_s": 1.41,
+  "quelle": "/tmp/ne/fr_1"
+ },
+ {
+  "datei": "tracking_fisch/attention_le_calamar.flac",
+  "text": "Attention, le calamar !",
+  "asr": "Attention, le calamar !",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 2.0,
+  "quelle": "fi/b_fr"
+ },
+ {
+  "datei": "tracking_fisch/choisis_un_poisson.flac",
+  "text": "Choisis un poisson !",
+  "asr": "Choisir un poisson.",
+  "asr_score": 0.94,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.42,
+  "quelle": "fi/b_fr"
+ },
+ {
+  "datei": "tracking_fisch/ou_est_ton_poisson.flac",
+  "text": "Où est ton poisson ?",
+  "asr": "Où est ton poisson ?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.03,
+  "quelle": "fi/b_fr"
+ },
+ {
+  "datei": "tracking_fisch/regarde_comment_ils_ont_tous_nage.flac",
+  "text": "Regarde comment ils ont tous nagé !",
+  "asr": "Regarde comment ils ont tous nagé.",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 2.04,
+  "quelle": "fi/b_fr"
+ },
+ {
+  "datei": "tracking_fisch/tu_as_retrouve_ton_poisson.flac",
+  "text": "Tu as retrouvé ton poisson ?",
+  "asr": "Tu as retrouvé ton poisson ?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.61,
+  "quelle": "fi/b_fr"
+ },
+ {
+  "datei": "tracking_kueken/attention_le_renard.flac",
+  "text": "Attention, le renard !",
+  "asr": "Attention, le renard !",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.76,
+  "quelle": "kk/a_fr"
+ },
+ {
+  "datei": "tracking_kueken/choisis_un_poussin.flac",
+  "text": "Choisis un poussin !",
+  "asr": "Choisis un poussin !",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.25,
+  "quelle": "kk/a_fr"
+ },
+ {
+  "datei": "tracking_kueken/ils_se_cachent_tous_dans_leurs_ufs.flac",
+  "text": "Ils se cachent tous dans leurs œufs.",
+  "asr": "Ils se cachent tous dans leurs œufs.",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 2.42,
+  "quelle": "kk/a_fr"
+ },
+ {
+  "datei": "tracking_kueken/ou_est_ton_poussin.flac",
+  "text": "Où est ton poussin ?",
+  "asr": "Où est ton poussin ?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.14,
+  "quelle": "kk/a_fr"
+ },
+ {
+  "datei": "tracking_kueken/regarde_comment_ils_ont_tous_roule.flac",
+  "text": "Regarde comment ils ont tous roulé !",
+  "asr": "Regarde comment ils ont tous roulé.",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.71,
+  "quelle": "kk/a_fr"
+ },
+ {
+  "datei": "tracking_kueken/tu_as_retrouve_ton_poussin.flac",
+  "text": "Tu as retrouvé ton poussin ?",
+  "asr": "Tu as retrouvé ton poussin ?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.53,
+  "quelle": "kk/a_fr"
+ },
+ {
+  "datei": "veraenderung/l_abat_jour_etait_rouge.flac",
+  "text": "L'abat-jour était rouge.",
+  "asr": "La bajoure était rouge.",
+  "asr_score": 0.93,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.83,
+  "quelle": "wv/lampe_fr"
+ },
+ {
+  "datei": "veraenderung/la_serviette_etait_rose.flac",
+  "text": "La serviette était rose.",
+  "asr": "La serviette était rose.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.76,
+  "quelle": "wv/handtuch_fr"
+ },
+ {
+  "datei": "veraenderung/la_tasse_etait_orange.flac",
+  "text": "La tasse était orange.",
+  "asr": "La tasse était orange.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.4,
+  "quelle": "wv/tasse_fr"
+ },
+ {
+  "datei": "veraenderung/maintenant_elle_est_turquoise.flac",
+  "text": "Maintenant, elle est turquoise.",
+  "asr": "Maintenant, elle est turquoise.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.84,
+  "quelle": "wv/handtuch_fr"
+ },
+ {
+  "datei": "veraenderung/maintenant_elle_est_violette.flac",
+  "text": "Maintenant, elle est violette.",
+  "asr": "Maintenant, elle est violette.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.53,
+  "quelle": "wv/tasse_fr"
+ },
+ {
+  "datei": "veraenderung/maintenant_il_est_bleu.flac",
+  "text": "Maintenant, il est bleu.",
+  "asr": "Maintenant, il est bleu.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.67,
+  "quelle": "wv/lampe_fr"
+ }
+]

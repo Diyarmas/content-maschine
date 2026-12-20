@@ -1,0 +1,747 @@
+[
+ {
+  "datei": "neutral/and_if_you_were_smart_enough.flac",
+  "text": "And if you were smart enough:",
+  "asr": "And if you were smart enough...",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.64,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/and_pick_your_emoji.flac",
+  "text": "And pick your emoji.",
+  "asr": "and pick your emoji.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.49,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/but_you_won_t_see_it.flac",
+  "text": "But you won't see it.",
+  "asr": "But you won't see it.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.04,
+  "quelle": "wv/lampe_en"
+ },
+ {
+  "datei": "neutral/can_they_spot_it_in_fifteen_seconds.flac",
+  "text": "Can they spot it in fifteen seconds?",
+  "asr": "Can they spot it in 15 seconds?",
+  "asr_score": 0.86,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.27,
+  "quelle": "wv/lampe_en"
+ },
+ {
+  "datei": "neutral/can_you_find_him.flac",
+  "text": "Can you find him?",
+  "asr": "Can you find him?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Nur einer lebt / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.08,
+  "quelle": "/tmp/ne/en_0"
+ },
+ {
+  "datei": "neutral/can_you_find_it_in_fifteen_seconds.flac",
+  "text": "Can you find it in fifteen seconds?",
+  "asr": "Can you find it in 15 seconds?",
+  "asr_score": 0.86,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.85,
+  "quelle": "fr/v_en"
+ },
+ {
+  "datei": "neutral/comment_its_number.flac",
+  "text": "Comment its number!",
+  "asr": "Comment its number.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.06,
+  "quelle": "kk/a_en"
+ },
+ {
+  "datei": "neutral/comment_the_coordinate.flac",
+  "text": "Comment the coordinate!",
+  "asr": "comment the coordinate.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.53,
+  "quelle": "fr/v_en"
+ },
+ {
+  "datei": "neutral/countdown_3_2_1.flac",
+  "text": "Three. Two. One.",
+  "asr": "3, 2, 1...",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 3.73,
+  "quelle": "kk/a_en"
+ },
+ {
+  "datei": "neutral/did_you_get_it.flac",
+  "text": "Did you get it?",
+  "asr": "Did you get it?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.33,
+  "quelle": "fr/v_en"
+ },
+ {
+  "datei": "neutral/did_you_see_it.flac",
+  "text": "Did you see it?",
+  "asr": "Did you see it?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.41,
+  "quelle": "wv/lampe_en"
+ },
+ {
+  "datei": "neutral/don_t_take_your_eyes_off_it.flac",
+  "text": "Don't take your eyes off it!",
+  "asr": "Don't take your eyes off it.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)"
+  ],
+  "dauer_s": 1.9,
+  "quelle": "kk/a_en"
+ },
+ {
+  "datei": "neutral/double_tap_if_you_got_him.flac",
+  "text": "Double tap if you got him!",
+  "asr": "Double tap if you got him.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Nur einer lebt / Suchbild mit Koordinate",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.85,
+  "quelle": "/tmp/ne/en_1"
+ },
+ {
+  "datei": "neutral/final_test.flac",
+  "text": "Final test:",
+  "asr": "Final test.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.88,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/five_tests.flac",
+  "text": "Five tests.",
+  "asr": "Five tests.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 0.96,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/here_we_go.flac",
+  "text": "Here we go!",
+  "asr": "Here we go.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 0.99,
+  "quelle": "kk/a_en"
+ },
+ {
+  "datei": "neutral/hit_save.flac",
+  "text": "hit save.",
+  "asr": "Hit Save.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.73,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/how_many_tests_did_you_pass.flac",
+  "text": "How many tests did you pass?",
+  "asr": "How many tests did you pass?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 2.21,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/how_smart_are_you.flac",
+  "text": "How smart are you?",
+  "asr": "How smart are you?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.01,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/in_this_picture_something_is_changing.flac",
+  "text": "In this picture… something is changing.",
+  "asr": "In this picture, something is changing.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.98,
+  "quelle": "wv/lampe_en"
+ },
+ {
+  "datei": "neutral/it_didn_t_move_a_single_time.flac",
+  "text": "It didn't move a single time.",
+  "asr": "It didn't move a single time.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.85,
+  "quelle": "fr/v_en"
+ },
+ {
+  "datei": "neutral/it_was_changing_the_whole_time_really_slowly.flac",
+  "text": "It was changing the whole time… really slowly.",
+  "asr": "It was changing the whole time, really slowly.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 4.21,
+  "quelle": "wv/lampe_en"
+ },
+ {
+  "datei": "neutral/look_closely.flac",
+  "text": "Look closely!",
+  "asr": "Look closely.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 4.68,
+  "quelle": "wv/lampe_en"
+ },
+ {
+  "datei": "neutral/now_they_all_look_the_same.flac",
+  "text": "Now they all look the same.",
+  "asr": "Now they all look the same.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)"
+  ],
+  "dauer_s": 1.62,
+  "quelle": "fi/b_en"
+ },
+ {
+  "datei": "neutral/only_five_percent_pass_them_all.flac",
+  "text": "Only five percent pass them all.",
+  "asr": "Only 5% pass them all.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 3.08,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/only_one_of_them_is_alive.flac",
+  "text": "Only one of them is alive!",
+  "asr": "Only one of them is alive!",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Nur einer lebt / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.49,
+  "quelle": "/tmp/ne/en_0"
+ },
+ {
+  "datei": "neutral/press_and_hold_the_comment_button.flac",
+  "text": "Press and hold the comment button.",
+  "asr": "Press and hold the comment button.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.32,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/send_this_to_a_friend.flac",
+  "text": "Send this to a friend.",
+  "asr": "Send this to a friend.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.86,
+  "quelle": "wv/lampe_en"
+ },
+ {
+  "datei": "neutral/so.flac",
+  "text": "So?",
+  "asr": "So.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 0.52,
+  "quelle": "wv/lampe_en"
+ },
+ {
+  "datei": "neutral/test_four.flac",
+  "text": "Test four:",
+  "asr": "Test 4.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 2.3,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/test_one.flac",
+  "text": "Test one:",
+  "asr": "Test one.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.83,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/test_three.flac",
+  "text": "Test three:",
+  "asr": "Test 3",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.87,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/test_two.flac",
+  "text": "Test two:",
+  "asr": "Test 2",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 2.07,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/that_s_called_change_blindness.flac",
+  "text": "That's called change blindness.",
+  "asr": "That's called change blindness.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 3.02,
+  "quelle": "wv/lampe_en"
+ },
+ {
+  "datei": "neutral/the_answer.flac",
+  "text": "The answer:",
+  "asr": "The answer...",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 0.97,
+  "quelle": "fi/b_en"
+ },
+ {
+  "datei": "neutral/then_double_tap.flac",
+  "text": "Then double tap!",
+  "asr": "then double tap.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.38,
+  "quelle": "kk/a_en"
+ },
+ {
+  "datei": "neutral/then_hit_save.flac",
+  "text": "Then hit save!",
+  "asr": "then hit Save.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.38,
+  "quelle": "fr/v_en"
+ },
+ {
+  "datei": "neutral/three_seconds_remember_it_well.flac",
+  "text": "Three seconds, remember it well.",
+  "asr": "Three seconds, remember it well.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.99,
+  "quelle": "kk/a_en"
+ },
+ {
+  "datei": "neutral/time_s_up.flac",
+  "text": "Time's up!",
+  "asr": "Time's up!",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 0.83,
+  "quelle": "fr/v_en"
+ },
+ {
+  "datei": "neutral/write_your_number_in_the_comments.flac",
+  "text": "Write your number in the comments.",
+  "asr": "Write your number in the comments.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.23,
+  "quelle": "pf7/a_en"
+ },
+ {
+  "datei": "neutral/you_have_fifteen_seconds.flac",
+  "text": "You have fifteen seconds.",
+  "asr": "You have 15 seconds.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.68,
+  "quelle": "wv/lampe_en"
+ },
+ {
+  "datei": "frosch/they_all_hop_only_one_stays_put_the_whole_time.flac",
+  "text": "They all hop, only one stays put the whole time.",
+  "asr": "They all hop, only one stays put the whole time.",
+  "asr_score": 1.0,
+  "kategorie": "frosch",
+  "formate": [
+   "Welcher Frosch springt nicht"
+  ],
+  "dauer_s": 3.0,
+  "quelle": "fr/v_en"
+ },
+ {
+  "datei": "frosch/which_frog_doesn_t_jump.flac",
+  "text": "Which frog doesn't jump?",
+  "asr": "Which frog doesn't jump?",
+  "asr_score": 1.0,
+  "kategorie": "frosch",
+  "formate": [
+   "Welcher Frosch springt nicht"
+  ],
+  "dauer_s": 2.75,
+  "quelle": "fr/v_en"
+ },
+ {
+  "datei": "nur_einer/he_s_breathing_and_blinking.flac",
+  "text": "He's breathing and blinking.",
+  "asr": "He's breathing and blinking.",
+  "asr_score": 1.0,
+  "kategorie": "nur_einer",
+  "formate": [
+   "Nur einer lebt"
+  ],
+  "dauer_s": 1.64,
+  "quelle": "/tmp/ne/en_1"
+ },
+ {
+  "datei": "tracking_fisch/did_you_find_your_fish.flac",
+  "text": "Did you find your fish?",
+  "asr": "Did you find your fish?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.38,
+  "quelle": "fi/b_en"
+ },
+ {
+  "datei": "tracking_fisch/look_this_is_how_they_all_swam.flac",
+  "text": "Look, this is how they all swam!",
+  "asr": "Look, this is how they all swim!",
+  "asr_score": 0.97,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 2.27,
+  "quelle": "fi/b_en"
+ },
+ {
+  "datei": "tracking_fisch/pick_a_fish.flac",
+  "text": "Pick a fish!",
+  "asr": "Pick a fish!",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.14,
+  "quelle": "fi/b_en"
+ },
+ {
+  "datei": "tracking_fisch/watch_out_the_squid.flac",
+  "text": "Watch out, the squid!",
+  "asr": "Watch out! The squid!",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.57,
+  "quelle": "fi/b_en"
+ },
+ {
+  "datei": "tracking_fisch/where_is_your_fish.flac",
+  "text": "Where is your fish?",
+  "asr": "Where is your fish?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.23,
+  "quelle": "fi/b_en"
+ },
+ {
+  "datei": "tracking_kueken/did_you_find_your_chick.flac",
+  "text": "Did you find your chick?",
+  "asr": "Did you find your chick?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.52,
+  "quelle": "kk/a_en"
+ },
+ {
+  "datei": "tracking_kueken/look_this_is_how_they_all_rolled.flac",
+  "text": "Look, this is how they all rolled!",
+  "asr": "Look, this is how they all rolled.",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 2.05,
+  "quelle": "kk/a_en"
+ },
+ {
+  "datei": "tracking_kueken/pick_a_chick.flac",
+  "text": "Pick a chick!",
+  "asr": "Pick a chick!",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.13,
+  "quelle": "kk/a_en"
+ },
+ {
+  "datei": "tracking_kueken/they_all_hide_in_their_eggs.flac",
+  "text": "They all hide in their eggs.",
+  "asr": "They all hide in their eggs.",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.86,
+  "quelle": "kk/a_en"
+ },
+ {
+  "datei": "tracking_kueken/watch_out_the_fox.flac",
+  "text": "Watch out, the fox!",
+  "asr": "Watch out, the fox.",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 2.29,
+  "quelle": "kk/a_en"
+ },
+ {
+  "datei": "tracking_kueken/where_is_your_chick.flac",
+  "text": "Where is your chick?",
+  "asr": "Where is your chick?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.32,
+  "quelle": "kk/a_en"
+ },
+ {
+  "datei": "veraenderung/now_it_s_blue.flac",
+  "text": "Now it's blue.",
+  "asr": "Now it's blue.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.24,
+  "quelle": "wv/lampe_en"
+ },
+ {
+  "datei": "veraenderung/now_it_s_purple.flac",
+  "text": "Now it's purple.",
+  "asr": "Now it's purple.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.12,
+  "quelle": "wv/tasse_en"
+ },
+ {
+  "datei": "veraenderung/now_it_s_turquoise.flac",
+  "text": "Now it's turquoise.",
+  "asr": "Now it's turquoise.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.03,
+  "quelle": "wv/handtuch_en"
+ },
+ {
+  "datei": "veraenderung/the_lampshade_was_red.flac",
+  "text": "The lampshade was red.",
+  "asr": "The lamp shade was red.",
+  "asr_score": 0.98,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.36,
+  "quelle": "wv/lampe_en"
+ },
+ {
+  "datei": "veraenderung/the_mug_was_orange.flac",
+  "text": "The mug was orange.",
+  "asr": "The mug was orange.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.97,
+  "quelle": "wv/tasse_en"
+ },
+ {
+  "datei": "veraenderung/the_towel_was_pink.flac",
+  "text": "The towel was pink.",
+  "asr": "The towel was pink.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.55,
+  "quelle": "wv/handtuch_en"
+ }
+]

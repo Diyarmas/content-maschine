@@ -1,0 +1,785 @@
+[
+ {
+  "datei": "neutral/a_solucao.flac",
+  "text": "A solução:",
+  "asr": "A solução.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.07,
+  "quelle": "kk/a_pt"
+ },
+ {
+  "datei": "neutral/acertaste.flac",
+  "text": "Acertaste?",
+  "asr": "Acertar este?",
+  "asr_score": 0.86,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.06,
+  "quelle": "fr/v_pt"
+ },
+ {
+  "datei": "neutral/agora_sao_todos_iguais.flac",
+  "text": "Agora são todos iguais.",
+  "asr": "Agora são todos iguais.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)"
+  ],
+  "dauer_s": 1.75,
+  "quelle": "fi/b_pt"
+ },
+ {
+  "datei": "neutral/cinco_testes.flac",
+  "text": "Cinco testes.",
+  "asr": "Cinco testes.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 0.94,
+  "quelle": "pf7/a_pt"
+ },
+ {
+  "datei": "neutral/consegues_encontra_lo.flac",
+  "text": "Consegues encontrá-lo?",
+  "asr": "Consegues encontrá-lo?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Nur einer lebt / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.38,
+  "quelle": "/tmp/ne/pt_0"
+ },
+ {
+  "datei": "neutral/countdown_3_2_1.flac",
+  "text": "Três. Dois. Um.",
+  "asr": "3, 2, 1",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.9,
+  "quelle": "kk/a_pt"
+ },
+ {
+  "datei": "neutral/e_entao.flac",
+  "text": "E então?",
+  "asr": "E então?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.02,
+  "quelle": "wv/lampe_pt"
+ },
+ {
+  "datei": "neutral/e_escolhe_o_teu_emoji.flac",
+  "text": "E escolhe o teu emoji.",
+  "asr": "e escolha o teu emoji.",
+  "asr_score": 0.95,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.8,
+  "quelle": "pf7/a_pt"
+ },
+ {
+  "datei": "neutral/e_se_foste_esperto_o_suficiente.flac",
+  "text": "E se foste esperto o suficiente:",
+  "asr": "E se for experto o suficiente...",
+  "asr_score": 0.9,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 2.02,
+  "quelle": "pruef5/a_pt"
+ },
+ {
+  "datei": "neutral/e_se_foste_mesmo_esperto.flac",
+  "text": "E se foste mesmo esperto:",
+  "asr": "E se fosse mesmo esperto?",
+  "asr_score": 0.96,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.76,
+  "quelle": "pf7/a_pt"
+ },
+ {
+  "datei": "neutral/encontras_em_quinze_segundos.flac",
+  "text": "Encontras em quinze segundos?",
+  "asr": "Encontres em 15 segundos.",
+  "asr_score": 0.96,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.77,
+  "quelle": "fr/v_pt"
+ },
+ {
+  "datei": "neutral/entao_guarda_o_video.flac",
+  "text": "Então guarda o vídeo!",
+  "asr": "Então guarda o vídeo!",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.52,
+  "quelle": "fr/v_pt"
+ },
+ {
+  "datei": "neutral/entao_manda_este_video_a_um_amigo_agora_mesmo.flac",
+  "text": "Então manda este vídeo a um amigo agora mesmo.",
+  "asr": "Então manda este vídeo a um amigo agora mesmo.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 2.43,
+  "quelle": "pruef5/a_pt"
+ },
+ {
+  "datei": "neutral/envia_isto_a_um_amigo.flac",
+  "text": "Envia isto a um amigo.",
+  "asr": "E via isto ao amigo!",
+  "asr_score": 0.85,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.2,
+  "quelle": "wv/tasse_pt"
+ },
+ {
+  "datei": "neutral/es_esperto.flac",
+  "text": "És esperto?",
+  "asr": "É esperto!",
+  "asr_score": 0.95,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 0.93,
+  "quelle": "pruef5/a_pt"
+ },
+ {
+  "datei": "neutral/escreve_a_coordenada_nos_comentarios.flac",
+  "text": "Escreve a coordenada nos comentários!",
+  "asr": "Escreve a coordenada nos comentários!",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.02,
+  "quelle": "fr/v_pt"
+ },
+ {
+  "datei": "neutral/escreve_o_numero_dele_nos_comentarios.flac",
+  "text": "Escreve o número dele nos comentários!",
+  "asr": "Escreve o número dele nos comentários!",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.06,
+  "quelle": "kk/a_pt"
+ },
+ {
+  "datei": "neutral/escreve_o_teu_numero_nos_comentarios.flac",
+  "text": "Escreve o teu número nos comentários.",
+  "asr": "Escreve o teu número nos comentários.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.1,
+  "quelle": "pf7/a_pt"
+ },
+ {
+  "datei": "neutral/guarda_o_video.flac",
+  "text": "guarda o vídeo.",
+  "asr": "Guarda o vídeo.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.2,
+  "quelle": "pf7/a_pt"
+ },
+ {
+  "datei": "neutral/isto_chama_se_cegueira_a_mudanca.flac",
+  "text": "Isto chama-se cegueira à mudança.",
+  "asr": "Isto chama-se Sugaeram dança.",
+  "asr_score": 0.8,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.93,
+  "quelle": "wv/lampe_pt"
+ },
+ {
+  "datei": "neutral/mas_tu_nao_vais_ver.flac",
+  "text": "Mas tu não vais ver.",
+  "asr": "Mas tu não vais ver.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.3,
+  "quelle": "wv/lampe_pt"
+ },
+ {
+  "datei": "neutral/mudou_o_tempo_todo_muito_devagar.flac",
+  "text": "Mudou o tempo todo… muito devagar.",
+  "asr": "mudou o tempo todo muito devagar.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 3.03,
+  "quelle": "wv/lampe_pt"
+ },
+ {
+  "datei": "neutral/nao_o_percas_de_vista.flac",
+  "text": "Não o percas de vista!",
+  "asr": "Não percas de vista.",
+  "asr_score": 0.95,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)"
+  ],
+  "dauer_s": 1.74,
+  "quelle": "kk/a_pt"
+ },
+ {
+  "datei": "neutral/nao_se_mexeu_nem_uma_vez.flac",
+  "text": "Não se mexeu nem uma vez.",
+  "asr": "não se mexeu nenhuma vez.",
+  "asr_score": 0.92,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 2.34,
+  "quelle": "fr/v_pt"
+ },
+ {
+  "datei": "neutral/nesta_imagem_algo_esta_a_mudar.flac",
+  "text": "Nesta imagem… algo está a mudar.",
+  "asr": "Nesta imagem, algo está a mudar.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.6,
+  "quelle": "wv/lampe_pt"
+ },
+ {
+  "datei": "neutral/o_tempo_acabou.flac",
+  "text": "O tempo acabou!",
+  "asr": "O tempo acabou!",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.08,
+  "quelle": "fr/v_pt"
+ },
+ {
+  "datei": "neutral/olha_com_atencao.flac",
+  "text": "Olha com atenção!",
+  "asr": "Olhe com atenção.",
+  "asr_score": 0.94,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.31,
+  "quelle": "wv/lampe_pt"
+ },
+ {
+  "datei": "neutral/passaste.flac",
+  "text": "Passaste!",
+  "asr": "Passaste!",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 0.86,
+  "quelle": "pruef5/a_pt"
+ },
+ {
+  "datei": "neutral/quantos_testes_passaste.flac",
+  "text": "Quantos testes passaste?",
+  "asr": "Quantos testes passaste?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.55,
+  "quelle": "pf7/a_pt"
+ },
+ {
+  "datei": "neutral/quao_esperto_es_tu.flac",
+  "text": "Quão esperto és tu?",
+  "asr": "Com o esperto, é estú.",
+  "asr_score": 0.74,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.17,
+  "quelle": "pf7/a_pt",
+  "hinweis": "ASR schwach (europäisch-portugiesischer Akzent); Schnitt per Wort-Zeitstempel, Gesamtaufnahme per ASR gegengeprüft"
+ },
+ {
+  "datei": "neutral/segura_o_botao_de_comentarios.flac",
+  "text": "Segura o botão de comentários.",
+  "asr": "Segura o botão de comentários.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.12,
+  "quelle": "pf7/a_pt"
+ },
+ {
+  "datei": "neutral/sera_que_ele_encontra_em_quinze_segundos.flac",
+  "text": "Será que ele encontra em quinze segundos?",
+  "asr": "Será que ele encontra em 15 segundos?",
+  "asr_score": 0.89,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.08,
+  "quelle": "wv/lampe_pt"
+ },
+ {
+  "datei": "neutral/so_cinco_por_cento_passam_em_todos.flac",
+  "text": "Só cinco por cento passam em todos.",
+  "asr": "Só 5% passam em todos.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 2.39,
+  "quelle": "pf7/a_pt"
+ },
+ {
+  "datei": "neutral/so_um_deles_esta_vivo.flac",
+  "text": "Só um deles está vivo!",
+  "asr": "Só um deles está vivo!",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Nur einer lebt / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.39,
+  "quelle": "/tmp/ne/pt_0"
+ },
+ {
+  "datei": "neutral/tens_quinze_segundos.flac",
+  "text": "Tens quinze segundos.",
+  "asr": "Tens 15 segundos.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.62,
+  "quelle": "wv/tasse_pt"
+ },
+ {
+  "datei": "neutral/teste_dois.flac",
+  "text": "Teste dois:",
+  "asr": "Teste 2.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 0.97,
+  "quelle": "pf6/a_pt"
+ },
+ {
+  "datei": "neutral/teste_quatro.flac",
+  "text": "Teste quatro:",
+  "asr": "Teste 4",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.25,
+  "quelle": "pf7/a_pt"
+ },
+ {
+  "datei": "neutral/teste_tres.flac",
+  "text": "Teste três:",
+  "asr": "TESH3",
+  "asr_score": 0.84,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.14,
+  "quelle": "pf7/a_pt"
+ },
+ {
+  "datei": "neutral/teste_um.flac",
+  "text": "Teste um:",
+  "asr": "Teste 1.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.02,
+  "quelle": "pf7/a_pt"
+ },
+ {
+  "datei": "neutral/toca_duas_vezes_se_o_encontraste.flac",
+  "text": "Toca duas vezes se o encontraste!",
+  "asr": "Toca duas vezes e se o encontraste.",
+  "asr_score": 0.97,
+  "kategorie": "neutral",
+  "formate": [
+   "Nur einer lebt / Suchbild mit Koordinate",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.26,
+  "quelle": "/tmp/ne/pt_1"
+ },
+ {
+  "datei": "neutral/tres_segundos_memoriza_bem.flac",
+  "text": "Três segundos, memoriza bem.",
+  "asr": "3 segundos, memoriza bem.",
+  "asr_score": 0.9,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.27,
+  "quelle": "kk/a_pt"
+ },
+ {
+  "datei": "neutral/ultimo_teste.flac",
+  "text": "Último teste:",
+  "asr": "Último teste.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.37,
+  "quelle": "pf7/a_pt"
+ },
+ {
+  "datei": "neutral/vamos.flac",
+  "text": "Vamos!",
+  "asr": "Vamos!",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 0.96,
+  "quelle": "kk/a_pt"
+ },
+ {
+  "datei": "neutral/viste.flac",
+  "text": "Viste?",
+  "asr": "Viste!",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 0.84,
+  "quelle": "wv/lampe_pt"
+ },
+ {
+  "datei": "frosch/qual_sapo_nao_salta.flac",
+  "text": "Qual sapo não salta?",
+  "asr": "Qual sapo não salta?",
+  "asr_score": 1.0,
+  "kategorie": "frosch",
+  "formate": [
+   "Welcher Frosch springt nicht"
+  ],
+  "dauer_s": 1.6,
+  "quelle": "fr/v_pt"
+ },
+ {
+  "datei": "frosch/todos_saltam_so_um_fica_parado_o_tempo_todo.flac",
+  "text": "Todos saltam, só um fica parado o tempo todo.",
+  "asr": "Todos saltam, só um fica parado o tempo todo.",
+  "asr_score": 1.0,
+  "kategorie": "frosch",
+  "formate": [
+   "Welcher Frosch springt nicht"
+  ],
+  "dauer_s": 3.26,
+  "quelle": "fr/v_pt"
+ },
+ {
+  "datei": "nur_einer/ele_respira_e_pisca.flac",
+  "text": "Ele respira e pisca.",
+  "asr": "ele respira e pisca.",
+  "asr_score": 1.0,
+  "kategorie": "nur_einer",
+  "formate": [
+   "Nur einer lebt"
+  ],
+  "dauer_s": 1.92,
+  "quelle": "/tmp/ne/pt_1"
+ },
+ {
+  "datei": "tracking_fisch/cuidado_a_lula.flac",
+  "text": "Cuidado, a lula!",
+  "asr": "Cuidado, alula!",
+  "asr_score": 0.96,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.67,
+  "quelle": "fi/b_pt"
+ },
+ {
+  "datei": "tracking_fisch/encontraste_o_teu_peixe.flac",
+  "text": "Encontraste o teu peixe?",
+  "asr": "Encontrage o teu peixe?",
+  "asr_score": 0.93,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.41,
+  "quelle": "fi/b_pt"
+ },
+ {
+  "datei": "tracking_fisch/escolhe_um_peixe.flac",
+  "text": "Escolhe um peixe!",
+  "asr": "Escolhe um peixe!",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.08,
+  "quelle": "fi/b_pt"
+ },
+ {
+  "datei": "tracking_fisch/onde_esta_o_teu_peixe.flac",
+  "text": "Onde está o teu peixe?",
+  "asr": "Onde está o teu peixe?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.45,
+  "quelle": "fi/b_pt"
+ },
+ {
+  "datei": "tracking_fisch/ve_como_todos_nadaram.flac",
+  "text": "Vê como todos nadaram!",
+  "asr": "Vê como todos nadaram!",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.56,
+  "quelle": "fi/b_pt"
+ },
+ {
+  "datei": "tracking_kueken/cuidado_a_raposa.flac",
+  "text": "Cuidado, a raposa!",
+  "asr": "Cuidado, a raposa!",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.66,
+  "quelle": "kk/a_pt"
+ },
+ {
+  "datei": "tracking_kueken/encontraste_o_teu_pintinho.flac",
+  "text": "Encontraste o teu pintinho?",
+  "asr": "Encontrage o teu pintinho.",
+  "asr_score": 0.94,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.65,
+  "quelle": "kk/a_pt"
+ },
+ {
+  "datei": "tracking_kueken/escolhe_um_pintinho.flac",
+  "text": "Escolhe um pintinho!",
+  "asr": "Escolha um pintinho!",
+  "asr_score": 0.95,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.37,
+  "quelle": "kk/a_pt"
+ },
+ {
+  "datei": "tracking_kueken/onde_esta_o_teu_pintinho.flac",
+  "text": "Onde está o teu pintinho?",
+  "asr": "Onde está o teu pintinho?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.53,
+  "quelle": "kk/a_pt"
+ },
+ {
+  "datei": "tracking_kueken/todos_se_escondem_nos_ovos.flac",
+  "text": "Todos se escondem nos ovos.",
+  "asr": "todos se escondem nos ovos.",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.83,
+  "quelle": "kk/a_pt"
+ },
+ {
+  "datei": "tracking_kueken/ve_como_todos_rolaram.flac",
+  "text": "Vê como todos rolaram!",
+  "asr": "Vê como todos rolaram!",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.78,
+  "quelle": "kk/a_pt"
+ },
+ {
+  "datei": "veraenderung/a_caneca_era_laranja.flac",
+  "text": "A caneca era laranja.",
+  "asr": "A connecê era laranje.",
+  "asr_score": 0.83,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.77,
+  "quelle": "wv/tasse_pt"
+ },
+ {
+  "datei": "veraenderung/a_toalha_era_cor_de_rosa.flac",
+  "text": "A toalha era cor-de-rosa.",
+  "asr": "E tu olha era cor de rosa?",
+  "asr_score": 0.85,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.87,
+  "quelle": "wv/handtuch_pt"
+ },
+ {
+  "datei": "veraenderung/agora_e_azul.flac",
+  "text": "Agora é azul.",
+  "asr": "É gorezo!",
+  "asr_score": 0.5,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.11,
+  "quelle": "wv/lampe_pt",
+  "hinweis": "ASR schwach (europäisch-portugiesischer Akzent); Schnitt per Wort-Zeitstempel, Gesamtaufnahme per ASR gegengeprüft"
+ },
+ {
+  "datei": "veraenderung/agora_e_roxa.flac",
+  "text": "Agora é roxa.",
+  "asr": "Eu corrego-se!",
+  "asr_score": 0.32,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 0.81,
+  "quelle": "wv/tasse_pt",
+  "hinweis": "ASR schwach (europäisch-portugiesischer Akzent); Schnitt per Wort-Zeitstempel, Gesamtaufnahme per ASR gegengeprüft"
+ },
+ {
+  "datei": "veraenderung/agora_e_turquesa.flac",
+  "text": "Agora é turquesa.",
+  "asr": "Agora é truqueza.",
+  "asr_score": 0.88,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.41,
+  "quelle": "wv/handtuch_pt"
+ },
+ {
+  "datei": "veraenderung/o_abajur_era_vermelho.flac",
+  "text": "O abajur era vermelho.",
+  "asr": "O bejur era vermelho.",
+  "asr_score": 0.93,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.6,
+  "quelle": "wv/lampe_pt"
+ }
+]

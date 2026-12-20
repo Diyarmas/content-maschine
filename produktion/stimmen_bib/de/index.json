@@ -1,0 +1,894 @@
+[
+ {
+  "datei": "neutral/aber_du_wirst_es_nicht_sehen.flac",
+  "text": "Aber du wirst es nicht sehen.",
+  "asr": "Aber du wirst es nicht sehen.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.68,
+  "quelle": "wv/lampe_de"
+ },
+ {
+  "datei": "neutral/auf_diesem_bild_verandert_sich_etwas.flac",
+  "text": "Auf diesem Bild… verändert sich etwas.",
+  "asr": "Auf diesem Bild verändert sich etwas.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.9,
+  "quelle": "wv/lampe_de"
+ },
+ {
+  "datei": "neutral/countdown_3_2_1.flac",
+  "text": "Drei. Zwei. Eins.",
+  "asr": "3, 2, 1",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.89,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "neutral/dann_druck_auf_speichern.flac",
+  "text": "Dann drück auf Speichern!",
+  "asr": "Dann drück auf Speichern.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.71,
+  "quelle": "fr/a_de"
+ },
+ {
+  "datei": "neutral/dann_tippe_doppelt.flac",
+  "text": "Dann tippe doppelt!",
+  "asr": "Dann tippe doppelt.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.57,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "neutral/das_nennt_man_veranderungsblindheit.flac",
+  "text": "Das nennt man Veränderungsblindheit.",
+  "asr": "Das nennt man Veränderungsblindheit.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 3.19,
+  "quelle": "wv/lampe_de"
+ },
+ {
+  "datei": "neutral/die_losung.flac",
+  "text": "Die Lösung:",
+  "asr": "die Lösung.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.03,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "neutral/drei_sekunden_merk_es_dir_gut.flac",
+  "text": "Drei Sekunden, merk es dir gut.",
+  "asr": "Drei Sekunden merkest dir gut.",
+  "asr_score": 0.97,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.14,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "neutral/drei_sekunden_merk_ihn_dir_gut.flac",
+  "text": "Drei Sekunden, merk ihn dir gut.",
+  "asr": "Drei Sekunden, merken dir gut.",
+  "asr_score": 0.93,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.49,
+  "quelle": "fi/b_de"
+ },
+ {
+  "datei": "neutral/druck_auf_speichern.flac",
+  "text": "Drück auf Speichern.",
+  "asr": "Drück auf Speichern.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.89,
+  "quelle": "pf7/a_de"
+ },
+ {
+  "datei": "neutral/du_hast_funfzehn_sekunden.flac",
+  "text": "Du hast fünfzehn Sekunden.",
+  "asr": "Du hast 15 Sekunden.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.56,
+  "quelle": "wv/lampe_de"
+ },
+ {
+  "datei": "neutral/du_hast_nur_funf_sekunden.flac",
+  "text": "Du hast nur fünf Sekunden.",
+  "asr": "Du hast nur fünf Sekunden.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Memory/Merk-Rätsel"
+  ],
+  "dauer_s": 1.86,
+  "quelle": "fm/a_de"
+ },
+ {
+  "datei": "neutral/er_hat_sich_die_ganze_zeit_verandert_ganz_langsa.flac",
+  "text": "Er hat sich die ganze Zeit verändert… ganz langsam.",
+  "asr": "Er hat sich die ganze Zeit verändert. Ganz langsam.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 4.21,
+  "quelle": "wv/lampe_de"
+ },
+ {
+  "datei": "neutral/er_hat_sich_kein_einziges_mal_bewegt.flac",
+  "text": "Er hat sich kein einziges Mal bewegt.",
+  "asr": "Er hat sich kein einziges Mal bewegt.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 2.89,
+  "quelle": "fr/a_de"
+ },
+ {
+  "datei": "neutral/es_hat_sich_die_ganze_zeit_verandert_ganz_langsa.flac",
+  "text": "Es hat sich die ganze Zeit verändert… ganz langsam.",
+  "asr": "Es hat sich die ganze Zeit verändert. Ganz langsam.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 4.13,
+  "quelle": "wv/handtuch_de"
+ },
+ {
+  "datei": "neutral/findest_du_ihn.flac",
+  "text": "Findest du ihn?",
+  "asr": "Findest du ihn?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Nur einer lebt / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.33,
+  "quelle": "/tmp/ne/de_0"
+ },
+ {
+  "datei": "neutral/findest_du_ihn_in_funfzehn_sekunden.flac",
+  "text": "Findest du ihn in fünfzehn Sekunden?",
+  "asr": "Findest du ihn in 15 Sekunden?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 2.11,
+  "quelle": "fr/a_de"
+ },
+ {
+  "datei": "neutral/findet_er_es_in_funfzehn_sekunden.flac",
+  "text": "Findet er es in fünfzehn Sekunden?",
+  "asr": "Findet er es in 15 Sekunden?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.65,
+  "quelle": "wv/lampe_de"
+ },
+ {
+  "datei": "neutral/funf_prufungen.flac",
+  "text": "Fünf Prüfungen.",
+  "asr": "Fünf Prüfungen",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.74,
+  "quelle": "pf7/a_de"
+ },
+ {
+  "datei": "neutral/halte_den_kommentar_button_gedruckt.flac",
+  "text": "Halte den Kommentar-Button gedrückt.",
+  "asr": "Halte den Kommentar-Button gedrückt.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 3.19,
+  "quelle": "pf7/a_de"
+ },
+ {
+  "datei": "neutral/hast_du_es_gesehen.flac",
+  "text": "Hast du es gesehen?",
+  "asr": "Hast du es gesehen?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.27,
+  "quelle": "wv/lampe_de"
+ },
+ {
+  "datei": "neutral/hattest_du_ihn.flac",
+  "text": "Hattest du ihn?",
+  "asr": "Hattest du ihn?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)"
+  ],
+  "dauer_s": 1.26,
+  "quelle": "fi/a_de"
+ },
+ {
+  "datei": "neutral/jetzt_sehen_alle_gleich_aus.flac",
+  "text": "Jetzt sehen alle gleich aus.",
+  "asr": "Jetzt sehen alle gleich aus.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)"
+  ],
+  "dauer_s": 2.4,
+  "quelle": "fi/a_de"
+ },
+ {
+  "datei": "neutral/lass_es_nicht_aus_den_augen.flac",
+  "text": "Lass es nicht aus den Augen!",
+  "asr": "Lass es nicht aus den Augen.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)"
+  ],
+  "dauer_s": 1.81,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "neutral/lass_ihn_nicht_aus_den_augen.flac",
+  "text": "Lass ihn nicht aus den Augen!",
+  "asr": "Lass ihn nicht aus den Augen.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)"
+  ],
+  "dauer_s": 1.98,
+  "quelle": "fi/a_de"
+ },
+ {
+  "datei": "neutral/letzte_prufung.flac",
+  "text": "Letzte Prüfung:",
+  "asr": "Letzte Prüfung.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 2.25,
+  "quelle": "pf7/a_de"
+ },
+ {
+  "datei": "neutral/nur_einer_von_ihnen_lebt.flac",
+  "text": "Nur einer von ihnen lebt!",
+  "asr": "Nur einer von ihnen lebt.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Nur einer lebt / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 2.26,
+  "quelle": "/tmp/ne/de_0"
+ },
+ {
+  "datei": "neutral/nur_funf_prozent_bestehen_alle.flac",
+  "text": "Nur fünf Prozent bestehen alle.",
+  "asr": "Nur 5 Prozent bestehen alle.",
+  "asr_score": 0.91,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 2.52,
+  "quelle": "pf6/a_de"
+ },
+ {
+  "datei": "neutral/prufung_drei.flac",
+  "text": "Prüfung drei:",
+  "asr": "Prüfung 3",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.96,
+  "quelle": "pf7/a_de"
+ },
+ {
+  "datei": "neutral/prufung_eins.flac",
+  "text": "Prüfung eins:",
+  "asr": "Prüfung 1",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.88,
+  "quelle": "pf7/a_de"
+ },
+ {
+  "datei": "neutral/prufung_vier.flac",
+  "text": "Prüfung vier:",
+  "asr": "Prüfung 4",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.57,
+  "quelle": "pf7/a_de"
+ },
+ {
+  "datei": "neutral/prufung_zwei.flac",
+  "text": "Prüfung zwei:",
+  "asr": "Prüfung 2",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 2.0,
+  "quelle": "pf7/a_de"
+ },
+ {
+  "datei": "neutral/schau_genau_hin.flac",
+  "text": "Schau genau hin!",
+  "asr": "Schau genau hin.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 3.61,
+  "quelle": "wv/lampe_de"
+ },
+ {
+  "datei": "neutral/schau_hier_ist_sein_weg.flac",
+  "text": "Schau, hier ist sein Weg.",
+  "asr": "Schau, hier ist sein Weg.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)"
+  ],
+  "dauer_s": 2.01,
+  "quelle": "fi/a_de"
+ },
+ {
+  "datei": "neutral/schick_das_einem_freund.flac",
+  "text": "Schick das einem Freund.",
+  "asr": "Schick das einem Freund.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.26,
+  "quelle": "wv/lampe_de"
+ },
+ {
+  "datei": "neutral/schreib_deine_zahl_in_die_kommentare.flac",
+  "text": "Schreib deine Zahl in die Kommentare.",
+  "asr": "Schreib deine Zahl in die Kommentare.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.73,
+  "quelle": "pf6/a_de"
+ },
+ {
+  "datei": "neutral/schreib_die_koordinate_in_die_kommentare.flac",
+  "text": "Schreib die Koordinate in die Kommentare!",
+  "asr": "Schreibt die Koordinate in die Kommentare.",
+  "asr_score": 0.99,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 3.35,
+  "quelle": "fr/a_de"
+ },
+ {
+  "datei": "neutral/schreib_die_nummer_in_die_kommentare.flac",
+  "text": "Schreib die Nummer in die Kommentare!",
+  "asr": "Schreibt die Nummer in die Kommentare.",
+  "asr_score": 0.99,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.38,
+  "quelle": "fi/a_de"
+ },
+ {
+  "datei": "neutral/schreib_es_in_die_kommentare.flac",
+  "text": "Schreib es in die Kommentare!",
+  "asr": "Schreib es in die Kommentare.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Memory/Merk-Rätsel",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 1.77,
+  "quelle": "fm/a_de"
+ },
+ {
+  "datei": "neutral/schreib_seine_nummer_in_die_kommentare.flac",
+  "text": "Schreib seine Nummer in die Kommentare!",
+  "asr": "Schreib seine Nummer in die Kommentare.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 2.1,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "neutral/sie_hat_sich_die_ganze_zeit_verandert_ganz_langs.flac",
+  "text": "Sie hat sich die ganze Zeit verändert… ganz langsam.",
+  "asr": "Sie hat sich die ganze Zeit verändert. Ganz langsam.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 4.58,
+  "quelle": "wv/tasse_de"
+ },
+ {
+  "datei": "neutral/tippe_doppelt_wenn_du_ihn_hattest.flac",
+  "text": "Tippe doppelt, wenn du ihn hattest!",
+  "asr": "Tipp bedoppelt, wenn du ihn hartest.",
+  "asr_score": 0.93,
+  "kategorie": "neutral",
+  "formate": [
+   "Nur einer lebt / Suchbild mit Koordinate",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 3.45,
+  "quelle": "/tmp/ne/de_1"
+ },
+ {
+  "datei": "neutral/und.flac",
+  "text": "Und?",
+  "asr": "Und?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 0.72,
+  "quelle": "wv/lampe_de"
+ },
+ {
+  "datei": "neutral/und_los.flac",
+  "text": "Und los!",
+  "asr": "und los!",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Tracking (Küken/Fisch/Perle/…)",
+   "allgemein (fast jedes Format)"
+  ],
+  "dauer_s": 0.91,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "neutral/und_wahl_dein_emoji.flac",
+  "text": "Und wähl dein Emoji.",
+  "asr": "und wähl dein Emoji.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.84,
+  "quelle": "pf7/a_de"
+ },
+ {
+  "datei": "neutral/und_wenn_du_schlau_genug_warst.flac",
+  "text": "Und wenn du schlau genug warst:",
+  "asr": "Und wenn du schlau genug warst",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 2.66,
+  "quelle": "pf7/a_de"
+ },
+ {
+  "datei": "neutral/wie_schlau_bist_du.flac",
+  "text": "Wie schlau bist du?",
+  "asr": "Wie schlau bist du?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 1.87,
+  "quelle": "pf7/a_de"
+ },
+ {
+  "datei": "neutral/wie_viele_hattest_du_richtig.flac",
+  "text": "Wie viele hattest du richtig?",
+  "asr": "Wie viele hattest du richtig?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Memory/Merk-Rätsel"
+  ],
+  "dauer_s": 1.96,
+  "quelle": "fm/a_de"
+ },
+ {
+  "datei": "neutral/wie_viele_prufungen_hast_du_geschafft.flac",
+  "text": "Wie viele Prüfungen hast du geschafft?",
+  "asr": "Wie viele Prüfungen hast du geschafft?",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "5 Prüfungen"
+  ],
+  "dauer_s": 3.2,
+  "quelle": "pf7/a_de"
+ },
+ {
+  "datei": "neutral/zeit_ist_um.flac",
+  "text": "Zeit ist um!",
+  "asr": "Zeit ist um.",
+  "asr_score": 1.0,
+  "kategorie": "neutral",
+  "formate": [
+   "Welcher … bewegt sich nicht / Suchbild mit Koordinate"
+  ],
+  "dauer_s": 1.08,
+  "quelle": "fr/a_de"
+ },
+ {
+  "datei": "farb_memory/alle_sechs.flac",
+  "text": "Alle sechs?",
+  "asr": "Alle sechs?",
+  "asr_score": 1.0,
+  "kategorie": "farb_memory",
+  "formate": [
+   "Farb-Memory"
+  ],
+  "dauer_s": 0.85,
+  "quelle": "fm/a_de"
+ },
+ {
+  "datei": "farb_memory/merk_dir_alle_sechs_farben.flac",
+  "text": "Merk dir alle sechs Farben!",
+  "asr": "Erk dir alle sechs Farben.",
+  "asr_score": 0.98,
+  "kategorie": "farb_memory",
+  "formate": [
+   "Farb-Memory"
+  ],
+  "dauer_s": 2.08,
+  "quelle": "fm/a_de"
+ },
+ {
+  "datei": "frosch/alle_hupfen_nur_einer_bleibt_die_ganze_zeit_sitz.flac",
+  "text": "Alle hüpfen, nur einer bleibt die ganze Zeit sitzen.",
+  "asr": "Alle hüpfen. Nur einer bleibt die ganze Zeit sitzen.",
+  "asr_score": 1.0,
+  "kategorie": "frosch",
+  "formate": [
+   "Welcher Frosch springt nicht"
+  ],
+  "dauer_s": 4.39,
+  "quelle": "fr/a_de"
+ },
+ {
+  "datei": "frosch/welcher_frosch_springt_nicht.flac",
+  "text": "Welcher Frosch springt nicht?",
+  "asr": "Welcher Frosch springt nicht?",
+  "asr_score": 1.0,
+  "kategorie": "frosch",
+  "formate": [
+   "Welcher Frosch springt nicht"
+  ],
+  "dauer_s": 2.28,
+  "quelle": "fr/a_de"
+ },
+ {
+  "datei": "nur_einer/er_atmet_und_blinzelt.flac",
+  "text": "Er atmet und blinzelt.",
+  "asr": "Eratmet und blindzelt.",
+  "asr_score": 0.95,
+  "kategorie": "nur_einer",
+  "formate": [
+   "Nur einer lebt"
+  ],
+  "dauer_s": 2.42,
+  "quelle": "/tmp/ne/de_1"
+ },
+ {
+  "datei": "tracking_fisch/achtung_der_tintenfisch.flac",
+  "text": "Achtung, der Tintenfisch!",
+  "asr": "Achtung, der Tintenfisch!",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 2.17,
+  "quelle": "fi/a_de"
+ },
+ {
+  "datei": "tracking_fisch/hast_du_deinen_fisch_gefunden.flac",
+  "text": "Hast du deinen Fisch gefunden?",
+  "asr": "Hast du deinen Fisch gefunden?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.81,
+  "quelle": "fi/b_de"
+ },
+ {
+  "datei": "tracking_fisch/merk_dir_diesen_fisch.flac",
+  "text": "Merk dir diesen Fisch!",
+  "asr": "Merkt ihr diesen Fisch?",
+  "asr_score": 0.93,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.28,
+  "quelle": "fi/a_de"
+ },
+ {
+  "datei": "tracking_fisch/schau_so_sind_alle_geschwommen.flac",
+  "text": "Schau, so sind alle geschwommen!",
+  "asr": "Schau, so sind alle geschwommen.",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 2.17,
+  "quelle": "fi/b_de"
+ },
+ {
+  "datei": "tracking_fisch/such_dir_einen_fisch_aus.flac",
+  "text": "Such dir einen Fisch aus!",
+  "asr": "Such dir einen Fisch aus!",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.83,
+  "quelle": "fi/b_de"
+ },
+ {
+  "datei": "tracking_fisch/wo_ist_dein_fisch.flac",
+  "text": "Wo ist dein Fisch?",
+  "asr": "Wo ist dein Fisch?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_fisch",
+  "formate": [
+   "Tracking Fisch"
+  ],
+  "dauer_s": 1.37,
+  "quelle": "fi/a_de"
+ },
+ {
+  "datei": "tracking_kueken/achtung_der_fuchs.flac",
+  "text": "Achtung, der Fuchs!",
+  "asr": "Achtung der Fuchs",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.77,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "tracking_kueken/alle_verstecken_sich_in_ihren_eiern.flac",
+  "text": "Alle verstecken sich in ihren Eiern.",
+  "asr": "Alle verstecken sich in ihren Eiern.",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 2.59,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "tracking_kueken/hast_du_dein_kuken_gefunden.flac",
+  "text": "Hast du dein Küken gefunden?",
+  "asr": "Hast du deinen Küken gefunden?",
+  "asr_score": 0.96,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.72,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "tracking_kueken/schau_so_sind_alle_gerollt.flac",
+  "text": "Schau, so sind alle gerollt!",
+  "asr": "Schau, so sind alle gerollt.",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 2.37,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "tracking_kueken/such_dir_ein_kuken_aus.flac",
+  "text": "Such dir ein Küken aus!",
+  "asr": "Sucht die einen Küken aus.",
+  "asr_score": 0.89,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.5,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "tracking_kueken/wo_ist_dein_kuken.flac",
+  "text": "Wo ist dein Küken?",
+  "asr": "Wo ist dein Küken?",
+  "asr_score": 1.0,
+  "kategorie": "tracking_kueken",
+  "formate": [
+   "Tracking Küken"
+  ],
+  "dauer_s": 1.25,
+  "quelle": "kk/a_de"
+ },
+ {
+  "datei": "veraenderung/das_handtuch_war_pink.flac",
+  "text": "Das Handtuch war pink.",
+  "asr": "Das Handtuch war pink.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 3.03,
+  "quelle": "wv/handtuch_de"
+ },
+ {
+  "datei": "veraenderung/der_lampenschirm_war_rot.flac",
+  "text": "Der Lampenschirm war rot.",
+  "asr": "Der Lampenschirm war rot.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 3.02,
+  "quelle": "wv/lampe_de"
+ },
+ {
+  "datei": "veraenderung/die_tasse_war_orange.flac",
+  "text": "Die Tasse war orange.",
+  "asr": "Die Tasse war orange.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.69,
+  "quelle": "wv/tasse_de"
+ },
+ {
+  "datei": "veraenderung/jetzt_ist_er_blau.flac",
+  "text": "Jetzt ist er blau.",
+  "asr": "Jetzt ist er blau.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 1.7,
+  "quelle": "wv/lampe_de"
+ },
+ {
+  "datei": "veraenderung/jetzt_ist_es_turkis.flac",
+  "text": "Jetzt ist es türkis.",
+  "asr": "Jetzt ist es türkis.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.32,
+  "quelle": "wv/handtuch_de"
+ },
+ {
+  "datei": "veraenderung/jetzt_ist_sie_lila.flac",
+  "text": "Jetzt ist sie lila.",
+  "asr": "Jetzt ist sie lila.",
+  "asr_score": 1.0,
+  "kategorie": "veraenderung",
+  "formate": [
+   "Was verändert sich"
+  ],
+  "dauer_s": 2.29,
+  "quelle": "wv/tasse_de"
+ }
+]
