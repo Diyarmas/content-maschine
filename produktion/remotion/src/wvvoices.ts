@@ -28,4 +28,4 @@ import kerze_en from './w_wvkerze_en.json';
 import kerze_es from './w_wvkerze_es.json';
 import kerze_pt from './w_wvkerze_pt.json';
 import kerze_fr from './w_wvkerze_fr.json';
-export const VW:any={jacke_de,jacke_en,jacke_es,jacke_pt,jacke_fr,kerze_de,kerze_en,kerze_es,kerze_pt,kerze_fr,lampe_de,lampe_en,lampe_es,lampe_pt,lampe_fr,tuer_de,tuer_en,tuer_es,tuer_pt,tuer_fr,tasse_de,tasse_en,tasse_es,tasse_pt,tasse_fr,handtuch_de,handtuch_en,handtuch_es,handtuch_pt,handtuch_fr};
+export const VW:any={markt_de:tasse_de,markt_en:tasse_en,markt_es:tasse_es,markt_pt:tasse_pt,markt_fr:tasse_fr,kinder_de:lampe_de,kinder_en:lampe_en,kinder_es:lampe_es,kinder_pt:lampe_pt,kinder_fr:lampe_fr,jacke_de,jacke_en,jacke_es,jacke_pt,jacke_fr,kerze_de,kerze_en,kerze_es,kerze_pt,kerze_fr,lampe_de,lampe_en,lampe_es,lampe_pt,lampe_fr,tuer_de,tuer_en,tuer_es,tuer_pt,tuer_fr,tasse_de,tasse_en,tasse_es,tasse_pt,tasse_fr,handtuch_de,handtuch_en,handtuch_es,handtuch_pt,handtuch_fr};
