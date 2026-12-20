@@ -977,3 +977,9 @@ Nicht: Ads, mehr Sprachen, mehr Posts/Tag.
 - 20.12. 03:06 Diyar: Fisch-Video ES (13.12., FB nur 107) als FB-only-Repost → 20.12. 05:00 (= 22:00 Mexiko), mit Bio-Abspann (ASR „link en la bio“), Caption ohne Link, cmp SAME. ID 476544168. Datei horadeacertijos/abspann_bio/ES_fisch_repost.mp4.
 - KZ-IG-Followersprung 158→225: Lampen-Bildveränderung 18.12. 19:04 = 84.881 IG-Views (Rest 200–1.300).
 - 20.12. ~04:30 ES Runde 2 fertig: 02:14–03:21 = 68 OK + Rest 6 OK; ~46 ältere FB-Threads wieder nicht öffnenbar (Metricool-Liste max. ~200, FB-Suche findet ältere Threads nicht). Gesamt ES heute Nacht ~206 Antworten, ~95 FB-Kommentare unbeantwortet (technisch). Pollito-Kommentare laufen weiter mit (Key 'pollito').
+
+## 20.12. 08:47 Tagesrunde
+- Vorlauf: alle 5 Marken bis 24.12. geplant.
+- Abspann-Rollout 22.12. KZ+ES (alter Abspann + Amazon-Link + Label auf allen Slots): neue Bio-Abspänne (ASR ok), Commit 85b0dcc. KZ 07:30 IG/FB 476728179 + TT 476727807 · 14:00 alle 4 (Label) 476728198 · 20:00 IG/FB/YT 476728219 + TT 476727817 · YT-only 09:40 476727888. ES 08:00 IG/FB 476728238 + TT 476727833 · 14:00 alle 4 (Label) 476728259 · 20:00 IG/FB/YT 476728276 + TT 476727872 · YT-only 09:50 476727907. cmp 12/12 SAME.
+- YT-Split 22.12.: RT 07:00 ohne YT 476728691 + YT 09:30 476728659 · PT 08:00 476728696 + YT 10:00 476728670 · FR 08:00 476728702 + YT 10:10 476728682.
+- Messung FB-ES Reels (FBRE10, Stand 20.12. 09:00): Küken 17.12. jetzt 91.300 (gestern 55k), Perlen 19.12. 13.838 nach 16 h; alle Eigen-Rätsel 17.–19.12. 13–209 Views → bestätigt Regel „bewährte Viral-Vorlagen vor Eigenideen“.
