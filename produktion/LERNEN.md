@@ -108,3 +108,7 @@ FOLGEN: (1) ES-Postingzeiten passen nicht: 08/14/20 Uhr Berlin = 01/07/13 Uhr Me
 
 ## Diyar 19.12. 10:25 – „Was verändert sich“-Videos
 - Nicht immer gleiches Wohnzimmer/Sofa-Bild. Jede neue Folge: anderer Ort (Küche, Büro, Straße, Strand, Weltraum, Supermarkt, Klassenzimmer, Weihnachtsmarkt …), deutlich MEHR Objekte (15–30), komplexere Szene, gern auch schwierigere/subtilere Veränderung. Vor dem Bau gegen die letzten Veränderung-Videos prüfen: Ort + Stil müssen sich klar unterscheiden.
+
+## Diyar 20.12. 02:03 – Strategie: bewährte Viral-Vorlagen vor Eigenideen
+- Fast alle Hits sind Nachbauten von Diyars viralen Vorlagen (Bildveränderung Wohnzimmer, Fisch/Küken-Tracking, 68-Zahl, Lampe, Weihnachtsmann-Lieferung); von meinen Eigenideen nur Sevilla-Alibi.
+- Ab jetzt: Produktion zuerst aus BEWIESEN viralen Formaten (fremde Videos mit ≥1 Mio. Views als Mechanik-Vorlage, eigene Grafik/Story) und eigenen Hits (Reposts + neue Varianten). Eigene Rätselideen nur noch als kleiner Anteil (max. ~1 von 5).
