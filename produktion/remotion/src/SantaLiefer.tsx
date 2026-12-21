@@ -1,11 +1,11 @@
 import React from 'react';
 import {useCurrentFrame, AbsoluteFill, Composition, registerRoot, Img, staticFile} from 'remotion';
 import {FONT} from './kit';
-import {COLS, SHELF, ROOF, FLY, V, SKIP, plan, pos, sAt, FALL} from './santa_plan.mjs';
+import {COLS, SHELF, ROOF, FLY, V, SKIP, SKIP2, LETTERS, plan, pos, sAt, FALL} from './santa_plan.mjs';
 import HC from './santa_colors.json';
 // Nachbau Viral-Vorlage „Welches Haus hat der Weihnachtsmann ausgelassen?“ – eigene Grafik, keine Stimme (18.12.)
 const INK = '#2a1a33', D = 15, DR = 18.5, K = 0.78;
-const P = plan();
+const P1 = plan(SKIP), P2 = plan(SKIP2);
 const GIFT = [['#e4572e', '#ffd166'], ['#2a9d8f', '#fff3d6'], ['#4d7cfe', '#ffd166'], ['#ffd166', '#e4572e'], ['#9b5de5', '#ffffff'], ['#06d6a0', '#e4572e']];
 const cl = (x: number) => Math.max(0, Math.min(1, x));
 const clamp = (x: number, a: number) => Math.max(-a, Math.min(a, x));
@@ -91,7 +91,8 @@ const Burst: React.FC<{x: number; y: number; u: number}> = ({x, y, u}) => <g opa
 </g>;
 
 const RV: Record<string, string> = {de: "Hier gab's kein Geschenk 🎁", en: 'No present here 🎁', es: 'Aquí no hubo regalo 🎁', pt: 'Aqui não houve prenda 🎁', fr: 'Pas de cadeau ici 🎁'};
-const SantaVid: React.FC<{reveal?: boolean; lang?: string}> = ({reveal = false, lang = 'de'}) => {
+const SantaVid: React.FC<{reveal?: boolean; lang?: string; v2?: boolean}> = ({reveal = false, lang = 'de', v2 = false}) => {
+  const SK = v2 ? SKIP2 : SKIP, P = v2 ? P2 : P1, LBL = LETTERS[SK.col] + (SK.row + 1) + '!';
   const t = useCurrentFrame() / 30;
   const s = sAt(Math.min(t, 14.6));
   const bob = Math.sin(t * 7) * 3;
@@ -101,9 +102,9 @@ const SantaVid: React.FC<{reveal?: boolean; lang?: string}> = ({reveal = false, 
   const hand = world(sp, 46, -11), h1 = world(d1, -8, -2), n1 = world(d1, 22, -8), h2 = world(d2, -8, -2);
   // Feenstaub hinter dem Schlitten
   const trail = [...Array(16)].map((_, i) => { const q = pose(s - 34 - i * 12); return {x: q.x + Math.sin(i * 2.3 + t * 3) * 5, y: q.y + 18 + i * 1.6, o: (1 - i / 16) * 0.9, r: 3.2 - i * 0.13}; });
-  const sx = 2 * (SKIP.col === 0 ? 0 : 1);
+  const sx = 2 * (SK.col === 0 ? 0 : 1);
   const rv = reveal ? cl((t - D) / 0.4) : 0;
-  const gx = COLS[SKIP.col], gy = ROOF(SKIP.row) + 10;
+  const gx = COLS[SK.col], gy = ROOF(SK.row) + 10;
   return <AbsoluteFill style={{background: '#0d0f1f'}}>
     <Img src={staticFile(lang === 'de' ? 'santa/bg.png' : `santa/bg_${lang}.png`)} style={{position: 'absolute', width: 1080, height: 1920}}/>
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position: 'absolute'}}>
@@ -123,13 +124,13 @@ const SantaVid: React.FC<{reveal?: boolean; lang?: string}> = ({reveal = false, 
         <g transform={tf(sp)}><Sleigh t={t}/></g>
       </g>}
       {rv > 0 && <g>
-        <path fillRule="evenodd" d={`M0 0H1080V1920H0Z M${COLS[SKIP.col] - 72} ${SHELF(SKIP.row) - 45} a72 72 0 1 0 144 0 a72 72 0 1 0 -144 0Z`} fill="#05060f" opacity={0.6 * rv}/>
+        <path fillRule="evenodd" d={`M0 0H1080V1920H0Z M${COLS[SK.col] - 72} ${SHELF(SK.row) - 45} a72 72 0 1 0 144 0 a72 72 0 1 0 -144 0Z`} fill="#05060f" opacity={0.6 * rv}/>
         {t > D + 0.9 && (() => { const u = cl((t - D - 0.9) / 0.6); return u < 1 ? <g transform={`translate(${gx} ${120 + (gy - 120) * u * u}) rotate(${u * 300})`}><Gift c={GIFT[0]} s={1.3}/></g> : null; })()}
-        {t > D + 1.5 && <Happy row={SKIP.row} col={SKIP.col} o={1}/>}
+        {t > D + 1.5 && <Happy row={SK.row} col={SK.col} o={1}/>}
         {t > D + 1.5 && t < D + 2 && <Burst x={gx} y={gy} u={cl((t - D - 1.5) / 0.5)}/>}
-        <circle cx={COLS[SKIP.col]} cy={SHELF(SKIP.row) - 45} r={70 + Math.sin(t * 6) * 5} fill="none" stroke="#ffd166" strokeWidth={8} opacity={rv}/>
+        <circle cx={COLS[SK.col]} cy={SHELF(SK.row) - 45} r={70 + Math.sin(t * 6) * 5} fill="none" stroke="#ffd166" strokeWidth={8} opacity={rv}/>
         <g opacity={rv} transform={`translate(540 1760)`}>
-          <text textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={110} fill="#ffd166" stroke={INK} strokeWidth={14} paintOrder="stroke">D5!</text>
+          <text textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={110} fill="#ffd166" stroke={INK} strokeWidth={14} paintOrder="stroke">{LBL}</text>
           <text y={80} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={50} fill="#fff" stroke={INK} strokeWidth={10} paintOrder="stroke">{RV[lang]}</text>
         </g>
       </g>}
@@ -139,6 +140,7 @@ const SantaVid: React.FC<{reveal?: boolean; lang?: string}> = ({reveal = false, 
 const Root: React.FC = () => <>
   <Composition id="LieferDE" component={SantaVid} durationInFrames={D * 30} fps={30} width={1080} height={1920} defaultProps={{reveal: false}}/>
   <Composition id="LieferRevealDE" component={SantaVid} durationInFrames={Math.round(DR * 30)} fps={30} width={1080} height={1920} defaultProps={{reveal: true}}/>
+  {['de', 'en', 'es', 'pt', 'fr'].map(l => <Composition key={'v2' + l} id={`LieferV2${l.toUpperCase()}`} component={SantaVid} durationInFrames={Math.round(DR * 30)} fps={30} width={1080} height={1920} defaultProps={{reveal: true, lang: l, v2: true}}/>)}
   {['en', 'es', 'pt', 'fr'].map(l => <Composition key={l} id={`LieferReveal${l.toUpperCase()}`} component={SantaVid} durationInFrames={Math.round(DR * 30)} fps={30} width={1080} height={1920} defaultProps={{reveal: true, lang: l}}/>)}
 </>;
 registerRoot(Root);

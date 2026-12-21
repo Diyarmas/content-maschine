@@ -4,7 +4,8 @@ export const SHELF = k => 695.5 + 140 * k;            // Oberkante Schneebrett R
 export const ROOF = k => SHELF(k) - 80;               // Dachfirst
 export const FLY = k => 591.5 + 140 * k;              // Flughöhe Schlitten (Mitte)
 export const XL = 130, XR = 950, R = 70, V = 520;     // Wendepunkte, Wenderadius, px/s
-export const SKIP = { row: 4, col: 3 };               // D5 wird ausgelassen
+export const SKIP = { row: 4, col: 3 };               // D5 wird ausgelassen (v1)
+export const SKIP2 = { row: 6, col: 2 };              // C7 = 4.-letztes Haus der Route (v2, 21.12.)
 export const LETTERS = 'ABCDEF';
 const STRAIGHT = XR - XL, TURN = Math.PI * R, CYCLE = STRAIGHT + TURN; // 820 + 220 = 1040 px = 2,0 s
 
@@ -25,12 +26,12 @@ export const sAt = t => V * t;
 
 // Zustellungen: Abwurf, wenn die Schlittenmitte über dem Haus ist
 export const FALL = 0.5;
-export function plan() {
+export function plan(skip = SKIP) {
   const out = [];
   for (let k = 0; k < 7; k++) {
     const dir = k % 2 === 0 ? 1 : -1, x0 = dir > 0 ? XL : XR;
     for (let c = 0; c < 6; c++) {
-      if (k === SKIP.row && c === SKIP.col) continue;
+      if (k === skip.row && c === skip.col) continue;
       const t = (k * CYCLE + Math.abs(COLS[c] - x0)) / V;
       out.push({ row: k, col: c, id: LETTERS[c] + (k + 1), t, land: t + FALL, dir });
     }
