@@ -1021,3 +1021,16 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
 - Speicher: nur ~2,3 GB frei (Repo 30 GB, .git 15 GB). Eigene /tmp-Reste gelöscht. Alte Arbeitsordner unter /home/claude (pf7, ka, pruef5 …, ~5 GB) prüfen und ggf. aufräumen, bevor große Renders anstehen.
 - 20.12. 21:30 FB-Challenge-Screenshot (Diyar): Zeitraum 19.12.–18.01., 140.472 Views auf NEUE Posts. Heutige Posts schwach: Angler 6, Tasse 32, Gato 29, Fisch-Repost 05:00 nur 37, Zahnräder-Repost 03:00 nur 901 → Facebook pusht 1:1-Reposts kaum; die 140k kommen praktisch nur vom Perlen-Video (19.12.). Küken 17.12. zählt NICHT (vor Zeitraum).
 - Konsequenz: Nacht-Slot ES mit NEUEN Tracking-Varianten statt Reposts. 22.12. 03:00 Bus-Repost → Küken „Winterhof“ ES (477471678, FB-only, ES-Abspann, cmp SAME). 21.12. 03:00 Wohnzimmer-Repost bleibt als letzter Repost-Test.
+
+## 21.12. Tagesrunde (08:47, Fork; Kommentarrunde entfällt – kein Browser erreichbar)
+- Vorlauf: alle 5 Marken bis 26.12. voll, 27.12. teilweise (≥2 Tage ✔). Doppelbelegungen: keine aktiven (21.12. Limo-Dubletten sind Entwürfe; 27.12. „5 Prüfungen Teil 5“ KZ/RT/ES/PT steht auf Entwurf – nicht von mir, offen).
+- 23.12.-Rollout KZ/ES (Commit c08d3ef): alter Abspann per ASR gefunden/abgeschnitten (KZ 4,7667 s, ES 4,6 s; KZ Keksdose hatte doch alten Abspann – erste Tail-ASR hatte ihn übersehen, zweiter Check fand ihn), Bio-Abspann v4 angehängt, ASR „Link in der Bio“/„link en la bio“ ✔. Santa (Abspann c = v4) Medium unverändert.
+  - KZ 07:30 FB/IG 478059024 + TT 478058148 + YT 09:40 478058333 · 14:00 alle 4 (Label) 478059061 · 17:30 Santa FB/IG/YT 478059080 + TT 478058199 · 20:00 FB/IG/YT 478059112 + TT 478058237.
+  - ES 08:00 FB/IG 478059131 + TT 478058279 + YT 09:50 478058367 · 14:00 alle 4 (Label) 478059173 · 20:00 FB/IG/YT 478059198 + TT 478058308.
+  - YT-Split 23.12.: RT 07:00 478060190 + YT 09:30 478060136 · PT 08:00 478060203 + YT 10:00 478060154 · FR 08:00 478060212 + YT 10:10 478060172.
+- Neubauten eingeplant (Commit 9d4cb43):
+  - Fisch FR „Récif“ 23.12. 19:00 alle 4 → 478060282; Eigenrätsel Œuf auf Entwurf (478060227).
+  - Weihnachtsmarkt 24.12. ersetzt Haustür-Veränderung (einfache Szene, wenige Objekte) im selben Slot: KZ 20:00 FB/IG/YT 478061295 + TT ohne Buch 478061320 · RT 19:00 478061396 · ES 20:00 FB/IG/YT 478061350 + TT 478061375 · PT 21:00 478061418 · FR 19:00 478061444. Abstand: Tasse 20.12. (4 Tage), Bad 22.12. (2 Tage), Weihnachtszimmer 26.12. (2 Tage). Haustür-Video bleibt im Repo/Januar verfügbar.
+  - Küken „Winterhof“ 27.12.: KZ 17:00 FB/IG/YT 478061960 + TT 478061996 · RT 17:00 478062040 · PT 17:30 478062078 · FR 17:00 478062109 (ES bereits 22.12. 03:00 FB-only).
+- cmp: 13/13 (23.12.) + 13/13 (Neubauten) SAME. KI-Flags überall, keine Links, Label nur 14:00 KZ/ES.
+- Messung FB ES (FBRE10, Stand 21.12. ~09:00, UTC-Zeitstempel): Perlen 19.12. 128.371 · Zahnräder-Repost 20.12. 03:02 780 · Fisch-Repost 05:01 33 · Gato 22 · Tasse 25 · Angler 13 · Parkplatz 19.12. 60 · Lebkuchenhaus 248 · Wichtel 58 · Bär 51. Wohnzimmer-Repost 21.12. 03:00 noch nicht in Metricool (Lag) → im 3-Tage-Review 23.12. prüfen.
