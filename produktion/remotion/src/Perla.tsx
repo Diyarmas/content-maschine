@@ -16,11 +16,17 @@ const FISH=[
  {c:'#eef1f4',p:'none'},{c:'#9ad66b',p:'scales'},{c:'#2d8a4e',p:'dots'},
  {c:'#2ec4b6',p:'zig'},{c:'#a0673a',p:'none'},{c:'#3a6fd8',p:'chev'},
  {c:'#ffd23f',p:'stripes'},{c:'#ff8c1a',p:'clown'},{c:'#8fd3f4',p:'dots'}];
+const FISH2=[
+ {c:'#3a6fd8',p:'star'},{c:'#ffd23f',p:'heart'},{c:'#e63946',p:'dots'},
+ {c:'#9ad66b',p:'zig'},{c:'#ff8c1a',p:'none'},{c:'#8e6bbf',p:'stripes'},
+ {c:'#eef1f4',p:'chev'},{c:'#ff7eb6',p:'scales'},{c:'#2d8a4e',p:'none'},
+ {c:'#8fd3f4',p:'heart'},{c:'#a0673a',p:'dots'},{c:'#2ec4b6',p:'clown'}];
 type Rd={t:number;d:number;sw:[number,number][]};
 const COLR:[number,number][][]=[[[0,4]],[[1,2]]];
-const DARKR:[number,number][][]=(()=>{let z=7;const rnd=()=>{z=(z*1103515245+12345)%2147483648;return z/2147483648;};const R:[number,number][][]=[];
+const mkDark=(seed:number):[number,number][][]=>{let z=seed;const rnd=()=>{z=(z*1103515245+12345)%2147483648;return z/2147483648;};const R:[number,number][][]=[];
  for(let i=0;i<16;i++){const used=new Set<number>();const pr:[number,number][]=[];let g=0;while(pr.length<2&&g<200){g++;const a=Math.floor(rnd()*12);const r=Math.floor(a/3),c=a%3;const dr=Math.floor(rnd()*3)-1,dc=Math.floor(rnd()*3)-1;const r2=r+dr,c2=c+dc;
-  if((dr===0&&dc===0)||r2<0||r2>3||c2<0||c2>2)continue;const b=r2*3+c2;if(used.has(a)||used.has(b))continue;used.add(a);used.add(b);pr.push([a,b]);}R.push(pr);}return R;})();
+  if((dr===0&&dc===0)||r2<0||r2>3||c2<0||c2>2)continue;const b=r2*3+c2;if(used.has(a)||used.has(b))continue;used.add(a);used.add(b);pr.push([a,b]);}R.push(pr);}return R;};
+const DARKR=mkDark(7);const DARK2=mkDark(29);
 // Positionen aller Fische zur Zeit t; liefert auch Spur des Ziel-Fischs
 const state=(t:number,rounds:Rd[])=>{const occ=[...Array(12)].map((_,i)=>i);const pos:[number,number][]=occ.map((_,i)=>slotXY(i));const trail:[number,number][]=[slotXY(0)];
  for(const r of rounds){if(t>=r.t+r.d){for(const [a,b] of r.sw){const fa=occ[a],fb=occ[b];occ[a]=fb;occ[b]=fa;}
@@ -31,7 +37,8 @@ const state=(t:number,rounds:Rd[])=>{const occ=[...Array(12)].map((_,i)=>i);cons
   break;}
  occ.forEach((f,k)=>{const moving=rounds.some(r=>t>r.t&&t<r.t+r.d&&r.sw.some(([a,b])=>a===k||b===k));if(!moving)pos[f]=slotXY(k);});
  return {pos,occ,trail};};
-const Fish:React.FC<{x:number;y:number;f:number;dark:boolean;t:number;glow?:boolean;s?:number;cl?:number}>=({x,y,f,dark,t,s=1,cl:cp=0})=>{const F=FISH[f];const lidC=dark?'#d9c4a0':F.c;const bob=Math.sin(t*2.2+f*1.3)*4;const open=1-cp;
+let PAL=FISH;
+const Fish:React.FC<{x:number;y:number;f:number;dark:boolean;t:number;glow?:boolean;s?:number;cl?:number}>=({x,y,f,dark,t,s=1,cl:cp=0})=>{const F=PAL[f];const lidC=dark?'#d9c4a0':F.c;const bob=Math.sin(t*2.2+f*1.3)*4;const open=1-cp;
  const pat=dark?null:F.p==='heart'?<path d="M10 -6 C10 -22 -12 -22 -12 -6 C-12 6 10 16 10 22 C10 16 32 6 32 -6 C32 -22 10 -22 10 -6Z" transform="translate(-6 -48) scale(.9)" fill="#fff" stroke={INK} strokeWidth={3}/>
   :F.p==='star'?<path d="M0 -24 L7 -8 L24 -7 L11 4 L15 21 L0 12 L-15 21 L-11 4 L-24 -7 L-7 -8Z" transform="translate(0 -44)" fill="#fff6a8" stroke={INK} strokeWidth={3}/>
   :F.p==='dots'?<g fill="#fff" opacity={.9}>{[[-40,-30],[0,-58],[38,-30],[-18,-22],[20,-20]].map(([a,b],i)=><circle key={i} cx={a} cy={b} r={8}/>)}</g>
@@ -63,9 +70,10 @@ const Octo=({x,y,p,t}:{x:number;y:number;p:number;t:number})=><g transform={`tra
 const tent=(x0:number,y0:number,x1:number,y1:number,t:number,k:number)=>{const mx=(x0+x1)/2+Math.sin(t*6+k)*60,my=(y0+y1)/2-40;
  const d=`M${x0} ${y0} Q${mx} ${my} ${x1} ${y1}`;return <g key={'tn'+k}><path d={d} stroke={INK} strokeWidth={34} fill="none" strokeLinecap="round"/><path d={d} stroke="#c0398a" strokeWidth={24} fill="none" strokeLinecap="round"/>
  {[.3,.5,.7,.88].map((u,i)=>{const px=(1-u)*(1-u)*x0+2*(1-u)*u*mx+u*u*x1,py=(1-u)*(1-u)*y0+2*(1-u)*u*my+u*u*y1;return <circle key={i} cx={px} cy={py} r={6} fill="#ffd1ea"/>;})}</g>;};
-const Perla:React.FC<{lang:'es'}>=({lang})=>{
+const Perla:React.FC<{lang:'es';v?:number}>=({lang,v=1})=>{
+ PAL=v===2?FISH2:FISH;const DK=v===2?DARK2:DARKR;
  const f=useCurrentFrame(),t=f/30,X=L[lang],S=sents(X.W),s=(k:number)=>S[k].a;const dur=(X.W as any).duration;
- const d0=s(5)+.6;const RD:Rd[]=[{t:s(2)+.15,d:.75,sw:COLR[0]},{t:s(2)+1.0,d:.75,sw:COLR[1]},...DARKR.map((sw,i)=>({t:d0+i*.55,d:.5,sw}))];
+ const d0=s(5)+.6;const RD:Rd[]=[{t:s(2)+.15,d:.75,sw:COLR[0]},{t:s(2)+1.0,d:.75,sw:COLR[1]},...DK.map((sw,i)=>({t:d0+i*.55,d:.5,sw}))];
  // Replay (schnell)
  const rp0=s(12),rk=.16;const RP:Rd[]=RD.map((r,i)=>({t:rp0+i*rk,d:rk*.9,sw:r.sw}));
  const replay=t>=s(12)&&t<s(12)+RD.length*rk+.2;const after=t>=s(12);
@@ -78,7 +86,7 @@ const Perla:React.FC<{lang:'es'}>=({lang})=>{
  return <AbsoluteFill style={{background:'#2a9fd6'}}>
   <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position:'absolute'}}>
    <defs>
-    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#7fdcf0"/><stop offset=".5" stopColor="#2aa7d8"/><stop offset="1" stopColor="#1a6fa8"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">{v===2?<><stop offset="0" stopColor="#9ff0dc"/><stop offset=".5" stopColor="#1fb5a8"/><stop offset="1" stopColor="#0f6f7a"/></>:<><stop offset="0" stopColor="#7fdcf0"/><stop offset=".5" stopColor="#2aa7d8"/><stop offset="1" stopColor="#1a6fa8"/></>}</linearGradient>
     <radialGradient id="ink" cx=".5" cy=".5" r=".5"><stop offset="0" stopColor="#2b1d4a"/><stop offset=".75" stopColor="#3b2a66" stopOpacity=".95"/><stop offset="1" stopColor="#3b2a66" stopOpacity="0"/></radialGradient>
    </defs>
    <g transform={cam(t,dur,s(12),540,1040)}>
@@ -116,3 +124,4 @@ const Perla:React.FC<{lang:'es'}>=({lang})=>{
  </AbsoluteFill>;
 };
 export const PerlaES:React.FC=()=><Perla lang="es"/>;
+export const PerlaES2:React.FC=()=><Perla lang="es" v={2}/>;
