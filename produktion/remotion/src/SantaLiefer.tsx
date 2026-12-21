@@ -90,7 +90,8 @@ const Burst: React.FC<{x: number; y: number; u: number}> = ({x, y, u}) => <g opa
   <path d={`M${x} ${y - 14} L${x + 4} ${y - 4} L${x + 14} ${y} L${x + 4} ${y + 4} L${x} ${y + 14} L${x - 4} ${y + 4} L${x - 14} ${y} L${x - 4} ${y - 4}Z`} fill="#fff6c9" transform={`translate(${x} ${y}) scale(${0.6 + u * 0.6}) translate(${-x} ${-y})`}/>
 </g>;
 
-const SantaVid: React.FC<{reveal?: boolean}> = ({reveal = false}) => {
+const RV: Record<string, string> = {de: "Hier gab's kein Geschenk 🎁", en: 'No present here 🎁', es: 'Aquí no hubo regalo 🎁', pt: 'Aqui não houve prenda 🎁', fr: 'Pas de cadeau ici 🎁'};
+const SantaVid: React.FC<{reveal?: boolean; lang?: string}> = ({reveal = false, lang = 'de'}) => {
   const t = useCurrentFrame() / 30;
   const s = sAt(Math.min(t, 14.6));
   const bob = Math.sin(t * 7) * 3;
@@ -104,7 +105,7 @@ const SantaVid: React.FC<{reveal?: boolean}> = ({reveal = false}) => {
   const rv = reveal ? cl((t - D) / 0.4) : 0;
   const gx = COLS[SKIP.col], gy = ROOF(SKIP.row) + 10;
   return <AbsoluteFill style={{background: '#0d0f1f'}}>
-    <Img src={staticFile('santa/bg.png')} style={{position: 'absolute', width: 1080, height: 1920}}/>
+    <Img src={staticFile(lang === 'de' ? 'santa/bg.png' : `santa/bg_${lang}.png`)} style={{position: 'absolute', width: 1080, height: 1920}}/>
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position: 'absolute'}}>
       {P.map((d, i) => { const age = t - d.land; if (age < 0 || age > 1.3) return null; return <Happy key={'h' + i} row={d.row} col={d.col} o={age < 1.0 ? cl(age / 0.12) : 1 - (age - 1.0) / 0.3}/>; })}
       {P.map((d, i) => { const u = (t - d.t) / FALL; if (u < 0 || u > 1.15) return null;
@@ -129,7 +130,7 @@ const SantaVid: React.FC<{reveal?: boolean}> = ({reveal = false}) => {
         <circle cx={COLS[SKIP.col]} cy={SHELF(SKIP.row) - 45} r={70 + Math.sin(t * 6) * 5} fill="none" stroke="#ffd166" strokeWidth={8} opacity={rv}/>
         <g opacity={rv} transform={`translate(540 1760)`}>
           <text textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={110} fill="#ffd166" stroke={INK} strokeWidth={14} paintOrder="stroke">D5!</text>
-          <text y={80} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={50} fill="#fff" stroke={INK} strokeWidth={10} paintOrder="stroke">Hier gab's kein Geschenk 🎁</text>
+          <text y={80} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={50} fill="#fff" stroke={INK} strokeWidth={10} paintOrder="stroke">{RV[lang]}</text>
         </g>
       </g>}
     </svg>
@@ -138,5 +139,6 @@ const SantaVid: React.FC<{reveal?: boolean}> = ({reveal = false}) => {
 const Root: React.FC = () => <>
   <Composition id="LieferDE" component={SantaVid} durationInFrames={D * 30} fps={30} width={1080} height={1920} defaultProps={{reveal: false}}/>
   <Composition id="LieferRevealDE" component={SantaVid} durationInFrames={Math.round(DR * 30)} fps={30} width={1080} height={1920} defaultProps={{reveal: true}}/>
+  {['en', 'es', 'pt', 'fr'].map(l => <Composition key={l} id={`LieferReveal${l.toUpperCase()}`} component={SantaVid} durationInFrames={Math.round(DR * 30)} fps={30} width={1080} height={1920} defaultProps={{reveal: true, lang: l}}/>)}
 </>;
 registerRoot(Root);
