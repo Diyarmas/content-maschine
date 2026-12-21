@@ -2,6 +2,19 @@ import json, re, statistics as st, math, sys
 from collections import defaultdict
 D = '/home/claude/stats1812/'
 P = {  # puzzle id -> regex (all languages)
+ 'Küken-Tracking': r'küken|\bchick|pollito|pintinho|poussin',
+ 'Perlen-Tracking': r'perla|pearl|pérola|perle',
+ 'Nur-einer-lebt': r'nur einer von ihnen lebt|only one of them is alive|solo uno de ellos|só um deles|un seul d.entre eux est',
+ 'Frosch': r'frosch|\bfrog|\brana\b|sapo|grenouille',
+ 'Veränderung-Tasse-Bad-Lampe': r'tasse|\bmug|taza|caneca|bad verändert|baño|lampe|lamp',
+ 'Angler-Väter-Söhne': r'väter und zwei söhne|two fathers|dos padres|dois pais|deux pères',
+ 'Gato-Nacht': r'gato negro|gato preto|schwarze katze|black cat|chat noir',
+ 'Eisbär-Oso': r'oso|polar|eisbär|urso|\bours\b',
+ 'Kerzen-Apagón': r'apagón|stromausfall|blackout|coupure',
+ 'Brücke-Wächter': r'gardien|wächter|guard|guardia|guarda',
+ 'Haus-vom-Nikolaus': r'un solo trazo|einem strich|one line|um só traço|un seul trait',
+ 'Fluss-Servilleta': r'servilleta|serviette|guardanapo|napkin|serviette',
+ 'Lebkuchen-45min': r'45 minut|45 minutes|45 minutos',
  'Glas-zuerst-voll': r'zuerst voll|fills first|se llena primero|enche primeiro|remplit en premier',
  'Glas-überlaufen': r'läuft das glas|overflow|se desborda|transbord|déborde',
  'Fisch': r'fisch|\bfish|\bpez\b|peixe|poisson',
@@ -59,7 +72,7 @@ def load(net, brand):
         if net == 'fb': out.append(dict(dt=m['FBRE02'], t=m['FBRE05'] or '', v=f('FBRE10'), awt=f('FBRE13')))
         if net == 'yt': out.append(dict(dt=m['YTVP02'], t=m['YTVP17'] or '', v=f('YTVP06'), avd=f('YTVP08')))
         if net == 'tt': out.append(dict(dt=m['TKPO02'], t=m['TKPO05'] or '', v=f('TKPO07'), sh=f('TKPO10')))
-    return [x for x in out if x['v'] is not None and x['dt'] >= '20261127']
+    return [x for x in out if x['v'] is not None and x['dt'] >= '20261130']
 cells = defaultdict(list); unmatched = 0; total = 0
 for brand in ['KZ', 'RT', 'ES', 'PT', 'FR']:
     for net in ['ig', 'fb', 'yt', 'tt']:
