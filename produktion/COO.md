@@ -1085,3 +1085,4 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
   | FR | –/– | 1.928/103 | 237/247 |
   YT: für 21.12. noch keine Daten (alle Marken 0 Zeilen). IG: bei KZ/RT/PT/FR für 21.12. nur der Morgen-Post geliefert (Lag) → Nachmessung 24.12.
 - AUFFÄLLIG: Santa auf FB sehr schwach (ES 28, FR 103), auf TikTok ordentlich (RT 1.318) – TT ist aber gesperrt (Regel). „Nur einer lebt“ auf FB FR 1.928 / ES 1.756 = bestes Neu-Format des Tages, KZ FB nur 5. Speicher: / nur 1,7 GB frei (98 %).
+- Kommentarrunde 22.12. 08:50–10:15 (Tagesrunde): ES 89 (Perlen-Welle Nacht Lateinamerika + alte Pollito 17.12. + Winterhof; Keys trennen „huevos iguales ❄️“ = Winterhof-Mapping / „Luego llega el zorro“ = alte Belegung; Buch jede 3.), KZ 7 (YT 5 Prüfungen, IG Küken/Lampe), FR 15 (Poussin, C3), RT 4 (C3), PT 3 (Raposa/Ganso/Milho, Pintinho) = 118.
