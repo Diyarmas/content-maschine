@@ -1099,3 +1099,5 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
 - NEUE Optik „Aquarium“ (Aquarium.tsx, Unterwasser-Wimmelbild): Seestern pink→orange, Änderung 2→~24 s. ΔE 2→8 s: DE 8,1 · EN 8,4 · ES 8,3 · PT 8,9 · FR 8,8 (alt Tasse/Lampe ~100–120 gesamt). Glitch-Scan 0, Kontaktbögen ok.
 - Eingeplant 22.12. 22:00 (Extra-Post, Diyar-Wunsch): KZ FB/IG/YT+Abspann 481106285 · KZ-TT ohne Buch 481106331 · ES FB/IG/YT+Abspann 481106394 · ES-TT 481106447 · RT 481106490 · PT 481110901 · FR 481110946. KI-Flags, keine Links, TT-Label false, cmp 7/7 SAME.
 - Lösung: kleiner Seestern unten rechts (pink→orange).
+- Weihnachtsmarkt 24.12. neu (WandelN, Tasse orange→rot, linear 2→~24 s, ΔE 2→8 s 9,5, alte Version ~100+). Medien getauscht, Texte/Zeiten unverändert, cmp 7/7 SAME. NEUE IDs: KZ 481127830 + TT 481127856 · ES 481127885 + TT 481127915 · RT 481127953 · PT 481127989 · FR 481128025.
+- Kinderzimmer (Januar) neu nach Regel gerendert, alle 5 Sprachen + KZ/ES Abspann/TT (Lampe grün→türkis, ΔE 2→8 s 8,2) – NICHT eingeplant.
