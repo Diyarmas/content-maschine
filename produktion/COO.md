@@ -1101,3 +1101,5 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
 - Lösung: kleiner Seestern unten rechts (pink→orange).
 - Weihnachtsmarkt 24.12. neu (WandelN, Tasse orange→rot, linear 2→~24 s, ΔE 2→8 s 9,5, alte Version ~100+). Medien getauscht, Texte/Zeiten unverändert, cmp 7/7 SAME. NEUE IDs: KZ 481127830 + TT 481127856 · ES 481127885 + TT 481127915 · RT 481127953 · PT 481127989 · FR 481128025.
 - Kinderzimmer (Januar) neu nach Regel gerendert, alle 5 Sprachen + KZ/ES Abspann/TT (Lampe grün→türkis, ΔE 2→8 s 8,2) – NICHT eingeplant.
+
+- 22.12. 23:13 Diyar: Aquarium „ein Ticken zu schwer“. Läuft bereits (22:00), bleibt online. Regel in LERNEN.md kalibriert: Weihnachtsmarkt 24.12. (Tasse Platz 3 orange→rot) = Richtwert und bleibt; Aquarium = Obergrenze zu schwer. Künftig Zielobjekt mittig/ruhig, 1–3 % Fläche, Gesamt-ΔE 45–60. Kinderzimmer (Januar) vor Einsatz gegen Richtwert prüfen.

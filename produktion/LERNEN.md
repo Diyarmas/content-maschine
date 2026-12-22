@@ -3,7 +3,8 @@
 **Ab jetzt gilt für JEDES Veränderungs-Video:**
 - **Zielobjekt klein (≤ 3–5 % der Bildfläche) und/oder Farbwechsel mit wenig Kontrast: nur benachbarte Farbtöne (z. B. Pink→Lachs, Orange→Rot, Grün→Türkis, Gold→Orange), keine Sättigungssprünge, NIE zu knallig Lila/Blau.**
 - **Änderung LINEAR und langsam, Start erst ab ca. 2 s, Ende kurz vor Ende des Countdowns = mindestens 15 s, Ziel ~20 s (Diyar: „das, was jetzt von Sekunde 1 bis 5 passiert, auf 15 Sekunden strecken“). Kein Ease, kein Sprung.**
-- **Gesamt-ΔE (CIE76) des Objekts Anfang→Ende ca. 30–40, damit die Auflösung noch „Aha“ ist, aber nicht vorher auffällt.**
+- **Gesamt-ΔE (CIE76) des Objekts Anfang→Ende ca. 45–60, damit die Auflösung noch „Aha“ ist, aber nicht vorher auffällt.**
+- **KALIBRIERUNG (Diyar 22.12. 23:13: „Aquarium ein Ticken zu schwer“): Aquarium (winziger Seestern am Boden, pink→orange, zwischen bewegten Fischen) = ZU SCHWER. Weihnachtsmarkt 24.12. (Tasse Platz 3 mitten in der Reihe, orange→rot, Endfarbe = Nachbartasse) = Richtwert. Zielobjekt also klein, aber im mittleren Bildbereich, ruhig (keine bewegten Objekte drüber) und ca. 1–3 % der Fläche statt winzig am Rand; Endzustand muss beim Vergleich Anfang/Ende klar erkennbar sein. Langsamkeit (≥15 s linear, ΔE 2→8 s < 12) bleibt.**
 - **Prüfkriterium vor dem Einplanen: Stills bei 3 s, 8 s und Ende ansehen – zwischen 3 s und 8 s darf man mit bloßem Auge kaum etwas sehen. ΔE des Zielobjekts zwischen Sekunde 2 und Sekunde 8 messen: muss < 12 sein (alt Tasse/Lampe: Gesamt-ΔE ~100–120 in 15 s).**
 - **Stimme: objekt-neutral aus stimmen_bib (Hook, „…hat sich die ganze Zeit verändert… ganz langsam“, „Die Lösung:“); Farben/Objekt nur als Einblendung. So sind Objekt und Farbton frei wählbar. Baukasten: skripte/wandel_v2/neutral_voice.py + remotion/src/WandelN.tsx.**
 - **Optik abwechseln („die sehen alle gleich aus“): nicht immer Zimmer mit Navy-Konturen; z. B. Aquarium frontal mit Lichtstrahlen (Aquarium.tsx).**
