@@ -1065,3 +1065,23 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
 - Kommentarrunde 21.12. 20:30–21:40 (Diyar „Engagement + Buchverkäufe“): ES 9 (Perlen; Buch-Hinweis jede 3., mit „Weihnachtsgeschenk“-Aufhänger), KZ 42 (YT: 5 Prüfungen, Küken, Santa D5, Frosch, Split Brain, Fangfragen; Buch jede 4.), RT 5 (Split Brain, Santa D5), FR 52 (Poussin-Mapping z=13 = DE/ES/PT gleich, Nur einer lebt C3, Santa D5), PT 12 (Pintinho, Santa D5, C3, Fisch) = 120.
 - Kommentarrunde 22.12. 00:20–01:55 (Diyar): ES ~56 (Perlen-Flut FB am späten Abend Lateinamerika, Buch-Hinweis jede 3.; ~40 ältere FB-Threads ~22:57–23:27 nicht öffnenbar – bekanntes Listen-Limit), KZ 13 (YT 5 Prüfungen/Küken, Santa D5, Katze, IG C3/Lampe), FR 28 (Poussin, Ours blanc), RT 2 (Tasse), PT 0 = ~99.
 - TECHNIK: Browser-Pane war schmal (634 px, nach App-Neustart) → Metricool zeigt Send-Button nur als Icon → __smart2 findet „Send“ nicht (ERR click). Fix: resize_window 1400×900 vor Kommentarrunden, danach preset desktop zurück.
+
+## 22.12. Tagesrunde (Planung/Messung, ~08:50–09:10)
+- VORLAUF: alle 5 Marken bis 27.12. eingeplant, 28.12. Morgen belegt → Ziel ≥2 Tage erfüllt. Keine aktiven Doppelbelegungen. Lücke: KZ 27.12. nur 17:00 aktiv („5 Prüfungen Teil 5“ 14:00 bleibt Entwurf: KZ 465508883 / RT 465499758 / ES 466151182 / PT 465499811 – Diyar-Entscheidung offen).
+- ROLLOUT 24.+25.12. KZ/ES (Commit 03e7684): alte Abspänne per ASR gefunden (20-s-Fenster + 7,5 s/sseof-Kontrolle; bei 463701532/464623386/465983618 nur in kurzen Fenstern hörbar) und abgeschnitten (KZ −4,7667 s, ES −4,6 s), Bio-Abspann v4 angehängt (append_s.sh c / append_es.sh), ASR-Check Schnittende sauber + neuer Abspann hörbar; Amazon-Zeile → „Link in der Bio“ / „enlace en la bio“.
+  - Updates (alt → neu): KZ 463666199→479963641 (24.12. 07:30 Split Brain L6, FB/IG) · 463660899→479963664 (24.12. 14:00 Schneemann, alle 4 + Label) · 463701532→479963688 (25.12. 14:00 72 Jahre, alle 4 + Label) · 464623386→479963719 (25.12. 07:30 Was bin ich, FB/IG) · 465983618→479963735 (25.12. 20:00 Glas, FB/IG/YT). ES 466149489→479965321 (24.12. 08:00 Split Brain, FB/IG) · 466149510→479965355 (24.12. 14:00 Schneemann, alle 4 + Label) · 466151069→479965385 (25.12. 08:00 Qué soy, FB/IG) · 466151087→479965417 (25.12. 14:00 72 años, alle 4 + Label) · 466151109→479965435 (25.12. 20:00 Vaso, FB/IG/YT).
+  - TT-only ohne Buch, Label aus: KZ 479966035 (24.12. 07:30) · 479966055 (25.12. 07:30) · 479966081 (25.12. 20:00); ES 479966115 (24.12. 08:00) · 479966146 (25.12. 08:00) · 479966167 (25.12. 20:00).
+  - YT-only: KZ 479966439 (24.12. 09:40) · 479966462 (25.12. 09:40); ES 479966482 (24.12. 09:50) · 479966501 (25.12. 09:50).
+- YT-SPLIT RT/PT/FR Morgen 24.+25.12. (Medien unverändert): RT 463081059→479967671 + YT 479968209 (24.12. 09:30) · RT 464623352→479967687 + YT 479968224 (25.12. 09:30) · PT 463081150→479967711 + YT 479968246 (24.12. 10:00) · PT 464623523→479967739 + YT 479968256 (25.12. 10:00) · FR 461803852→479967750 + YT 479968272 (24.12. 10:10) · FR 463046816→479967765 + YT 479968292 (25.12. 10:10).
+- cmp: 20/20 KZ/ES-Medien (Haupt, TT, YT) SAME mit abspann_bio/ bzw. tiktok_ohne_buch/; 6/6 RT/PT/FR-Medien unverändert SAME. Alle KI-Flags gesetzt, mediaAltText [].
+- Santa 24.12. 11:00 nicht angefasst.
+- MESSUNG ES FB-Reels (FBRE10 Views, Stand 22.12. ~09:00): Perlen 19.12. 18:07 **169.751** · Nur einer lebt 21.12. 17:07 **1.756** · Wohnzimmer-Repost 21.12. 03:03 **230** (Original-Effekt nicht wiederholt → Reposts tragen weiter nicht) · Santa 21.12. 15:30 **28** (!) · Küken Winterhof 22.12. 03:00 noch nicht in Metricool. Weitere: Zahnräder-Repost 20.12. 821, Drei Schalter 21.12. 20:04 604, Haus vom Nikolaus 19.12. 264.
+- MESSUNG „Nur einer lebt“ / Santa 21.12. (Views): 
+  | Marke | IG Nur/Santa | FB Nur/Santa | TT Nur/Santa |
+  | KZ | –/– | 5/– | 473/352 |
+  | RT | –/– | 336/– | 859/1.318 |
+  | ES | 159/157 | 1.756/28 | 699/315 |
+  | PT | –/– | –/– | 312/254 |
+  | FR | –/– | 1.928/103 | 237/247 |
+  YT: für 21.12. noch keine Daten (alle Marken 0 Zeilen). IG: bei KZ/RT/PT/FR für 21.12. nur der Morgen-Post geliefert (Lag) → Nachmessung 24.12.
+- AUFFÄLLIG: Santa auf FB sehr schwach (ES 28, FR 103), auf TikTok ordentlich (RT 1.318) – TT ist aber gesperrt (Regel). „Nur einer lebt“ auf FB FR 1.928 / ES 1.756 = bestes Neu-Format des Tages, KZ FB nur 5. Speicher: / nur 1,7 GB frei (98 %).
