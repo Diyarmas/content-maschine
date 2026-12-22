@@ -1093,3 +1093,9 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
 - Lösung (Endposition): 1 Chile · 2 Rep. Dominicana · 3 México · 4 Colombia · 5 España · 6 Perú · 7 Guatemala · 8 Argentina · 9 Venezuela · 10 Ecuador · 11 Cuba · 12 Bolivia (Lösungsbild geprüft).
 - Ton: Original-Perla-Stimme (Iván), 3 Perlen-Sätze ersetzt durch Bibliotheks-Clips („¡Mira bien!“, „¿Y?“, „¿La tenías?“), keine ElevenLabs-Zeichen; SFX wie Perla (p10/ev.json). −14,9 LUFS/−0,5 dBTP, Decode ok, ASR ok, Kontaktbogen ok. ES-Buch-Abspann angehängt (ASR „link la bio“ wie immer).
 - Eingeplant 23.12. 03:00 (Primetime Lateinamerika): FB/IG/YT mit Abspann 480730793 · TikTok ohne Buch, Label false 480731021. KI-Flags, keine Links, cmp 2/2 SAME. Perla 2 14:00 bleibt (Diyar: mehr posten).
+
+## 22.12. ~20:30 – „Was verändert sich“ NEU nach Diyar-Feedback (16:39/16:40: zu schnell/zu grell) + Aquarium 22:00
+- Regel in LERNEN.md: kleines Objekt, benachbarter Farbton, LINEAR ab 2 s über ≥15 s (Diyar: „Sek. 1–5 auf 15 s strecken“), ΔE(2→8 s) < 12, Stills 3/8 s prüfen. Baukasten: WandelN.tsx + skripte/wandel_v2 (objekt-neutrale Bibliotheks-Stimme, keine ElevenLabs-Zeichen).
+- NEUE Optik „Aquarium“ (Aquarium.tsx, Unterwasser-Wimmelbild): Seestern pink→orange, Änderung 2→~24 s. ΔE 2→8 s: DE 8,1 · EN 8,4 · ES 8,3 · PT 8,9 · FR 8,8 (alt Tasse/Lampe ~100–120 gesamt). Glitch-Scan 0, Kontaktbögen ok.
+- Eingeplant 22.12. 22:00 (Extra-Post, Diyar-Wunsch): KZ FB/IG/YT+Abspann 481106285 · KZ-TT ohne Buch 481106331 · ES FB/IG/YT+Abspann 481106394 · ES-TT 481106447 · RT 481106490 · PT 481110901 · FR 481110946. KI-Flags, keine Links, TT-Label false, cmp 7/7 SAME.
+- Lösung: kleiner Seestern unten rechts (pink→orange).
