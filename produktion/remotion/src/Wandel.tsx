@@ -265,3 +265,4 @@ const Wandel:React.FC<{lang:string}>=({lang})=>{
 };
 export const WandelDE:React.FC=()=><Wandel lang="de"/>;
 export const WK:React.FC<{lang:string}>=({lang})=><Wandel lang={lang}/>;
+export {L as WL,head as wHead,back as wBack,ease as wEase,cl as wCl,xroom as wXroom,star as wStar};

@@ -1,3 +1,13 @@
+## **FESTE REGEL „Was verändert sich“ (Diyar 22.12., wiederholtes Feedback – hat es schon früher gesagt)**
+**Problem: Man sieht nach 1–2 s, was sich ändert (Tasse 20.12. wurde „plötzlich extrem lila“) → Leute checken es sofort und wischen weg.**
+**Ab jetzt gilt für JEDES Veränderungs-Video:**
+- **Zielobjekt klein (≤ 3–5 % der Bildfläche) und/oder Farbwechsel mit wenig Kontrast: nur benachbarte Farbtöne (z. B. Pink→Lachs, Orange→Rot, Grün→Türkis, Gold→Orange), keine Sättigungssprünge, NIE zu knallig Lila/Blau.**
+- **Änderung LINEAR und langsam, Start erst ab ca. 2 s, Ende kurz vor Ende des Countdowns = mindestens 15 s, Ziel ~20 s (Diyar: „das, was jetzt von Sekunde 1 bis 5 passiert, auf 15 Sekunden strecken“). Kein Ease, kein Sprung.**
+- **Gesamt-ΔE (CIE76) des Objekts Anfang→Ende ca. 30–40, damit die Auflösung noch „Aha“ ist, aber nicht vorher auffällt.**
+- **Prüfkriterium vor dem Einplanen: Stills bei 3 s, 8 s und Ende ansehen – zwischen 3 s und 8 s darf man mit bloßem Auge kaum etwas sehen. ΔE des Zielobjekts zwischen Sekunde 2 und Sekunde 8 messen: muss < 12 sein (alt Tasse/Lampe: Gesamt-ΔE ~100–120 in 15 s).**
+- **Stimme: objekt-neutral aus stimmen_bib (Hook, „…hat sich die ganze Zeit verändert… ganz langsam“, „Die Lösung:“); Farben/Objekt nur als Einblendung. So sind Objekt und Farbton frei wählbar. Baukasten: skripte/wandel_v2/neutral_voice.py + remotion/src/WandelN.tsx.**
+- **Optik abwechseln („die sehen alle gleich aus“): nicht immer Zimmer mit Navy-Konturen; z. B. Aquarium frontal mit Lichtstrahlen (Aquarium.tsx).**
+
 
 ## Metricool-Pull 23.11. (selbst gezogen, 1.–23.11.)
 - DE TikTok: ab 17.11. nur noch ca. 100–500 Views (vorher 800–1.000), Einschränkung wahrscheinlich. DE Instagram stark (Papagei 4.962, Brücke 4.617, Monster 4.258, Ei 3.998). DE YouTube zweigeteilt: viele 800–1.600, einige nur 7–50 (oft Slots 15:00/18:00/19:00).
