@@ -1,0 +1,1 @@
+import fs from 'fs';import {start,open,W} from './srv.mjs';const [s,p]=await start();const [b,g]=await open(`http://localhost:${p}/tier_bild.html`);for(const n of process.argv.slice(2))fs.writeFileSync(`${W}/tier_${n}.png`,Buffer.from((await g.evaluate(n=>tier(n),n)).split(',')[1],'base64'));await b.close();s.close();

@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><body><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script><script type="module">
+import * as T from 'three';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+// Motive fuer Vorlage 18 (Schnitt-Raetsel): Tierkoepfe frontal, quadratisch
+const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(1);r.setSize(1024,1024);r.toneMapping=T.NeutralToneMapping;r.toneMappingExposure=.92;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;const env=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;
+const M=(c,o={})=>new T.MeshStandardMaterial({color:c,roughness:.6,...o}),me=(p,g,m,x=0,y=0,z=0,s=1)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);Array.isArray(s)?o.scale.set(...s):o.scale.setScalar(s);o.castShadow=o.receiveShadow=true;p.add(o);return o;};
+const S=(q=1)=>new T.SphereGeometry(q,48,48),K=(q,h)=>new T.CapsuleGeometry(q,h,12,30),TO=(a,b,w=6.283)=>new T.TorusGeometry(a,b,20,60,w);
+const Z={esel:{c:'#8c8178',l:'#d8cbb9',d:'#4a423d',in:'#e8a9a2',bg:'#86a83a',bg2:'#a9c94f',fl:'#ffd21f',ear:'long',mz:'#d8cbb9'},
+ fuchs:{c:'#e8742a',l:'#fff1dc',d:'#5a2a18',in:'#4a2a20',bg:'#3f8f8a',bg2:'#63b7a6',fl:'#ff6fa3',ear:'spitz',mz:'#fff1dc'},
+ kuh:{c:'#f4efe8',l:'#f2b3a8',d:'#2c2a32',in:'#f0a9a0',bg:'#4f9fd8',bg2:'#7cc3ea',fl:'#ff5a4d',ear:'quer',mz:'#f2b3a8'}};
+window.tier=n=>{const X=Z[n];const s=new T.Scene();s.background=new T.Color(X.bg);s.environment=env;s.environmentIntensity=.55;const d=new T.DirectionalLight('#fff3dd',2.4);d.position.set(-4,7,8);d.castShadow=true;d.shadow.mapSize.set(2048,2048);d.shadow.radius=5;d.shadow.bias=-.0004;Object.assign(d.shadow.camera,{left:-7,right:7,top:7,bottom:-7});s.add(d);
+ me(s,new T.PlaneGeometry(40,40),M(X.bg,{roughness:1}),0,0,-6);
+ // Regenbogen + Huegel
+ ['#ff5a5a','#ff9d3a','#ffe04a','#5fd06a','#4aa8f0','#a06ae0'].forEach((c,i)=>{me(s,TO(5.6-i*.36,.19,3.1416),new T.MeshBasicMaterial({color:c}),1.1,-.9,-5).castShadow=false;});
+ me(s,S(6),M(X.bg2,{roughness:1}),-4.2,-8.1,-4,[1.3,1,.4]);me(s,S(6),M(X.bg2,{roughness:1}),4.6,-8.4,-4.2,[1.3,1,.4]);
+ const g=new T.Group();g.position.set(.35,-.25,0);s.add(g);const f=M(X.c,{roughness:.85}),lt=M(X.mz,{roughness:.8}),dk=M(X.d,{roughness:.8}),inn=M(X.in,{roughness:.8});
+ me(g,S(1.9),f,0,-3.6,-1.3,[1.05,1.5,.9]);// Hals
+ me(g,S(1.62),f,0,.75,0,[1,1.12,.95]);
+ const ears=(e)=>{const q=new T.Group();if(X.ear==='long'){q.position.set(e*.95,2.05,-.2);q.rotation.z=-e*.3;me(q,K(.42,1.7),f,0,.95,0,[1,1,.6]);me(q,K(.24,1.35),inn,0,.92,.2,[1,1,.35]);}
+  else if(X.ear==='spitz'){q.position.set(e*1.05,1.95,-.1);q.rotation.z=-e*.28;const a=me(q,new T.ConeGeometry(.78,1.7,4),f,0,.55,0,[1,1,.55]);a.rotation.y=.785;const b=me(q,new T.ConeGeometry(.46,1.1,4),inn,0,.45,.22,[1,1,.5]);b.rotation.y=.785;}
+  else{q.position.set(e*1.62,1.35,-.1);q.rotation.z=-e*1.25;me(q,S(.5),f,0,.55,0,[.75,1.5,.45]);me(q,S(.3),inn,0,.6,.16,[.7,1.5,.35]);const h=me(g,K(.19,.55),M('#e8d6a8'),e*.85,2.55,-.1);h.rotation.z=-e*.35;}g.add(q);};ears(-1);ears(1);
+ if(n==='esel'){for(let i=0;i<9;i++)me(g,S(.33),dk,-.42+(i%3)*.42,2.05+Math.floor(i/3)*.28,.35-Math.floor(i/3)*.3,[1,1.2,1]);}
+ if(n==='kuh'){me(g,S(.85),dk,.72,1.15,.86,[1,1.2,.62]);me(g,S(.6),dk,-1.0,-.05,.86,[1,1,.6]);for(let i=0;i<4;i++)me(g,S(.3),dk,-.3+i*.2,2.45,.2);}
+ // Schnauze
+ if(n==='fuchs'){me(g,S(1.15),lt,-.62,-.12,.72,[.95,.9,.75]);me(g,S(1.15),lt,.62,-.12,.72,[.95,.9,.75]);me(g,S(.85),lt,0,-.2,1.25,[1,.8,1]);me(g,S(.3),M('#1b1620',{roughness:.25}),0,.18,2.02,[1.15,.85,.8]);}
+ else{me(g,S(1.42),lt,0,-1.0,.85,[1.12,.92,.85]);for(const e of[-1,1])me(g,S(.2),dk,e*.52,-.5,1.93,[.8,1.15,.6]);}
+ // Grinsen mit Zaehnen
+ const my=n==='fuchs'?-.72:-1.36,mz=n==='fuchs'?1.72:1.93,mw=n==='fuchs'?.62:.98;me(g,S(1),M('#5a1420'),0,my,mz-.22,[mw,.4,.34]);const te=n==='fuchs'?5:7;for(let i=0;i<te;i++){const u=(i-(te-1)/2)/(te/2);me(g,new T.BoxGeometry(mw*1.72/te,.27,.1),M('#fffdf2',{roughness:.3}),u*mw*.86,my+.12-.1*(1-u*u)*0+.05*u*u,mz+.14-.2*u*u);}
+ if(n!=='fuchs')for(let i=0;i<5;i++){const u=(i-2)/2.6;me(g,new T.BoxGeometry(.25,.17,.1),M('#fffdf2',{roughness:.3}),u*.78,my-.2+.09*u*u,mz+.09-.16*u*u);}
+ for(const e of[-1,1]){const q=me(g,S(.13),lt,e*mw*.98,my+.12,mz-.12,[1,1.2,.8]);}
+ // Augen
+ const ey=n==='fuchs'?.85:.78,ez=n==='fuchs'?1.36:1.38;for(const e of[-1,1]){me(g,S(.4),M('#fffef8',{roughness:.2}),e*.62,ey,ez,[1,1.18,.55]);me(g,S(.2),M(n==='fuchs'?'#5a2a10':'#241a16',{roughness:.12}),e*.57,ey-.03,ez+.2,[1,1.25,.5]);me(g,S(.065),new T.MeshBasicMaterial({color:'#fff'}),e*.57-.07,ey+.1,ez+.31);const b=me(g,K(.085,.42),dk,e*.66,ey+.62,ez-.02);b.rotation.z=1.57-e*.03;}
+ // Blume links unten
+ const fl=new T.Group();fl.position.set(-2.55,-2.45,2.1);fl.rotation.set(-.12,.25,.1);s.add(fl);for(let i=0;i<11;i++){const a=i/11*6.283,p=me(fl,S(.52),M(X.fl,{roughness:.55}),.88*Math.cos(a),.88*Math.sin(a),(i%2)*.09,[1.25,.62,.28]);p.rotation.z=a;}me(fl,S(.52),M('#d9761a',{roughness:.9}),0,0,.18,[1,1,.55]);for(let i=0;i<26;i++){const a=i*2.4,q=.09*Math.sqrt(i)*.98;me(fl,S(.055),M('#7a3d0c'),q*Math.cos(a),q*Math.sin(a),.46-.25*q);}const st=me(s,K(.12,2.4),M('#3f8a34'),-2.7,-4.3,1.9);st.rotation.z=.05;
+ const cam=new T.PerspectiveCamera(30,1,.1,60);cam.position.set(0,.35,14.6);cam.lookAt(0,.05,0);r.render(s,cam);return r.domElement.toDataURL('image/png');};window.ready=1;
+</script></body></html>
