@@ -1205,3 +1205,24 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
   Eingeplant: stopp_puzzle 13.02. (5) → weiter mit pruefung_E 16.02. (noch 60 Posts).
 - 23.12. 23:49 DIYAR: „Das sind auch nice Videos, erstell davon jeweils 30 Versionen und auch von den anderen Formen, die neu sind, jeweils 20 in ähnlicher Natur, aber natürlich andere Bilder, Formen etc.“ → AUFTRAG: Vorlage 18 (Schnitt-Tierrätsel) + 19 (Flächenduell) je 30 Varianten; 11 Pizza, 12 Hüte, 13 Tank, 14 Raum, 15 DJ, 16 Duell, 17 Turm je 20 Varianten. Je 5 Sprachen. Einplanen für 18/19/17 weiter nicht freigegeben (nur Produktion).
 - 24.12. 00:02 DIYARS ASSISTENT (Vorgabe zur Vorproduktion): gilt für alle bisher geschickten Reel-Vorlagen: aus wiederverwendbaren Formaten je 10–20 wirklich unterschiedliche Varianten (kein kopierter Clip); in sich abgeschlossene Einzelrätsel ausgenommen. Auf Vorrat produzieren ohne Test; Stimme ab 25.12. mit vorhandenen Credits. KEIN Auftrag zum Posten, Einplanen oder Credits-Kauf.
+
+## 24.12.2026 NACHT – Vorproduktion Vorlagen 14–26 (KEINE Freigabe zum Posten/Einplanen für 17–26; 11–16 erst mit Stimme)
+Auftrag Diyar 23.12. 23:49 (je 30/20 Versionen) + Vorgabe 00:02. Fertigungsstraße: `hq3d/fabrik.sh <liste>` (Kopie mit festem Pfad: /home/claude/hq/nb/fabrik_lauf.sh), Listen fabrik_1.txt (18/19), fabrik_2.txt (alles andere), fabrik_3.txt (Zimmer). Rendert 5 Sprachen, prüft Dauer/Schwarzbild/Lautheit, lädt auf Branch medien-fab-<format>-<variante>, trägt sha in hq3d/fabrik.tsv ein (URL: raw…/<sha>/neu_<format>_<variante>_<sprache>.mp4), Fehler in /home/claude/hq/nb/fab/fehler.txt. Neustart jederzeit möglich, Fertiges wird übersprungen; vorher angefangene Ordner in /home/claude/hq/nb/fab löschen.
+| Nr | Format | Varianten | Lösung |
+|---|---|---|---|
+| 13 | tank | 3 + 17 | tank_varianten.js, LOES: gh B, kz A, bsw C, fp A, vt B, ztv B, gpw C, hf A, skb B, wg A, hvk C, btz B, sp A, fk B, bzh C, tg A, pw B |
+| 14 | raum | 3 + 13 | Name der Variante = Lösung (z1_kissen …) |
+| 15 | dj | 4 + 16 | – (Pause-Spiel) |
+| 16 | duell | 2 + 18 | duell_varianten.js: w 1 = eine Kugel, 0 = Masse |
+| 17 | turm | 2 + 18 | turm_varianten.js: w 1 = rechts, 0 = links |
+| 18 | schnitt | 30 Tiere | Name = Lösung |
+| 19 | flaeche | 3 + 27 | Sieger: NACHT KATZE PIZZA WINTER GOLD MAYO BANANE WALD TEUFEL AVOCADO ORANGE ALIEN PIRAT DRACHE MINZE JUPITER LIMO POPCORN FUCHS KRAKE BIENE GELB GEIST ROT KIWI BLITZ SCHWARZ (Reihenfolge duo_themen.js) |
+| 20 | seil | 20 | seil/sN.json echte Simulation; Länder nach stärksten Follower-Ländern (Metricool): ES MX/ES/AR/CO/PE…, EN US/GB/PH/IN/AU, PT BR/PT/AO, FR FR/CI/BE/SN…, DE DE/AT/CH |
+| 21 | pixel | 20 | Trefferframe 20+Versatz |
+| 22 | farbe | 10 | farb_plan.js (Zeile/Spalte) |
+| 23 | haus | 12 | buch B8, katze I6, pizza E9, blume H4, schlaf C7, buch2 I5, katze2 D9, pizza2 F3, blume2 A7, schlaf2 G5, buch3 G9, katze3 C4 – NICHT im Video, nur auf Nachfrage |
+| 24 | spender | 10 | ×M gewinnt immer |
+| 25/26 | murmel | katze, gorilla + 16 Tiere | Name = Bild |
+Pizza (11) und Hüte (12) bleiben bei 2 bzw. 3 Fassungen: abgeschlossene Rätsel mit immer gleicher Lösung, Ausnahme laut Vorgabe 00:02.
+Schon hochgeladen: w = neu_schnitt_esel (ed2bce89634ec010a7e648205e6f5e726c33c2b1), x = neu_flaeche_kaffee/eis/lava (f9e6e062cced51a02b3efe51c86d90395a54c66f).
+Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayannsoeiro „2“ beim Murmelrennen noch offen). Danach war Diyars Rechner offline.

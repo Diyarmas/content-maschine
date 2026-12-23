@@ -1,0 +1,13 @@
+raum z1_kissen
+raum z2_ente
+raum z4_topf
+raum z5_robot
+raum z6_buch
+raum z7_shirt
+raum z8_teddy
+raum z9_bild
+raum z10_pilz
+raum z12_auto
+raum z13_hose
+raum z15_ente
+raum z17_robot

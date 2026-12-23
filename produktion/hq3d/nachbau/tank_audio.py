@@ -1,6 +1,8 @@
-import sys;sys.argv=['x','none'];exec(open(__file__.replace('tank_audio','nb_audio')).read().split("if w=='1':")[0])
+import sys;A=sys.argv[1:];sys.argv=['x','none'];exec(open(__file__.replace('tank_audio','nb_audio')).read().split("if w=='1':")[0])
 D=29;TP=8.2;TE=23
-for n,(v,root) in enumerate((('duo',0),('drei',2),('bauch',-2))):
+TV=json.loads(open(__file__.replace('tank_audio.py','tank_varianten.js')).read().split('export const TV=')[1].rstrip().rstrip(';'))
+for n,(v,root) in enumerate([('duo',0),('drei',2),('bauch',-2)]+[(k,x['r']) for k,x in TV.items()]):
+    if A and v not in A: continue
     o=buf(D);k=0;t=.05;S=[262,330,392,330,294,349,440,349];m=2**(root/12)
     while t<D-.6:
         add(o,pluck(S[k%8]*m*(2 if k%16>11 else 1),.35),t,.13)

@@ -6,7 +6,7 @@ S={'de':['auf_diesem_bild_verandert_sich_etwas','aber_du_wirst_es_nicht_sehen','
 def vo(l,n):
     r=subprocess.run(['ffmpeg','-v','error','-i',f'{B}{l}/neutral/{n}.flac','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout
     x=np.frombuffer(r,'<f4').astype(float);k=np.where(abs(x)>.02)[0];x=x[max(0,k[0]-400):k[-1]+2500];return x/np.sqrt((x[abs(x)>.02]**2).mean())*.16
-for v,r in (('wohn',0),('kinder',3),('nacht',-2)):
+for v,r in [(v,{'wohn':0,'kinder':3,'nacht':-2}.get(v,sum(map(ord,v))%8-3)) for v in A or ('wohn','kinder','nacht')]:
   for l in S:
     o=buf(D);m=2**(r/12);C=[262,392,330,523,440,392,330,294];t=.05;k=0
     X=[vo(l,n) for n in S[l]];at=[.08];at.append(at[0]+len(X[0])/SR+.1);at+=[22,31.2]

@@ -1,0 +1,18 @@
+// 17 weitere Tankpaare (geprueft mit Torricelli, Sieger hat auch oben am meisten); s Formen, f Fluessigkeit
+export const TV={"gh": {"s": "GH", "f": ["#ffc04a", "#ff8a1f", "#ffa030", "#ffe6b0"], "n": ["Saft", "juice", "zumo", "sumo", "jus"], "bg": ["#ffc79a", "#fff0dc", "#e0b060", "#d09c4a", "#fff6e8"], "r": 0},
+"kz": {"s": "KZ", "f": ["#5cc8ff", "#1f7fe0", "#3aa4f0", "#bfe9ff"], "n": null, "bg": ["#b8c8e8", "#f0f4ff", "#f4f8ff", "#dfe8f6", "#fff"], "r": 2},
+"bsw": {"s": "BSW", "f": ["#ffb03a", "#e8421a", "#ff7a24", "#ffe08a"], "n": ["Lava", "lava", "lava", "lava", "lave"], "bg": ["#ffb8d8", "#fff0f8", "#f08ab8", "#e878a8", "#fff"], "r": -3},
+"fp": {"s": "FP", "f": ["#ff9ac0", "#f0508a", "#ff78a8", "#ffd8e6"], "n": ["Shake", "shake", "batido", "batido", "milk-shake"], "bg": ["#ffc79a", "#fff0dc", "#e0b060", "#d09c4a", "#fff6e8"], "r": 5},
+"vt": {"s": "VT", "f": ["#ffffff", "#dfe8f5", "#f4f8ff", "#ffffff"], "n": ["Milch", "milk", "leche", "leite", "lait"], "bg": ["#2a2f6e", "#5a4a9a", "#3a3f6a", "#30355c", "#8a90d0"], "r": -1},
+"ztv": {"s": "ZTV", "f": ["#a8f060", "#4fb82a", "#7ad840", "#e0ffc0"], "n": ["Schleim", "slime", "slime", "slime", "slime"], "bg": ["#ffb8d8", "#fff0f8", "#f08ab8", "#e878a8", "#fff"], "r": 0},
+"gpw": {"s": "GPW", "f": ["#ffc04a", "#ff8a1f", "#ffa030", "#ffe6b0"], "n": ["Saft", "juice", "zumo", "sumo", "jus"], "bg": ["#ffc79a", "#fff0dc", "#e0b060", "#d09c4a", "#fff6e8"], "r": 2},
+"hf": {"s": "HF", "f": ["#5cc8ff", "#1f7fe0", "#3aa4f0", "#bfe9ff"], "n": null, "bg": ["#b8c8e8", "#f0f4ff", "#f4f8ff", "#dfe8f6", "#fff"], "r": -3},
+"skb": {"s": "SKB", "f": ["#ffb03a", "#e8421a", "#ff7a24", "#ffe08a"], "n": ["Lava", "lava", "lava", "lava", "lave"], "bg": ["#ffb8d8", "#fff0f8", "#f08ab8", "#e878a8", "#fff"], "r": 5},
+"wg": {"s": "WG", "f": ["#ff9ac0", "#f0508a", "#ff78a8", "#ffd8e6"], "n": ["Shake", "shake", "batido", "batido", "milk-shake"], "bg": ["#ffc79a", "#fff0dc", "#e0b060", "#d09c4a", "#fff6e8"], "r": -1},
+"hvk": {"s": "HVK", "f": ["#ffffff", "#dfe8f5", "#f4f8ff", "#ffffff"], "n": ["Milch", "milk", "leche", "leite", "lait"], "bg": ["#2a2f6e", "#5a4a9a", "#3a3f6a", "#30355c", "#8a90d0"], "r": 0},
+"btz": {"s": "BTZ", "f": ["#a8f060", "#4fb82a", "#7ad840", "#e0ffc0"], "n": ["Schleim", "slime", "slime", "slime", "slime"], "bg": ["#ffb8d8", "#fff0f8", "#f08ab8", "#e878a8", "#fff"], "r": 2},
+"sp": {"s": "SP", "f": ["#ffc04a", "#ff8a1f", "#ffa030", "#ffe6b0"], "n": ["Saft", "juice", "zumo", "sumo", "jus"], "bg": ["#ffc79a", "#fff0dc", "#e0b060", "#d09c4a", "#fff6e8"], "r": -3},
+"fk": {"s": "FK", "f": ["#5cc8ff", "#1f7fe0", "#3aa4f0", "#bfe9ff"], "n": null, "bg": ["#b8c8e8", "#f0f4ff", "#f4f8ff", "#dfe8f6", "#fff"], "r": 5},
+"bzh": {"s": "BZH", "f": ["#ffb03a", "#e8421a", "#ff7a24", "#ffe08a"], "n": ["Lava", "lava", "lava", "lava", "lave"], "bg": ["#ffb8d8", "#fff0f8", "#f08ab8", "#e878a8", "#fff"], "r": -1},
+"tg": {"s": "TG", "f": ["#ff9ac0", "#f0508a", "#ff78a8", "#ffd8e6"], "n": ["Shake", "shake", "batido", "batido", "milk-shake"], "bg": ["#ffc79a", "#fff0dc", "#e0b060", "#d09c4a", "#fff6e8"], "r": 0},
+"pw": {"s": "PW", "f": ["#ffffff", "#dfe8f5", "#f4f8ff", "#ffffff"], "n": ["Milch", "milk", "leche", "leite", "lait"], "bg": ["#2a2f6e", "#5a4a9a", "#3a3f6a", "#30355c", "#8a90d0"], "r": 2}};
