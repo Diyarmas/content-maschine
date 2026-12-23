@@ -1,0 +1,2 @@
+import {start,open} from './srv.mjs';const [s,p]=await start();const A=['rot Herz','gelb Brille','blau Krone','grün Schal','orange Fliege','lila Zylinder','weiß Punkte','rosa Schleife','türkis Stern','braun Kappe','hellgrün Blume','grau Sonnenbrille'];
+for(const v of process.argv.slice(2)){const [b,g]=await open(`http://localhost:${p}/nachbau/pick.html?l=de&v=${v}`);const o=await g.evaluate(()=>OC);console.log(v+': '+o.map((f,i)=>`${i+1} ${A[f]}`).join(' · '));await b.close();}s.close();
