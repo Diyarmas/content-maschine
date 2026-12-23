@@ -1,5 +1,5 @@
 <!DOCTYPE html><html><body><script type="module">
-import {g,U,js,layer,go,rr,el,tx,star,rnd,cl,N,Y,R,G} from '/nachbau/nb.js';const P=await js('nb2');await document.fonts.load('700 80px Fredoka');
+import {g,U,js,layer,go,rr,el,tx,star,rnd,cl,N,Y,R,G} from '/nachbau/nb.js';import {T as TT,l,v} from '/nachbau/t.js';const P=await js('nb2');await document.fonts.load('700 80px Fredoka');
 const XX=[190,423,657,890],YY=[738,1050,1362];const BG=layer(x=>{const a=x.createLinearGradient(0,0,0,1920);a.addColorStop(0,'#13827f');a.addColorStop(1,'#0a4b5e');x.fillStyle=a;x.fillRect(0,0,1080,1920);x.strokeStyle='rgba(255,220,130,.13)';x.lineWidth=5;for(let j=0;j<11;j++)for(let i=0;i<7;i++){const X=i*180+(j%2)*90,Y0=j*180;for(let k=0;k<4;k++){x.beginPath();x.ellipse(X,Y0,70,26,k*Math.PI/4,0,7);x.stroke();}}});
 // Glasprofil (tailliertes Teeglas), Ursprung = Bodenmitte
 const prof=(x)=>{x.beginPath();x.moveTo(-60,-190);x.bezierCurveTo(-56,-130,-38,-116,-40,-92);x.bezierCurveTo(-42,-66,-60,-50,-48,-14);x.quadraticCurveTo(-44,0,-26,0);x.lineTo(26,0);x.quadraticCurveTo(44,0,48,-14);x.bezierCurveTo(60,-50,42,-66,40,-92);x.bezierCurveTo(38,-116,56,-130,60,-190);};
@@ -8,10 +8,10 @@ const front=layer(x=>{x.translate(120,230);x.save();prof(x);x.closePath();x.clip
 const spoon=(x)=>{x.lineCap='round';x.strokeStyle=N;x.lineWidth=20;x.beginPath();x.moveTo(0,0);x.lineTo(0,-196);x.stroke();const s=x.createLinearGradient(-8,0,8,0);s.addColorStop(0,'#fff');s.addColorStop(1,'#9fb0cd');x.strokeStyle='#dfe6f4';x.lineWidth=9;x.beginPath();x.moveTo(0,0);x.lineTo(0,-196);x.stroke();el(x,0,-206,14,18,'#e9eefa',N,6);};
 // Loeffelwinkel: ruht links, kippt zum Schlag nach rechts an den Rand und zurueck (Schlag = Anschlagzeit)
 const ang=(c,t)=>{let i=0;while(i<c.length&&c[i]<=t)i++;const p=i%2?1:-1,nx=c[i]??99,d=nx-t;let a=p*.26;if(d<.13)a=p*.26*(1-2*cl(1-d/.13)**2);const lst=t-(c[i-1]??-9);if(lst<.16&&d>=.13)a-=p*.05*Math.sin(lst/.16*Math.PI);return a;};
-const draw=t=>{t=Math.round(t*30)/30;g.drawImage(BG,0,0);U.title(['WELCHEN LÖFFEL','HÖRST DU?'],1,235,114,960);U.pill('TON AN!',540,402,58,1+.05*Math.sin(t*Math.PI*2),'#35e07a');
+const draw=t=>{t=Math.round(t*30)/30;g.drawImage(BG,0,0);U.title(TT.spoon.t,1,235,114,960);U.pill(TT.spoon.on,540,402,58,1+.05*Math.sin(t*Math.PI*2),'#35e07a');
  P.t.forEach((c,k)=>{const X=XX[k%4],Y0=YY[Math.floor(k/4)];g.save();g.translate(X,Y0);g.scale(1.1,1.1);g.translate(-X,-Y0);g.drawImage(back,X-120,Y0-230);g.save();g.translate(X,Y0-28);g.rotate(ang(c,t)*1.0);spoon(g);g.restore();g.drawImage(front,X-120,Y0-230);
   const l=c.filter(a=>a<=t+.001).map(a=>t-a).filter(a=>a<.2)[0];if(l!=null){const s=ang(c,t)>0?1:-1;g.save();g.translate(X+s*52,Y0-196);g.globalAlpha=1-l/.2;star(g,0,0,30+l*120,'#fff2a8',N,5,4,.28);g.restore();}
   g.save();g.beginPath();g.arc(X-80,Y0-14,33,0,7);g.fillStyle=Y;g.fill();g.lineWidth=6;g.strokeStyle=N;g.stroke();tx(g,k+1,X-80,Y0-11,k>8?36:42);g.restore();g.restore();});
- U.pill('Schreib die Nummer!',540,1482,60,1,'#fff');};
+ U.pill(TT.spoon.w,540,1482,60,1,'#fff');};
 go(8,'nb2',[0,P.t[6][0],P.t[6][1]+.03,3.4,5,7.9],draw);
 </script></body></html>

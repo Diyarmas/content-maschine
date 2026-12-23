@@ -10,7 +10,7 @@ def wrap(b,d):
     n=int(d*SR);t=b[n:];b[:len(t)]+=t;return b[:n]
 def out(n,b,d,I=-14):
     b=b[:int(d*SR)];b=b/abs(b).max()
-    if n in('nb1','nb3','nb10'): b=np.tanh(b*2.6)
+    if n in('nb1','nb3','nb10','nb3L','nb3S'): b=np.tanh(b*2.6)
     b=b*.8/abs(b).max();q=wave.open(W+n+'.raw.wav','wb');q.setparams((1,2,SR,0,'NONE',''));q.writeframes((b*32000).astype('<i2').tobytes());q.close()
     subprocess.run(['ffmpeg','-v','error','-y','-i',W+n+'.raw.wav','-af',f'loudnorm=I={I}:TP=-1.5:LRA=9','-ar','44100','-ac','2',W+n+'.wav'],check=True);os.remove(W+n+'.raw.wav')
 def lp(x,f):
@@ -152,3 +152,91 @@ if w=='9':
     while t<D-.4: add(fx,pluck([523,659,784,659,587,698,880,698][k%8],.3),t,.13);add(fx,pluck([131,131,147,147][(k//4)%4],.35),t,.16) if k%2==0 else None;t+=.2;k+=1
     n=rg.standard_normal(int(2.6*SR));add(fx,lp(n,2600)*np.sin(np.linspace(0,3.14,len(n)))**.7,T['fin'],.10)
     add(vo,lev(trim(load('schreib_es_in_die_kommentare'))),50.3);mix('nb9',vo,fx,D);json.dump(T,open(W+'nb9.json','w'))
+if w=='3b':
+    Q=json.load(open(W+'nb3b.json'));A=420;tri=lambda p:(4*abs((p%1)-.5)-1)*A
+    for v in 'LS':
+        F=sum(p['n'] for p in Q[v]);D=F/30;o=buf(D);f0=0
+        for q,p in enumerate(Q[v]):
+            st=[.17,.2,.23][q];t=f0/30;k=0;e=(f0+p['n'])/30
+            while t<e-.05:
+                b=[(196,233,294,233,196,262,311,262),(220,262,330,262,220,294,349,294),(262,330,392,330,294,349,440,349)][q];add(o,pluck(b[k%8],.3),t,.13)
+                if k%4==0: add(o,thud(62,.2),t,.4);add(o,pluck(b[0]/2,.4),t,.22)
+                if k%2: add(o,hat(.04),t,.25)
+                k+=1;t+=st
+            for i in range(4):
+                pr=None
+                for f in range(p['n']):
+                    s=abs(tri(p['ph'][i]+p['sp'][i]*f/(4*A))-p['c'][i])<=p['W'][i]/2
+                    if s and pr is False: add(o,pluck([523,659,784,988][i],.12),(f0+f)/30,.09)
+                    pr=s
+            for h in p['hits']:
+                for k,x in enumerate((784,988,1175,1568)): add(o,bell(x,.8),(f0+h[0])/30+k*.02,.3)
+                add(o,thud(90,.3),(f0+h[0])/30,.6)
+            if q: add(o,whoosh(.6,1200),f0/30-.4,.6);[add(o,bell(x,.7),f0/30+i*.09,.22) for i,x in enumerate((523,659,784))]
+            f0+=p['n']
+        out('nb3'+v,wrap(o,D),D)
+def cdown(l,vo,fx,ts,gt):
+    setlang(l);cd=load('countdown_3_2_1');e=env(cd);on=np.where(e>e.max()*.07)[0];sg=[s for s in np.split(on,np.where(np.diff(on)>14)[0]+1) if len(s)>7][:3];assert len(sg)==3
+    for s,t in zip(sg,ts): add(vo,lev(cd[max(0,s[0]*441-600):s[-1]*441+1800].copy()),t);add(fx,pluck(520,.2),t,.3)
+    add(vo,lev(trim(load({'de':'und_los','en':'here_we_go','es':'vamos','pt':'vamos','fr':'c_est_parti'}[l]))),gt)
+if w=='q':
+    for n in sys.argv[2:]:
+        J=json.load(open(W+f'sq_{n}.json'));r=J['r'];tw=r[-1][0];D=round((tw+2)*30)/30;fx=buf(D);last=[-1]*8;al=[1]*8;ho={'lava':1,'spirale':.94,'wasser':1.06,'candy':1.19,'eis':1.26}[n]
+        for x in r:
+            for i in range(J['N']):
+                if x[6+4*i] and x[0]-last[i]>.06: add(fx,pluck([523,659,784,392,587,880][i]*ho,.13),x[0],.14);last[i]=x[0]
+                if al[i] and not x[5+4*i]: al[i]=0;add(fx,thud(60,.5),x[0],1.);add(fx,pluck(196,.4),x[0],.4);add(fx,pluck(147,.6),x[0]+.15,.4)
+        k=0;t=2.6;S0={'lava':.21,'spirale':.23,'wasser':.22,'candy':.2,'eis':.215}[n];sq={'lava':(110,110,165,110,131,131,196,175),'spirale':(98,147,196,147,117,175,233,175),'wasser':(131,165,196,220,147,175,220,262),'candy':(131,196,165,196,175,262,220,262),'eis':(147,220,175,220,131,196,165,196)}[n]
+        while t<tw-.1:
+            add(fx,pluck(sq[k%8],.28),t,.13+.05*t/tw)
+            if k%2: add(fx,hat(.04),t,.2)
+            if k%4==0: add(fx,thud(60,.18),t,.28)
+            k+=1;t+=S0*(1-.15*t/tw)
+        for i,f in enumerate((523,659,784,1047,1319)): add(fx,bell(f*ho,1.),tw+i*.06,.26)
+        for l in ('de','en','es','pt','fr'):
+            vo=buf(D);f2=fx.copy();ts=[.25,1.0,1.75];cdown(l,vo,f2,ts,2.45);mix(f'nbq_{n}_{l}',vo,f2,D);json.dump({'cd':ts},open(W+f'nbq_{n}_{l}.json','w'))
+        print(n,D)
+MO={'winter':dict(win=1,sec=11,fin=38.,ob=[('ball',8.2,0,[6,7]),('ice',14.,900,[4,2]),('hurdle',20.4,0,[5,9]),('water',25.4,230,[3,8]),('slime',30.,360,[10]),('ball',33.6,0,[0])],h=1.06),
+'strand':dict(win=10,sec=6,fin=36.,ob=[('water',8.,230,[0,11]),('banana',13.2,0,[1,3]),('ball',18.6,0,[9,5]),('hurdle',23.8,0,[2,8]),('water',28.,230,[4]),('slime',31.6,360,[7])],h=1.12),
+'nacht':dict(win=2,sec=7,fin=34.,ob=[('slime',7.8,420,[10,5]),('hurdle',13.2,0,[1,8]),('banana',17.8,0,[0,6]),('ball',22.6,0,[11,3]),('ice',26.4,700,[9]),('hurdle',30.6,0,[4])],h=.89),
+'dschungel':dict(win=11,sec=4,fin=40.,ob=[('banana',8.4,0,[2,7]),('water',14.2,260,[1,6]),('ball',20.2,0,[10,3]),('slime',26.,420,[8,0]),('hurdle',31.2,0,[9]),('banana',35.2,0,[5])],h=.94),
+'weltall':dict(win=7,sec=0,fin=38.,ob=[('ball',8.2,0,[4,9]),('slime',14.,420,[1,11]),('hurdle',19.8,0,[6,2]),('ball',25.2,0,[10,3]),('ice',29.4,700,[5]),('banana',34.,0,[8])],h=.84)}
+def monat(n,l,T,ho,name):
+    D=T['dur'];vo=buf(D);fx=buf(D);cdown(l,vo,fx,T['cd'],3.5);k=0;t=T['go'];fin=T['fin']
+    while t<fin:
+        q=[(330,392,494),(294,370,440),(262,330,392),(294,370,440)][(k//16)%4];add(fx,pluck(q[[0,1,2,1][k%4]]*ho,.22),t,.13)
+        if k%4==0: add(fx,pluck(q[0]/2*ho,.35),t,.3);add(fx,thud(62,.2),t,.45)
+        if k%2: add(fx,hat(.04),t,.35)
+        for _ in range(2): add(fx,rg.standard_normal(500)*np.exp(-np.arange(500)/90),t+rg.random()*.18,.03)
+        k+=1;t+=.2 if t<fin-6 else .17
+    for o in T['ob']:
+        t=o['t']
+        if o['k']=='ice': add(fx,whoosh(1.2,2600),t-.6,.5)
+        if o['k']=='water': [add(fx,whoosh(.6,700+300*i),t-.2+i*.15,.8) for i in range(3)]
+        if o['k']=='ball': add(fx,thud(48,.8),t-.6,1.);add(fx,thud(55,.6),t,1.);add(fx,whoosh(1.6,200),t-1.2,.8)
+        if o['k'] in('banana','slime','hurdle'): add(fx,whoosh(.4,1200),t-.2,.5)
+        for i in range(len(o['out'])):
+            x=tt(.45);add(fx,np.sin(6.283*np.cumsum(700-900*x)/SR)*np.exp(-3*x),t+.1+i*.35,.22);add(fx,thud(90,.25),t+.45+i*.35,.7)
+    for i,f in enumerate((523,659,784,1047,1319,1568)): add(fx,bell(f*ho,1.3),fin+i*.07,.28)
+    t=fin+.4;k=0
+    while t<D-.4:
+        add(fx,pluck([523,659,784,659,587,698,880,698][k%8]*ho,.3),t,.13)
+        if k%2==0: add(fx,pluck([131,131,147,147][(k//4)%4]*ho,.35),t,.16)
+        t+=.2;k+=1
+    m=rg.standard_normal(int(2.6*SR));add(fx,lp(m,2600)*np.sin(np.linspace(0,3.14,len(m)))**.7,fin,.10);mix(name,vo,fx,D);json.dump(T,open(W+name+'.json','w'))
+if w=='m':
+    T0=json.load(open(W+'nb9.json'))
+    for l in('en','es','pt','fr'): monat(0,l,dict(T0),1.,f'nb9_{l}')
+    for n,c in MO.items():
+        for l in('de','en','es','pt','fr'): monat(n,l,dict(dur=c['fin']+7,go=3.7,fin=c['fin'],cd=[.7,1.7,2.7],win=c['win'],sec=c['sec'],ob=[dict(k=a,t=b,w=d,out=e) for a,b,d,e in c['ob']]),c['h'],f'nbm_{n}_{l}')
+        o=[i for q in c['ob'] for i in q[3]];assert sorted(o+[c['win'],c['sec']])==list(range(12)),(n,sorted(o))
+if w=='gz':
+    G=json.load(open(W+'gp.json'))
+    for v in ('acht','fuenf','sieben','vier'):
+        n=len(G[v]['N']);ask=3.9;sol=13.2;g=[round(sol+1.1+i*.72,2) for i in range(n)];turn=g[-1]+.6;D=round((turn+4.6)*30)/30;o=buf(D);tune(o,0,D-.4,.25,.11,(196,247,294,247,220,262,330,262))
+        for i in range(8): add(o,pluck(700 if i<5 else 990,.09),ask+1.2+i*1.,.3)
+        add(o,whoosh(.5,1000),sol-.2,.5)
+        for i,t in enumerate(g): add(o,pluck(392*2**(i*2/12),.3),t,.4)
+        x=tt(3.);add(o,np.sign(np.sin(6.283*11*x))*np.exp(-((x*11%.5)*18))*rg.standard_normal(len(x))*(1-x/3),turn,.10)
+        for i,f in enumerate((523,659,784,1047) if G[v]['up'] else (784,659,784,1047)): add(o,bell(f,1.1),turn+1.1+i*.08,.3)
+        out('gz_'+v,wrap(o,D),D);json.dump(dict(ask=ask,up=sol-.4,sol=sol,g=g,turn=turn,dur=D),open(W+f'gz_{v}.json','w'));print(v,D)
