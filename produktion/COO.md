@@ -1144,3 +1144,9 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
   - Stopp v2 IDs: KZ 481824113 RT 481824136 ES 481824151 PT 481824163 FR 481824182.
   - 23.12. 06:45–07:12 KOMMENTARRUNDE: ES 85 (fast nur Perle FB), KZ 4 bestätigt + 1 (AuroraGuldi) unbestätigt, RT 4, FR 15, PT 0 neu. ES Runde 2 (97: Flaggen IG ~90, Küken FB) gestartet 07:10, dann Rechner offline → Stand unbekannt: beim nächsten Mal Inbox ES neu laden, nur Threads ohne unsere letzte Antwort nachholen. Zahnrad 22.12. (5 Räder) = RUNTER.
   - Flaggenvideo ES 23.12. 03:00: ~90 IG-Kommentare in 3 h → starkes Signal fürs Länderrennen.
+- 23.12. 08:47 TAGESRUNDE. MESSUNG (Metricool, alle Videos ab 01.11., nach Veröffentlichungstag; Rohdaten /home/claude/stats2312): **GESAMT 3.010.223** (22.12. ~17:00: 2.866.107, +144.116) · TT 1.002.740 · FB 935.452 · IG 820.218 · YT 251.813. ES 1.401.686 · DE 568.790 · EN 558.243 · FR 250.459 · PT 231.045. YT RT/ES/PT weiter mit Nullzeilen (Metricool-Lag), real höher. FB-ES ab 19.12.: 215.838 laut Metricool (App Diyar 22.12. 23:13: 260k).
+  Follower 7.643: ES 5.109 (TT 3.106 · FB 1.806 · IG 107 · YT 90) · KZ 1.092 (TT 510 · YT 303 · IG 277 · FB 2) · PT 558 (TT 521) · FR 510 (FB 345 · YT 90 · IG 64) · RT 374 (FB 179 · IG 119).
+  7-Tage-Ø Aufrufe je Veröffentlichungstag: 16.12. 123k · 19.12. 203k · 22.12. 142k (letzte Tage reifen noch nach).
+  - Amazon-Links aus 24 KZ-/ES-Posts 26.12.–13.01. morgens entfernt, Texte 100–200 Zeichen. OFFEN: Posts ab 13.01. abends (fast nur Split Brain/Zahnrad bis März) haben noch Links + Label → beim Ersetzen bzw. in den nächsten Runden erledigen.
+  - Kommentarrunde ausgefallen: Rechner offline. ES-Runde 2 (97) Stand weiter unbekannt.
+  - Tagesrunden 24.–30.12. 08:47 gesetzt (30.12. setzt die nächsten 7).
