@@ -1152,3 +1152,11 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
   - Tagesrunden 24.–30.12. 08:47 gesetzt (30.12. setzt die nächsten 7).
 - 23.12. NACHBAU DER 10 REFERENZVIDEOS (Diyar 09:39, NUR VORSCHAU, nichts eingeplant): knobelzeit/vorschau/nachbau/01–10. Code produktion/hq3d/nachbau (nb.js Figuren, plan.py, nb_audio.py, falsch_plan.py, sq_sim.c Seed 6259, Orangen-DEM). Stimme: eigene Aufnahmen 773 Zeichen (Christian + Lenny/Leo/Manuel). Vorlagen nicht selbst gesehen (Instagram gesperrt), nach geprüfter Beschreibung gebaut.
   LÖSUNGEN: 02 Löffel = 7 · 04 Kisten = 2 · 05 Keksdieb = D (A Herz, B weiße Schuhe, C zu groß, E ohne Pflaster) · 06 C (406/396/463, eigene Simulation) · 08 Gelb · 09 August. Treffer: 01 8×3 Bilder, 03 3×3 Bilder (98/242/386), 10 8×1 Bild.
+- 23.12. NACHBAU, TEIL 2 (Diyar 10:17 „Mega", Rennen dürfen eingeplant werden): je 6 Quadrate- und 6 Monatsrennen × 5 Sprachen = 60 Posts, 1 Post auf alle 4 Netzwerke, Abendslot, KI-Flags, ohne Buch. Alle Dateien bytegleich geprüft (30/30 Monate, 30/30 Quadrate).
+  Quadrate: 07.01. Lava, 15.01. Labyrinth, 23.01. Spirale, 31.01. Wasser, 08.02. Schokolade, 20.02. Lawine.
+  Monate: 27.12. Winter=Februar (ES 28.12. 03:00), 11.01. Stadion=August, 19.01. Nacht=März, 27.01. Dschungel=Dezember, 04.02. Sternzeichen=Skorpion, 14.02. Strand=November.
+  FERTIG, NICHT EINGEPLANT (wartet auf Diyars OK), Medien-Branches medien-2612-c (423c0426) und -e (714ba001): vierfach_lang/kurz, loeffel, keksdieb, katze, stecker (DE = vorschau/nachbau 01/02/05/10), pruefung_A/B/C (DE/EN/ES/PT; FR fehlt Stimme), zahnrad_acht/sieben HOCH, fuenf/vier RUNTER (Stimme fehlt noch) = 62 Videos.
+  Vierfach lang: Treffer 1,1,1 | 2,2 | 5×5 Bilder; kurz 2×1 Bild. 5 Prüfungen A: D/30/3, B: 3/14/links, C: Lila/14/6.
+  25.12. ab 14:34: Stimmen nach produktion/VOICE_NACH_RESET.md (Orangen, Zahnräder, Drei Kisten, Absichtlich falsch, 5 Prüfungen FR).
+- 23.12. Bestand: 444 Posts bis 31.03. (384 + 60).
+- 23.12. Kommentarrunde vormittags (Metricool, 22.–23.12.): ES 128, FR 48, KZ 24, RT 20, PT nichts offen = 220 Antworten; nur reine Emojis und Privatgespräche ausgelassen.
