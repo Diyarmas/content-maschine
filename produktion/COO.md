@@ -1135,3 +1135,6 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
   - REGEL (Diyar 23.12. 06:20): bei solchen Videos nicht immer das Buch bewerben („sehr aggressiv“) → 3D-Videos OHNE Abspann, EIN Post auf allen 4 Kanälen.
   - Pause-Rätsel (2,4-s-Loop, Buch in Truhe): nur VORSCHAU knobelzeit/vorschau/, nichts posten/planen, bis Diyar OK gibt. Quelle pause.html/pause.mjs/pause_post.py.
   - OFFEN: 51 geplante KZ-/ES-Posts ab 30.12. haben noch Amazon-Links in der Beschreibung (gegen Regel 15.12.) → Link raus.
+- 23.12. 06:20–07:10 VIRAL-RESEARCH (Diyar): Murmelrennen „Can You Guess the Winner?“ (YT Marble World, 7,8 Mio Aufrufe seit 17.11.) und Pause-Challenge (Auto im Umriss stoppen, TikTok/YT-Trend) → eigene Fassungen: race.html/race_sim.mjs/race_audio.py, stop.html/s4.html/stop_sprites.mjs.
+  - Rennen Zahlen (DE/EN/PT/FR): Kugel 2 gewinnt. Länder-Rennen (NUR ES): Argentina gewinnt. Stopp-Spiel (alle 5): kein Ergebnis, 3 Level, 16,8-s-Loop.
+  - REGEL (Meta-Hinweis, Diyar 23.12.): Beschreibungen 100–200 Zeichen inkl. Hashtags.
