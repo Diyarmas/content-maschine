@@ -1103,3 +1103,9 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
 - Kinderzimmer (Januar) neu nach Regel gerendert, alle 5 Sprachen + KZ/ES Abspann/TT (Lampe grün→türkis, ΔE 2→8 s 8,2) – NICHT eingeplant.
 
 - 22.12. 23:13 Diyar: Aquarium „ein Ticken zu schwer“. Läuft bereits (22:00), bleibt online. Regel in LERNEN.md kalibriert: Weihnachtsmarkt 24.12. (Tasse Platz 3 orange→rot) = Richtwert und bleibt; Aquarium = Obergrenze zu schwer. Künftig Zielobjekt mittig/ruhig, 1–3 % Fläche, Gesamt-ΔE 45–60. Kinderzimmer (Januar) vor Einsatz gegen Richtwert prüfen.
+
+- 22.12. 23:16 – 23.12. ~01:00 KOMMENTARRUNDE (Diyar: „richtig detailliert“), Metricool-Inbox, alle 5 Marken: ES 96 · KZ 82 · RT 24 · PT 7 · FR 57 = 266 Antworten. Grund für die Menge: viele IG-Kommentare vom 20.–22.12. waren noch offen (Thread-Karte zeigt keine Antwort).
+  - NICHT beantwortet: KZ-IG reine Zahlen vom 20.12. (~35, wegen IG-Spam-Risiko ausgelassen), KZ-YT reine Emojis, ES-FB ältere Threads „SKIP open“ (Princessclaire, Marie Gabriel, valentina), ES Miriam Flores (kein Post-Kopf), tony2big_ (Split Brain), jonathan14_lico (Zahnrad), FR mxncspt (Aquarium) + mariannek8525, RT Yanna Rose.
+  - Zahnrad-Video 22.12. (5 Räder, Rad 1 im Uhrzeigersinn): Lösung steht nicht im Log → nur neutral geantwortet. Lösung nachtragen.
+  - Feedback: KZ-IG chucknorris2027 „Veränderung war zu stark, daher direkt gesehen“ (bestätigt Diyar 22.12. 16:39). FR-FB Erick Tremblay: Zahnräder greifen nicht ineinander → Grafik prüfen.
+  - TECHNIK: nach __boot(520) fehlten IG-Kommentare in der Liste; __boot(0) mit __DAY über mehrere Tage nehmen und Einträge filtern, deren letzte Zeile nicht von uns ist.
