@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><body><script type="module">
+import {g,U,js,layer,go,rr,tx,star,rnd,cl,N,Y,R,G} from '/nachbau/nb.js';const {A,z}=(await js('nb')).quad;await document.fonts.load('700 80px Fredoka');
+const tri=p=>(4*Math.abs((((p%1)+1)%1)-.5)-1)*A,C=['#2fc46b','#ffb21f','#ff7a2e','#ff3b4e'],YY=[575,825,1075,1325],TX=540;const x=(i,f)=>tri(z[i].ph+z[i].k*(f-99)/144);
+const bg=(win)=>layer(q=>{const a=q.createLinearGradient(0,0,0,1920);win?(a.addColorStop(0,'#2fd37c'),a.addColorStop(1,'#0b8f63')):(a.addColorStop(0,'#4a3fd0'),a.addColorStop(1,'#1c1a66'));q.fillStyle=a;q.fillRect(0,0,1080,1920);q.fillStyle='rgba(255,255,255,.055)';for(let j=0;j<21;j++)for(let i=0;i<11;i++){q.beginPath();q.arc(i*108+(j%2)*54,j*94,22,0,7);q.fill();}
+ if(win){const r=rnd(9),cs=['#ff4d5e','#2f8bff','#fff','#9b5cff','#ffd23f'];for(let i=0;i<120;i++){q.save();q.translate(r()*1080,r()*1920);q.rotate(r()*6);q.fillStyle=cs[i%5];q.fillRect(-14,-8,28,16);q.restore();}}
+ z.forEach((o,i)=>{const y=YY[i];q.fillStyle='rgba(8,8,44,.4)';q.beginPath();q.roundRect(44,y-104,1000,222,40);q.fill();rr(q,40,y-112,1000,222,40,win?'#fff':'#f4f1ff',N,8);rr(q,70,y-94,250,60,30,C[i],N,6);tx(q,o.n,195,y-62,42,'#fff',9);
+  rr(q,70,y-14,940,96,48,'#2a2c66',N,8);const zx=TX+o.c-o.w/2;rr(q,zx,y-14,o.w,96,Math.min(20,o.w/4),win?'#7dffb0':'#35e07a',N,7);q.fillStyle='rgba(255,255,255,.35)';q.fillRect(zx+7,y-4,o.w-14,16);});});
+const BG=bg(0),BW=bg(1);window.st=f=>z.map((o,i)=>Math.abs(x(i,f)-o.c)<=o.w/2);
+const draw=t=>{const f=Math.round(t*30),s=window.st(f),all=s.every(Boolean);g.drawImage(all?BW:BG,0,0);
+ z.forEach((o,i)=>{const y=YY[i],px=TX+x(i,f),on=s[i];if(on){g.strokeStyle='#35e07a';g.lineWidth=12;g.beginPath();g.roundRect(34,y-118,1012,234,44);g.stroke();}
+  for(let k=3;k>0;k--){g.globalAlpha=.10;g.fillStyle='#fff';g.beginPath();g.roundRect(TX+x(i,f-k*.7)-17,y-24,34,116,17);g.fill();}g.globalAlpha=1;rr(g,px-19,y-34,38,136,19,on?'#ffd23f':'#fff',N,8);
+  on?U.pill('PASST!',890,y-63,42,1,'#35e07a'):tx(g,'daneben',890,y-62,38,'#9a97c4');});
+ U.title(all?['ALLE 4!','PERFEKT!']:['STOPP, WENN','ALLE 4 PASSEN!'],1,265,all?150:112,960);
+ U.pill(all?'SCREENSHOT = BEWEIS':'Wie viele schaffst du gleichzeitig?',540,1545,all?66:52,1,all?'#ffd23f':'#fff');};
+go(432/30,'nb3',[0,99/30,96/30,150/30,243/30,387/30],draw);
+</script></body></html>

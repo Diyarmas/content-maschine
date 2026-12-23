@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><body><script type="module">
+import {g,U,layer,go,guy,rr,el,tx,rnd,cl,N,Y,R,G} from '/nachbau/nb.js';await document.fonts.load('700 80px Fredoka');
+const SX=50,SY=440,SW=980,SH=500,base={shirt:'#e0485a',pants:'#3b4a86',hair:'#4a2c1a',skin:'#f3c69f'};const BOOT='#2a2438';
+// Koerpergroesse massstaeblich: guy() ist h*0.985 hoch
+const H=(cm,k)=>cm*k/.985;
+const SC=layer(x=>{const k=2.28,F=SH-34;x.filter='grayscale(1)';const w=x.createLinearGradient(0,0,0,SH);w.addColorStop(0,'#8f96a8');w.addColorStop(1,'#c9cdd8');x.fillStyle=w;x.fillRect(0,0,SW,SH);x.fillStyle='#6f7484';x.fillRect(0,F-26,SW,70);x.fillStyle='#3d404d';x.fillRect(0,F-30,SW,6);
+ // Regal mit Keksdose
+ rr(x,560,250,380,26,6,'#5c6072','#1b1d28',6);rr(x,560,370,380,26,6,'#5c6072','#1b1d28',6);for(const [a,b,w2,h2,c] of[[850,170,70,80,'#a9afc2'],[760,190,60,60,'#e3e6ee'],[600,300,80,70,'#d4d8e4'],[700,310,54,60,'#8d93a8'],[790,296,110,74,'#b9bfd0']])rr(x,a,b,w2,h2,8,c,'#1b1d28',6);
+ rr(x,590,168,120,82,16,'#eef0f6','#1b1d28',7);rr(x,582,146,136,28,10,'#7d8398','#1b1d28',7);tx(x,'KEKSE',650,212,32,'#1b1d28');
+ // Messlatte
+ rr(x,70,F-200*k,64,200*k-26,4,'#eceef4','#1b1d28',5);for(let c=140;c<=190;c+=10){const y=F-c*k;x.fillStyle='#1b1d28';x.fillRect(70,y-2,64,4);tx(x,c,40,y,26,'#1b1d28');x.fillStyle='rgba(20,22,34,.38)';for(let q=140;q<470;q+=22)x.fillRect(q,y-1.5,12,3);}
+ guy(x,370,F,H(170,k),{...base,boots:BOOT,plaster:1,logo:'star',arms:'reach',mood:'sly',look:1});
+ {const q=370+155*H(170,k)/320,w=F-196*H(170,k)/320;el(x,q,w,26,26,'#e8c48f','#1b1d28',6);for(const [a,b] of[[-9,-6],[8,-9],[2,8],[-10,9]])el(x,q+a,w+b,4,4,'#1b1d28',0,0);}
+ x.filter='none';x.fillStyle='rgba(20,60,90,.16)';x.fillRect(0,0,SW,SH);},SW,SH);
+const LINE=layer(x=>{const k=1.92,F=1392;rr(x,30,985,1020,520,34,'#fdf6e6',N,9);for(let c=150;c<=190;c+=10){const y=F-c*k;x.fillStyle=c===170?'rgba(230,70,80,.55)':'rgba(30,40,90,.25)';x.fillRect(84,y-2,948,4);tx(x,c,60,y,24,c===170?'#d4213a':'#5a628f');}x.fillStyle='rgba(30,40,90,.35)';x.fillRect(40,F+4,1000,5);
+ [[170,{logo:'heart',boots:BOOT,plaster:1}],[170,{logo:'star',shoes:'#ffffff',plaster:1}],[188,{logo:'star',boots:BOOT,plaster:1}],[170,{logo:'star',boots:BOOT,plaster:1}],[170,{logo:'star',boots:BOOT}]].forEach(([cm,o],i)=>{const X=178+i*190;guy(x,X,F,H(cm,k),{...base,arms:'sad',mood:'neutral',...o});el(x,X,1450,36,36,['#ff7a2e','#2f8bff','#2fb566','#9b5cff','#ff4d8d'][i],N,7);tx(x,'ABCDE'[i],X,1453,46,'#fff',8);});});
+const BG=layer(x=>{const a=x.createLinearGradient(0,0,0,1920);a.addColorStop(0,'#26306e');a.addColorStop(1,'#141742');x.fillStyle=a;x.fillRect(0,0,1080,1920);x.fillStyle='rgba(255,255,255,.04)';for(let i=0;i<14;i++)x.fillRect(i*160-400,0,60,1920);});
+const NO=[1,2,3,4].map(s=>layer(x=>{const r=rnd(s*991);for(let i=0;i<2600;i++){x.fillStyle=r()>.5?'rgba(255,255,255,.16)':'rgba(0,0,0,.18)';x.fillRect(r()*SW,r()*SH,3,2);}},SW,SH));
+const draw=t=>{const f=Math.round(t*30);g.drawImage(BG,0,0);g.save();g.beginPath();g.roundRect(SX,SY,SW,SH,26);g.clip();g.drawImage(SC,SX,SY);g.drawImage(NO[(f>>1)%4],SX,SY);g.fillStyle='rgba(5,8,30,.15)';for(let y=SY;y<SY+SH;y+=6)g.fillRect(SX,y,SW,2);const b=SY+((t*170)%(SH+120))-120;const q=g.createLinearGradient(0,b,0,b+120);q.addColorStop(0,'transparent');q.addColorStop(.5,'rgba(255,255,255,.10)');q.addColorStop(1,'transparent');g.fillStyle=q;g.fillRect(SX,b,SW,120);const v=g.createRadialGradient(540,SY+250,250,540,SY+250,640);v.addColorStop(0,'transparent');v.addColorStop(1,'rgba(4,5,24,.55)');g.fillStyle=v;g.fillRect(SX,SY,SW,SH);
+ if(t%1<.6){g.fillStyle='#ff3148';g.beginPath();g.arc(SX+745,SY+38,12,0,7);g.fill();}tx(g,'REC',SX+768,SY+40,32,'#fff',7,'left');tx(g,'CAM 03',SX+950,SY+40,32,'#fff',7,'right');const s=12+Math.floor(t);tx(g,`02:47:${String(s).padStart(2,'0')}`,SX+950,SY+SH-32,34,'#fff',7,'right');g.restore();g.lineWidth=10;g.strokeStyle='#fff';g.beginPath();g.roundRect(SX,SY,SW,SH,26);g.stroke();
+ g.drawImage(LINE,0,0);U.title(['WER IST DER','KEKSDIEB?'],1,325,84,960);if(f<221)U.pill('NUR FÜR ADLERAUGEN',540,172,56,1,'#ff4d5e','#fff');};
+go(8,'nb5',[0,7.6],draw);
+</script></body></html>

@@ -1150,3 +1150,5 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
   - Amazon-Links aus 24 KZ-/ES-Posts 26.12.–13.01. morgens entfernt, Texte 100–200 Zeichen. OFFEN: Posts ab 13.01. abends (fast nur Split Brain/Zahnrad bis März) haben noch Links + Label → beim Ersetzen bzw. in den nächsten Runden erledigen.
   - Kommentarrunde ausgefallen: Rechner offline. ES-Runde 2 (97) Stand weiter unbekannt.
   - Tagesrunden 24.–30.12. 08:47 gesetzt (30.12. setzt die nächsten 7).
+- 23.12. NACHBAU DER 10 REFERENZVIDEOS (Diyar 09:39, NUR VORSCHAU, nichts eingeplant): knobelzeit/vorschau/nachbau/01–10. Code produktion/hq3d/nachbau (nb.js Figuren, plan.py, nb_audio.py, falsch_plan.py, sq_sim.c Seed 6259, Orangen-DEM). Stimme: eigene Aufnahmen 773 Zeichen (Christian + Lenny/Leo/Manuel). Vorlagen nicht selbst gesehen (Instagram gesperrt), nach geprüfter Beschreibung gebaut.
+  LÖSUNGEN: 02 Löffel = 7 · 04 Kisten = 2 · 05 Keksdieb = D (A Herz, B weiße Schuhe, C zu groß, E ohne Pflaster) · 06 C (406/396/463, eigene Simulation) · 08 Gelb · 09 August. Treffer: 01 8×3 Bilder, 03 3×3 Bilder (98/242/386), 10 8×1 Bild.
