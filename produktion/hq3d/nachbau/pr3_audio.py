@@ -32,8 +32,8 @@ def cut(k,t): T[k]=t;add(fx,whoosh(.4,1100),t-.15,.35)
 t=say('five',.08)+.05;t=say('pct',t)+.15
 cut('s1',t);t=say('t1',t+.05)+.1;t=say('hold',t)+.05;t=say('emo',t)+.1;t=count(t)+.1;win(t-.1)
 cut('s2',t);t=say('t2',t+.05)+.05;say('look',t);T['mix']=t+.7;sw=.42;T['sw']=sw
-for k in range(9 if v in 'DGI' else 0): add(fx,whoosh(.32,700+k*60),T['mix']+k*sw,.3)
-t=count(T['mix']+(9*sw+.15 if v in 'DGI' else 3.6));T['r2']=t;win(t);t+=1.35
+for k in range(9 if v in 'DGIKN' else 0): add(fx,whoosh(.32,700+k*60),T['mix']+k*sw,.3)
+t=count(T['mix']+(9*sw+.15 if v in 'DGIKN' else 3.6));T['r2']=t;win(t);t+=1.35
 cut('s3',t);t=say('t3',t+.05);t=count(t+4.2);T['r3']=t;win(t);t+=2.0
 cut('s4',t);t=say('t4',t+.05);t=count(t+4.0);T['r4']=t+.05;T['e4']=t+2.35
 for k in range(8): add(fx,pluck([392,440,494,523,587,659,698,784][k],.25),t+.1+k*.27,.13)
@@ -41,5 +41,5 @@ win(T['e4']);t=T['e4']+1.
 cut('s5',t);t=say('t5',t+.05)+.08;t=say('if',t)+.03;t=say('send',t)+.35
 cut('s6',t);t=say('many',t+.1);T['dur']=round((t+.7)*30)/30
 k=0
-while k*.5<T['dur']-.5: add(fx,pluck({'D':[147,185,220,294],'E':[165,196,247,330],'F':[131,196,233,311],'G':[220,277,330,415],'H':[196,247,294,392],'I':[233,294,349,466]}[v][k%4],.4),k*.5,.09);k+=1
+while k*.5<T['dur']-.5: add(fx,pluck({'D':[147,185,220,294],'E':[165,196,247,330],'F':[131,196,233,311],'G':[220,277,330,415],'H':[196,247,294,392],'I':[233,294,349,466],'J':[196,247,294,349],'K':[156,196,233,311],'L':[147,175,220,262],'M':[196,220,294,392],'N':[165,208,247,330],'O':[175,220,262,349]}[v][k%4],.4),k*.5,.09);k+=1
 finish(f'pr3{v}_{l}',vo,fx,T['dur']);json.dump(T,open(W+f'pr3{v}_{l}.json','w'));print(l,T['dur'],{k:round(v,1) for k,v in T.items() if not isinstance(v,list)})

@@ -1,7 +1,7 @@
 import sys,json,math;sys.path.insert(0,'..');W='/home/claude/hq/w/'
 s=open('../gearplan.py').read();exec(s[:s.index('G={}')])
 G=json.load(open(W+'gp.json'))
-for k,Ns,left,s1,lim,M in [('pr3',[12,16,10,14,10,16,12],1,-1,200000,19)]:
+for k,Ns,left,s1,lim,M in [('pr3',[12,16,10,14,10,16,12],1,-1,200000,19),('pr3b',[16,10,12,14,12,10,16],0,1,200000,19)]:
     A=M*.92;best=None
     for q in range(lim):
         o=plan(Ns,left,q)

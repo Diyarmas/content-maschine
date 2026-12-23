@@ -3,8 +3,8 @@ import sys;sys.argv=['x','none'];exec(open(__file__.replace('stopp_audio','nb_au
 F=206;hs=[];f=0
 for n in P['plug']['n']: hs.append(f+n//2);f+=n
 D=F/30
-for i,v in enumerate('krone herz pizza korb schluessel rakete brille puzzle mond uhr'.split()):
-    beats=[14,12,13,15,14,16,12,13,11,14][i];root=[0,-3,2,4,-1,5,1,3,-5,2][i]
+for i,v in enumerate('krone herz pizza korb schluessel rakete brille puzzle mond uhr ei burger hut birne zahn blume'.split()):
+    beats=[14,12,13,15,14,16,12,13,11,14,12,15,13,14,16,12][i];root=[0,-3,2,4,-1,5,1,3,-5,2,-2,6,0,4,-4,1][i]
     full=party(D,60*beats/D,root)[:int(D*SR)];full/=abs(full).max();mu=lp(full,170)*.22;e=np.zeros(len(full))
     for h in hs: e[int(h/30*SR):int((h+3)/30*SR)]=1
     e=np.convolve(np.r_[e[-300:],e,e[:300]],np.ones(300)/300,'same')[300:-300];o=buf(D);o[:len(full)]=mu*(1-e)+full*e
