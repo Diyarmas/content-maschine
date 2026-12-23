@@ -1186,3 +1186,4 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
   Eingeplant (25 weitere): hoer_hammer 08.01., dieb_schoko 12.01., stopp_rakete 16.01., hoer_trommel 19.01., dieb_krone 23.01. → aus der Liste oben streichen; weiter mit stopp_pizza 27.01.
 - 23.12. 14:04 DIYAR: 6 weitere Insta-Vorlagen (11–16) → produktion/VORLAGEN_2312_TEIL2.md. Erst laufende Arbeit fertig, dann nachbauen + Varianten. NUR VORSCHAU, nicht einplanen. Info: KDP-Mail 04:38 – PT-Taschenbuch „Hora da Charada“ ist veröffentlicht (vorrätig in bis zu 3–5 Tagen; keine Aktion nötig).
 - medien-2612-n = 3e14215b46e6d3d94b4259aaa1571f0d81952016: pick panda koala cupcake ninja · stopp ei burger hut birne zahn blume · dieb ball blume buch diamant geschenk gitarre (je 5 Sprachen).
+- medien-2612-o = fffb56a925c143f92f7810773a05916169516ea2: pruefung J–O (DE/EN/ES/PT), dieb fisch + kaktus (5 Sprachen).

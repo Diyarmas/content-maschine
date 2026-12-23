@@ -1,0 +1,1 @@
+import {start,open} from './srv.mjs';const [s,p]=await start();for(const u of process.argv.slice(2)){const [b,g]=await open(`http://localhost:${p}/nachbau/${u}`);console.log(u,JSON.stringify(await g.evaluate(()=>window.LOES)));await b.close();}s.close();
