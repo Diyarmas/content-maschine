@@ -1109,3 +1109,19 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
   - Zahnrad-Video 22.12. (5 Räder, Rad 1 im Uhrzeigersinn): Lösung steht nicht im Log → nur neutral geantwortet. Lösung nachtragen.
   - Feedback: KZ-IG chucknorris2027 „Veränderung war zu stark, daher direkt gesehen“ (bestätigt Diyar 22.12. 16:39). FR-FB Erick Tremblay: Zahnräder greifen nicht ineinander → Grafik prüfen.
   - TECHNIK: nach __boot(520) fehlten IG-Kommentare in der Liste; __boot(0) mit __DAY über mehrere Tage nehmen und Einträge filtern, deren letzte Zeile nicht von uns ist.
+
+## 23.12. 01:00–02:20 3D-VORPRODUKTION (Diyar 01:01: Qualität hoch, Monate vorproduzieren, jedes Video selbst prüfen; ohne neue ElevenLabs-Zeichen)
+- NEUE ENGINE produktion/hq3d (three.js-Sprites + Canvas, ~45–60 s Render pro Video): Tracking „eigenes Ding verfolgen“ (themes.js, sprites.mjs, audio.py, scene.html, render.mjs) und „Was verändert sich“ (change_scenes.html, change_sprites.mjs, change_audio.py, change.html, dE.py). Stimme nur stimmen_bib. Arbeitsordner /home/claude/hq (node_modules, w/).
+  Neue Runde bauen: Thema in themes.js anlegen → node sprites.mjs <thema> <sprachen> → python3 audio.py <thema> <l> → node render.mjs <thema> <l> video <out>. Veränderung: node change_sprites.mjs <laden>:<color|gone> → node render.mjs <laden>.<modus> <l> video <out>.
+- 60 VIDEOS (12 je Sprache), Dateien <marke>/3D_<name>.mp4, KZ/ES mit Buch: abspann_bio/3D_<name>.mp4, TikTok = Datei ohne abspann_bio. QC 60/60: Glitch 0, Schwarzbild 0, Lautheit ok, ASR-Stichproben ok, Farbänderung 2→8 s ΔE < 12.
+- EINGEPLANT (cmp 42 Dateien; KZ/ES getrennt FB/IG/YT + TT ohne Buch, Label false, KI-Flags, keine Links) KZ/ES 20:00 · RT/FR 19:00 · PT 21:00:
+  28.12. toy-gone · 29.12. zodiac · 01.01. month · 02.01. candy-color (ersetzt alte schnelle Veränderung) · 04.01. flag · 09.01. fruit-gone (ersetzt alte schnelle Veränderung).
+- FERTIG, NOCH NICHT EINGEPLANT (Vorschlag, gleiche Abend-Slots, frei): 12.01. zodiac2 · 16.01. toy-color · 19.01. month2 · 23.01. candy-gone · 27.01. flag2 · 31.01. fruit-color. Vorher Zahlen der ersten Runde ansehen (Skip-Rate, Watchtime).
+- LÖSUNGEN (Position 1–12, in allen Sprachen gleich):
+  zodiac: Steinbock, Widder, Fische, Löwe, Skorpion, Krebs, Stier, Waage, Wassermann, Jungfrau, Zwillinge, Schütze.
+  month: 2,4,10,9,3,1,8,12,11,7,6,5. · month2: 9,7,12,3,4,2,1,11,5,8,10,6.
+  zodiac2: Löwe, Wassermann, Skorpion, Widder, Stier, Steinbock, Jungfrau, Schütze, Fische, Krebs, Waage, Zwillinge.
+  flag DE: Griechenland, Kroatien, Albanien, Italien, Schweiz, Deutschland, Ukraine, Österreich, Spanien, Polen, Türkei, Rumänien. EN: Südafrika, Nigeria, Neuseeland, Australien, Philippinen, USA, Pakistan, UK, Jamaika, Kanada, Indien, Irland.
+  flag ES: Honduras, Panamá, Nicaragua, Costa Rica, Argentina, México, España, Colombia, Puerto Rico, Paraguay, Uruguay, El Salvador. PT: Timor-Leste, São Tomé, França, Guiné-Bissau, Angola, Brasil, Espanha, Portugal, Luxemburgo, Cabo Verde, Moçambique, Suíça. FR: Sénégal, Tunisie, Cameroun, Algérie, Suisse, France, Haïti, Belgique, RD Congo, Maroc, Canada, Côte d'Ivoire.
+  toy-gone: Stapelturm (Reihe 2) verschwindet · toy-color: Ball Mitte (Reihe 3) blau→hellblau · candy-color: Macarons Mitte (Reihe 3) grün→gelbgrün · candy-gone: Schokotorte (Reihe 2) verschwindet · fruit-gone: Tomatenkiste (Reihe 3) verschwindet · fruit-color: Orangenkiste (Reihe 3) orange→rot.
+- OFFEN: 26.12. Weihnachtszimmer (alle Marken) ist noch die ALTE schnelle Farbänderung → nach neuer Regel tauschen. ES/PT 15.01. alte Veränderung ebenso. Ab Mitte Januar 28× Split Brain je Marke (IG-Watchtime nur ~10 s) → schrittweise durch 3D-Formate ersetzen. Nach dem 25.12.: gesprochene Hooks („Wähle dein Sternzeichen“ usw.) aufnehmen.
