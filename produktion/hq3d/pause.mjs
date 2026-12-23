@@ -1,0 +1,3 @@
+import fs from 'fs';import {spawnSync} from 'child_process';import {start,open,W} from './srv.mjs';const [s,p]=await start();const sv=(n,d)=>fs.writeFileSync(n,Buffer.from(d.split(',')[1],'base64'));const O='/home/claude/hq/pause';
+if(process.argv.includes('sprites')){const [b,g]=await open(`http://localhost:${p}/pause_sprites.html`);for(let i=0;i<14;i++)sv(`${W}/pc_${i}.png`,await g.evaluate(([z,o])=>chest(z,o),[1400,i/13]));sv(W+'/pkey.png',await g.evaluate(()=>key(500,750)));await b.close();}
+const [b,g]=await open(`http://localhost:${p}/pause.html`);for(const v of['bio','tt']){fs.mkdirSync(`${O}/${v}`,{recursive:true});for(let f=0;f<72;f++)sv(`${O}/${v}/${String(f).padStart(2,'0')}.jpg`,await g.evaluate(a=>jpg(...a),[f,v]));}await b.close();s.close();

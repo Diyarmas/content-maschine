@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><body style="margin:0"><canvas id="c" width="1080" height="1920"></canvas><script type="module">
+import {ui,cl,eio,eo,bk} from '/ui.js';const q=new URLSearchParams(location.search),v=q.get('v'),l=q.get('l');const g=document.getElementById('c').getContext('2d',{alpha:false});const {title,pill,conf,bar,circ,num}=ui(g);
+const J=await (await fetch(`/w/kb${v}_${l}.json`)).json();const im=async n=>{const i=new Image();i.src='/w/'+n+'.png';await i.decode();return i;};const js=async n=>(await fetch('/w/'+n+'.json')).json();
+const K=[v+'1',v+'2'];const L=[];for(const k of K)L.push({A:await im('pi_'+k+'_A'),B:await im('pi_'+k+'_B'),m:await js('pi_'+k)});const ball=await im('ball');await document.fonts.load('700 80px Fredoka');
+const U={de:[['IN WELCHEM BECHER','LANDET DIE KUGEL?'],'RUNDE 1: LEICHT','RUNDE 2: SCHWER','SCHREIB DEINE ZAHL!','RICHTIG? TIPPE DOPPELT!'],en:[['WHICH CUP DOES','THE BALL LAND IN?'],'ROUND 1: EASY','ROUND 2: HARD','COMMENT YOUR NUMBER!','GOT IT? DOUBLE TAP!'],es:[['¿EN QUÉ VASO','CAE LA BOLA?'],'RONDA 1: FÁCIL','RONDA 2: DIFÍCIL','¡ESCRIBE TU NÚMERO!','¿ACERTASTE? ¡TOCA DOS VECES!'],pt:[['EM QUE COPO','CAI A BOLA?'],'RONDA 1: FÁCIL','RONDA 2: DIFÍCIL','ESCREVE O TEU NÚMERO!','ACERTASTE? TOCA DUAS VEZES!'],fr:[['DANS QUEL GOBELET','TOMBE LA BILLE ?'],'MANCHE 1 : FACILE','MANCHE 2 : DIFFICILE','ÉCRIS TON NUMÉRO !','TROUVÉ ? TAPE DEUX FOIS !']}[l];
+const part=(k,t,ts,te)=>{const {A,B,m}=L[k];const r=k?31:36;const a=cl((t-ts+.25)/.3);g.globalAlpha=1;g.drawImage(A,0,0);if(a>0){g.globalAlpha=a;g.drawImage(B,0,0);g.globalAlpha=1;}
+ const P=m.path,X0=m.x[m.start],XE=m.x[m.end];const cupT=1402;
+ let bx=X0,by=P[0][1]-42-Math.abs(Math.sin(t*5.2))*46,u=-1;
+ if(t>=ts){u=cl((t-ts)/(te-ts));const w=u<.06?0:(u-.06)/.88;if(u<.06)by=P[0][1]-42+(42)*u/.06;else if(w<=1){const e=w*(P.length-1),i=Math.min(P.length-2,Math.floor(e)),f=e-i;bx=P[i][0]+(P[i+1][0]-P[i][0])*f;by=P[i][1]+(P[i+1][1]-P[i][1])*f;}else{bx=XE;by=P[P.length-1][1]+(w-1)*1400;}
+  const n=Math.floor(cl(w)*(P.length-1));if(n>1){g.save();g.lineCap=g.lineJoin='round';g.beginPath();P.slice(0,n+1).forEach((p,i)=>i?g.lineTo(...p):g.moveTo(...p));g.strokeStyle='rgba(255,70,90,.30)';g.lineWidth=r*1.7;g.stroke();g.strokeStyle='#ff4d5e';g.lineWidth=r*.62;g.stroke();g.strokeStyle='rgba(255,255,255,.75)';g.lineWidth=r*.16;g.stroke();g.restore();}}
+ g.save();g.beginPath();g.rect(0,0,1080,cupT);g.clip();if(t<te){g.shadowColor='rgba(0,0,0,.4)';g.shadowBlur=14;g.shadowOffsetY=8;g.drawImage(ball,bx-r-3,by-r-3,2*r+6,2*r+6);}g.restore();
+ if(t<ts){const y=P[0][1]-22;for(const o of[0,.5]){const u=(t*.9+o)%1;g.beginPath();g.ellipse(X0,y,46+70*u,20+34*u,0,0,7);g.globalAlpha=(1-u)*.95;g.strokeStyle='#ff4d5e';g.lineWidth=9;g.stroke();}g.globalAlpha=1;}
+ const won=t>=te;m.x.forEach((x,i)=>{const w=won&&i===m.end;const p=w?1+.55*bk((t-te)/.3):1;num(i+1,x,1468-(w?26*eo((t-te)/.3):0),(m.n>5?56:68)*p,w?'#ffd23f':'#fff');});
+ return [XE,1440];};
+window.draw=t=>{g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;const s=t>=J.s2;let z=1;const ts=s?J.r2:J.r1,te=s?J.e2:J.e1;if(t>=te)z+=.035*Math.exp(-(t-te)*4);g.save();g.translate(540,960);g.scale(z,z);g.translate(-540,-960);
+ const tr=(t-J.s2+.2)/.4;let W;if(tr>0&&tr<1){const u=eio(tr);g.save();g.translate(-1080*u,0);part(0,t,J.r1,J.e1);g.restore();g.save();g.translate(1080*(1-u),0);part(1,t,J.r2,J.e2);g.restore();}else W=part(s?1:0,t,ts,te);g.restore();
+ title(U[0],1,220,92);
+ const rp=s?U[2]:U[1];if(t<ts-.1&&!(s&&t>J.ask))pill(rp,540,1640,56,s?bk((t-J.s2-.1)/.3):1,s?'#ff4d5e':'#2fc46b','#fff');
+ if(t>J.ask&&t<J.sol)pill(U[3],540,1640,62,bk((t-J.ask)/.3));
+ J.cd.forEach((c,i)=>{const n=J.cd[i+1]??J.sol;if(t>=c&&t<n)circ(3-i,540,900,(t-c));});
+ if(t>=te&&W)conf(t-te,W[0],W[1]);if(t>=J.tap)pill(U[4],540,1640,60,bk((t-J.tap)/.3));bar(t/J.dur);};
+window.jpg=(t,k)=>{draw(t);return document.getElementById('c').toDataURL('image/jpeg',k).split(',')[1];};window.meta={dur:J.dur,wav:`kb${v}_${l}`,ts:[0,J.r1-.5,J.r1+1.2,J.e1+.4,J.s2+2,J.ask+.8,J.cd[1]+.2,J.r2+1.6,J.e2+.4,J.dur-.2]};window.ready=1;
+</script></body></html>

@@ -1,0 +1,1 @@
+import fs from 'fs';import {start,open,W} from './srv.mjs';const [s,p]=await start();const [b,g]=await open(`http://localhost:${p}/s3.html`);fs.writeFileSync(W+'/cup.png',Buffer.from((await g.evaluate(()=>cup())).split(',')[1],'base64'));await b.close();s.close();

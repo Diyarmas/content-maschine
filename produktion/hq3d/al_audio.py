@@ -1,0 +1,37 @@
+# al_audio.py <snow|bear> <l>: "Nur einer lebt", 3D. Hook mit Bewegung im Bild ab Bild 1, 15 s suchen.
+import sys,json;from lib import *;import lib
+v,l=sys.argv[1:3];setlang(l)
+C={'de':('nur_einer_von_ihnen_lebt','du_hast_funfzehn_sekunden','schreib_die_koordinate_in_die_kommentare','die_losung','../nur_einer/er_atmet_und_blinzelt','hattest_du_ihn','dann_tippe_doppelt'),
+'en':('only_one_of_them_is_alive','you_have_fifteen_seconds','comment_the_coordinate','the_answer','../nur_einer/he_s_breathing_and_blinking','did_you_get_it','then_double_tap'),
+'es':('solo_uno_de_ellos_esta_vivo','tienes_quince_segundos','escribe_la_coordenada_en_los_comentarios','la_solucion','../nur_einer/respira_y_parpadea','lo_encuentras','entonces_toca_dos_veces'),
+'pt':('so_um_deles_esta_vivo','tens_quinze_segundos','escreve_a_coordenada_nos_comentarios','a_solucao','../nur_einer/ele_respira_e_pisca','acertaste',None),
+'fr':('un_seul_d_entre_eux_est_vivant','tu_as_quinze_secondes','ecris_la_coordonnee_en_commentaire','la_solution','../nur_einer/il_respire_et_cligne_des_yeux','tu_l_avais','alors_tape_deux_fois')}[l]
+import os,glob
+V=[]
+for n in C:
+    if n and not os.path.exists(lib.B+n+'.flac'): print('FEHLT',l,n);n=None
+    V.append(lev(trim(load(n))) if n else None)
+cd=load('countdown_3_2_1');e=env(cd);on=e>e.max()*.07;seg=[];i=0
+while i<len(on):
+    if on[i]:
+        j=i
+        while j<len(on) and on[j:j+14].any(): j+=1
+        if j-i>7: seg.append((i,j))
+        i=j
+    i+=1
+N=int(45*SR);vo=np.zeros(N);fx=np.zeros(N)
+def add(b,x,t,g=1.):
+    if x is None: return t
+    i=int(t*SR);b[i:i+len(x)]+=x*g;return t+len(x)/SR
+T={};t=add(vo,V[0],.1)+.12;t=add(vo,V[1],t)+.1;T['go']=t;T['ask']=t+9.6;t=add(vo,V[2],T['ask']);t=max(t+.1,T['go']+12.9);T['cd']=[]
+for a,b in seg:
+    x=lev(cd[max(0,a*441-700):b*441+1500].copy());x[-500:]*=np.linspace(1,0,500);T['cd'].append(t);t=max(add(vo,x,t)+.06,t+.62)
+T['sol']=t+.05;t=add(vo,V[3],T['sol']);T['zoom']=T['sol']+.4;add(fx,whoosh(.6,1000),T['zoom']-.1,.4)
+for i,f in enumerate((784,988,1319)): add(fx,bell(f,1.),T['zoom']+.55+i*.07,.2)
+t=add(vo,V[4],t+.2)+.15;t=add(vo,V[5],t)+.05;T['tap']=t-.1;t=add(vo,V[6],t);T['dur']=round((max(t,T['tap']+1.1)+.4)*30)/30
+k=0
+while k*.5<T['zoom']-.3:
+    x=k*.5;add(fx,pluck([147,175,196,175][k%4],.45),x,.12);
+    if x>T['go']: add(fx,pluck(1200,.05),x,.05)
+    k+=1
+finish(f'al{v}_{l}',vo,fx,T['dur']);json.dump(T,open(W+f'al{v}_{l}.json','w'));print(v,l,{k:v for k,v in T.items()})

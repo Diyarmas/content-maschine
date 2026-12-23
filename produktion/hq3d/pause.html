@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas><script>
+const x=c.getContext('2d'),N='#151a3d',Y='#ffd23f',R='#ff4d5e';const I={};const L=(k,u)=>new Promise(o=>{const i=new Image();i.onload=()=>{I[k]=i;o();};i.src=u;});
+const S=1400,BY=1395,SY=BY-.893*S,CX=540,KY=1195,KW=250,KH=375;
+const cl=v=>Math.max(0,Math.min(1,v));
+const T=(s,X,Y0,z,f=N,st)=>{x.font=`700 ${z}px Fredoka`;x.textAlign='center';x.textBaseline='middle';if(st){x.lineJoin='round';x.lineWidth=st;x.strokeStyle=N;x.strokeText(s,X,Y0);}x.fillStyle=f;x.fillText(s,X,Y0);};
+const box=(X,Y0,w,h,r,f,b=9)=>{x.fillStyle='rgba(8,10,35,.35)';x.beginPath();x.roundRect(X-w/2+4,Y0-h/2+14,w,h,r);x.fill();x.fillStyle=f;x.beginPath();x.roundRect(X-w/2,Y0-h/2,w,h,r);x.fill();if(b){x.strokeStyle=N;x.lineWidth=b;x.stroke();}};
+// 72 Bilder: 27-34 "Fast!", 35-43 Treffer (0,30 s), danach zu + naechster Schluessel kommt schon rein
+const keyX=f=>{if(f>=35&&f<44)return 540;if(f>=27&&f<35)return 420+(f-27)*6;if(f<27||f>=62){const n=(f+72-62)%72;return -170+n*22-.1636*n*n;}{const u=(f-43)/18;return 540+u*u*560+u*170;}};
+window.draw=(f,v)=>{const hit=f>=35&&f<44,miss=f>=27&&f<35,o=hit?1:f>=44?cl(1-(f-43)/5):0;
+ const g=x.createRadialGradient(540,880,80,540,900,1200);g.addColorStop(0,'#5a4bd8');g.addColorStop(1,'#1d1a5c');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+ x.save();x.translate(540,820);for(let i=0;i<18;i++){x.rotate(Math.PI/9);x.fillStyle=o>.5?'rgba(190,170,255,.38)':'rgba(255,255,255,.05)';x.beginPath();x.moveTo(0,0);x.lineTo(-150,-1500);x.lineTo(150,-1500);x.fill();}x.restore();
+ x.fillStyle='#2a2166';x.fillRect(0,1290,1080,630);x.fillStyle='rgba(255,255,255,.07)';x.fillRect(0,1290,1080,8);
+ x.save();x.filter='blur(18px)';x.fillStyle='rgba(5,4,30,.55)';x.beginPath();x.ellipse(540,BY-6,470,38,0,0,7);x.fill();x.restore();
+ x.drawImage(I['c'+Math.round(o*13)],CX-S/2,SY,S,S);
+ // Platte mit Schluesselform
+ box(CX,KY,300,392,34,'#ffc53d',8);x.strokeStyle='rgba(255,255,255,.6)';x.lineWidth=5;x.beginPath();x.roundRect(CX-138,KY-184,276,368,26);x.stroke();for(const a of[-1,1])for(const b of[-1,1]){x.fillStyle='#a8720c';x.beginPath();x.arc(CX+a*118,KY+b*164,10,0,7);x.fill();}
+ x.drawImage(I.hole,CX-KW/2,KY-KH/2,KW,KH);
+ if(o>.05){const w=571*o,h=820*o,by=1040;x.save();x.shadowColor='rgba(5,4,30,.6)';x.shadowBlur=40;x.shadowOffsetY=16;x.fillStyle='#fff';x.beginPath();x.roundRect(540-w/2-9,by-h-9,w+18,h+18,16);x.fill();x.restore();x.drawImage(I.cover,540-w/2,by-h,w,h);}
+ const kx=keyX(f);if(!hit){x.save();x.shadowColor='rgba(5,4,30,.55)';x.shadowBlur=20;x.shadowOffsetY=22;x.shadowOffsetX=8;x.drawImage(I.key,kx-KW/2,KY-KH/2-6,KW,KH);x.restore();}else x.drawImage(I.key,kx-KW/2,KY-KH/2,KW,KH);
+ if(o<.6){box(540,335,900,250,44,Y);T('Stopp, wenn der',540,282,92);T('Schlüssel passt!',540,388,92,'#d4213a');}
+ if(miss){x.save();x.translate(540,640);x.rotate(-.06);box(0,0,430,170,40,R);T('Fast!',0,6,124,'#fff',16);x.restore();}
+ if(hit){x.save();x.translate(228,1175);x.rotate(-.09);box(0,0,330,130,34,'#2fc46b');T('Treffer!',0,4,78,'#fff',12);x.restore();
+  box(540,1478,v==='tt'?860:820,132,40,'#fff');T(v==='tt'?'Such „Knobelzeit“ auf Amazon':'Jetzt auf Amazon · Link in Bio',540,1481,v==='tt'?54:58);}
+};
+window.jpg=(f,v,q=.95)=>{draw(f,v);return c.toDataURL('image/jpeg',q);};
+(async()=>{await document.fonts.load('700 90px Fredoka');await Promise.all([...Array(14).keys()].map(i=>L('c'+i,`/w/pc_${i}.png`)).concat(L('key','/w/pkey.png'),L('cover','/w/pcover.png')));
+ const h=document.createElement('canvas');h.width=KW*2;h.height=KH*2;const y=h.getContext('2d');y.drawImage(I.key,0,0,KW*2,KH*2);y.globalCompositeOperation='source-in';y.fillStyle='#3b1f0a';y.fillRect(0,0,999,999);I.hole=h;window.ready=1;})();
+</script></body></html>

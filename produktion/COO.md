@@ -1127,3 +1127,11 @@ Datenbasis: Lebenszeit-Views je Video (IGRE23, FBRE10, TKPO07, YTVP06; Skip-Rate
 - OFFEN: 26.12. Weihnachtszimmer (alle Marken) ist noch die ALTE schnelle Farbänderung → nach neuer Regel tauschen. ES/PT 15.01. alte Veränderung ebenso. Ab Mitte Januar 28× Split Brain je Marke (IG-Watchtime nur ~10 s) → schrittweise durch 3D-Formate ersetzen. Nach dem 25.12.: gesprochene Hooks („Wähle dein Sternzeichen“ usw.) aufnehmen.
 - 23.12. ~02:15 NACHTRAG: 26.12. abends altes Weihnachtszimmer (alle 5 Marken) ersetzt durch 3D fruit-color (Orangenkiste Reihe 3, orange→rot), cmp 7/7. IDs KZ 481564307 + TT 481564325 · ES 481564348 + TT 481564370 · RT 481564396 · PT 481564412 · FR 481564428. fruit-color ist damit VERBRAUCHT → nicht mehr am 31.01.; noch frei: zodiac2, month2, flag2, toy-color, candy-gone. Hinweis: 26.12. und 28.12. sind beide „Veränderung“ (2 Tage Abstand).
 - 23.12. 05:53 DIYAR: FLAGGEN-VIDEOS NUR SPANISCH. Ausnahme: das eine deutsche (3D_flag, 04.01. 20:00) bleibt, danach keine weiteren. NIE auf FR/EN/PT. → 04.01. RT/PT/FR auf Entwurf gesetzt („NICHT POSTEN“). GESPERRT: 3D_flag EN/PT/FR, 3D_flag2 DE/EN/PT/FR. Erlaubt: 3D_flag2 ES. Vorschlag 27.01. flag2 gilt nur für ES. Abend-Slot 04.01. bei RT/PT/FR ist frei.
+
+- 23.12. 06:00– 3D-FORMATE TEIL 2 (Diyar: „Mach ja alles. Davon“). Engine produktion/hq3d: s2.html/s2.mjs (Röhren, Zahnräder, Schneemann/Teddy, Würfel), s3 (Becher), ui.js, r2.mjs (Render), kb/al/gear/pr.html + *_audio.py, gearplan.py (exakter Zahneingriff).
+  - Kugelbahn A: Runde 1 = Becher 4, Runde 2 = Becher 3. Kugelbahn B: Runde 1 = Becher 2, Runde 2 = Becher 6.
+  - Nur einer lebt: Schneemann = B5, Teddy = D2. Zahnrad 3D: sechs = hoch, links = hoch.
+  - 5 Prüfungen 3D (DE/EN/ES/PT): Emoji · Kugel unter Becher 3 · 14 Würfel · Becher 4 · Teilen.
+  - REGEL (Diyar 23.12. 06:20): bei solchen Videos nicht immer das Buch bewerben („sehr aggressiv“) → 3D-Videos OHNE Abspann, EIN Post auf allen 4 Kanälen.
+  - Pause-Rätsel (2,4-s-Loop, Buch in Truhe): nur VORSCHAU knobelzeit/vorschau/, nichts posten/planen, bis Diyar OK gibt. Quelle pause.html/pause.mjs/pause_post.py.
+  - OFFEN: 51 geplante KZ-/ES-Posts ab 30.12. haben noch Amazon-Links in der Beschreibung (gegen Regel 15.12.) → Link raus.
