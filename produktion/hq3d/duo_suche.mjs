@@ -1,0 +1,8 @@
+// sucht je Thema einen spannenden Lauf: Laenge 62-88 s, mindestens 3 Fuehrungswechsel, Verlierer war mal klar vorn; Sieger wechselt ab
+import fs from 'fs';import {sim,PW,START} from './nachbau/duo_sim.js';import {TH} from './nachbau/duo_themen.js';
+const RN=s=>()=>(s=(s*16807)%2147483647)/2147483647;const A=['ghost','hole','wave','speed','nitro','wreck','giant','spy','three','worm','turret'];const ks=Object.keys(TH),out={};let sd=77123;const only=process.argv.slice(2);
+for(let q=0;q<ks.length;q++){const want=[1,0,0,1,0,1,1,0][q%8],st=[3,1,2,4,0,5][q%6];let best=null,t0=Date.now();
+ while(Date.now()-t0<14000){const R=RN(sd+=7919);const bag=[...A].sort(()=>R()-.5),b2=[...A].sort(()=>R()-.5);const all=[...bag,...b2];let t=4+R()*2,sc=[],i=0,tm=R()<.5?0:1;while(t<92&&i<20){sc.push([+t.toFixed(1),tm,all[i++]]);if(R()<.72)tm=1-tm;t+=3.2+R()*3.4;}
+  const Q={sp:19+R()*6,gi:2.2+R()*.9,gh:1.1+R()*.6,br:.15+R()*.25,ho:5.5+R()*4,wr:1+R()*.3,st,sc};const seed=1+Math.floor(R()*2e9);const s=sim(seed,false,Q);if(!s.win||s.win.at<62||s.win.at>88||s.win.t!==want)continue;
+  const F=s.FR.map(c=>want?1-c:c);let ch=0,sg=0;for(const c of F){const n=c>.54?1:c<.46?-1:0;if(n&&n!==sg){if(sg)ch++;sg=n;}}const min=Math.min(...F),sum=ch*1.2+(.5-min)*6-(min<.2?3:0);if(!best||sum>best.sum)best={sum,ch,min,seed,Q,at:s.win.at};}
+ if(!best){console.log(ks[q],'NICHTS');q--;continue;}out[ks[q]]=[best.seed,best.Q];console.log(ks[q],'st',st,'sieger',TH[ks[q]].nn[0][want],best.at.toFixed(1),'wechsel',best.ch,'min',best.min.toFixed(2));fs.writeFileSync('nachbau/duo_runs.js','export const EXTRA='+JSON.stringify(out).replace(/\],"/g,(m,i)=>m)+';\n');}

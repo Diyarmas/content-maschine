@@ -1,17 +1,21 @@
+import {EXTRA} from './duo_runs.js';
 // Vorlage 19: Flaechenduell zweier Farben (eigene Regeln, frei gewaehlt): Kugel prallt an gegnerischen Feldern ab und faerbt sie um; rote Pickups loesen einen Effekt aus. Sieg = zuerst ZIEL Anteil.
 export const GW=40,GH=58,ZIEL=.86,FPS=30,SUB=4;const RN=s=>()=>(s=(s*16807)%2147483647)/2147483647;
 // Reihenfolge der Effekte (Drehbuch): [Zeit fruehestens, Team, Art]
 export const SCRIPT=[[5,0,'ghost'],[13,0,'hole'],[20,1,'wave'],[21.5,0,'speed'],[27,1,'nitro'],[31,1,'wreck'],[36,0,'giant'],[45,0,'spy'],[52,1,'three'],[54,1,'wreck'],[59,1,'three'],[62,0,'worm'],[65,1,'wreck'],[71,1,'turret'],[77,1,'nitro'],[80,1,'giant'],[81.5,1,'giant'],[83,1,'hole']];
 export const LEN={ghost:6,hole:5.5,wave:3.2,speed:8,nitro:7,wreck:6,giant:7,spy:10,three:13,worm:6,turret:6};
 export const PW={sp:21,gi:2.5,gh:1.25,br:.22,ho:8,wr:1.5};
-export const sim=(seed,rec=true,Q=PW)=>{const R=RN(seed),g=new Uint8Array(GW*GH);for(let y=0;y<GH;y++)for(let x=0;x<GW;x++)g[y*GW+x]=x<GW/2?0:1;const cnt=[GW*GH/2,GW*GH/2];const EV=[],FR=[];
- const ball=(t,x,y,a,main)=>({t,x,y,vx:Math.cos(a),vy:Math.sin(a),main,tele:0});let B=[ball(0,GW*.25,GH*.5,.7+R()*.5,1),ball(1,GW*.75,GH*.46,2.4+R()*.5,1)];let act=[],pick=null,si=0,waves=[],shots=[],win=null;const dt=1/(FPS*SUB);
+// Startfelder: links/rechts, oben/unten, schraeg, Kreis in der Mitte, vier Felder, Streifen
+export const START=[(x,y)=>x>=GW/2,(x,y)=>y>=GH/2,(x,y)=>x/GW+y/GH>1,(x,y)=>Math.hypot(x-GW/2,y-GH/2)<21.5,(x,y)=>(x<GW/2)!==(y<GH/2),(x,y)=>Math.floor(y/(GH/4))%2===1];
+export const POS=[[.25,.5,.75,.46],[.5,.25,.5,.75],[.25,.3,.75,.7],[.12,.08,.5,.5],[.25,.25,.75,.25],[.5,.12,.5,.38]];
+export const sim=(seed,rec=true,Q=PW)=>{const R=RN(seed),g=new Uint8Array(GW*GH);for(let y=0;y<GH;y++)for(let x=0;x<GW;x++)g[y*GW+x]=START[Q.st||0](x+.5,y+.5)?1:0;const SC=Q.sc||SCRIPT;const cnt=[0,0];for(const c of g)cnt[c]++;const EV=[],FR=[];
+ const ball=(t,x,y,a,main)=>({t,x,y,vx:Math.cos(a),vy:Math.sin(a),main,tele:0});const PO=POS[Q.st||0];let B=[ball(0,GW*PO[0],GH*PO[1],.7+R()*.5,1),ball(1,GW*PO[2],GH*PO[3],2.4+R()*.5,1)];let act=[],pick=null,si=0,waves=[],shots=[],win=null;const dt=1/(FPS*SUB);
  const set=(x,y,t)=>{x|=0;y|=0;if(x<0||y<0||x>=GW||y>=GH)return 0;const i=y*GW+x;if(g[i]===t)return 0;cnt[g[i]]--;g[i]=t;cnt[t]++;return 1;};const disk=(x,y,r,t)=>{let n=0;for(let j=Math.floor(y-r);j<=y+r;j++)for(let i=Math.floor(x-r);i<=x+r;i++)if((i+.5-x)**2+(j+.5-y)**2<=r*r)n+=set(i,j,t);return n;};
  const has=(t,k)=>act.filter(a=>a.t===t&&a.k===k).length;
  for(let f=0;f<120*FPS;f++){const T=f/FPS;
   if(win===null){
    // Pickup erscheint in der Naehe der Zielkugel und wird eingesammelt
-   if(!pick&&si<SCRIPT.length&&T>=SCRIPT[si][0]-2.2){const [,t,k]=SCRIPT[si];const cells=[];for(let i=0;i<GW*GH;i++)if(g[i]===t)cells.push(i);const c=cells[Math.floor(R()*cells.length)]||0;pick={x:Math.min(GW-3,Math.max(2,c%GW))+.5,y:Math.min(GH-3,Math.max(2,Math.floor(c/GW)))+.5,t,k,at:SCRIPT[si][0],born:T};}
+   if(!pick&&si<SC.length&&T>=SC[si][0]-2.2){const [,t,k]=SC[si];const cells=[];for(let i=0;i<GW*GH;i++)if(g[i]===t)cells.push(i);const c=cells[Math.floor(R()*cells.length)]||0;pick={x:Math.min(GW-3,Math.max(2,c%GW))+.5,y:Math.min(GH-3,Math.max(2,Math.floor(c/GW)))+.5,t,k,at:SC[si][0],born:T};}
    if(pick&&T>=pick.at){const b=B.filter(q=>q.t===pick.t).sort((a,b)=>Math.hypot(a.x-pick.x,a.y-pick.y)-Math.hypot(b.x-pick.x,b.y-pick.y))[0];const dx=pick.x-b.x,dy=pick.y-b.y,d=Math.hypot(dx,dy);// sanfter Zug zum Pickup
     const w=.10+.22*Math.max(0,T-pick.at);if(T-pick.at>1.6){const mb=B.find(q=>q.t===pick.t&&q.main);let bx=mb.x+mb.vx*7,by=mb.y+mb.vy*7;pick.x=Math.min(GW-3,Math.max(3,bx));pick.y=Math.min(GH-3,Math.max(3,by));pick.at=T-.2;pick.born=T;}b.vx+=dx/d*w;b.vy+=dy/d*w;const q=Math.hypot(b.vx,b.vy);b.vx/=q;b.vy/=q;}
    if(pick){for(const b of B)if(b.t===pick.t&&T>=pick.at-.3&&Math.hypot(b.x-pick.x,b.y-pick.y)<2.4+1.4*has(b.t,'giant')){const {t,k}=pick;act.push({t,k,s:T,e:T+LEN[k]});EV.push([T,'pick',t,k]);if(k==='three')for(let i=0;i<2;i++)B.push({...ball(t,b.x,b.y,R()*6.283,0),e:T+LEN.three});if(k==='wave')waves.push({t,s:T,x:t?GW:0});if(k==='spy'){let bx=t?GW*.2:GW*.8,by=GH*(.25+.5*R());b.x=bx;b.y=by;disk(bx,by,3.2,t);}pick=null;si++;break;}}
@@ -35,4 +39,5 @@ export const sim=(seed,rec=true,Q=PW)=>{const R=RN(seed),g=new Uint8Array(GW*GH)
  }return {FR,EV,win};};
 export const RUN={kaffee:[44528550,{sp:19.33285322946553,gi:2.730796898221512,gh:1.2127874544613264,br:0.1598627500967693,ho:5.663492019833479,wr:1.0317480796712897}],
  eis:[5408690,{sp:21.00573417076007,gi:2.622228151104754,gh:1.6347346273454497,br:0.37598132535936746,ho:10.661429892838711,wr:1.1729328507047136}],
- lava:[7149289051,{sp:23.825386124770457,gi:2.529048892930549,gh:1.668160331422495,br:0.17429239417638176,ho:10.651213006478805,wr:1.03452050005022}]};
+ lava:[7149289051,{sp:23.825386124770457,gi:2.529048892930549,gh:1.668160331422495,br:0.17429239417638176,ho:10.651213006478805,wr:1.03452050005022}],
+ ...EXTRA};

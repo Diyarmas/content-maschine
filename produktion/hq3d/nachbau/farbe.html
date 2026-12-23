@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><body><script type="module">
+// Vorlage 22: Farb-Ausreisser, 10 Level, echte CIEDE2000 aus farb_plan.js. ?l=&v=<FV>
+import {g,U,layer,go,rr,el,tx,cl,eo,eio,N} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';import {FV} from '/nachbau/farb_plan.js';
+const P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)];const L=FV[v],ST=[0,2.3,4.5,6.8,9.15,11.4,13.7,16,18.9,22.4,25.1],RV=[1.8,...ST.slice(2).map((s,i)=>s-(i===8?.75:.5))],D=29.6;
+const TX={t:P(['EIN PUNKT','IST ANDERS'],['ONE DOT','IS DIFFERENT'],['UN PUNTO','ES DISTINTO'],['UM PONTO','É DIFERENTE'],['UN POINT','EST DIFFÉRENT']),s:P('Findest du ihn bis Level 10?','Can you find it up to level 10?','¿Lo encuentras hasta el nivel 10?','Consegues até ao nível 10?','Tu le trouves jusqu’au niveau 10 ?'),lv:P('LEVEL','LEVEL','NIVEL','NÍVEL','NIVEAU'),a:{L:P('HELLIGKEIT','LIGHTNESS','LUMINOSIDAD','LUMINOSIDADE','LUMINOSITÉ'),H:P('FARBTON','HUE','TONO','TOM','TEINTE'),S:P('SÄTTIGUNG','SATURATION','SATURACIÓN','SATURAÇÃO','SATURATION')},e:P(['WIE WEIT','BIST DU GEKOMMEN?'],['HOW FAR','DID YOU GET?'],['¿HASTA DÓNDE','LLEGASTE?'],['ATÉ ONDE','CHEGASTE?'],['JUSQU’OÙ','ES-TU ALLÉ ?']),c:P('Schreib dein Level!','Comment your level!','¡Escribe tu nivel!','Escreve o teu nível!','Écris ton niveau !'),d:P('Farbabstand','color distance','distancia de color','distância de cor','écart de couleur')};
+window.LOES=L.map((x,i)=>`L${i+1} ${x.n}x${x.n} Z${x.p[0]+1} S${x.p[1]+1} dE${x.d} ${x.a}`);
+const F='"Press Start 2P"',F2='VT323',W='#f4f4f2',PK='#ff3d8b',GR='#4dff7c';const pt=(s,x,y,m,c=W,al='center',f=F)=>{g.font=`${m}px ${f}`;g.textAlign=al;g.textBaseline='middle';g.fillStyle=c;g.fillText(s,x,y);};const fit=(s,m,w,f=F)=>{g.font=`${m}px ${f}`;return Math.min(m,m*w/g.measureText(s).width);};const nf=x=>x.toFixed(1).replace('.',l==='en'?'.':',');
+const GX=70,GY=560,GS=940;
+const level=(i,t)=>{const x=L[i],n=x.n,q=GS/n,rv=t>=RV[i],dur=RV[i]-ST[i],u=cl((t-ST[i])/dur);g.fillStyle='#0a0a0c';g.fillRect(0,0,1080,1920);
+ TX.t.forEach((s,k)=>pt(s,540,190+k*86,fit(s,64,960)));pt(TX.s,540,372,fit(TX.s,50,940,F2),'#a8a8ad','center',F2);
+ pt(`${TX.lv} ${i+1}/10`,GX,490,38,W,'left');pt(`ΔE ${nf(x.d)}`,GX+GS,490,38,rv?GR:W,'right');
+ for(let r=0;r<n;r++)for(let c=0;c<n;c++){const o=r===x.p[0]&&c===x.p[1];g.beginPath();g.arc(GX+q*(c+.5),GY+q*(r+.5),q*.405,0,7);g.fillStyle=o?x.o:x.c;g.fill();}
+ if(rv){const e=eo((t-RV[i])/.14),X=GX+q*(x.p[1]+.5),Y=GY+q*(x.p[0]+.5),h=q*(.49+.16*(1-e)),b=q*.17;g.strokeStyle='#fff';g.lineWidth=Math.max(6,q*.035);g.lineCap='butt';for(const a of[-1,1])for(const c of[-1,1]){g.beginPath();g.moveTo(X+a*h,Y+c*(h-b));g.lineTo(X+a*h,Y+c*h);g.lineTo(X+a*(h-b),Y+c*h);g.stroke();}pt(TX.a[x.a],540,1640,fit(TX.a[x.a],54,900),GR);}
+ g.fillStyle='#26262a';g.fillRect(GX,1540,GS,18);g.fillStyle=u>.72?PK:W;g.fillRect(GX,1540,GS*(rv?0:1-u),18);};
+const card=t=>{g.fillStyle='#0a0a0c';g.fillRect(0,0,1080,1920);TX.e.forEach((s,k)=>pt(s,540,210+k*80,fit(s,56,980)));L.forEach((x,i)=>{const y=420+i*108,a=t-ST[10]-.08-i*.07;if(a<0)return;pt(String(i+1),130,y+4,36,W,'right');rr(g,180,y-40,170,80,10,x.c,null,0);rr(g,350,y-40,170,80,10,x.o,null,0);pt(`ΔE ${nf(x.d)}`,560,y+4,32,i>6?PK:GR,'left');pt(TX.a[x.a],1010,y+4,fit(TX.a[x.a],40,230,F2),'#a8a8ad','right',F2);});pt(`ΔE = ${TX.d} (CIEDE2000)`,540,1515,42,'#8c8c92','center',F2);if(t>ST[10]+1){const o=.75+.25*Math.sin((t-ST[10])*7);g.globalAlpha=o;pt(TX.c,540,1630,fit(TX.c,48,960),'#fff');g.globalAlpha=1;}};
+await document.fonts.load('40px "Press Start 2P"');await document.fonts.load('40px VT323');
+go(D,'fa_'+v,[.5,2,5.8,10,15.8,18,21.5,24.2,24.6,27.5],t=>{if(t>=29)return level(0,t-29);if(t>=ST[10])return card(t);let i=0;while(t>=ST[i+1])i++;level(i,t);});
+</script></body></html>
