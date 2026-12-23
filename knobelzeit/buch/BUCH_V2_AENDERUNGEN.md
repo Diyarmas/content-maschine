@@ -36,3 +36,11 @@ Zweite Lesung: alle 68 Fälle, Lösungen, 136 Tipps, Vorspann/Arbeitsseiten-Text
 - Sonst keine Fehler. Wortschatz bleibt bewusst gemischt PT/BR (sorvete, café da manhã, prêmio).
 Neu: kdp/pt/HoraDaCharada_Manuskript_KDP_v5.pdf (118 S., nur S. 67 geändert, Seitenvergleich mit v4), kindle_neu/HoraDaCharada_Kindle_v6.epub (nur p067 getauscht). Cover unverändert (v2). → Upload 20.12.: v5-PDF + Kindle v6.
 Repo-Quellen src_lang/bk_pt mit Arbeitskopie /home/claude/bk_pt synchronisiert (Runde-1-Korrekturen fehlten im Repo).
+
+## FR Grammatikrunde 1 (23.12.2026) – L'Heure des Énigmes
+Gelesen: alle 68 Fälle, Lösungen, Tipps; pyspellchecker fr (nur Eigennamen/Fachwörter offen); Typografie automatisch geprüft (Leerzeichen vor ? ! : ;, « », Kommissar-Name einheitlich Bernard). Logik nachgerechnet: 05, 09, 12, 18, 24 (Caesar B→E), 29, 30, 31, 36, 38, 42, 45, 49, 56 (Gitter BERNARD), 60, 61.
+- **Fall 29: Rätsel war UNLÖSBAR** – im Text standen noch die englischen Tasten (22 · 777 · 444 · 3 · 4 · 33 = BRIDGE), Lösung ist PONT → 7 · 666 · 66 · 8.
+- Fall 45: Rechnung zeigte noch €118.00 / €7.00 / €125.00 → 118,00 € / 7,00 € / 125,00 €
+- Fall 34: „… en 15 ? “ → „… en 15 ! “
+- Lösung 56: Leerzeichen in « E NE … » ergänzt
+Quellen korrigiert (Arbeitskopie /home/claude/bk_fr + Repo src_lang/bk_fr). **PDF/EPUB NOCH NICHT NEU GEBAUT** (Speicher knapp) → am 26.12. nach Runde 2 einmal bauen. KDP v3 und Kindle v4 NICHT hochladen. Upload ohnehin nur mit Diyars OK.
