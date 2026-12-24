@@ -1262,3 +1262,8 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 24.12. 15:32 EINGEPLANT zusätzlich 02.–04.03. → weiter mit 05.03. flaeche goldsilber.
 - 24.12. 15:35 EINGEPLANT zusätzlich 05.–07.03. → weiter mit 08.03. schnitt eule.
 - 24.12. 15:42 EINGEPLANT zusätzlich 08.–11.03. → weiter mit 12.03. schnitt frosch. schnitt_audio.py kann jetzt o_*-Motive (o_donut war deshalb durchgefallen, steht am Ende von fabrik_22.txt).
+- 24.12. 15:47 EINGEPLANT zusätzlich 12.–15.03. → weiter mit 16.03. schnitt fuchs (n=1).
+- 24.12. 15:50 GEPRÜFT 16.02.–15.03.: 140 Posts, Texte/Kennzeichnung/Videogröße stimmen (hq/nb/pruef27.py <getScheduledPosts-Dateien>). EINGEPLANT zusätzlich 16.–19.03. → weiter mit 20.03. schnitt giraffe (n=0).
+- OFFEN: 11 deutsche Split-Brain-Posts 17.02.–15.03. haben noch Amazon-Links im Text (updateScheduledPost: Link raus).
+- 24.12. 15:55 EINGEPLANT zusätzlich 20.–22.03. → weiter mit 23.03. murmel panda (n=1).
+- 24.12. 16:05 EINGEPLANT zusätzlich 23.–24.03. → weiter mit 25.03. pixel candy (n=1).
