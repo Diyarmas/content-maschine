@@ -112,7 +112,6 @@ duell	k20x2h01	0608cd102afb964f3dd994676c1afe10e09993f1	 de:44s/0/-17.4 en:44s/0
 turm	m4n6f14	f4b980e63eb57c1ba8f6805f00463204f8a25826	 de:30s/0/-16.4 en:30s/0/-16.4 es:30s/0/-16.4 fr:30s/0/-16.4 pt:30s/0/-16.4
 dj	krake_pinguin	94ba14670129dea3c73f3039ad03f650795cc01e	 de:6s/0/-14.8 en:6s/0/-14.8 es:6s/0/-14.8 fr:6s/0/-14.8 pt:6s/0/-14.8
 flaeche	avotomate	0ade7ba4163e75f77e9f356b8f4872b9dc1b72c9	 de:78s/0/-14.9 en:78s/0/-14.9 es:78s/0/-14.9 fr:78s/0/-14.9 pt:78s/0/-14.9
-flaeche	ketchupmayo	925ec37d6bd0d8145b418f0833ae78acc17deeb8	 de:81s/0/-14.5 en:81s/0/-14.5 es:81s/0/-14.5 fr:81s/0/-14.5 pt:81s/0/-14.5
 flaeche	orangeblau	bd4a2742652fc522e5fb308e976a220da9994e38	 de:69s/0/-14.3 en:69s/0/-14.3 es:69s/0/-14.3 fr:69s/0/-14.3 pt:69s/0/-14.3
 schnitt	esel2	dd83fa8d07e5fec36efcd9eea13384b661e802e6	 de:35s/0/-15.8 en:35s/0/-15.8 es:35s/0/-15.8 fr:35s/0/-15.8 pt:35s/0/-15.8
 duell	k1000x2h1	84952875dc516ab1fc01f644f486fab8763f329f	 de:49s/0/-17.4 en:49s/0/-17.4 es:49s/0/-17.4 fr:49s/0/-17.4 pt:49s/0/-17.4
@@ -251,3 +250,12 @@ pick	kaefer	a5ee6e83f4c6d5556ef3496ae1d81cb09a04b135	 de:29s/0/-15.4 en:27s/0/-1
 sort	einhorn	eced87f6b40bf048e221ae590e2bbad4a2ac2118	 de:33s/0/-16.2 en:33s/0/-16.2 es:33s/0/-16.2 fr:33s/0/-16.2 pt:33s/0/-16.2
 murmel	o_astronaut	647994a2eca5f86da3d24b6984541f259f83a5c7	 de:16s/0/-15.3 en:16s/0/-15.3 es:16s/0/-15.3 fr:16s/0/-15.3 pt:16s/0/-15.3
 schulte	r3	828d908652dbc191db72b2c050b163a2613f7441	 de:41s/0/-16.2 en:41s/0/-16.2 es:41s/0/-16.2 fr:41s/0/-16.2 pt:41s/0/-16.2
+ringe	f5	c12219c01415c5d3ed6ec3042929f9daabb4ab54	 de:98s/0/-17.7 en:98s/0/-17.7 es:98s/0/-17.7 fr:98s/0/-17.7 pt:98s/0/-17.7
+schnitt	o_cowboy	dfc022ce14ce2f71f2f39e478765ccf5307d3d3a	 de:35s/0/-15.9 en:35s/0/-15.9 es:35s/0/-15.9 fr:35s/0/-15.9 pt:35s/0/-15.9
+pick	ballon	b41c54d7fb1f344e2f41198214e68a9f344afb84	 de:29s/0/-15.4 en:27s/0/-15.3 es:28s/0/-15.7 fr:29s/0/-15.9 pt:30s/0/-15.7
+robo	mond	edb325d2241326a45d9777a69540bddcc9a9cdf5	 de:19s/0/-15.1 en:19s/0/-15.1 es:19s/0/-15.1 fr:19s/0/-15.1 pt:19s/0/-15.1
+ringe	f6	bcceafc7799b2349f64d972033b0b36e9669ae40	 de:98s/0/-17.6 en:98s/0/-17.6 es:98s/0/-17.6 fr:98s/0/-17.6 pt:98s/0/-17.6
+flaeche	ketchupmayo	f474eb0713b6ca2154a689c644690ca56e8ee366	 de:81s/0/-14.5 en:81s/0/-14.5 es:81s/0/-14.5 fr:81s/0/-14.5 pt:81s/0/-14.5
+flaeche	mangokiwi	46b31a39eebf7ddce38e9895af67845c2c362ec7	 de:71s/0/-14.8 en:71s/0/-14.8 es:71s/0/-14.8 fr:71s/0/-14.8 pt:71s/0/-14.8
+schulte	a6	63536c74bbae9dc5aef155711c50ba2863826fc5	 de:41s/0/-16.4 en:41s/0/-16.4 es:41s/0/-16.4 fr:41s/0/-16.4 pt:41s/0/-16.4
+pick	zauberer	c47516d117f1c97c316bbd3a870556fd36d3a42c	 de:29s/0/-15.3 en:27s/0/-15.3 es:28s/0/-15.8 fr:29s/0/-15.9 pt:30s/0/-15.8
