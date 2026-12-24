@@ -1272,3 +1272,7 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 24.12. 16:30 EINGEPLANT zusätzlich 28.–30.03. → weiter mit 31.03. farbe beere (n=0).
 - 24.12. 16:40 ZUSATZREIHE „Wähle deinen …“ abends (posts27/pick_<Tag>_<Sprache>.json; 18.02. loewe, 24.02. hai, 02.03. panda, 08.03. dino, 14.03. krake, 20.03. koala, 26.03. alien). EINGEPLANT: 18.02. + 24.02. → weiter mit 02.03. panda.
 - plan27.json reicht jetzt bis 19.07.2027 (ab 31.03. alle 5 Tage „Wähle deinen …“). Hauptreihe weiter mit 31.03. pick fuchs.
+- 24.12. 16:55 EINGEPLANT Hauptreihe bis 01.04. → weiter mit 02.04. schnitt hund (n=1).
+- 24.12. 17:00 Zusatzreihe EINGEPLANT bis 08.03. dino → weiter mit 14.03. krake.
+- 24.12. 17:15 Hauptreihe EINGEPLANT bis 04.04. → weiter mit 05.04. pick yeti (n=1).
+- 24.12. 17:20 Hauptreihe EINGEPLANT bis 08.04. → weiter mit 09.04. tank gh. (05.04. Yeti: Text von Hand „Zwölf Yetis ❄️“ statt Berg-Emoji → pruef27 meldet dort gewollte Abweichung.)
