@@ -1,8 +1,7 @@
 import sys;A=sys.argv[1:];sys.argv=['x','none'];exec(open(__file__.replace('ringe_audio','nb_audio')).read().split("if w=='1':")[0])
-D=112;TC,TG,TZ,TE=9.4,12.6,102.6,104
+D=98;TG,TZ,TE=1,91,92.2
 for v in A:
-    r=0 if v=='original' else int(v[1:])%7-3;m=2**(r/12);o=buf(D);tune(o,.05,TC-.1,.26,.14)
-    for i in range(3): add(o,bell(660*m,.35),TC+.2+i,.4);add(o,thud(90,.2),TC+.2+i,.5)
+    r=0 if v=='original' else int(v[1:])%7-3;m=2**(r/12);o=buf(D);add(o,whoosh(.4,1500),.02,.35);add(o,bell(660*m,.35),.3,.35);add(o,bell(660*m,.35),.65,.35)
     for i,f in enumerate((784,1047,1319)): add(o,bell(f*m,.9),TG+i*.03,.35)
     add(o,thud(70,.4),TG,.8);S=[(262,330,392),(220,262,330),(175,220,262),(196,247,294)]
     k=0;t=TG
