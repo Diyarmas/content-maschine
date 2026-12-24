@@ -1276,3 +1276,10 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 24.12. 17:00 Zusatzreihe EINGEPLANT bis 08.03. dino → weiter mit 14.03. krake.
 - 24.12. 17:15 Hauptreihe EINGEPLANT bis 04.04. → weiter mit 05.04. pick yeti (n=1).
 - 24.12. 17:20 Hauptreihe EINGEPLANT bis 08.04. → weiter mit 09.04. tank gh. (05.04. Yeti: Text von Hand „Zwölf Yetis ❄️“ statt Berg-Emoji → pruef27 meldet dort gewollte Abweichung.)
+- 24.12. 17:15 Hauptreihe EINGEPLANT bis 12.04. → weiter mit 13.04.
+- 24.12. 17:18 Hauptreihe EINGEPLANT bis 16.04. → weiter mit 17.04. schulte f5.
+- 24.12. 17:26 Hauptreihe EINGEPLANT bis 20.04. → weiter mit 21.04. schnitt krokodil. Renderlinie 1 am 2-h-Limit gestoppt (nicht neu gestartet), Linie 2 läuft; Einzelne Varianten jetzt im Vordergrund.
+- 24.12. 17:35 KORREKTUR: „Nur 1 %“ (unbelegte Zahl) in den Pause-Texten 18.02./26.02./06.03./14.03. (20 Posts) durch „Triffst du die Pause beim ersten Versuch?“ ersetzt, texte27 angepasst.
+- 24.12. 18:08 Hauptreihe EINGEPLANT bis 23.04. → weiter mit 24.04. pixel ritter (neuer Text ohne 1 %).
+- 24.12. 18:15 KOMMENTARRUNDE fertig: KZ 13, ES 12, RT 26 beantwortet; PT/FR nichts Neues. QC e06 ok.
+- 24.12. 18:25 Hauptreihe EINGEPLANT bis 26.04. → weiter mit 27.04. haus katze2. Text für robo maler/mond korrigiert (Zufall fährt 3× so schnell, nicht „gleiches Tempo“).
