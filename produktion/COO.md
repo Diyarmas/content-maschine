@@ -1260,3 +1260,5 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - Kommentarrunde 14:40–15:20: ES 28, KZ 38, RT 9, FR 1, PT 2. „Loading, please wait“ im Seitentext ist normal (unsichtbar); bei wenigen Kommentaren direkt in der Liste anklicken, __loadU bleibt dann hängen.
 - 24.12. 15:30 EINGEPLANT: 16.02.–01.03.2027 (alle 5 Marken, 70 Posts) → weiter mit 02.03. pixel eis (posts27/2027-03-02_*.json).
 - 24.12. 15:32 EINGEPLANT zusätzlich 02.–04.03. → weiter mit 05.03. flaeche goldsilber.
+- 24.12. 15:35 EINGEPLANT zusätzlich 05.–07.03. → weiter mit 08.03. schnitt eule.
+- 24.12. 15:42 EINGEPLANT zusätzlich 08.–11.03. → weiter mit 12.03. schnitt frosch. schnitt_audio.py kann jetzt o_*-Motive (o_donut war deshalb durchgefallen, steht am Ende von fabrik_22.txt).

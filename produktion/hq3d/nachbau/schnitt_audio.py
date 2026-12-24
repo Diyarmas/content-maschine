@@ -11,7 +11,7 @@ def slide(i,d=.12):
 def ring(i): x=tt(.35);return (np.sin(6.283*2900*x)+.6*np.sin(6.283*4350*x))*np.exp(-x*26)*.09
 import re as r2_
 NM=r2_.findall(r'^(\w+):\{c:',open(os.path.dirname(os.path.abspath(__file__))+'/../tiere.js').read().replace('export const Z={','\n'),r2_.M)
-for v,r in [(n,NM.index(n)%12) for n in A]:
+for v,r in [(n,(NM.index(n) if n in NM else sum(map(ord,n)))%12) for n in A]:
     o=buf(D)
     for i,t in enumerate(T):
         gap=(T[i+1] if i<253 else TE+.3)-t;g=.95 if gap>.25 else .75 if gap>.12 else .55
