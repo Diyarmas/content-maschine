@@ -1303,3 +1303,12 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 24.12. 21:30 Hauptreihe EINGEPLANT bis 05.07. → weiter mit 06.07.; QC e18 ok
 - 24.12. 21:37 Hauptreihe EINGEPLANT bis 09.07. → weiter mit 10.07.; QC e19 ok
 - 24.12. 21:45 Hauptreihe EINGEPLANT bis 13.07. → weiter mit 14.07.; Plan27 verlängert bis 08.10.2027 (235 Tage)
+- 24.12. 21:48 DIYAR: Reviews laufen trotz Vorproduktion weiter. Schwaches wird verschoben/nicht gepostet, Besseres vorgezogen – Vorproduziertes darf im Müll landen ("müssen unser Business maximieren", Credits bis Januar quasi unendlich). WICHTIG: Videos sollen einen (auch leichten) Wiedererkennungswert im Design haben → Entwurf bauen, ihm zeigen, dann in die Fabrik.
+- 24.12. 22:05 Markenzeichen-ENTWURF an Diyar geschickt (brand/Markenzeichen_Entwurf.jpg, Skript brand/src/markenzeichen.py): A nur Kopf Herr Brandt, B Kopf + Kanalname (Favorit). NICHT in Videos einbauen, bevor er OK gibt. Weitere Planung ab 14.07. wartet darauf (sonst müssten die Posts doppelt angelegt werden); Rendern läuft weiter (Zeichen lässt sich nachträglich per Overlay einsetzen). QC e20 ok.
+- 24.12. 22:20 PLAN Split Brain entzerren (DE+ES): alle 8 Tage 14:00 Uhr ab 14.01. (Raster), Rest ab 04.04.; Amazon-Links aus Jan/Feb raus; Skript /home/claude/hq/sb3.py, frisch erzeugt aus getScheduledPosts
+- 24.12. 22:20 Split-Brain-Umbau DE Teil 1 (20 Posts, bis Level 20 am 30.05.) erledigt
+- 24.12. 22:30 Split-Brain-Umbau DE komplett, ES bis 02.02. erledigt (Rest: /home/claude/hq/sb_out.json ab Index 42)
+- 24.12. 22:30 DIYAR zum Markenzeichen-Entwurf: "So ist perfekt" → Variante B (Kopf Herr Brandt + Kanalname je Sprache) ab jetzt in alle neuen Videos; eingeplante nach und nach austauschen.
+- 24.12. 22:33 Split-Brain-Umbau DE+ES komplett (64 Posts): alle 8 Tage, keine Amazon-Links mehr bis 01.04.; "Nur 5 %" aus Texten vom 27.12. entfernt. RT/PT/FR Split-Brain-Dichte noch prüfen.
+- 24.12. 22:47 MARKENZEICHEN eingebaut: r2/r3.mjs legen es bei jedem neuen Render automatisch auf (marke.mjs, Positionen marke_pos.json, PNGs marke/). Alte fertige: `stempel.sh <liste>` → marke.tsv; dann `python3 marke_sha.py && node posts27.mjs`. Listen st1/st2.txt = Plan ab 14.07. (87). Bereits eingeplante 16.02.–13.07. + Welle 1 danach per updateScheduledPost tauschen.
+- pixel-Videos: im BILD steht teils "Nur 1 % …" (unbelegt) → bei neuem Render Titel ändern.
