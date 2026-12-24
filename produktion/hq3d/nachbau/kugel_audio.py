@@ -20,4 +20,4 @@ while t<51: # watschelnder Schritt
     add(o,pluck([392,330][k%2],.12),t,.25);add(o,thud(150,.06),t,.35);k+=1;t+=.27
 tune(o,51.2,D-.3,.24,.15)
 for i,f in enumerate((659,784,1047)): add(o,bell(f,1),51.3+i*.07,.3)
-out('kugel',o,D)
+k=int(3.9*SR);o=o[k:].copy();n=600;o[:n]*=np.linspace(0,1,n) if o.ndim==1 else np.linspace(0,1,n)[:,None];out('kugel',o,D-3.9)
