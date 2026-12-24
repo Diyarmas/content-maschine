@@ -1,6 +1,6 @@
 // baut plan27.json: je Tag eine Variante für alle fünf Marken (17-Uhr-Reihe bzw. Hauptzeit), Formate mit Abstand
 import fs from 'fs';import {text} from './texte27.mjs';
-const V=fs.readFileSync('fabrik.tsv','utf8').trim().split('\n').map(z=>z.split('\t')).filter(r=>!['dj','raum','stau2'].includes(r[0])&&r[1]!=='x'&&r[1]!=='original'&&!(r[0]==='murmel'&&['katze','gorilla','katze_n','gorilla2'].includes(r[1]))&&!(r[0]==='schnitt'&&r[1]==='esel2')&&!(r[0]==='haus'&&r[1]==='buch_n')&&!(r[0]==='flaeche'&&false));
+const V=fs.readFileSync('fabrik.tsv','utf8').trim().split('\n').map(z=>z.split('\t')).filter(r=>!['dj','raum','stau2'].includes(r[0])&&r[1]!=='x'&&r[1]!=='original'&&!(r[0]==='murmel'&&['katze','gorilla','katze_n','gorilla2'].includes(r[1]))&&!(r[0]==='schnitt'&&r[1]==='esel2')&&!(r[0]==='haus'&&r[1]==='buch_n')&&!(r[0]==='flaeche'&&r[1]==='schwarzweiss'));
 // neueste Zeile je Variante zählt
 const M=new Map();for(const r of V)M.set(r[0]+' '+r[1],r);
 const old=fs.existsSync('plan27.json')?JSON.parse(fs.readFileSync('plan27.json')):[];const used=new Set(old.map(p=>p.f+' '+p.v));
