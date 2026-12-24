@@ -41,3 +41,19 @@
 - Längen-Test 20.–26.12. (25-s-Schnitt vs. normal, über Sprachen getauscht) – beim Abspann-Rollout mitbauen.
 - TikTok-Label-Test 20.–26.12. nur mit Videos außerhalb des Längen-Tests.
 - KW52 danach: Countdown + Uhrzeit; ab 26.12. Hook + Loop-Ende. Auswertung So 20.12. im Wochen-Review.
+
+## 24.12.2026 – Auswertung JE PLATTFORM (Diyar 08:59: viele A/B-Tests, später je Plattform schauen, was passt)
+Index = Views / Median des jeweiligen Kanals, Median über alle Sprachen, Videos ab 03.12. (skripte/analyse/plattform.py). >1,3 = passt, <0,8 = schwach.
+| Format | Instagram | TikTok | Facebook | YouTube |
+|---|---|---|---|---|
+| Such dir einen aus (Fisch/Perle/Küken/Flagge) | **11,4** | **1,4** | **1,5** | 1,0 |
+| Was verändert sich | **2,3** | 1,2 | 1,0 | 1,2 |
+| Zahnrad | **1,8** | 0,9 | 0,9 | 1,0 |
+| Nur einer lebt/bewegt sich nicht | 1,1 | **2,1** | **2,6** | 1,1 |
+| Fangfragen | 0,9 | 0,9 | 0,9 | **1,5** |
+| Zahl/Buchstabe fehlt | 0,8 | 0,7 | **1,5** | **2,5** (nur 5 Videos) |
+| Split Brain | 0,8 | 1,0 | 0,9 | 0,9 |
+| 5 Prüfungen | 0,9 | 0,8 | 1,0 | 1,0 (Schnitt durch Ausreißer hoch) |
+| Murmelrennen (erst 11 h) | 0,9 | 1,0 | 9,6 (winzige Basis) | – |
+Skip IG hoch = Einstieg schwach: Zahl fehlt 64 %, Murmelrennen 60 %, 5 Sehtests 59 %, Goldenes Geschenk 56 %.
+Nächste Tests, sobald Diyar die neuen Formate freigibt (gleicher Slot, zwei Sprachen getauscht, je ≥3 Paare): (A) Kugel im Blick gegen Split Brain; (B) Schulte 25 s gegen Ringe 90 s = Länge; (C) Murmelrennen mit Startknall in Sekunde 0 gegen Original; (D) mit/ohne Countdown.
