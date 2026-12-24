@@ -1290,3 +1290,5 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 24.12. 19:17 Hauptreihe EINGEPLANT bis 16.05. → weiter mit 17.05.; QC e09/e10 ok
 - 24.12. 19:26 Hauptreihe EINGEPLANT bis 20.05. → weiter mit 21.05.; QC e11 ok
 - 24.12. 19:34 Hauptreihe EINGEPLANT bis 24.05. → weiter mit 25.05.
+- 24.12. 19:42 Hauptreihe EINGEPLANT bis 28.05. → weiter mit 29.05.
+- 24.12. 19:51 Hauptreihe EINGEPLANT bis 01.06. → weiter mit 02.06.; QC e12 ok
