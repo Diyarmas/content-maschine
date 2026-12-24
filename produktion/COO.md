@@ -1287,3 +1287,4 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 24.12. 18:50 PRÜFUNG 16.03.–30.04.: 230 Posts, nur gewollte Abweichung Yeti. Amazon-Links zusätzlich aus 4 DE- und 15 ES-Split-Brain-Posts (17.02.–31.03.) entfernt.
 - 24.12. 18:55 Hauptreihe EINGEPLANT bis 04.05. → weiter mit 05.05.
 - 24.12. 19:03 Hauptreihe EINGEPLANT bis 08.05. → weiter mit 09.05.
+- 24.12. 19:17 Hauptreihe EINGEPLANT bis 16.05. → weiter mit 17.05.; QC e09/e10 ok
