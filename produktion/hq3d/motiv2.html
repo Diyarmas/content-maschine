@@ -9,14 +9,14 @@ esel2:x=>{// Esel im Halbprofil am Zaun vor roter Scheune, Heuhalm im Maul
  pa(x,x=>{x.moveTo(0,640);x.quadraticCurveTo(260,540,560,630);x.quadraticCurveTo(820,560,1024,620);x.lineTo(1024,1024);x.lineTo(0,1024);},'#5fbf4a');
  pa(x,x=>{x.moveTo(20,640);x.lineTo(20,390);x.lineTo(190,270);x.lineTo(360,390);x.lineTo(360,640);},'#d23b34',10,'#7a1c1c');pa(x,x=>{x.moveTo(-10,402);x.lineTo(190,250);x.lineTo(390,402);},null,26,'#f6f1e6');x.fillStyle='#8f2320';x.fillRect(120,470,140,170);pa(x,x=>{x.rect(120,470,140,170);x.moveTo(120,470);x.lineTo(260,640);x.moveTo(260,470);x.lineTo(120,640);},null,12,'#f6f1e6');
  // Hals, Koerper
- x.save();x.translate(1024,800);x.scale(.88,.88);x.translate(-1024,-800);
- pa(x,x=>{x.moveTo(1024,560);x.quadraticCurveTo(860,470,760,330);x.lineTo(470,560);x.quadraticCurveTo(560,760,520,1024);x.lineTo(1024,1024);},lg(x,500,400,1024,900,'#a8745a','#7a4c3c'),12);
+ x.save();x.translate(1024,840);x.scale(.80,.80);x.translate(-1024,-840);
+ pa(x,x=>{x.moveTo(1024,560);x.quadraticCurveTo(860,470,760,330);x.lineTo(470,560);x.quadraticCurveTo(560,760,520,1024);x.lineTo(1024,1024);},lg(x,500,400,1024,900,'#a3a0ad','#726f80'),12);
  // Stehmaehne
  for(let i=0;i<9;i++)pa(x,x=>{const u=i/8,a=700+u*300,b=250+u*290;x.moveTo(a-34,b+30);x.lineTo(a+58,b-46);x.lineTo(a+46,b+58);x.closePath();},'#3a2430',8);
  // hinteres Ohr
- x.save();x.translate(640,240);x.rotate(.62);el(x,0,-150,52,165,'#8a5a48',12);el(x,2,-140,26,122,'#5e3a38');x.restore();
+ x.save();x.translate(640,240);x.rotate(.62);el(x,0,-185,56,205,'#85828f',12);el(x,2,-175,28,158,'#4b4858');x.restore();
  // Kopf (schaut nach links unten)
- pa(x,x=>{x.moveTo(700,230);x.bezierCurveTo(600,150,470,180,420,290);x.bezierCurveTo(370,400,270,500,215,585);x.bezierCurveTo(150,690,240,800,370,775);x.bezierCurveTo(480,755,540,690,620,640);x.bezierCurveTo(760,550,800,330,700,230);x.closePath();},rg(x,540,440,420,'#cf9a78','#a8745a','#865441'),12);
+ pa(x,x=>{x.moveTo(700,230);x.bezierCurveTo(600,150,470,180,420,290);x.bezierCurveTo(370,400,270,500,215,585);x.bezierCurveTo(150,690,240,800,370,775);x.bezierCurveTo(480,755,540,690,620,640);x.bezierCurveTo(760,550,800,330,700,230);x.closePath();},rg(x,540,440,420,'#cfccd6','#a3a0ad','#7d7a8c'),12);
  // Maul hell
  pa(x,x=>{x.moveTo(300,470);x.bezierCurveTo(230,540,165,620,190,700);x.bezierCurveTo(215,790,330,800,410,765);x.bezierCurveTo(490,730,470,610,410,555);x.bezierCurveTo(370,515,330,490,300,470);x.closePath();},rg(x,300,640,190,'#fff6e6','#f2dfc6','#d9bd9c'),12);
  el(x,248,610,17,26,'#4a2c2c',0,.5);el(x,320,590,15,22,'#4a2c2c',0,.5);
@@ -24,10 +24,10 @@ esel2:x=>{// Esel im Halbprofil am Zaun vor roter Scheune, Heuhalm im Maul
  // Heuhalm
  pa(x,x=>{x.moveTo(250,716);x.quadraticCurveTo(140,740,70,680);},null,20,'#1b1a2e');pa(x,x=>{x.moveTo(250,716);x.quadraticCurveTo(140,740,70,680);},null,10,'#ffd23f');for(const [a,b] of[[78,664],[104,690],[56,694]])el(x,a,b,26,12,'#ffd23f',7,.7);
  // Auge
- el(x,520,390,60,68,'#fff',11);el(x,502,402,32,40,'#2a1a16');el(x,492,386,12,14,'#fff');pa(x,x=>{x.moveTo(455,352);x.quadraticCurveTo(515,290,590,352);x.quadraticCurveTo(520,330,455,352);},'#8a5a48',10);pa(x,x=>{x.moveTo(470,290);x.lineTo(570,268);},null,20,'#3a2430');
+ el(x,520,390,60,68,'#fff',11);el(x,502,402,32,40,'#2a1a16');el(x,492,386,12,14,'#fff');pa(x,x=>{x.moveTo(455,352);x.quadraticCurveTo(515,290,590,352);x.quadraticCurveTo(520,330,455,352);},'#85828f',10);pa(x,x=>{x.moveTo(470,290);x.lineTo(570,268);},null,20,'#3a2430');
  el(x,470,530,40,26,'rgba(255,110,100,.35)',0,.6);
  // vorderes Ohr + Schopf
- x.save();x.translate(560,215);x.rotate(-.38);el(x,0,-140,58,165,lg(x,-50,0,60,0,'#c08a6c','#8a5a48'),12);el(x,-4,-128,30,120,'#ffb7a8');x.restore();for(const [a,r] of[[-.7,1],[-.2,1.15],[.35,.95]])pa(x,x=>{x.moveTo(610,215);x.quadraticCurveTo(600+a*90-20,150,600+a*120,235+r*70);x.quadraticCurveTo(630+a*60,240,650,215);x.closePath();},'#3a2430',8);
+ x.save();x.translate(560,215);x.rotate(-.38);el(x,0,-178,62,208,lg(x,-50,0,60,0,'#bdbac6','#85828f'),12);el(x,-4,-166,33,160,'#ffb7a8');x.restore();for(const [a,r] of[[-.7,1],[-.2,1.15],[.35,.95]])pa(x,x=>{x.moveTo(610,215);x.quadraticCurveTo(600+a*90-20,150,600+a*120,235+r*70);x.quadraticCurveTo(630+a*60,240,650,215);x.closePath();},'#3a2430',8);
  // Halstuch, Zaun
  pa(x,x=>{x.moveTo(520,735);x.quadraticCurveTo(740,720,905,520);x.lineTo(960,590);x.quadraticCurveTo(800,830,545,835);x.closePath();},'#ffb52e',11);for(let i=0;i<5;i++)el(x,600+i*72,775-i*i*11-i*8,13,13,'#fff');
  x.restore();for(const b of[850,950]){pa(x,x=>x.roundRect(-20,b,1070,58,12),'#c98a4a',10,'#6b3d17');}for(const a of[60,420,800])pa(x,x=>x.roundRect(a,800,72,240,16),'#dba05e',10,'#6b3d17');},

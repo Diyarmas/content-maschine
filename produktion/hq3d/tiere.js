@@ -1,6 +1,6 @@
 // 30 Motive fuer Vorlage 18. ear: long rund spitz quer schlapp gross keine | nose: gross klein schnabel ruessel | x: Extras | bg: Hintergrundart | pr: Vordergrund
 export const Z={
-esel2:{c:'#a8745a',b:'#3a8ad0'},
+esel2:{c:'#a3a0ad',b:'#3a8ad0'},
 esel:{c:'#8c8178',mz:'#d8cbb9',d:'#4a423d',in:'#e8a9a2',b:'#86a83a',b2:'#a9c94f',fl:'#ffd21f',ear:'long',nose:'gross',x:['pony'],bg:'bogen',pr:'blume'},
 fuchs:{c:'#e8742a',mz:'#fff1dc',d:'#5a2a18',in:'#4a2a20',b:'#3f8f8a',b2:'#63b7a6',fl:'#ff6fa3',ear:'spitz',nose:'klein',x:['backen'],bg:'baum',pr:'pilz'},
 kuh:{c:'#f4efe8',mz:'#f2b3a8',d:'#2c2a32',in:'#f0a9a0',b:'#4f9fd8',b2:'#7cc76a',fl:'#ff5a4d',ear:'quer',nose:'gross',x:['hoerner','kuhfleck','pony'],bg:'sonne',pr:'blume'},
