@@ -19,6 +19,12 @@ const MX=V.mx>500?1012:68;const BG=layer(x=>{const R=rnd(V.s);let q=x.createLine
 const R=rnd(V.s*13+7),HA=['#3a2418','#1f1a22','#c98a3a','#7a2f1c','#e6c06a','#5a3a28','#8c8f9c','#d8602a','#4a2a5a','#2a3a5a'],SKN=['#f3c69f','#e2a878','#9a6238','#f7d5b8','#c48a5a','#6e4528'],SH=['#e0525a','#3f8fd8','#4fb06a','#f0a83a','#8a62d0','#e07ab0','#4a5a80','#3fb0a8'];
 const PP=[...Array(100)].map((_,i)=>({h:HA[R()*10|0],s:SKN[R()*6|0],t:SH[R()*8|0],f:R()*5|0,b:R()<.16,g:R()<.2,tilt:(R()-.5)*.12,c:['#fff2c8','#ffe9b0','#fff7dc'][R()*3|0]}));const zi=ZR*10+ZC;Object.assign(PP[zi],{h:V.h,b:false,g:false,f:3});for(const j of V.k==='buch'?[]:[])0;
 const fig=(x,p,z,on)=>{// Mitte Fenster 0,0; Fenster 62x90
+ if(z&&V.neu){// eigene Silhouette: sitzt im Profil im Ohrensessel, Dutt, Buch hochkant in einer Hand
+  const w=4.5,Q=(f,c,l=w)=>{x.beginPath();f(x);if(c){x.fillStyle=c;x.fill();}if(l){x.lineWidth=l;x.strokeStyle=N;x.lineJoin=x.lineCap='round';x.stroke();}};
+  Q(x=>{x.moveTo(31,48);x.lineTo(31,-14);x.quadraticCurveTo(20,-24,14,-12);x.lineTo(10,48);},'#3f7fa8');Q(x=>{x.moveTo(-14,48);x.quadraticCurveTo(-14,16,6,14);x.quadraticCurveTo(22,18,22,48);},'#58b06a');
+  el(x,17,-22,9,9,p.h,N,w);el(x,3,-8,17,19,p.s,N,w);Q(x=>{x.moveTo(-13,-6);x.lineTo(-19,0);x.lineTo(-12,3);},p.s);Q(x=>{x.moveTo(-12,-16);x.quadraticCurveTo(-4,-32,10,-27);x.quadraticCurveTo(25,-20,20,4);x.quadraticCurveTo(10,0,8,-12);x.quadraticCurveTo(-2,-14,-12,-16);x.closePath();},p.h);el(x,-6,-5,2.5,on?1.6:3.2,N,null,0);
+  if(on){Q(x=>{x.moveTo(-26,2);x.lineTo(-11,9);x.lineTo(-11,38);x.lineTo(-26,31);x.closePath();},'#fff8e6',4);Q(x=>{x.moveTo(-11,9);x.lineTo(3,4);x.lineTo(3,33);x.lineTo(-11,38);x.closePath();},'#d8443c',4);Q(x=>{x.moveTo(-23,11);x.lineTo(-15,15);x.moveTo(-23,18);x.lineTo(-15,22);x.moveTo(-23,25);x.lineTo(-15,29);},null,2.2);el(x,4,26,6.5,6,p.s,N,3.5);}
+  return;}
  x.lineJoin=x.lineCap='round';const lw=4.5;rr(x,-24,20,48,34,12,p.t,N,lw);
  if(p.f===3){rr(x,-23,-26,46,54,18,p.h,N,lw);}if(p.f===4){el(x,0,-33,13,11,p.h,N,lw);}
  el(x,0,-4,19,22,p.s,N,lw);x.beginPath();if(p.f===1){x.arc(0,-8,20,3.0,6.4);}else{x.moveTo(-20,-4);x.quadraticCurveTo(-23,-32,0,-31);x.quadraticCurveTo(23,-32,20,-4);x.quadraticCurveTo(12,-16,0,-15);x.quadraticCurveTo(-12,-16,-20,-4);}x.closePath();x.fillStyle=p.h;x.fill();x.lineWidth=lw;x.strokeStyle=N;x.stroke();

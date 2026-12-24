@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><body><script type="module">
+// Vorlage 28: frueh einfaedeln gegen Reissverschluss, Split-Screen, eigene Simulation (stau_sim.js), Strasse als Schlange. ?l=
+import {g,U,layer,go,rr,el,tx,cl,eo,eio,bk,rnd,shade,N,Y} from '/nachbau/nb.js';import {l} from '/nachbau/t.js';import {sim,N_AUTO} from '/nachbau/stau_sim.js';
+const P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)];
+const TX={h:P(['FRÜH EINFÄDELN','ODER ERST AM ENDE?'],['MERGE EARLY OR','AT THE LAST SECOND?'],['¿TE CAMBIAS PRONTO','O AL FINAL?'],['MUDAS CEDO OU','SÓ NO FIM?'],['TU TE RABATS TÔT','OU AU DERNIER MOMENT ?']),a:P('ALLE FRÜH','ALL EARLY','TODOS PRONTO','TODOS CEDO','TOUS TÔT'),b:P('REISSVERSCHLUSS','ZIPPER MERGE','CREMALLERA','FECHO-ÉCLAIR','FERMETURE ÉCLAIR'),s:P('SIMULATION: 302 gleiche Autos, 40× schneller','SIMULATION: the same 302 cars, 40× speed','SIMULACIÓN: los mismos 302 autos, 40× más rápido','SIMULAÇÃO: os mesmos 302 carros, 40× mais rápido','SIMULATION : les mêmes 302 voitures, 40× plus vite'),w:P('Ø Wartezeit','Avg. wait','Espera media','Espera média','Attente moyenne'),q:P('Längste Schlange','Longest queue','Cola más larga','Fila mais longa','Plus longue file'),x:P('ABFAHRT','EXIT','SALIDA','SAÍDA','SORTIE'),z:P('ZU!','BLOCKED!','¡TAPADA!','TAPADA!','BLOQUÉE !'),f:P('FREI','FREE','LIBRE','LIVRE','LIBRE'),e:P(['UND WIE','FÄDELST DU EIN?'],['SO HOW DO','YOU MERGE?'],['¿Y TÚ, CÓMO','TE INCORPORAS?'],['E TU, COMO','ENTRAS NA FILA?'],['ET TOI, TU TE','RABATS COMMENT ?']),n:P('Ergebnis dieser Simulation, kein allgemeiner Messwert','Result of this simulation, not a general measurement','Resultado de esta simulación, no una medida general','Resultado desta simulação, não uma medida geral','Résultat de cette simulation, pas une mesure générale')};
+// Weg: 5 Bahnen, Start oben links, Kegel unten rechts, Abfahrt unten Mitte (Pixel relativ zum Feld)
+const PX=[56,162,268,374,480],R=53,Y0=560,Y1=1440;const seg=[];{let s=0;for(let i=0;i<5;i++){const dn=i%2===0,len=(i===0||i===4)?Y1-Y0+(i===0?40:-60):Y1-Y0;seg.push({s,len,t:'l',x:PX[i],y:dn?(i===0?Y0-40:Y0):Y1,d:dn?1:-1});s+=len;if(i<4){seg.push({s,len:Math.PI*R,t:'b',cx:PX[i]+R,cy:dn?Y1:Y0,d:dn?1:-1});s+=Math.PI*R;}}seg.L=s;}
+const GP=seg.L,XP=seg[5].s-0,M=1650/GP,mPx=GP/1650;// XP: Beginn der Kurve unter Bahn 3 (Abfahrt geradeaus)
+const at=(p,o)=>{// p Pixel entlang, o seitlicher Versatz (rechts +) -> x,y,winkel
+ if(p>=GP){const S=seg[8];return [S.x-o,S.y+(p-S.s),Math.PI/2];}for(let i=seg.length-1;i>=0;i--){const S=seg[i];if(p<S.s)continue;const u=p-S.s;if(S.t==='l')return S.d>0?[S.x-o,S.y+u,Math.PI/2]:[S.x+o,S.y-u,-Math.PI/2];const a=u/R;return S.d>0?[S.cx-(R+o)*Math.cos(a),S.cy+(R+o)*Math.sin(a),Math.PI/2-a]:[S.cx-(R-o)*Math.cos(a),S.cy-(R-o)*Math.sin(a),-Math.PI/2+a];}return [PX[0]-o,Y0-40+p,Math.PI/2];};
+const L=1650,X=XP/mPx;const SI=['frueh','spaet'].map(m=>sim(m,{L,X,takt:1.9,H:3.8,END:602}));const LO=[SI[0].maxQ,SI[1].maxQ].map(v=>Math.round(v/10)*10);window.LOES={schlange:LO,wartezeit:SI.map(s=>+s.warte.toFixed(1)),durch:SI.map(s=>s.durch),abfahrt:Math.round(X),blockiert:SI.map(s=>Math.round(s.blockT))};
+const LW=11;// halbe Spurversatz
+const path=(x,a,b,o,w,c,ds)=>{x.beginPath();for(let p=a;p<=b;p+=6)x.lineTo(...at(p,o).slice(0,2));x.lineWidth=w;x.strokeStyle=c;x.lineCap='butt';x.lineJoin='round';x.setLineDash(ds||[]);x.stroke();x.setLineDash([]);};
+const FELD=side=>layer(x=>{const q=x.createLinearGradient(0,480,0,1600);q.addColorStop(0,side?'#4fb58a':'#e2b45c');q.addColorStop(1,side?'#2f8a70':'#c98c3f');x.fillStyle=q;x.fillRect(0,0,540,1920);const Rr=rnd(side?5:11);for(let i=0;i<90;i++){x.fillStyle=`rgba(255,255,255,${Rr()*.10})`;x.beginPath();x.arc(Rr()*540,Rr()*1920,6+Rr()*22,0,7);x.fill();}
+ // Abfahrt
+ const [ex,ey]=at(XP,LW);for(const [w,c] of[[34,N],[24,'#5a5f86']]){x.beginPath();x.moveTo(ex,ey-10);x.lineTo(ex,1640);x.lineWidth=w;x.strokeStyle=c;x.stroke();}
+ path(x,-30,GP+260,0,62,N);path(x,-30,GP+260,0,50,'#5a5f86');path(x,0,GP-40,0,3,'rgba(255,255,255,.75)',[16,14]);for(const o of[-23,23])path(x,-30,GP+260,o,2.5,'rgba(255,255,255,.55)');
+ x.fillStyle='#5a5f86';x.fillRect(ex-11,ey-8,22,26);
+ // gesperrte Spur + Kegel
+ const bx=PX[4];x.fillStyle='#8a5a2c';x.fillRect(bx+1,Y1-60,22,300);for(let i=0;i<9;i++){x.strokeStyle='#ffb52e';x.lineWidth=5;x.beginPath();x.moveTo(bx+3,Y1-50+i*32);x.lineTo(bx+21,Y1-66+i*32);x.stroke();}
+ for(let i=0;i<8;i++){const u=i<4?i/4:1,X=bx+23-22*u,y=Y1-104+i*(i<4?13:0)+(i>=4?52+(i-4)*36:0);x.beginPath();x.moveTo(X-7,y+7);x.lineTo(X,y-11);x.lineTo(X+7,y+7);x.closePath();x.fillStyle='#ff6a1f';x.fill();x.lineWidth=3;x.strokeStyle=N;x.stroke();x.fillStyle='#fff';x.fillRect(X-3.5,y-3,7,4);}
+ for(const [a,b,r] of side?[[109,700,15],[109,1180,17],[215,900,15],[321,760,16],[321,1240,14],[427,980,17],[215,1290,13]]:[[109,820,16],[215,680,14],[215,1100,17],[321,940,15],[427,740,14],[427,1220,16],[109,1290,13]]){el(x,a+3,b+5,r+2,r+2,'rgba(0,0,40,.2)',null,0);el(x,a,b,r,r,side?'#2f9a5a':'#8aa83a',N,4);el(x,a-4,b-5,r*.4,r*.35,'rgba(255,255,255,.35)',null,0);}
+});const BG=[0,1].map(FELD);
+const COL=['#ff5d6c','#ffd23f','#ffffff','#5ec8f2','#b388eb','#ff9d3d','#7be495','#ff8fd0'];const spr=(c,ab)=>layer(x=>{x.translate(20,14);rr(x,-10,-6.5,20,13,5,c,N,3);rr(x,-3.5,-4.6,7,9.2,2.5,'#26305c',null,0);x.fillStyle='#fff6b0';x.fillRect(7.6,-4.8,2.4,2.6);x.fillRect(7.6,2.2,2.4,2.6);if(ab){x.beginPath();x.moveTo(-8,-3);x.lineTo(-4.2,0);x.lineTo(-8,3);x.fillStyle=N;x.fill();}},40,28);
+const SP=COL.map(c=>spr(c)),SA=spr('#3df07a',1);
+const drawCars=(w,T)=>{const S=SI[w],k=Math.min(S.F.length-2,T/.2),i=Math.floor(k),u=k-i,A=S.F[i],B=S.F[i+1];for(let c=0;c<N_AUTO;c++){let a=A[c*2],b=B[c*2];if(a===-1)continue;const C=S.cars[c];if(a<=-2||b<=-2){const d=b<=-2?-2-b:0;const y=at(XP,LW)[1]+d*mPx*.55;if(y>1640)continue;const [ex]=at(XP,LW);g.save();g.translate(ex,y);g.rotate(Math.PI/2);g.drawImage(SA,-20,-14);g.restore();continue;}
+  const x=(a+(b-a)*u)*mPx;if(x>GP+230)continue;let o=LW;const l0=C.lane0;if(w===0){if(l0===1)o=LW-2*LW*(1-eio((x-(C.i%5)*40)/420));}else if(l0===1)o=x<GP-90?-LW:-LW+2*LW*eio((x-GP+90)/75);const [X,Yy,an]=at(Math.max(0,x),o);g.save();g.translate(X,Yy);g.rotate(an);g.drawImage(C.ab?SA:SP[(c*5)%8],-20,-14);g.restore();}};
+const mm=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');const km=m=>m>=1000?(m/1000).toFixed(1).replace('.',l==='en'?'.':',')+' km':Math.round(m/10)*10+' m';
+const TE=15,DUR=19;
+go(DUR,'stau',[.6,4,8,11,14.5,16,18.4],t=>{const T=Math.min(600,18+t/TE*582);
+ for(const w of[0,1]){g.save();g.translate(w*540,0);g.beginPath();g.rect(0,0,540,1920);g.clip();g.drawImage(BG[w],0,0);
+  const st=SI[w].stat[Math.min(SI[w].stat.length-1,Math.round(T/.2))];
+  // Stauband
+  if(st.q>40){path(g,GP-st.q*mPx,GP-30,0,74,'rgba(255,40,60,.30)');}
+  drawCars(w,T);
+  const bl=st.f>0,[ex]=at(XP,LW);const pu=bl?1+.06*Math.sin(t*12):1;U.pill(TX.x+': '+(bl?TX.z:TX.f),270,1655,34,pu,bl?'#ff4d5e':'#35d07a',bl?'#fff':N);
+  // Werte
+  g.fillStyle='rgba(12,14,48,.88)';g.beginPath();g.roundRect(14,1702,512,196,28);g.fill();const ty=[1750,1845];[[TX.w,mm(st.w),'#fff'],[TX.q,km(st.m),w?'#7dffb0':'#ff8a94']].forEach(([a,b,c],i)=>{tx(g,a,34,ty[i],U.fit(a,32,240),'rgba(255,255,255,.8)',0,'left');tx(g,b,506,ty[i],62,c,0,'right');});
+  g.restore();}
+ g.fillStyle=N;g.fillRect(534,430,12,1490);
+ const q=g.createLinearGradient(0,0,0,440);q.addColorStop(0,'#1d2360');q.addColorStop(1,'#141846');g.fillStyle=q;g.fillRect(0,0,1080,430);g.fillStyle=N;g.fillRect(0,424,1080,10);
+ t<TE?U.title(TX.h,(t+.3)/.3,150,104,1010):U.title(TX.e,(t-TE)/.3,150,116,1010);U.pill(t<TE?TX.s:TX.n,540,288,34,1,'#fff');U.pill(TX.a,270,378,46,1,'#ff8a94');U.pill(TX.b,810,378,U.fit(TX.b,46,420),1,'#7dffb0');
+ if(t>TE){const a=bk((t-TE-.3)/.35);for(const w of[0,1]){if(a<=0)continue;g.save();g.translate(270+w*540,1010);g.scale(a,a);rr(g,-232,-190,464,380,46,'rgba(12,14,48,.94)',w?'#7dffb0':'#ff8a94',9);tx(g,TX.q,0,-132,38,'#fff');tx(g,km(SI[w].stat[3000].m),0,-46,108,w?'#7dffb0':'#ff8a94');tx(g,TX.w,0,54,38,'#fff');tx(g,mm(SI[w].stat[3000].w),0,130,84,Y);g.restore();}}
+ U.bar(t/DUR);});
+</script></body></html>
