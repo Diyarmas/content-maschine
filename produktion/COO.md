@@ -1312,3 +1312,6 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 24.12. 22:33 Split-Brain-Umbau DE+ES komplett (64 Posts): alle 8 Tage, keine Amazon-Links mehr bis 01.04.; "Nur 5 %" aus Texten vom 27.12. entfernt. RT/PT/FR Split-Brain-Dichte noch prüfen.
 - 24.12. 22:47 MARKENZEICHEN eingebaut: r2/r3.mjs legen es bei jedem neuen Render automatisch auf (marke.mjs, Positionen marke_pos.json, PNGs marke/). Alte fertige: `stempel.sh <liste>` → marke.tsv; dann `python3 marke_sha.py && node posts27.mjs`. Listen st1/st2.txt = Plan ab 14.07. (87). Bereits eingeplante 16.02.–13.07. + Welle 1 danach per updateScheduledPost tauschen.
 - pixel-Videos: im BILD steht teils "Nur 1 % …" (unbelegt) → bei neuem Render Titel ändern.
+- 24.12. 23:05 Split-Brain RT entzerrt (17 Posts). PT/FR: python3 /home/claude/hq/sb5.py PT|FR
+- 24.12. 23:12 Split-Brain PT entzerrt (17). pixel alle 20 neu ohne '1 %' + mit Markenzeichen
+- 24.12. 23:18 Split-Brain FR entzerrt (17) → alle 5 Marken fertig (115 Posts umgestellt). Freie Slots im Feb/März später mit Videos MIT Markenzeichen füllen. QC pixel e21/e22 ok.
