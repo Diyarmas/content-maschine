@@ -1269,3 +1269,6 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 24.12. 16:05 EINGEPLANT zusätzlich 23.–24.03. → weiter mit 25.03. pixel candy (n=1).
 - 24.12. 16:12 KORRIGIERT: Murmel-Videos mit ungerader Variantenlänge (katze_n, loewe, panda, o_pirat …) enden bei 8.192, die anderen bei 16.384. Texte vom 26.12. (alle 5) und 11.03. (alle 5) auf 8.192 geändert; texte27.mjs rechnet das jetzt selbst. flaeche schwarzweiss wird nicht eingeplant (Titel missverständlich).
 - 24.12. 16:17 EINGEPLANT zusätzlich 25.–27.03. → weiter mit 28.03. schnitt hase (n=0; ab 28.03. Sommerzeit +02:00).
+- 24.12. 16:30 EINGEPLANT zusätzlich 28.–30.03. → weiter mit 31.03. farbe beere (n=0).
+- 24.12. 16:40 ZUSATZREIHE „Wähle deinen …“ abends (posts27/pick_<Tag>_<Sprache>.json; 18.02. loewe, 24.02. hai, 02.03. panda, 08.03. dino, 14.03. krake, 20.03. koala, 26.03. alien). EINGEPLANT: 18.02. + 24.02. → weiter mit 02.03. panda.
+- plan27.json reicht jetzt bis 19.07.2027 (ab 31.03. alle 5 Tage „Wähle deinen …“). Hauptreihe weiter mit 31.03. pick fuchs.

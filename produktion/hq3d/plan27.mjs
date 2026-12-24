@@ -1,6 +1,7 @@
 // baut plan27.json: je Tag eine Variante für alle fünf Marken (17-Uhr-Reihe bzw. Hauptzeit), Formate mit Abstand
 import fs from 'fs';import {text} from './texte27.mjs';
 const V=fs.readFileSync('fabrik.tsv','utf8').trim().split('\n').map(z=>z.split('\t')).filter(r=>!['dj','raum','stau2'].includes(r[0])&&r[1]!=='x'&&r[1]!=='original'&&!(r[0]==='murmel'&&['katze','gorilla','katze_n','gorilla2'].includes(r[1]))&&!(r[0]==='schnitt'&&r[1]==='esel2')&&!(r[0]==='haus'&&r[1]==='buch_n')&&!(r[0]==='flaeche'&&r[1]==='schwarzweiss'));
+for(const [h,vs] of [['be21e0b45af4120d7115860123c441e7e664b96d',['elefant','kaktus','papagei']],['3e14215b46e6d3d94b4259aaa1571f0d81952016',['cupcake','ninja']]])for(const v of vs)V.push(['pick',v,h,'']);
 // neueste Zeile je Variante zählt
 const M=new Map();for(const r of V)M.set(r[0]+' '+r[1],r);
 const old=fs.existsSync('plan27.json')?JSON.parse(fs.readFileSync('plan27.json')):[];const used=new Set(old.map(p=>p.f+' '+p.v));
@@ -12,7 +13,7 @@ let d=new Date((old.length?old.at(-1).d:'2027-02-15')+'T12:00:00Z');const GAP=4;
 const cnt={};for(const p of old)cnt[p.f]=(cnt[p.f]||0)+1;
 const max=+(process.argv[2]||60);
 for(let n=0;n<max;n++){d=new Date(+d+864e5);const D=d.toISOString().slice(0,10);
- const c=Object.keys(Q).filter(f=>Q[f].length&&(!last[f]||(new Date(D)-new Date(last[f]))/864e5>=GAP));if(!c.length){console.log('Pause',D);break;}
- c.sort((x,y)=>Q[y].length/(1)-Q[x].length||0);const f=c[0],r=Q[f].shift();last[f]=D;cnt[f]=(cnt[f]||0);out.push({d:D,f,v:r[1],sha:r[2],n:cnt[f]++});}
+ const c=Object.keys(Q).filter(f=>Q[f].length&&(!last[f]||(new Date(D)-new Date(last[f]))/864e5>=(f==='pick'?5:GAP)));if(!c.length){console.log('Pause',D);break;}
+ c.sort((x,y)=>Q[y].length-Q[x].length||0);const f=c.includes('pick')?'pick':c.includes('robo')?'robo':c[0],r=Q[f].shift();last[f]=D;cnt[f]=(cnt[f]||0);out.push({d:D,f,v:r[1],sha:r[2],n:cnt[f]++});}
 fs.writeFileSync('plan27.json',JSON.stringify(out,null,0));
 console.log(out.length,out.map(p=>p.d.slice(5)+' '+p.f+' '+p.v).join(', '));console.log('Rest',Object.entries(Q).map(([k,a])=>k+':'+a.length).join(' '));
