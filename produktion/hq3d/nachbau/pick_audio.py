@@ -9,7 +9,7 @@ MU={'hase':(147,175,220,262),'geist':(139,165,196,233),'hamster':(196,247,294,33
 for l in sys.argv[2:] or C:
     setlang(l);V={k:lev(trim(load(n))) for k,n in zip(K,C[l].split())};cd=load('countdown_3_2_1');e=env(cd);on=np.where(e>e.max()*.07)[0];seg=[s for s in np.split(on,np.where(np.diff(on)>14)[0]+1) if len(s)>7][:3];assert len(seg)==3
     for v in (MU if sys.argv[1]=='alle' else sys.argv[1].split(',')):
-        N=int(60*SR);vo=np.zeros(N);fx=np.zeros(N);q=MU[v]
+        N=int(60*SR);vo=np.zeros(N);fx=np.zeros(N);q=MU.get(v) or [(147,175,220,262),(196,247,294,330),(165,208,247,330),(175,220,262,349),(131,165,196,262),(220,277,330,440)][sum(map(ord,v))%6]
         def add(b,x,t,g=1.): i=int(t*SR);b[i:i+len(x)]+=x*g;return t+len(x)/SR
         T={'m':1.35};t=add(vo,V['merk'],1.4);T['c0']=round(max(t+.55,4.5),2);add(vo,V['aug'],T['c0']+.05)
         for i in range(2): add(fx,whoosh(.6,900),T['c0']+i*.9,.4)
