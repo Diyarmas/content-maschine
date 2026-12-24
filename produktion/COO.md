@@ -1258,3 +1258,5 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 24.12. 15:25 PLAN 2027: hq3d/plan27.mjs (Tagesplan ab 16.02., 1 Variante/Tag für alle 5 Marken um 17:00, PT 17:30) → plan27.json (124 Tage bis 19.06.; ohne dj, raum, Saison-Videos) ; texte27.mjs (Texte/Titel/Kommentar in 5 Sprachen, 137–185 Zeichen); posts27.mjs schreibt fertige info-JSON nach posts27/<Tag>_<Sprache>.json → 1:1 in createScheduledPost übernehmen. plan27.mjs erneut ausführen hängt neue fertige Varianten hinten an. EINGEPLANT: 16.02.–19.02. (alle 5) → weiter mit 20.02. schnitt baer. Danach per getScheduledPosts prüfen.
 - raum (Wohnzimmer) wird nicht mehr gerendert/eingeplant (Diyar: sah immer gleich aus). Warteschlange jetzt fabrik_22.txt.
 - Kommentarrunde 14:40–15:20: ES 28, KZ 38, RT 9, FR 1, PT 2. „Loading, please wait“ im Seitentext ist normal (unsichtbar); bei wenigen Kommentaren direkt in der Liste anklicken, __loadU bleibt dann hängen.
+- 24.12. 15:30 EINGEPLANT: 16.02.–01.03.2027 (alle 5 Marken, 70 Posts) → weiter mit 02.03. pixel eis (posts27/2027-03-02_*.json).
+- 24.12. 15:32 EINGEPLANT zusätzlich 02.–04.03. → weiter mit 05.03. flaeche goldsilber.
