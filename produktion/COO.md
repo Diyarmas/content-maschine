@@ -1300,3 +1300,6 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 24.12. 21:07 KOMMENTARRUNDE FERTIG (20:30–21:06): KZ 71 (IG-Nachzügler Fisch), ES 18 (Perlen/Flaggen/Sevilla), RT 12 (Fisch, Kreis, Lampe, Eisbär), PT/FR nichts Neues. Offen: @AhmetCag 19 + EMOJI (Thread nicht zu öffnen), aria_joel2018 leer. Nächste ~23:45. Hinweis: Postfach lädt nur, wenn Tab per Screenshot angestoßen wird
 - 24.12. 21:13 Hauptreihe EINGEPLANT bis 27.06. → weiter mit 28.06.; Renderlinie erneut nach Umgebungsende gestartet (endet, sobald eine Antwort abgeschlossen wird → lange am Stück arbeiten)
 - 24.12. 21:20 Hauptreihe EINGEPLANT bis 01.07. → weiter mit 02.07.
+- 24.12. 21:30 Hauptreihe EINGEPLANT bis 05.07. → weiter mit 06.07.; QC e18 ok
+- 24.12. 21:37 Hauptreihe EINGEPLANT bis 09.07. → weiter mit 10.07.; QC e19 ok
+- 24.12. 21:45 Hauptreihe EINGEPLANT bis 13.07. → weiter mit 14.07.; Plan27 verlängert bis 08.10.2027 (235 Tage)
