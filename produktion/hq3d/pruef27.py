@@ -15,7 +15,7 @@ for f in sys.argv[1:]:
         seen.add(k)
         if q['publicationDate']['dateTime']!=d:print('ZEIT',k,d)
         for a,c in((p['text'],q['text']),(p['firstCommentText'],q['firstCommentText']),(p['youtubeData']['title'],q['youtubeData']['title']),(p['tiktokData']['title'],q['tiktokData']['title'])):
-            if a!=c:print('ANDERS',k,repr(a),repr(c))
+            if a.replace('\u202f',' ')!=c.replace('\u202f',' '):print('ANDERS',k,repr(a),repr(c))
         if not(p['instagramData']['isAiGenerated'] and p['youtubeData']['isAiGeneratedContent'] and p['tiktokData']['isAigc'] and len(p['providers'])==4):print('KENNZEICHEN',k)
         jobs.append((k,p['media'][0],q['media'][0]))
 with cf.ThreadPoolExecutor(8) as ex:
