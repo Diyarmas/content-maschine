@@ -1283,3 +1283,4 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 24.12. 18:08 Hauptreihe EINGEPLANT bis 23.04. → weiter mit 24.04. pixel ritter (neuer Text ohne 1 %).
 - 24.12. 18:15 KOMMENTARRUNDE fertig: KZ 13, ES 12, RT 26 beantwortet; PT/FR nichts Neues. QC e06 ok.
 - 24.12. 18:25 Hauptreihe EINGEPLANT bis 26.04. → weiter mit 27.04. haus katze2. Text für robo maler/mond korrigiert (Zufall fährt 3× so schnell, nicht „gleiches Tempo“).
+- 24.12. 18:33 Hauptreihe EINGEPLANT bis 30.04. → weiter mit 01.05. schnitt loewe. Amazon-Links aus 11 deutschen Split-Brain-Posts (17.02.–15.03.) entfernt, Texte gekürzt.
