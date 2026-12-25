@@ -86,7 +86,7 @@ def bg():
             if t: 
                 for a in range(2 if Q.random()<.6 else 3): zweig(q,(ri+Vector((Q.uniform(-.75,.75),Q.uniform(-.35,.35),Q.uniform(0,.45)))).normalized(),l*Q.uniform(.62,.85),r*.78,t-1)
         zweig(Vector((x,y,z)),Vector((0,0,1)),.42*s,d*s,n)
-    ast(-2.35,.9,.0,'#ff4f7b',1.35,4,3);ast(2.45,.9,.0,'#ff8a2a',1.4,4,4);ast(-2.0,-1.0,-.05,'#ffd23f',.8,3,8);ast(1.55,2.2,.0,'#c257e8',1.1,4,12);ast(-1.35,2.6,.0,'#35d0a8',.95,3,15)
+    ast(-2.35,.9,.0,'#ff4f7b',1.35,4,3);ast(2.45,.9,.0,'#ff8a2a',1.4,4,4);ast(-2.0,-1.0,-.05,'#ffd23f' if not(NR and MODE!='bg') else '#5fd14f',.8,3,8);ast(1.55,2.2,.0,'#c257e8',1.1,4,12);ast(-1.35,2.6,.0,'#35d0a8',.95,3,15)
     def roehre(x,y,c,sd,s=1):
         Q=random.Random(sd);m=mat('roe'+c,c,.6,bump=.4,bs=18,sss=.1)
         for j in range(6): a=j*1.05;h=Q.uniform(.5,1.15)*s;dx,dy=.2*s*math.cos(a),.2*s*math.sin(a);lathe([(.09*s,0),(.115*s,h*.7),(.15*s,h),(.12*s,h+.02),(.085*s,h*.8),(0,h*.7)],x+dx,y+dy,0,m,28)
@@ -112,17 +112,22 @@ def bg():
     for i in range(38): x=RR.uniform(-3,3);y=RR.uniform(-2.5,2);s=RR.uniform(.03,.09);ball(x,y,.03,1,mat('st'+str(i%3),['#8d97a3','#c9bfae','#6f7d8c'][i%3],.8),(s*1.3,s,s*.7),(0,0,i),None,16)
 licht('AREA',-1.5,-3.5,9.5,700,'#eaffff',2.2,(0,1,0));licht('AREA',4,-5,4,170,'#ffe9d0',3,(0,0,.5));licht('AREA',-4.5,-3,3,110,'#a8e4ff',3,(0,0,.6))
 w=bpy.data.worlds.new('W');sc.world=w;w.use_nodes=True;b_=w.node_tree.nodes['Background'];b_.inputs[0].default_value=lin('#8fd8ee');b_.inputs[1].default_value=.55
-if MODE=='bg': bg()
+if MODE in('bg','rv','ra','rk'): bg()
 elif MODE=='fisch': fisch(NR)
 elif MODE=='tinte': fisch(0,True)
 else: krake()
 cd=bpy.data.cameras.new('C');co=bpy.data.objects.new('C',cd);sc.collection.objects.link(co);sc.camera=co;r=sc.render;cd.sensor_fit='HORIZONTAL';cd.clip_end=80
-if MODE=='bg': r.resolution_x,r.resolution_y=1080,1920;cd.sensor_width=36;cd.lens=60;co.location=(0,-10.6,2.7);co.rotation_euler=(Vector((0,0,3.35))-co.location).to_track_quat('-Z','Y').to_euler()
+if MODE in('bg','rv','ra'): r.resolution_x,r.resolution_y=1080,1920;cd.sensor_width=36;cd.lens=60;co.location=(0,-10.6,2.7);co.rotation_euler=(Vector((0,0,3.35))-co.location).to_track_quat('-Z','Y').to_euler()
+elif MODE=='rk': r.resolution_x=r.resolution_y=560;cd.sensor_width=36;cd.lens=70;co.location=(-1.9,-5.0,1.25);co.rotation_euler=(Vector((-1.98,-1.0,.5))-co.location).to_track_quat('-Z','Y').to_euler()
 else:
     WH={'fisch':(320,280),'tinte':(320,280),'krake':(1080,760)}[MODE];r.resolution_x,r.resolution_y=int(WH[0]*1.5),int(WH[1]*1.5);cd.type='ORTHO';cd.ortho_scale=WH[0]/200;el_=.12;co.location=(-.06 if MODE!='krake' else 0,-20*math.cos(el_),20*math.sin(el_)+(.05 if MODE!='krake' else .55));co.rotation_euler=(pi/2-el_,0,0)
-r.engine='CYCLES';r.film_transparent=MODE!='bg';cy=sc.cycles;cy.device='CPU';cy.samples=SMP;cy.use_adaptive_sampling=True;cy.adaptive_threshold=.02;cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE';cy.max_bounces=6;cy.sample_clamp_indirect=6;cy.seed=3
+r.engine='CYCLES';r.film_transparent=MODE not in('bg','rv','ra','rk');cy=sc.cycles;cy.device='CPU';cy.samples=SMP;cy.use_adaptive_sampling=True;cy.adaptive_threshold=.02;cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE';cy.max_bounces=6;cy.sample_clamp_indirect=6;cy.seed=3
 if MODE=='bg':
     v=w.node_tree;  # leichter Dunst mit der Tiefe
     sc.view_layers[0].use_pass_mist=False
-r.resolution_percentage=PCT;r.image_settings.file_format='PNG';r.image_settings.color_mode='RGBA' if MODE!='bg' else 'RGB';r.filepath=OUT;sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Punchy';sc.view_settings.exposure=.45
+r.resolution_percentage=PCT;r.image_settings.file_format='PNG';r.image_settings.color_mode='RGBA' if MODE not in('bg','rv','ra','rk') else 'RGB';r.filepath=OUT;sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Punchy';sc.view_settings.exposure=.45
+if MODE in('rv','ra'):
+    from bpy_extras.object_utils import world_to_camera_view as wc
+    bpy.context.view_layer.update();q=[wc(sc,co,Vector((-2.0+d,-1.0,h))) for d,h in((-.62,-.05),(.62,1.15))];m=wc(sc,co,Vector((-2.0,-1.0,.5)));print('ZIEL',round(m.x*1080),round((1-m.y)*1920))
+    if MODE=='ra': r.use_border=True;r.use_crop_to_border=False;r.border_min_x=max(0,q[0].x-.02);r.border_max_x=min(1,q[1].x+.02);r.border_min_y=q[0].y-.01;r.border_max_y=q[1].y+.01
 bpy.ops.render.render(write_still=True)

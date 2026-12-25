@@ -1,0 +1,2052 @@
+[
+ {
+  "datei": "serie/schnitt_0.flac",
+  "text": "Was versteckt sich hier?",
+  "dauer_s": 1.53
+ },
+ {
+  "datei": "serie/schnitt_1.flac",
+  "text": "Erkennst du es schon?",
+  "dauer_s": 1.42
+ },
+ {
+  "datei": "serie/schnitt_2.flac",
+  "text": "Hattest du es? Dann tippe doppelt!",
+  "dauer_s": 2.68
+ },
+ {
+  "datei": "serie/murmel_0.flac",
+  "text": "Rate das Bild, bevor es fertig ist!",
+  "dauer_s": 3.97
+ },
+ {
+  "datei": "serie/murmel_1.flac",
+  "text": "Erkennst du es schon?",
+  "dauer_s": 1.41
+ },
+ {
+  "datei": "serie/flaeche_0.flac",
+  "text": "Auf wen setzt du?",
+  "dauer_s": 1.33
+ },
+ {
+  "datei": "serie/flaeche_1.flac",
+  "text": "Oh, das wird knapp!",
+  "dauer_s": 1.52
+ },
+ {
+  "datei": "serie/flaeche_2.flac",
+  "text": "Und? Hattest du recht?",
+  "dauer_s": 1.67
+ },
+ {
+  "datei": "serie/duell_0.flac",
+  "text": "Eine gegen alle: Wer gewinnt?",
+  "dauer_s": 3.34
+ },
+ {
+  "datei": "serie/duell_1.flac",
+  "text": "Warte ab, gleich kippt es!",
+  "dauer_s": 2.76
+ },
+ {
+  "datei": "serie/duell_2.flac",
+  "text": "Hättest du das gedacht?",
+  "dauer_s": 1.64
+ },
+ {
+  "datei": "serie/turm_0.flac",
+  "text": "Links oder rechts: Wer ist zuerst unten?",
+  "dauer_s": 3.03
+ },
+ {
+  "datei": "serie/turm_1.flac",
+  "text": "Schau genau hin!",
+  "dauer_s": 1.37
+ },
+ {
+  "datei": "serie/turm_2.flac",
+  "text": "Hattest du recht?",
+  "dauer_s": 1.8
+ },
+ {
+  "datei": "serie/tank_0.flac",
+  "text": "Welcher Tank ist zuerst leer?",
+  "dauer_s": 2.23
+ },
+ {
+  "datei": "serie/tank_1.flac",
+  "text": "Schreib deinen Buchstaben!",
+  "dauer_s": 1.64
+ },
+ {
+  "datei": "serie/tank_2.flac",
+  "text": "Hattest du den richtigen?",
+  "dauer_s": 1.5
+ },
+ {
+  "datei": "serie/seil_0.flac",
+  "text": "Wer überlebt?",
+  "dauer_s": 1.2
+ },
+ {
+  "datei": "serie/seil_1.flac",
+  "text": "Nur noch ein Seil!",
+  "dauer_s": 2.58
+ },
+ {
+  "datei": "serie/seil_2.flac",
+  "text": "Wahnsinn! Hattest du recht?",
+  "dauer_s": 2.05
+ },
+ {
+  "datei": "serie/pixel_0.flac",
+  "text": "Stopp genau im richtigen Moment!",
+  "dauer_s": 2.2
+ },
+ {
+  "datei": "serie/schulte_0.flac",
+  "text": "Der Reihe nach, nur mit den Augen. Los!",
+  "dauer_s": 3.64
+ },
+ {
+  "datei": "serie/schulte_1.flac",
+  "text": "Schneller, die Zeit läuft!",
+  "dauer_s": 1.98
+ },
+ {
+  "datei": "serie/schulte_2.flac",
+  "text": "Stopp! Wie weit bist du gekommen?",
+  "dauer_s": 2.32
+ },
+ {
+  "datei": "serie/sort_0.flac",
+  "text": "Oben oder unten: Wer ist schneller fertig?",
+  "dauer_s": 3.93
+ },
+ {
+  "datei": "serie/sort_1.flac",
+  "text": "Hattest du recht?",
+  "dauer_s": 2.06
+ },
+ {
+  "datei": "serie/spender_0.flac",
+  "text": "Plus oder mal: Wer gewinnt?",
+  "dauer_s": 4.16
+ },
+ {
+  "datei": "serie/spender_1.flac",
+  "text": "Jetzt pass auf!",
+  "dauer_s": 2.15
+ },
+ {
+  "datei": "serie/spender_2.flac",
+  "text": "Damit hast du nicht gerechnet, oder?",
+  "dauer_s": 2.62
+ },
+ {
+  "datei": "serie/robo_0.flac",
+  "text": "Welcher ist zuerst fertig?",
+  "dauer_s": 2.7
+ },
+ {
+  "datei": "serie/robo_1.flac",
+  "text": "Auf welchen hattest du gesetzt?",
+  "dauer_s": 2.57
+ },
+ {
+  "datei": "serie/farbe_0.flac",
+  "text": "Welcher Punkt ist anders?",
+  "dauer_s": 3.17
+ },
+ {
+  "datei": "serie/farbe_1.flac",
+  "text": "Bis zu welchem Level kommst du?",
+  "dauer_s": 2.37
+ },
+ {
+  "datei": "serie/haus_buch_0.flac",
+  "text": "Wer liest hier ein Buch?",
+  "dauer_s": 2.58
+ },
+ {
+  "datei": "serie/haus_katze_0.flac",
+  "text": "Wer hält eine Katze?",
+  "dauer_s": 1.73
+ },
+ {
+  "datei": "serie/haus_pizza_0.flac",
+  "text": "Wer isst gerade Pizza?",
+  "dauer_s": 1.88
+ },
+ {
+  "datei": "serie/haus_blume_0.flac",
+  "text": "Wer hat Blumen in der Hand?",
+  "dauer_s": 2.79
+ },
+ {
+  "datei": "serie/haus_schlaf_0.flac",
+  "text": "Wer ist eingeschlafen?",
+  "dauer_s": 2.45
+ },
+ {
+  "datei": "serie/schnitt_h_0.flac",
+  "text": "Rate mal, was das wird!",
+  "dauer_s": 2.15
+ },
+ {
+  "datei": "serie/schnitt_h_1.flac",
+  "text": "Mit jedem Schnitt siehst du mehr!",
+  "dauer_s": 2.21
+ },
+ {
+  "datei": "serie/murmel_h_0.flac",
+  "text": "Was wird das? Sag es vor allen anderen!",
+  "dauer_s": 3.81
+ },
+ {
+  "datei": "serie/duell_h_0.flac",
+  "text": "Hat eine einzige Kugel eine Chance?",
+  "dauer_s": 2.93
+ },
+ {
+  "datei": "serie/turm_h_0.flac",
+  "text": "Eine Kugel gegen Millionen. Wer bricht durch?",
+  "dauer_s": 4.84
+ },
+ {
+  "datei": "serie/tank_h_0.flac",
+  "text": "Gleich viel drin, aber einer ist schneller leer. Welcher?",
+  "dauer_s": 5.88
+ },
+ {
+  "datei": "serie/seil_h_0.flac",
+  "text": "Drei Kugeln, nur eine bleibt. Welche?",
+  "dauer_s": 5.24
+ },
+ {
+  "datei": "serie/neutral_0.flac",
+  "text": "Welcher bewegt sich nicht?",
+  "dauer_s": 2.05
+ },
+ {
+  "datei": "serie/neutral_1.flac",
+  "text": "Merk dir deinen Favoriten!",
+  "dauer_s": 1.9
+ },
+ {
+  "datei": "serie/neutral_2.flac",
+  "text": "Wo ist er jetzt?",
+  "dauer_s": 1.32
+ },
+ {
+  "datei": "serie/neutral_3.flac",
+  "text": "Schau, was sich verändert hat!",
+  "dauer_s": 3.05
+ },
+ {
+  "datei": "serie/neutral_4.flac",
+  "text": "Die Lösung siehst du im Bild.",
+  "dauer_s": 3.96
+ },
+ {
+  "datei": "serie/neutral_5.flac",
+  "text": "Hattest du recht?",
+  "dauer_s": 2.28
+ },
+ {
+  "datei": "serie/neutral_6.flac",
+  "text": "Schreib deinen Tipp in die Kommentare!",
+  "dauer_s": 2.36
+ },
+ {
+  "datei": "serie/zahl_0.flac",
+  "text": "Eins!",
+  "dauer_s": 2.23
+ },
+ {
+  "datei": "serie/zahl_1.flac",
+  "text": "Zwei!",
+  "dauer_s": 1.21
+ },
+ {
+  "datei": "serie/zahl_2.flac",
+  "text": "Drei!",
+  "dauer_s": 0.81
+ },
+ {
+  "datei": "serie/zahl_3.flac",
+  "text": "Vier!",
+  "dauer_s": 1.0
+ },
+ {
+  "datei": "serie/zahl_4.flac",
+  "text": "Fünf!",
+  "dauer_s": 2.12
+ },
+ {
+  "datei": "serie/zahl_5.flac",
+  "text": "Sechs!",
+  "dauer_s": 2.02
+ },
+ {
+  "datei": "serie/zahl_6.flac",
+  "text": "Sieben!",
+  "dauer_s": 0.86
+ },
+ {
+  "datei": "serie/zahl_7.flac",
+  "text": "Acht!",
+  "dauer_s": 1.38
+ },
+ {
+  "datei": "serie/zahl_8.flac",
+  "text": "Neun!",
+  "dauer_s": 1.18
+ },
+ {
+  "datei": "serie/zahl_9.flac",
+  "text": "Zehn!",
+  "dauer_s": 2.15
+ },
+ {
+  "datei": "serie/zahl_10.flac",
+  "text": "Elf!",
+  "dauer_s": 0.74
+ },
+ {
+  "datei": "serie/zahl_11.flac",
+  "text": "Zwölf!",
+  "dauer_s": 1.08
+ },
+ {
+  "datei": "serie/b_versteck_0.flac",
+  "text": "Versteck dich in einem der neun Zimmer. Ich finde dich!",
+  "dauer_s": 5.12
+ },
+ {
+  "datei": "serie/b_versteck_1.flac",
+  "text": "Merk dir deine Zimmernummer.",
+  "dauer_s": 1.73
+ },
+ {
+  "datei": "serie/b_versteck_2.flac",
+  "text": "Deine Nummer ist deine Schrittzahl.",
+  "dauer_s": 4.41
+ },
+ {
+  "datei": "serie/b_versteck_3.flac",
+  "text": "Hoch, runter, links oder rechts. Niemals schräg! Zurück ist erlaubt.",
+  "dauer_s": 10.88
+ },
+ {
+  "datei": "serie/b_versteck_4.flac",
+  "text": "Los! Geh jetzt genau deine Zahl.",
+  "dauer_s": 3.56
+ },
+ {
+  "datei": "serie/b_versteck_5.flac",
+  "text": "Eins und neun sind zu. Da bist du nicht, stimmt's?",
+  "dauer_s": 5.11
+ },
+ {
+  "datei": "serie/b_versteck_6.flac",
+  "text": "Geh jetzt genau drei Schritte.",
+  "dauer_s": 2.47
+ },
+ {
+  "datei": "serie/b_versteck_7.flac",
+  "text": "Zwei und vier: zu!",
+  "dauer_s": 2.37
+ },
+ {
+  "datei": "serie/b_versteck_8.flac",
+  "text": "Noch genau ein Schritt.",
+  "dauer_s": 2.25
+ },
+ {
+  "datei": "serie/b_versteck_9.flac",
+  "text": "Drei und sieben: zu!",
+  "dauer_s": 2.68
+ },
+ {
+  "datei": "serie/b_versteck_10.flac",
+  "text": "Letzte Chance! Ein Schritt.",
+  "dauer_s": 3.18
+ },
+ {
+  "datei": "serie/b_versteck_11.flac",
+  "text": "Hab dich! Zimmer fünf!",
+  "dauer_s": 1.97
+ },
+ {
+  "datei": "serie/b_versteck_12.flac",
+  "text": "Na, was ist der Trick?",
+  "dauer_s": 1.49
+ },
+ {
+  "datei": "serie/b_saug_0.flac",
+  "text": "Welche Form saugt am besten? Alle vier sind gleich breit.",
+  "dauer_s": 6.85
+ },
+ {
+  "datei": "serie/b_saug_1.flac",
+  "text": "Test eins: jede Krume.",
+  "dauer_s": 3.48
+ },
+ {
+  "datei": "serie/b_saug_2.flac",
+  "text": "Test zwei: die enge Ecke.",
+  "dauer_s": 2.39
+ },
+ {
+  "datei": "serie/b_saug_3.flac",
+  "text": "Der Kreis kommt nicht in die Ecken.",
+  "dauer_s": 2.88
+ },
+ {
+  "datei": "serie/b_saug_4.flac",
+  "text": "Aber er kommt locker rum.",
+  "dauer_s": 1.91
+ },
+ {
+  "datei": "serie/b_saug_5.flac",
+  "text": "Das Quadrat erwischt alles.",
+  "dauer_s": 2.13
+ },
+ {
+  "datei": "serie/b_saug_6.flac",
+  "text": "Nur leider passt es nicht um die Kurve!",
+  "dauer_s": 2.62
+ },
+ {
+  "datei": "serie/b_saug_7.flac",
+  "text": "Das runde Dreieck schafft fast alles.",
+  "dauer_s": 4.15
+ },
+ {
+  "datei": "serie/b_saug_8.flac",
+  "text": "Fast! Ein Krümel bleibt.",
+  "dauer_s": 3.05
+ },
+ {
+  "datei": "serie/b_saug_9.flac",
+  "text": "Und der Halbkreis? Alles sauber!",
+  "dauer_s": 3.48
+ },
+ {
+  "datei": "serie/b_saug_10.flac",
+  "text": "Falscher Drehpunkt!",
+  "dauer_s": 1.93
+ },
+ {
+  "datei": "serie/b_saug_11.flac",
+  "text": "Dreh ihn um die Mitte der geraden Kante.",
+  "dauer_s": 3.17
+ },
+ {
+  "datei": "serie/b_saug_12.flac",
+  "text": "Und plötzlich passt es genau!",
+  "dauer_s": 2.61
+ },
+ {
+  "datei": "serie/b_saug_13.flac",
+  "text": "Nur D schafft beides!",
+  "dauer_s": 1.85
+ },
+ {
+  "datei": "serie/b_damen_0.flac",
+  "text": "Acht Damen, und keine darf eine andere angreifen.",
+  "dauer_s": 5.85
+ },
+ {
+  "datei": "serie/b_damen_1.flac",
+  "text": "Zack, Konflikt!",
+  "dauer_s": 1.71
+ },
+ {
+  "datei": "serie/b_damen_2.flac",
+  "text": "Sackgasse? Einfach einen Schritt zurück.",
+  "dauer_s": 3.57
+ },
+ {
+  "datei": "serie/b_damen_3.flac",
+  "text": "Alle acht stehen!",
+  "dauer_s": 1.33
+ },
+ {
+  "datei": "serie/b_springer_0.flac",
+  "text": "Schafft ein Springer alle vierundsechzig Felder?",
+  "dauer_s": 3.16
+ },
+ {
+  "datei": "serie/b_springer_1.flac",
+  "text": "Einfach drauflos springen? Er bleibt immer wieder stecken.",
+  "dauer_s": 4.09
+ },
+ {
+  "datei": "serie/b_springer_2.flac",
+  "text": "Der Trick: Geh dahin, wo danach am wenigsten Sprünge übrig sind.",
+  "dauer_s": 6.25
+ },
+ {
+  "datei": "serie/b_springer_3.flac",
+  "text": "Und jetzt schau zu!",
+  "dauer_s": 1.59
+ },
+ {
+  "datei": "serie/b_springer_4.flac",
+  "text": "Alle vierundsechzig!",
+  "dauer_s": 2.17
+ },
+ {
+  "datei": "serie/b_kaffee_0.flac",
+  "text": "Stopp das Video genau bei null!",
+  "dauer_s": 2.54
+ },
+ {
+  "datei": "serie/b_kaffee_1.flac",
+  "text": "Nochmal!",
+  "dauer_s": 0.92
+ },
+ {
+  "datei": "serie/b_kaffee_2.flac",
+  "text": "Übergelaufen! Welche Zahl hattest du?",
+  "dauer_s": 4.33
+ },
+ {
+  "datei": "serie/b_graben_0.flac",
+  "text": "Wer bekommt zuerst das Geld?",
+  "dauer_s": 2.77
+ },
+ {
+  "datei": "serie/b_graben_1.flac",
+  "text": "Glück gehabt!",
+  "dauer_s": 2.08
+ },
+ {
+  "datei": "serie/b_neuner_0.flac",
+  "text": "Neunerreihe ohne Rechnen! Du brauchst nur deine Hände.",
+  "dauer_s": 4.22
+ },
+ {
+  "datei": "serie/b_neuner_1.flac",
+  "text": "Zähl deine Finger von eins bis zehn.",
+  "dauer_s": 2.71
+ },
+ {
+  "datei": "serie/b_neuner_2.flac",
+  "text": "Neun mal sieben? Klapp Finger sieben um.",
+  "dauer_s": 3.52
+ },
+ {
+  "datei": "serie/b_neuner_3.flac",
+  "text": "Links sechs Finger: sechs Zehner.",
+  "dauer_s": 2.8
+ },
+ {
+  "datei": "serie/b_neuner_4.flac",
+  "text": "Rechts drei.",
+  "dauer_s": 3.08
+ },
+ {
+  "datei": "serie/b_neuner_5.flac",
+  "text": "Dreiundsechzig!",
+  "dauer_s": 1.72
+ },
+ {
+  "datei": "serie/b_neuner_6.flac",
+  "text": "Jetzt neun mal vier: Finger vier runter.",
+  "dauer_s": 4.57
+ },
+ {
+  "datei": "serie/b_neuner_7.flac",
+  "text": "Drei links, sechs rechts.",
+  "dauer_s": 3.5
+ },
+ {
+  "datei": "serie/b_neuner_8.flac",
+  "text": "Sechsunddreißig!",
+  "dauer_s": 1.41
+ },
+ {
+  "datei": "serie/b_neuner_9.flac",
+  "text": "Jetzt du! Neun mal acht?",
+  "dauer_s": 2.96
+ },
+ {
+  "datei": "serie/b_pingu_0.flac",
+  "text": "Drei Pinguine ohne Schal und ein fremdes Tier. Siehst du sie?",
+  "dauer_s": 5.64
+ },
+ {
+  "datei": "serie/b_tuer_0.flac",
+  "text": "Du hast nur zwei Sekunden. Merk dir alles!",
+  "dauer_s": 3.56
+ },
+ {
+  "datei": "serie/b_tuer_1.flac",
+  "text": "Welche Farbe hatte die Katze?",
+  "dauer_s": 3.19
+ },
+ {
+  "datei": "serie/b_tuer_2.flac",
+  "text": "Orange!",
+  "dauer_s": 1.61
+ },
+ {
+  "datei": "serie/b_tuer_3.flac",
+  "text": "Wie viele Gläser standen da?",
+  "dauer_s": 2.12
+ },
+ {
+  "datei": "serie/b_tuer_4.flac",
+  "text": "Drei!",
+  "dauer_s": 0.97
+ },
+ {
+  "datei": "serie/b_tuer_5.flac",
+  "text": "Waren die Vorhänge offen?",
+  "dauer_s": 1.81
+ },
+ {
+  "datei": "serie/b_tuer_6.flac",
+  "text": "Ja, offen!",
+  "dauer_s": 1.23
+ },
+ {
+  "datei": "serie/b_tuer_7.flac",
+  "text": "Wie spät war es auf der Uhr?",
+  "dauer_s": 2.44
+ },
+ {
+  "datei": "serie/b_tuer_8.flac",
+  "text": "Zehn vor drei!",
+  "dauer_s": 1.59
+ },
+ {
+  "datei": "serie/b_tuer_9.flac",
+  "text": "Und jetzt: Was war auf dem Bild?",
+  "dauer_s": 3.61
+ },
+ {
+  "datei": "serie/b_tuer_10.flac",
+  "text": "Nichts! Der Rahmen war leer.",
+  "dauer_s": 2.43
+ },
+ {
+  "datei": "serie/b_tuer_11.flac",
+  "text": "Wie viele hattest du? Ehrlich!",
+  "dauer_s": 2.84
+ },
+ {
+  "datei": "serie/b_plus_0.flac",
+  "text": "Zähl, wie oft die weißen Kugeln den Rand berühren.",
+  "dauer_s": 3.88
+ },
+ {
+  "datei": "serie/b_plus_1.flac",
+  "text": "Die schwarzen sind egal. Los!",
+  "dauer_s": 2.12
+ },
+ {
+  "datei": "serie/b_plus_2.flac",
+  "text": "Stopp! Wie viele waren es?",
+  "dauer_s": 3.08
+ },
+ {
+  "datei": "serie/b_plus_3.flac",
+  "text": "Siebzehn!",
+  "dauer_s": 1.91
+ },
+ {
+  "datei": "serie/b_plus_4.flac",
+  "text": "Und hast du das Plus gesehen?",
+  "dauer_s": 2.14
+ },
+ {
+  "datei": "serie/b_plus_5.flac",
+  "text": "Da war es! Mitten durchs Feld.",
+  "dauer_s": 2.44
+ },
+ {
+  "datei": "serie/b_plus_6.flac",
+  "text": "Runde zwei: wieder die weißen.",
+  "dauer_s": 2.84
+ },
+ {
+  "datei": "serie/b_plus_7.flac",
+  "text": "Diesmal siehst du es sofort.",
+  "dauer_s": 2.69
+ },
+ {
+  "datei": "serie/b_plus_8.flac",
+  "text": "Das heißt Unaufmerksamkeitsblindheit.",
+  "dauer_s": 3.86
+ },
+ {
+  "datei": "serie/b_plus_9.flac",
+  "text": "Wer nur Punkte sucht, übersieht sogar einen Gorilla!",
+  "dauer_s": 3.89
+ },
+ {
+  "datei": "serie/b_plus_10.flac",
+  "text": "Und mit dem Handy an der Straße? Siehst du das Auto?",
+  "dauer_s": 3.69
+ },
+ {
+  "datei": "serie/b_flaschen_0.flac",
+  "text": "Tausend Flaschen, und eine ist verzaubert.",
+  "dauer_s": 3.49
+ },
+ {
+  "datei": "serie/b_flaschen_1.flac",
+  "text": "Wie wenige Prüflampen reichen, um sie zu finden?",
+  "dauer_s": 3.8
+ },
+ {
+  "datei": "serie/b_flaschen_2.flac",
+  "text": "Das Licht geht aber erst morgen an!",
+  "dauer_s": 2.21
+ },
+ {
+  "datei": "serie/b_flaschen_3.flac",
+  "text": "Eine Lampe pro Flasche? Tausend sind viel zu viele.",
+  "dauer_s": 3.98
+ },
+ {
+  "datei": "serie/b_flaschen_4.flac",
+  "text": "Zehn reichen! Mit null und eins.",
+  "dauer_s": 3.28
+ },
+ {
+  "datei": "serie/b_flaschen_5.flac",
+  "text": "Erst mal klein: vier Flaschen, zwei Lampen.",
+  "dauer_s": 3.45
+ },
+ {
+  "datei": "serie/b_flaschen_6.flac",
+  "text": "Jede bekommt ihren eigenen Code.",
+  "dauer_s": 2.52
+ },
+ {
+  "datei": "serie/b_flaschen_7.flac",
+  "text": "Steht da eine Eins, kommt sie an die Lampe.",
+  "dauer_s": 3.29
+ },
+ {
+  "datei": "serie/b_flaschen_8.flac",
+  "text": "Am nächsten Tag: an, aus. Also Flasche B!",
+  "dauer_s": 4.36
+ },
+ {
+  "datei": "serie/b_flaschen_9.flac",
+  "text": "Mit jeder Lampe verdoppelt sich die Zahl. Zehn Lampen schaffen tausendvierundzwanzig!",
+  "dauer_s": 7.18
+ },
+ {
+  "datei": "serie/b_flaschen_10.flac",
+  "text": "Flasche hundert? Vierundsechzig plus zweiunddreißig plus vier.",
+  "dauer_s": 5.92
+ },
+ {
+  "datei": "serie/b_flaschen_11.flac",
+  "text": "So hängt an Lampe eins fast die Hälfte.",
+  "dauer_s": 3.77
+ },
+ {
+  "datei": "serie/b_flaschen_12.flac",
+  "text": "Und jetzt ablesen: Jede Lampe halbiert den Rest.",
+  "dauer_s": 6.29
+ },
+ {
+  "datei": "serie/b_flaschen_13.flac",
+  "text": "Gefunden! Nummer sechshundertsechsundsechzig.",
+  "dauer_s": 3.65
+ },
+ {
+  "datei": "serie/b_flaschen_14.flac",
+  "text": "Und wenn du zwei Nächte hast? Reichen dann sieben?",
+  "dauer_s": 3.72
+ },
+ {
+  "datei": "serie/b_mall_0.flac",
+  "text": "Hier verstecken sich acht Aliens. Schaffst du alle?",
+  "dauer_s": 5.43
+ },
+ {
+  "datei": "serie/b_sink_0.flac",
+  "text": "Wo bleibt die Kugel stecken?",
+  "dauer_s": 2.12
+ },
+ {
+  "datei": "serie/b_sink_1.flac",
+  "text": "Karamell braucht rund fünfzehn Sekunden.",
+  "dauer_s": 4.11
+ },
+ {
+  "datei": "serie/b_sink_2.flac",
+  "text": "Im Pech sinkt sie doch! Nur eben über zwei Jahre lang.",
+  "dauer_s": 5.91
+ },
+ {
+  "datei": "serie/b_sink_3.flac",
+  "text": "Zahnpasta gewinnt!",
+  "dauer_s": 1.82
+ },
+ {
+  "datei": "serie/b_schach_0.flac",
+  "text": "Hundert Läufer gegen hundert Türme. Wer gewinnt?",
+  "dauer_s": 4.53
+ },
+ {
+  "datei": "serie/b_schach_1.flac",
+  "text": "Jetzt geht es richtig los!",
+  "dauer_s": 2.96
+ },
+ {
+  "datei": "serie/b_schach_2.flac",
+  "text": "Ein einziger Läufer ist übrig. Gegen vier Türme!",
+  "dauer_s": 4.3
+ },
+ {
+  "datei": "serie/b_schach_3.flac",
+  "text": "Er entwischt immer wieder!",
+  "dauer_s": 5.23
+ },
+ {
+  "datei": "serie/b_schach_4.flac",
+  "text": "Erwischt! Die Türme gewinnen.",
+  "dauer_s": 2.95
+ },
+ {
+  "datei": "serie/b_tuer_b_0.flac",
+  "text": "Welches Tier saß da?",
+  "dauer_s": 2.05
+ },
+ {
+  "datei": "serie/b_tuer_b_1.flac",
+  "text": "Der Hund!",
+  "dauer_s": 1.33
+ },
+ {
+  "datei": "serie/b_tuer_b_2.flac",
+  "text": "Wie viele Ballons waren es?",
+  "dauer_s": 2.29
+ },
+ {
+  "datei": "serie/b_tuer_b_3.flac",
+  "text": "Vier!",
+  "dauer_s": 1.64
+ },
+ {
+  "datei": "serie/b_tuer_b_4.flac",
+  "text": "War die Lampe an oder aus?",
+  "dauer_s": 2.01
+ },
+ {
+  "datei": "serie/b_tuer_b_5.flac",
+  "text": "Aus!",
+  "dauer_s": 0.64
+ },
+ {
+  "datei": "serie/b_tuer_b_6.flac",
+  "text": "Welche Zahl lag auf dem Teppich?",
+  "dauer_s": 2.95
+ },
+ {
+  "datei": "serie/b_tuer_b_7.flac",
+  "text": "Die Sieben!",
+  "dauer_s": 1.8
+ },
+ {
+  "datei": "serie/b_tuer_b_8.flac",
+  "text": "Und jetzt: Welche Farbe hatte die Tür?",
+  "dauer_s": 3.81
+ },
+ {
+  "datei": "serie/b_tuer_b_9.flac",
+  "text": "Grün! Die hast du am längsten gesehen.",
+  "dauer_s": 2.85
+ },
+ {
+  "datei": "serie/b_tuer_c_0.flac",
+  "text": "Welche Farbe hatte der Kühlschrank?",
+  "dauer_s": 4.63
+ },
+ {
+  "datei": "serie/b_tuer_c_1.flac",
+  "text": "Rosa!",
+  "dauer_s": 1.52
+ },
+ {
+  "datei": "serie/b_tuer_c_2.flac",
+  "text": "Wie viele Äpfel lagen da?",
+  "dauer_s": 3.35
+ },
+ {
+  "datei": "serie/b_tuer_c_3.flac",
+  "text": "Fünf!",
+  "dauer_s": 1.08
+ },
+ {
+  "datei": "serie/b_tuer_c_4.flac",
+  "text": "Lief der Wasserhahn?",
+  "dauer_s": 1.64
+ },
+ {
+  "datei": "serie/b_tuer_c_5.flac",
+  "text": "Ja!",
+  "dauer_s": 0.56
+ },
+ {
+  "datei": "serie/b_tuer_c_6.flac",
+  "text": "Was stand auf dem Herd?",
+  "dauer_s": 3.41
+ },
+ {
+  "datei": "serie/b_tuer_c_7.flac",
+  "text": "Der Kessel!",
+  "dauer_s": 1.18
+ },
+ {
+  "datei": "serie/b_tuer_c_8.flac",
+  "text": "Und jetzt: Wo saß der Hund?",
+  "dauer_s": 5.27
+ },
+ {
+  "datei": "serie/b_tuer_c_9.flac",
+  "text": "Nirgends! Da war gar kein Hund.",
+  "dauer_s": 3.82
+ },
+ {
+  "datei": "serie/b_pingu_tier_0.flac",
+  "text": "Bei dreien fehlt etwas, und ein Tier gehört nicht dazu. Siehst du sie?",
+  "dauer_s": 6.45
+ },
+ {
+  "datei": "serie/b_kaffee_ballon_0.flac",
+  "text": "Geplatzt! Welche Zahl hattest du?",
+  "dauer_s": 3.65
+ },
+ {
+  "datei": "serie/b_kaffee_mond_0.flac",
+  "text": "Vorbei! Welche Zahl hattest du?",
+  "dauer_s": 2.95
+ },
+ {
+  "datei": "serie/b_zaehl_0.flac",
+  "text": "Zähl genau mit! Wie oft berühren sie den Rand?",
+  "dauer_s": 3.56
+ },
+ {
+  "datei": "serie/b_zaehl_1.flac",
+  "text": "Stopp! Wie viele?",
+  "dauer_s": 1.8
+ },
+ {
+  "datei": "serie/b_zaehl_2.flac",
+  "text": "Aber hast du das hier gesehen?",
+  "dauer_s": 2.3
+ },
+ {
+  "datei": "serie/b_zaehl_3.flac",
+  "text": "Da war es!",
+  "dauer_s": 1.16
+ },
+ {
+  "datei": "serie/flaeche_tagnacht_0.flac",
+  "text": "Tag gegen Nacht: Auf wen setzt du?",
+  "dauer_s": 2.64
+ },
+ {
+  "datei": "serie/flaeche_katzehund_0.flac",
+  "text": "Katze gegen Hund: Auf wen setzt du?",
+  "dauer_s": 2.55
+ },
+ {
+  "datei": "serie/flaeche_pizzaburger_0.flac",
+  "text": "Pizza gegen Burger: Auf wen setzt du?",
+  "dauer_s": 2.87
+ },
+ {
+  "datei": "serie/flaeche_sommerwinter_0.flac",
+  "text": "Sommer gegen Winter: Auf wen setzt du?",
+  "dauer_s": 2.82
+ },
+ {
+  "datei": "serie/flaeche_goldsilber_0.flac",
+  "text": "Gold gegen Silber: Auf wen setzt du?",
+  "dauer_s": 3.03
+ },
+ {
+  "datei": "serie/flaeche_ketchupmayo_0.flac",
+  "text": "Ketchup gegen Mayo: Auf wen setzt du?",
+  "dauer_s": 3.24
+ },
+ {
+  "datei": "serie/flaeche_apfelbanane_0.flac",
+  "text": "Apfel gegen Banane: Auf wen setzt du?",
+  "dauer_s": 3.32
+ },
+ {
+  "datei": "serie/flaeche_waldwueste_0.flac",
+  "text": "Wald gegen Wüste: Auf wen setzt du?",
+  "dauer_s": 3.77
+ },
+ {
+  "datei": "serie/flaeche_engelteufel_0.flac",
+  "text": "Engel gegen Teufel: Auf wen setzt du?",
+  "dauer_s": 3.11
+ },
+ {
+  "datei": "serie/flaeche_avotomate_0.flac",
+  "text": "Avocado gegen Tomate: Auf wen setzt du?",
+  "dauer_s": 3.58
+ },
+ {
+  "datei": "serie/flaeche_orangeblau_0.flac",
+  "text": "Orange gegen Blaubeere: Auf wen setzt du?",
+  "dauer_s": 3.38
+ },
+ {
+  "datei": "serie/flaeche_roboalien_0.flac",
+  "text": "Roboter gegen Alien: Auf wen setzt du?",
+  "dauer_s": 3.52
+ },
+ {
+  "datei": "serie/flaeche_piratninja_0.flac",
+  "text": "Pirat gegen Ninja: Auf wen setzt du?",
+  "dauer_s": 3.42
+ },
+ {
+  "datei": "serie/flaeche_dinodrache_0.flac",
+  "text": "Dino gegen Drache: Auf wen setzt du?",
+  "dauer_s": 4.53
+ },
+ {
+  "datei": "serie/flaeche_kirschminz_0.flac",
+  "text": "Kirsche gegen Minze: Auf wen setzt du?",
+  "dauer_s": 4.2
+ },
+ {
+  "datei": "serie/flaeche_jupitermars_0.flac",
+  "text": "Jupiter gegen Mars: Auf wen setzt du?",
+  "dauer_s": 3.63
+ },
+ {
+  "datei": "serie/flaeche_colalimo_0.flac",
+  "text": "Cola gegen Limo: Auf wen setzt du?",
+  "dauer_s": 3.61
+ },
+ {
+  "datei": "serie/flaeche_popnacho_0.flac",
+  "text": "Popcorn gegen Nachos: Auf wen setzt du?",
+  "dauer_s": 3.91
+ },
+ {
+  "datei": "serie/flaeche_fuchswolf_0.flac",
+  "text": "Fuchs gegen Wolf: Auf wen setzt du?",
+  "dauer_s": 3.72
+ },
+ {
+  "datei": "serie/flaeche_haikrake_0.flac",
+  "text": "Hai gegen Krake: Auf wen setzt du?",
+  "dauer_s": 2.79
+ },
+ {
+  "datei": "serie/flaeche_bienebaer_0.flac",
+  "text": "Biene gegen Bär: Auf wen setzt du?",
+  "dauer_s": 2.76
+ },
+ {
+  "datei": "serie/flaeche_lilagelb_0.flac",
+  "text": "Lila gegen Gelb: Auf wen setzt du?",
+  "dauer_s": 3.16
+ },
+ {
+  "datei": "serie/flaeche_kuerbisgeist_0.flac",
+  "text": "Kürbis gegen Geist: Auf wen setzt du?",
+  "dauer_s": 3.1
+ },
+ {
+  "datei": "serie/flaeche_rotgruen_0.flac",
+  "text": "Rot gegen Grün: Auf wen setzt du?",
+  "dauer_s": 3.59
+ },
+ {
+  "datei": "serie/flaeche_mangokiwi_0.flac",
+  "text": "Mango gegen Kiwi: Auf wen setzt du?",
+  "dauer_s": 2.88
+ },
+ {
+  "datei": "serie/flaeche_blitzwolke_0.flac",
+  "text": "Blitz gegen Wolke: Auf wen setzt du?",
+  "dauer_s": 2.32
+ },
+ {
+  "datei": "serie/flaeche_schwarzweiss_0.flac",
+  "text": "Schwarz gegen Weiss: Auf wen setzt du?",
+  "dauer_s": 2.48
+ },
+ {
+  "datei": "serie/flaeche_suesssalzig_0.flac",
+  "text": "Süss gegen Salzig: Auf wen setzt du?",
+  "dauer_s": 3.27
+ },
+ {
+  "datei": "serie/flaeche_kaffeetee_0.flac",
+  "text": "Kaffee gegen Tee: Auf wen setzt du?",
+  "dauer_s": 3.0
+ },
+ {
+  "datei": "serie/flaeche_sonnemond_0.flac",
+  "text": "Sonne gegen Mond: Auf wen setzt du?",
+  "dauer_s": 2.86
+ },
+ {
+  "datei": "serie/flaeche_feuereis_0.flac",
+  "text": "Feuer gegen Eis: Auf wen setzt du?",
+  "dauer_s": 3.11
+ },
+ {
+  "datei": "serie/flaeche_stadtland_0.flac",
+  "text": "Stadt gegen Land: Auf wen setzt du?",
+  "dauer_s": 2.9
+ },
+ {
+  "datei": "serie/flaeche_meerberge_0.flac",
+  "text": "Meer gegen Berge: Auf wen setzt du?",
+  "dauer_s": 3.2
+ },
+ {
+  "datei": "serie/flaeche_pommesnudeln_0.flac",
+  "text": "Pommes gegen Nudeln: Auf wen setzt du?",
+  "dauer_s": 3.89
+ },
+ {
+  "datei": "serie/flaeche_hexefee_0.flac",
+  "text": "Hexe gegen Fee: Auf wen setzt du?",
+  "dauer_s": 3.34
+ },
+ {
+  "datei": "serie/flaeche_zuckerchili_0.flac",
+  "text": "Zucker gegen Chili: Auf wen setzt du?",
+  "dauer_s": 3.35
+ },
+ {
+  "datei": "serie/flaeche_loewebaer_0.flac",
+  "text": "Löwe gegen Bär: Auf wen setzt du?",
+  "dauer_s": 3.4
+ },
+ {
+  "datei": "serie/flaeche_mauselefant_0.flac",
+  "text": "Maus gegen Elefant: Auf wen setzt du?",
+  "dauer_s": 4.06
+ },
+ {
+  "datei": "serie/flaeche_montagfreitag_0.flac",
+  "text": "Montag gegen Freitag: Auf wen setzt du?",
+  "dauer_s": 3.11
+ },
+ {
+  "datei": "serie/flaeche_erdemars_0.flac",
+  "text": "Erde gegen Mars: Auf wen setzt du?",
+  "dauer_s": 4.1
+ },
+ {
+  "datei": "serie/flaeche_donutkeks_0.flac",
+  "text": "Donut gegen Keks: Auf wen setzt du?",
+  "dauer_s": 3.19
+ },
+ {
+  "datei": "serie/flaeche_sofasport_0.flac",
+  "text": "Sofa gegen Sport: Auf wen setzt du?",
+  "dauer_s": 3.18
+ },
+ {
+  "datei": "serie/flaeche_rosalila_0.flac",
+  "text": "Rosa gegen Lila: Auf wen setzt du?",
+  "dauer_s": 3.04
+ },
+ {
+  "datei": "serie/a_stroh_0.flac",
+  "text": "Wie viele Löcher hat ein Strohhalm?",
+  "dauer_s": 2.65
+ },
+ {
+  "datei": "serie/a_stroh_1.flac",
+  "text": "Null, eins oder zwei? Schreib deine Zahl!",
+  "dauer_s": 5.42
+ },
+ {
+  "datei": "serie/a_stroh_2.flac",
+  "text": "Nur eins! Drück ihn flach, es bleibt ein Ring, wie ein Donut.",
+  "dauer_s": 5.75
+ },
+ {
+  "datei": "serie/a_spiegel_0.flac",
+  "text": "Diese Uhr siehst du im Spiegel. Wie spät ist es wirklich in einer Stunde?",
+  "dauer_s": 5.72
+ },
+ {
+  "datei": "serie/a_spiegel_1.flac",
+  "text": "Zehn, vier oder acht? Schreib es in die Kommentare!",
+  "dauer_s": 5.17
+ },
+ {
+  "datei": "serie/a_spiegel_2.flac",
+  "text": "Vier Uhr! Im Spiegel ist neun Uhr in echt drei Uhr.",
+  "dauer_s": 6.0
+ },
+ {
+  "datei": "serie/a_matrix_0.flac",
+  "text": "Siehst du das Muster? Was gehört ins leere Feld?",
+  "dauer_s": 5.69
+ },
+ {
+  "datei": "serie/a_matrix_1.flac",
+  "text": "A, B, C oder D? Schreib deinen Buchstaben!",
+  "dauer_s": 8.23
+ },
+ {
+  "datei": "serie/a_matrix_2.flac",
+  "text": "B! Jede Reihe hat alle drei Formen, und in Spalte drei sind es immer drei Stück.",
+  "dauer_s": 8.06
+ },
+ {
+  "datei": "serie/a_orange_0.flac",
+  "text": "In welche Box passen die meisten Orangen?",
+  "dauer_s": 3.73
+ },
+ {
+  "datei": "serie/a_orange_1.flac",
+  "text": "A: Einfach reinkippen.",
+  "dauer_s": 2.85
+ },
+ {
+  "datei": "serie/a_orange_2.flac",
+  "text": "Vierhundertsechs.",
+  "dauer_s": 1.48
+ },
+ {
+  "datei": "serie/a_orange_3.flac",
+  "text": "B: Schön gerade stapeln.",
+  "dauer_s": 2.54
+ },
+ {
+  "datei": "serie/a_orange_4.flac",
+  "text": "Dreihundertsechsundneunzig!",
+  "dauer_s": 2.13
+ },
+ {
+  "datei": "serie/a_orange_5.flac",
+  "text": "C: Versetzt stapeln.",
+  "dauer_s": 2.21
+ },
+ {
+  "datei": "serie/a_orange_6.flac",
+  "text": "Vierhundertdreiundsechzig! C gewinnt!",
+  "dauer_s": 3.88
+ },
+ {
+  "datei": "serie/a_orange_7.flac",
+  "text": "Jede Orange rutscht in die Lücke. Kepler hat das schon sechzehnhundertelf vermutet.",
+  "dauer_s": 5.68
+ },
+ {
+  "datei": "serie/a_orange_8.flac",
+  "text": "Bewiesen wurde es erst neunzehnhundertachtundneunzig.",
+  "dauer_s": 4.45
+ },
+ {
+  "datei": "serie/a_orange_9.flac",
+  "text": "Gleiche Box, nur anders gestapelt.",
+  "dauer_s": 2.89
+ },
+ {
+  "datei": "serie/a_orange_10.flac",
+  "text": "Hattest du C?",
+  "dauer_s": 2.44
+ },
+ {
+  "datei": "serie/a_gear_0.flac",
+  "text": "Geht der Eimer hoch oder runter?",
+  "dauer_s": 3.0
+ },
+ {
+  "datei": "serie/a_gear_1.flac",
+  "text": "Schreib deine Antwort!",
+  "dauer_s": 2.68
+ },
+ {
+  "datei": "serie/a_gear_2.flac",
+  "text": "Die Lösung: Nachbarräder drehen sich immer andersrum.",
+  "dauer_s": 4.36
+ },
+ {
+  "datei": "serie/a_gear_3.flac",
+  "text": "Er geht hoch!",
+  "dauer_s": 1.16
+ },
+ {
+  "datei": "serie/a_gear_4.flac",
+  "text": "Er geht runter!",
+  "dauer_s": 1.21
+ },
+ {
+  "datei": "serie/r_ball_0.flac",
+  "text": "Verlier die orange Kugel nicht!",
+  "dauer_s": 3.08
+ },
+ {
+  "datei": "serie/r_ball_1.flac",
+  "text": "Gleich sehen alle gleich aus!",
+  "dauer_s": 2.2
+ },
+ {
+  "datei": "serie/r_ball_2.flac",
+  "text": "Wo ist sie jetzt?",
+  "dauer_s": 2.48
+ },
+ {
+  "datei": "serie/r_geb_0.flac",
+  "text": "Dreihundertsechsundsechzig Geburtstage, nur einer gewinnt!",
+  "dauer_s": 4.37
+ },
+ {
+  "datei": "serie/r_geb_1.flac",
+  "text": "Ist deiner noch dabei?",
+  "dauer_s": 1.49
+ },
+ {
+  "datei": "serie/r_geb_2.flac",
+  "text": "Hattest du Glück?",
+  "dauer_s": 1.21
+ },
+ {
+  "datei": "serie/r_rennen_0.flac",
+  "text": "Schnell, setz auf eine Farbe!",
+  "dauer_s": 2.23
+ },
+ {
+  "datei": "serie/r_rennen_1.flac",
+  "text": "Das wird richtig knapp!",
+  "dauer_s": 2.05
+ },
+ {
+  "datei": "serie/r_rennen_2.flac",
+  "text": "Hattest du recht?",
+  "dauer_s": 1.4
+ },
+ {
+  "datei": "serie/r_stopp_0.flac",
+  "text": "Stopp das Video, wenn es genau passt!",
+  "dauer_s": 3.81
+ },
+ {
+  "datei": "serie/r_stopp_1.flac",
+  "text": "Nochmal! Diesmal schaffst du es!",
+  "dauer_s": 2.92
+ },
+ {
+  "datei": "serie/r_stoppvier_0.flac",
+  "text": "Stopp, wenn alle vier passen!",
+  "dauer_s": 3.98
+ },
+ {
+  "datei": "serie/r_krone_0.flac",
+  "text": "Stopp das Video, wenn die Krone sitzt!",
+  "dauer_s": 2.84
+ },
+ {
+  "datei": "serie/r_dieb_0.flac",
+  "text": "Die Kamera hat den Dieb erwischt. Siehst du ihn?",
+  "dauer_s": 5.13
+ },
+ {
+  "datei": "serie/r_hoer_0.flac",
+  "text": "Ohren auf! Von wem kommt das Geräusch?",
+  "dauer_s": 3.89
+ },
+ {
+  "datei": "serie/r_monat_0.flac",
+  "text": "Such deinen Geburtsmonat und halt ihm die Daumen!",
+  "dauer_s": 3.66
+ },
+ {
+  "datei": "serie/r_monat_1.flac",
+  "text": "Ist deiner noch im Rennen?",
+  "dauer_s": 1.69
+ },
+ {
+  "datei": "serie/r_wahl_0.flac",
+  "text": "Such dir einen aus und lass ihn nicht aus den Augen!",
+  "dauer_s": 5.0
+ },
+ {
+  "datei": "serie/r_wahl_1.flac",
+  "text": "Wo ist deiner jetzt?",
+  "dauer_s": 1.33
+ },
+ {
+  "datei": "serie/r_wahl_2.flac",
+  "text": "Hattest du ihn?",
+  "dauer_s": 2.03
+ },
+ {
+  "datei": "serie/r_glas_0.flac",
+  "text": "Welches Glas ist zuerst voll?",
+  "dauer_s": 2.05
+ },
+ {
+  "datei": "serie/r_glas_1.flac",
+  "text": "Schreib deine Zahl!",
+  "dauer_s": 1.33
+ },
+ {
+  "datei": "serie/r_split_0.flac",
+  "text": "Zwei Kugeln gleichzeitig. Schaffst du das?",
+  "dauer_s": 3.45
+ },
+ {
+  "datei": "serie/r_split_1.flac",
+  "text": "Hattest du beide?",
+  "dauer_s": 1.13
+ },
+ {
+  "datei": "serie/r_becher_0.flac",
+  "text": "In welchem Becher landet die Kugel?",
+  "dauer_s": 4.21
+ },
+ {
+  "datei": "serie/r_land_0.flac",
+  "text": "Such dir ein Land aus. Nur eins überlebt!",
+  "dauer_s": 3.33
+ },
+ {
+  "datei": "serie/r_lava_0.flac",
+  "text": "Welche Farbe entkommt? Setz jetzt!",
+  "dauer_s": 3.78
+ },
+ {
+  "datei": "serie/r_latte_0.flac",
+  "text": "Latte gegen Espresso: Auf wen setzt du?",
+  "dauer_s": 2.94
+ },
+ {
+  "datei": "serie/r_stau_0.flac",
+  "text": "Früh einfädeln oder erst am Ende? Was ist schneller?",
+  "dauer_s": 3.9
+ },
+ {
+  "datei": "serie/r_stau_1.flac",
+  "text": "Hättest du das gedacht?",
+  "dauer_s": 1.61
+ },
+ {
+  "datei": "serie/s_frosch_0.flac",
+  "text": "Welcher Frosch springt nicht?",
+  "dauer_s": 2.29
+ },
+ {
+  "datei": "serie/s_hase_0.flac",
+  "text": "Welcher Hase springt nicht?",
+  "dauer_s": 3.25
+ },
+ {
+  "datei": "serie/s_ente_0.flac",
+  "text": "Welche Ente springt nicht?",
+  "dauer_s": 3.13
+ },
+ {
+  "datei": "serie/s_katze_0.flac",
+  "text": "Welche Katze springt nicht?",
+  "dauer_s": 3.19
+ },
+ {
+  "datei": "serie/s_baer_0.flac",
+  "text": "Welcher Bär springt nicht?",
+  "dauer_s": 2.99
+ },
+ {
+  "datei": "serie/s_panda_0.flac",
+  "text": "Welcher Panda springt nicht?",
+  "dauer_s": 4.64
+ },
+ {
+  "datei": "serie/s_hund_0.flac",
+  "text": "Welcher Hund springt nicht?",
+  "dauer_s": 3.41
+ },
+ {
+  "datei": "serie/s_fuchs_0.flac",
+  "text": "Welcher Fuchs springt nicht?",
+  "dauer_s": 3.33
+ },
+ {
+  "datei": "serie/s_huhn_0.flac",
+  "text": "Welches Huhn springt nicht?",
+  "dauer_s": 2.29
+ },
+ {
+  "datei": "serie/s_schwer_0.flac",
+  "text": "Das war leicht. Jetzt wird es richtig schwer!",
+  "dauer_s": 2.87
+ },
+ {
+  "datei": "serie/f_zweiter_0.flac",
+  "text": "Du überholst im Rennen den Zweiten. Auf welchem Platz bist du jetzt?",
+  "dauer_s": 5.72
+ },
+ {
+  "datei": "serie/f_zweiter_1.flac",
+  "text": "Auf Platz zwei!",
+  "dauer_s": 1.37
+ },
+ {
+  "datei": "serie/f_hahn_0.flac",
+  "text": "Ein Hahn legt ein Ei genau auf die Dachspitze. Zu welcher Seite rollt es?",
+  "dauer_s": 6.31
+ },
+ {
+  "datei": "serie/f_hahn_1.flac",
+  "text": "Zu keiner. Hähne legen keine Eier!",
+  "dauer_s": 3.64
+ },
+ {
+  "datei": "serie/f_holz_0.flac",
+  "text": "Du hast ein Streichholz, eine Kerze, eine Öllampe und einen Ofen. Was zündest du zuerst an?",
+  "dauer_s": 9.09
+ },
+ {
+  "datei": "serie/f_holz_1.flac",
+  "text": "Das Streichholz!",
+  "dauer_s": 1.43
+ },
+ {
+  "datei": "serie/f_schafe_0.flac",
+  "text": "Ein Bauer hat siebzehn Schafe. Alle bis auf neun laufen weg. Wie viele hat er noch?",
+  "dauer_s": 7.35
+ },
+ {
+  "datei": "serie/f_schafe_1.flac",
+  "text": "Neun!",
+  "dauer_s": 0.86
+ },
+ {
+  "datei": "serie/f_arche_0.flac",
+  "text": "Wie viele Tiere von jeder Art nahm Mose mit auf die Arche?",
+  "dauer_s": 5.45
+ },
+ {
+  "datei": "serie/f_arche_1.flac",
+  "text": "Keins. Das war Noah!",
+  "dauer_s": 1.96
+ },
+ {
+  "datei": "serie/f_drei_0.flac",
+  "text": "Du bekommst drei Bonbons und isst jede halbe Stunde eins. Wie lange reichen sie?",
+  "dauer_s": 6.64
+ },
+ {
+  "datei": "serie/f_drei_1.flac",
+  "text": "Eine Stunde. Das erste isst du sofort!",
+  "dauer_s": 3.43
+ },
+ {
+  "datei": "serie/f_maria_0.flac",
+  "text": "Marias Vater hat fünf Töchter: Lala, Lele, Lili, Lolo und …? Wie heißt die fünfte?",
+  "dauer_s": 9.75
+ },
+ {
+  "datei": "serie/f_maria_1.flac",
+  "text": "Maria!",
+  "dauer_s": 0.69
+ },
+ {
+  "datei": "serie/f_erde_0.flac",
+  "text": "Wie viel Erde ist in einem Loch, das einen Meter tief und einen Meter breit ist?",
+  "dauer_s": 6.55
+ },
+ {
+  "datei": "serie/f_erde_1.flac",
+  "text": "Gar keine. Es ist ein Loch!",
+  "dauer_s": 4.05
+ },
+ {
+  "datei": "serie/f_zug_0.flac",
+  "text": "Ein Elektrozug fährt nach Norden, der Wind kommt von Westen. Wohin zieht der Rauch?",
+  "dauer_s": 6.77
+ },
+ {
+  "datei": "serie/f_zug_1.flac",
+  "text": "Nirgends. Elektrozüge haben keinen Rauch!",
+  "dauer_s": 4.38
+ },
+ {
+  "datei": "serie/f_kilo_0.flac",
+  "text": "Was ist schwerer: ein Kilo Federn oder ein Kilo Eisen?",
+  "dauer_s": 5.19
+ },
+ {
+  "datei": "serie/f_kilo_1.flac",
+  "text": "Beides gleich. Ein Kilo ist ein Kilo!",
+  "dauer_s": 4.01
+ },
+ {
+  "datei": "serie/f_apfel_0.flac",
+  "text": "Da liegen drei Äpfel. Du nimmst zwei weg. Wie viele hast du?",
+  "dauer_s": 4.36
+ },
+ {
+  "datei": "serie/f_apfel_1.flac",
+  "text": "Zwei. Die hast du ja genommen!",
+  "dauer_s": 3.96
+ },
+ {
+  "datei": "serie/f_minus_0.flac",
+  "text": "Wie oft kannst du fünf von fünfundzwanzig abziehen?",
+  "dauer_s": 5.99
+ },
+ {
+  "datei": "serie/f_minus_1.flac",
+  "text": "Einmal. Danach sind es nur noch zwanzig!",
+  "dauer_s": 3.52
+ },
+ {
+  "datei": "serie/f_tuch_0.flac",
+  "text": "Was wird nasser, je mehr es trocknet?",
+  "dauer_s": 3.1
+ },
+ {
+  "datei": "serie/f_tuch_1.flac",
+  "text": "Ein Handtuch!",
+  "dauer_s": 2.57
+ },
+ {
+  "datei": "serie/f_kamm_0.flac",
+  "text": "Was hat Zähne, kann aber nicht beißen?",
+  "dauer_s": 3.67
+ },
+ {
+  "datei": "serie/f_kamm_1.flac",
+  "text": "Ein Kamm!",
+  "dauer_s": 1.64
+ },
+ {
+  "datei": "serie/f_alter_0.flac",
+  "text": "Was geht immer nur hoch und kommt nie wieder runter?",
+  "dauer_s": 3.74
+ },
+ {
+  "datei": "serie/f_alter_1.flac",
+  "text": "Dein Alter!",
+  "dauer_s": 1.48
+ },
+ {
+  "datei": "serie/f_name_0.flac",
+  "text": "Was gehört dir, wird aber von anderen viel öfter benutzt?",
+  "dauer_s": 4.31
+ },
+ {
+  "datei": "serie/f_name_1.flac",
+  "text": "Dein Name!",
+  "dauer_s": 1.93
+ },
+ {
+  "datei": "serie/f_loch_0.flac",
+  "text": "Je mehr du davon wegnimmst, desto größer wird es. Was ist das?",
+  "dauer_s": 6.63
+ },
+ {
+  "datei": "serie/f_loch_1.flac",
+  "text": "Ein Loch!",
+  "dauer_s": 1.69
+ },
+ {
+  "datei": "serie/f_karte_0.flac",
+  "text": "Was hat Städte ohne Häuser und Flüsse ohne Wasser?",
+  "dauer_s": 4.29
+ },
+ {
+  "datei": "serie/f_karte_1.flac",
+  "text": "Eine Landkarte!",
+  "dauer_s": 1.66
+ },
+ {
+  "datei": "serie/f_schnupfen_0.flac",
+  "text": "Was kannst du fangen, aber nicht werfen?",
+  "dauer_s": 2.87
+ },
+ {
+  "datei": "serie/f_schnupfen_1.flac",
+  "text": "Eine Erkältung!",
+  "dauer_s": 2.23
+ },
+ {
+  "datei": "serie/f_schwamm_0.flac",
+  "text": "Was ist voller Löcher und hält trotzdem Wasser?",
+  "dauer_s": 3.33
+ },
+ {
+  "datei": "serie/f_schwamm_1.flac",
+  "text": "Ein Schwamm!",
+  "dauer_s": 1.21
+ },
+ {
+  "datei": "serie/f_und_0.flac",
+  "text": "Was steht zwischen Himmel und Erde?",
+  "dauer_s": 2.47
+ },
+ {
+  "datei": "serie/f_und_1.flac",
+  "text": "Das Wort und!",
+  "dauer_s": 1.67
+ },
+ {
+  "datei": "serie/f_baer_0.flac",
+  "text": "Alle vier Seiten eines Hauses zeigen nach Süden. Ein Bär läuft vorbei. Welche Farbe hat er?",
+  "dauer_s": 7.18
+ },
+ {
+  "datei": "serie/f_baer_1.flac",
+  "text": "Weiß. Das Haus steht am Nordpol!",
+  "dauer_s": 6.46
+ },
+ {
+  "datei": "serie/f_fische_0.flac",
+  "text": "Zwei Väter und zwei Söhne fangen je einen Fisch. Es sind aber nur drei Fische. Warum?",
+  "dauer_s": 9.88
+ },
+ {
+  "datei": "serie/f_fische_1.flac",
+  "text": "Es sind Opa, Vater und Sohn!",
+  "dauer_s": 5.56
+ },
+ {
+  "datei": "serie/f_hand_0.flac",
+  "text": "Mit welcher Hand rührt man den Tee besser um?",
+  "dauer_s": 4.13
+ },
+ {
+  "datei": "serie/f_hand_1.flac",
+  "text": "Mit keiner. Nimm lieber einen Löffel!",
+  "dauer_s": 4.23
+ },
+ {
+  "datei": "serie/f_rahmen_0.flac",
+  "text": "Drei Fangfragen. Schaffst du alle?",
+  "dauer_s": 2.91
+ },
+ {
+  "datei": "serie/f_rahmen_1.flac",
+  "text": "Wie viele hattest du?",
+  "dauer_s": 1.69
+ },
+ {
+  "datei": "serie/l_t_kuchen_0.flac",
+  "text": "Jemand hat den Kuchen gegessen!",
+  "dauer_s": 2.36
+ },
+ {
+  "datei": "serie/l_t_vase_0.flac",
+  "text": "Jemand hat die Vase zerbrochen!",
+  "dauer_s": 2.36
+ },
+ {
+  "datei": "serie/l_t_fahrrad_0.flac",
+  "text": "Jemand hat das Fahrrad genommen!",
+  "dauer_s": 2.84
+ },
+ {
+  "datei": "serie/l_t_kekse_0.flac",
+  "text": "Jemand hat alle Kekse gemopst!",
+  "dauer_s": 3.6
+ },
+ {
+  "datei": "serie/l_t_schluessel_0.flac",
+  "text": "Jemand hat den Schlüssel versteckt!",
+  "dauer_s": 2.36
+ },
+ {
+  "datei": "serie/l_t_torte_0.flac",
+  "text": "Jemand hat die Geburtstagstorte angebissen!",
+  "dauer_s": 4.33
+ },
+ {
+  "datei": "serie/l_t_fenster_0.flac",
+  "text": "Jemand hat das Fenster zerbrochen!",
+  "dauer_s": 3.75
+ },
+ {
+  "datei": "serie/l_t_schatz_0.flac",
+  "text": "Jemand hat den Diamanten genommen!",
+  "dauer_s": 2.28
+ },
+ {
+  "datei": "serie/l_t_pizza_0.flac",
+  "text": "Jemand hat das letzte Stück Pizza gegessen!",
+  "dauer_s": 3.4
+ },
+ {
+  "datei": "serie/l_t_kissen_0.flac",
+  "text": "Jemand hat das Kissen zerrissen!",
+  "dauer_s": 3.16
+ },
+ {
+  "datei": "serie/l_regel_0.flac",
+  "text": "Nur einer sagt die Wahrheit.",
+  "dauer_s": 3.17
+ },
+ {
+  "datei": "serie/l_regel_1.flac",
+  "text": "Nur einer lügt.",
+  "dauer_s": 1.93
+ },
+ {
+  "datei": "serie/l_sagt_0.flac",
+  "text": "Leo sagt:",
+  "dauer_s": 1.13
+ },
+ {
+  "datei": "serie/l_sagt_1.flac",
+  "text": "Mia sagt:",
+  "dauer_s": 1.11
+ },
+ {
+  "datei": "serie/l_sagt_2.flac",
+  "text": "Tom sagt:",
+  "dauer_s": 1.1
+ },
+ {
+  "datei": "serie/l_sagt_3.flac",
+  "text": "Emma sagt:",
+  "dauer_s": 1.19
+ },
+ {
+  "datei": "serie/l_ich_0.flac",
+  "text": "Ich war es nicht!",
+  "dauer_s": 1.56
+ },
+ {
+  "datei": "serie/l_war_0.flac",
+  "text": "Leo war es!",
+  "dauer_s": 1.29
+ },
+ {
+  "datei": "serie/l_war_1.flac",
+  "text": "Mia war es!",
+  "dauer_s": 1.27
+ },
+ {
+  "datei": "serie/l_war_2.flac",
+  "text": "Tom war es!",
+  "dauer_s": 1.18
+ },
+ {
+  "datei": "serie/l_war_3.flac",
+  "text": "Emma war es!",
+  "dauer_s": 1.18
+ },
+ {
+  "datei": "serie/l_nicht_0.flac",
+  "text": "Leo war es nicht!",
+  "dauer_s": 1.37
+ },
+ {
+  "datei": "serie/l_nicht_1.flac",
+  "text": "Mia war es nicht!",
+  "dauer_s": 1.31
+ },
+ {
+  "datei": "serie/l_nicht_2.flac",
+  "text": "Tom war es nicht!",
+  "dauer_s": 2.55
+ },
+ {
+  "datei": "serie/l_nicht_3.flac",
+  "text": "Emma war es nicht!",
+  "dauer_s": 1.52
+ },
+ {
+  "datei": "serie/l_luegt_0.flac",
+  "text": "Leo lügt!",
+  "dauer_s": 1.1
+ },
+ {
+  "datei": "serie/l_luegt_1.flac",
+  "text": "Mia lügt!",
+  "dauer_s": 1.1
+ },
+ {
+  "datei": "serie/l_luegt_2.flac",
+  "text": "Tom lügt!",
+  "dauer_s": 1.02
+ },
+ {
+  "datei": "serie/l_luegt_3.flac",
+  "text": "Emma lügt!",
+  "dauer_s": 1.19
+ },
+ {
+  "datei": "serie/l_frage_0.flac",
+  "text": "Wer war es?",
+  "dauer_s": 1.05
+ },
+ {
+  "datei": "serie/l_loes_0.flac",
+  "text": "Es war Leo!",
+  "dauer_s": 1.36
+ },
+ {
+  "datei": "serie/l_loes_1.flac",
+  "text": "Es war Mia!",
+  "dauer_s": 1.42
+ },
+ {
+  "datei": "serie/l_loes_2.flac",
+  "text": "Es war Tom!",
+  "dauer_s": 2.04
+ },
+ {
+  "datei": "serie/l_loes_3.flac",
+  "text": "Es war Emma!",
+  "dauer_s": 1.33
+ },
+ {
+  "datei": "serie/l_grund_0.flac",
+  "text": "Nur dann sagt genau einer die Wahrheit.",
+  "dauer_s": 3.82
+ },
+ {
+  "datei": "serie/l_grund_1.flac",
+  "text": "Nur dann lügt genau einer.",
+  "dauer_s": 3.93
+ },
+ {
+  "datei": "serie/l_ende_0.flac",
+  "text": "Hattest du es?",
+  "dauer_s": 1.48
+ },
+ {
+  "datei": "serie/g_lkw_0.flac",
+  "text": "Ein Lkw steckt unter einer Brücke fest. Er ist nur einen Zentimeter zu hoch!",
+  "dauer_s": 5.89
+ },
+ {
+  "datei": "serie/g_lkw_1.flac",
+  "text": "Wie kommt er wieder raus, ohne etwas kaputt zu machen?",
+  "dauer_s": 3.98
+ },
+ {
+  "datei": "serie/g_lkw_2.flac",
+  "text": "Einfach etwas Luft aus den Reifen lassen!",
+  "dauer_s": 2.84
+ },
+ {
+  "datei": "serie/g_friseur_0.flac",
+  "text": "In einem Dorf gibt es nur zwei Friseure. Der eine hat eine perfekte Frisur, der andere eine schreckliche.",
+  "dauer_s": 8.04
+ },
+ {
+  "datei": "serie/g_friseur_1.flac",
+  "text": "Zu wem gehst du?",
+  "dauer_s": 2.25
+ },
+ {
+  "datei": "serie/g_friseur_2.flac",
+  "text": "Zum schrecklichen! Er hat dem anderen die perfekte Frisur geschnitten.",
+  "dauer_s": 8.86
+ },
+ {
+  "datei": "serie/g_chirurg_0.flac",
+  "text": "Ein Junge muss sofort operiert werden. Der Chirurg ruft: Ich kann nicht, das ist mein Sohn!",
+  "dauer_s": 8.93
+ },
+ {
+  "datei": "serie/g_chirurg_1.flac",
+  "text": "Aber sein Vater sitzt draußen im Wartezimmer. Wie geht das?",
+  "dauer_s": 4.37
+ },
+ {
+  "datei": "serie/g_chirurg_2.flac",
+  "text": "Es ist seine Mutter!",
+  "dauer_s": 3.0
+ },
+ {
+  "datei": "serie/g_einbahn_0.flac",
+  "text": "Ein Busfahrer geht falsch herum durch eine Einbahnstraße. Ein Polizist sieht zu und sagt nichts.",
+  "dauer_s": 7.96
+ },
+ {
+  "datei": "serie/g_einbahn_1.flac",
+  "text": "Warum bekommt er keine Strafe?",
+  "dauer_s": 4.79
+ },
+ {
+  "datei": "serie/g_einbahn_2.flac",
+  "text": "Er ist zu Fuß unterwegs!",
+  "dauer_s": 3.8
+ },
+ {
+  "datei": "serie/g_pferd_0.flac",
+  "text": "Ein Cowboy reitet am Freitag in die Stadt. Er bleibt genau drei Tage und reitet am Freitag wieder weg.",
+  "dauer_s": 9.81
+ },
+ {
+  "datei": "serie/g_pferd_1.flac",
+  "text": "Wie kann das sein?",
+  "dauer_s": 1.48
+ },
+ {
+  "datei": "serie/g_pferd_2.flac",
+  "text": "Sein Pferd heißt Freitag!",
+  "dauer_s": 2.2
+ },
+ {
+  "datei": "serie/g_mitternacht_0.flac",
+  "text": "Es ist Mitternacht und es regnet in Strömen. Mia fragt: Scheint in zweiundsiebzig Stunden die Sonne?",
+  "dauer_s": 9.18
+ },
+ {
+  "datei": "serie/g_mitternacht_1.flac",
+  "text": "Opa kennt die Antwort sofort. Du auch?",
+  "dauer_s": 5.13
+ },
+ {
+  "datei": "serie/g_mitternacht_2.flac",
+  "text": "Nein! In zweiundsiebzig Stunden ist es wieder Mitternacht.",
+  "dauer_s": 5.89
+ },
+ {
+  "datei": "serie/g_schwestern_0.flac",
+  "text": "Vier Schwestern sind allein zu Hause. Anna liest, Bea kocht und Clara spielt Schach.",
+  "dauer_s": 8.92
+ },
+ {
+  "datei": "serie/g_schwestern_1.flac",
+  "text": "Was macht Dora?",
+  "dauer_s": 1.57
+ },
+ {
+  "datei": "serie/g_schwestern_2.flac",
+  "text": "Sie spielt auch Schach. Clara braucht ja eine Gegnerin!",
+  "dauer_s": 5.32
+ },
+ {
+  "datei": "serie/g_sieb_0.flac",
+  "text": "Der König verspricht dir seinen ganzen Schatz. Du musst nur Wasser in einem Sieb durchs Schloss tragen!",
+  "dauer_s": 9.17
+ },
+ {
+  "datei": "serie/g_sieb_1.flac",
+  "text": "Wie schaffst du das?",
+  "dauer_s": 1.77
+ },
+ {
+  "datei": "serie/g_sieb_2.flac",
+  "text": "Du lässt das Wasser vorher gefrieren!",
+  "dauer_s": 2.68
+ }
+]

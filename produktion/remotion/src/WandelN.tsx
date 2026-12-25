@@ -13,6 +13,9 @@ import VFRm from './wvn/v_m_fr.json';import VFRf from './wvn/v_f_fr.json';
 import M3D from './wvn/markt3d.json';
 import L3D from './wvn/laden3d.json';
 import T3D from './wvn/tal3d.json';
+import A3D from './wvn/all3d.json';
+import R3D from './wvn/riff3d.json';
+import FI from './wvn/fische.json';
 import S3D from './wvn/markt4d.json';
 // 3D-Weihnachtsmarkt (Blender, produktion/blender/markt.py): Standbild + Tassen-Ausschnitt, der linear eingeblendet wird; Schnee, Dampf, Laternenflackern darueber
 const rz=(i:number,k:number)=>{const v=Math.sin(i*12.9898+k*78.233)*43758.5453;return v-Math.floor(v);};
@@ -37,6 +40,21 @@ const tal3=(t:number,_c:string,_u=0,ph=false)=>ph?<image href={(T3D as any).phon
  <defs><linearGradient id="ob3" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#0c2a5a" stopOpacity={.6}/><stop offset=".6" stopColor="#0c2a5a" stopOpacity={.28}/><stop offset="1" stopColor="#0c2a5a" stopOpacity={0}/></linearGradient></defs>
  {VG.map((b,i)=>{const x=(b.x+b.v*t)%1240-80,y=b.y+Math.sin(t*1.4+b.p)*12,f=Math.sin(t*9+b.p)*9;return <path key={i} d={`M${x-20} ${y-f}Q${x-9} ${y-6-f*.3} ${x} ${y}Q${x+9} ${y-6-f*.3} ${x+20} ${y-f}`} fill="none" stroke="#22365f" strokeOpacity={.7} strokeWidth={5} strokeLinecap="round"/>;})}
  <rect x={0} y={0} width={1080} height={520} fill="url(#ob3)"/></g>;
+// 3D-Weltall (Blender ufo.py all): Funkelsterne, Sternschnuppen; Alien im weissen UFO gruen -> blau
+const FS=[...Array(26)].map((_,i)=>({x:(i*211+37)%1080,y:(i*127)%1000,p:i*1.9,r:7+(i*5)%9}));
+const all3=(t:number,_c:string,_u=0,ph=false)=>ph?<image href={(A3D as any).phone} x={0} y={0} width={1080} height={1920}/>:<g>
+ <defs><linearGradient id="ob4" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#050a26" stopOpacity={.6}/><stop offset="1" stopColor="#050a26" stopOpacity={0}/></linearGradient><linearGradient id="un4" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#0a0f30" stopOpacity={0}/><stop offset="1" stopColor="#0a0f30" stopOpacity={.55}/></linearGradient></defs>
+ {FS.map((b,i)=>{const q=Math.max(0,Math.sin(t*1.7+b.p))**4;return <path key={i} transform={`translate(${b.x} ${b.y}) scale(${q*b.r/12})`} d="M0 -14 Q1.5 -1.5 14 0 Q1.5 1.5 0 14 Q-1.5 1.5 -14 0 Q-1.5 -1.5 0 -14Z" fill="#fff" opacity={.9}/>;})}
+ {[0,1,2].map(i=>{const u=((t+i*2.3)%6.9)/.9;if(u>1)return null;const x=[80,620,300][i]+u*420,y=[60,300,20][i]+u*150;return <line key={i} x1={x-110*(1-Math.abs(u-.5))} y1={y-39*(1-Math.abs(u-.5))} x2={x} y2={y} stroke="#fff" strokeWidth={5} strokeLinecap="round" opacity={Math.sin(Math.PI*u)*.85}/>;})}
+ <rect x={0} y={0} width={1080} height={480} fill="url(#ob4)"/><rect x={0} y={1480} width={1080} height={440} fill="url(#un4)"/></g>;
+// 3D-Riff (Blender riff.py rv): schwimmende Fische + Blasen; gelbe Koralle links vorn gelb -> gruen
+const FW=[{i:0,x:200,y:620,v:92,s:1.0},{i:3,x:860,y:760,v:-70,s:.8},{i:1,x:520,y:940,v:58,s:.75},{i:2,x:60,y:1090,v:80,s:.7},{i:6,x:980,y:520,v:-96,s:.85},{i:5,x:700,y:1130,v:-54,s:.72},{i:8,x:360,y:460,v:64,s:.78},{i:4,x:760,y:880,v:104,s:.66}];
+const riff3=(t:number,_c:string,_u=0,ph=false)=>ph?<image href={(R3D as any).phone} x={0} y={0} width={1080} height={1920}/>:<g>
+ <defs><linearGradient id="ob5" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#042a48" stopOpacity={.62}/><stop offset="1" stopColor="#042a48" stopOpacity={0}/></linearGradient><linearGradient id="st5" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#fff" stopOpacity={.22}/><stop offset="1" stopColor="#fff" stopOpacity={0}/></linearGradient></defs>
+ {[120,420,700,930].map((x,i)=><path key={i} d={`M${x+Math.sin(t*.5+i)*26} -20 L${x+90+Math.sin(t*.5+i)*26} -20 L${x+230+Math.sin(t*.4+i*2)*50} 1250 L${x-40+Math.sin(t*.4+i*2)*50} 1250Z`} fill="url(#st5)" opacity={.55+.3*Math.sin(t*.8+i*2)}/>)}
+ {FW.map((b,k)=>{const L=1440,x=(((b.x+b.v*t+180)%L)+L)%L-180,y=b.y+Math.sin(t*1.5+k*2)*16;return <g key={k} transform={`translate(${x} ${y}) rotate(${Math.sin(t*1.5+k*2+1.2)*4}) scale(${b.v<0?-b.s:b.s} ${b.s})`}><image href={(FI as any)['i'+b.i]} x={-150} y={-131} width={300} height={262}/></g>;})}
+ {[...Array(12)].map((_,i)=>{const x=(i*263+90)%1080,v=60+(i*37)%50,y=1500-((t*v+i*211)%1500),r=6+(i*7)%13;return <g key={i} transform={`translate(${x+Math.sin(t*2+i)*12} ${y})`}><circle r={r} fill="#fff" fillOpacity={.16} stroke="#fff" strokeOpacity={.7} strokeWidth={2}/><circle cx={-r*.35} cy={-r*.35} r={r*.22} fill="#fff" opacity={.9}/></g>;})}
+ <rect x={0} y={0} width={1080} height={500} fill="url(#ob5)"/></g>;
 const O='#ff8a1f',W='#ffffff',NAVY='#1d2540';
 const hsl=(h0:number,h1:number,s0:number,s1:number,l0:number,l1:number)=>(u:number)=>{u=cl(u);const h=h0+(h1-h0)*u;return `hsl(${((h%360)+360)%360},${s0+(s1-s0)*u}%,${l0+(l1-l0)*u}%)`;};
 const PRE:any={de:['VORHER: ','JETZT: '],en:['BEFORE: ','NOW: '],es:['ANTES: ','AHORA: '],pt:['ANTES: ','AGORA: '],fr:['AVANT\u00a0: ','APRÈS\u00a0: ']};
@@ -60,6 +78,12 @@ const SC:any={
  tal3:{room:tal3,full:true,D:T3D,dir:'tal3d',ziel:'ballon.png',col:hsl(331,277,100,78,73,64),tile:(v:number)=><g><clipPath id={'tb'+v}><rect x={-226} y={-256} width={452} height={472} rx={26}/></clipPath><image href={(T3D as any)[v?'k1':'k0']} x={-236} y={-256} width={472} height={472} clipPath={`url(#tb${v})`} preserveAspectRatio="xMidYMid slice"/></g>,pos:{x:(T3D as any).pos[0],y:(T3D as any).pos[1],r:112},g:{de:'m',fr:'m'},
   h0:{de:[['DIESES',0],['BALLONTAL',0],['VERÄNDERT SICH',1]],en:[['SOMETHING IN',0],['THIS VALLEY',0],['IS CHANGING',1]],es:[['ALGO EN',0],['ESTE VALLE',0],['ESTÁ CAMBIANDO',1]],pt:[['ALGO NESTE',0],['VALE',0],['ESTÁ A MUDAR',1]],fr:[['QUELQUE CHOSE',0],['CHANGE DANS',0],['CETTE VALLÉE',1]]},
   nm:{de:['ROSA','LILA'],en:['PINK','PURPLE'],es:['ROSA','MORADO'],pt:['ROSA','ROXO'],fr:['ROSE','VIOLET']},bg:'#bfe0f5'},
+ all3:{room:all3,full:true,D:A3D,dir:'all3d',ziel:'alien.png',col:hsl(110,196,60,78,62,60),tile:(v:number)=><g><clipPath id={'ta'+v}><rect x={-226} y={-256} width={452} height={472} rx={26}/></clipPath><image href={(A3D as any)[v?'k1':'k0']} x={-236} y={-256} width={472} height={472} clipPath={`url(#ta${v})`} preserveAspectRatio="xMidYMid slice"/></g>,pos:{x:(A3D as any).pos[0],y:(A3D as any).pos[1],r:104},g:{de:'m',fr:'m'},
+  h0:{de:[['DIESES',0],['WELTALL',0],['VERÄNDERT SICH',1]],en:[['SOMETHING IN',0],['THIS GALAXY',0],['IS CHANGING',1]],es:[['ALGO EN',0],['ESTA GALAXIA',0],['ESTÁ CAMBIANDO',1]],pt:[['ALGO NESTA',0],['GALÁXIA',0],['ESTÁ A MUDAR',1]],fr:[['QUELQUE CHOSE',0],['CHANGE DANS',0],['CETTE GALAXIE',1]]},
+  nm:{de:['GRÜN','BLAU'],en:['GREEN','BLUE'],es:['VERDE','AZUL'],pt:['VERDE','AZUL'],fr:['VERT','BLEU']},bg:'#141a4a'},
+ riff3:{room:riff3,full:true,D:R3D,dir:'riff3d',ziel:'koralle.png',col:hsl(46,112,92,58,58,54),tile:(v:number)=><g><clipPath id={'tr'+v}><rect x={-226} y={-256} width={452} height={472} rx={26}/></clipPath><image href={(R3D as any)[v?'k1':'k0']} x={-236} y={-256} width={472} height={472} clipPath={`url(#tr${v})`} preserveAspectRatio="xMidYMid slice"/></g>,pos:{x:(R3D as any).pos[0],y:(R3D as any).pos[1],r:112},g:{de:'f',fr:'m'},
+  h0:{de:[['DIESES',0],['RIFF',0],['VERÄNDERT SICH',1]],en:[['SOMETHING IN',0],['THIS REEF',0],['IS CHANGING',1]],es:[['ALGO EN ESTE',0],['ARRECIFE',0],['ESTÁ CAMBIANDO',1]],pt:[['ALGO NESTE',0],['RECIFE',0],['ESTÁ A MUDAR',1]],fr:[['QUELQUE CHOSE',0],['CHANGE DANS',0],['CE RÉCIF',1]]},
+  nm:{de:['GELB','GRÜN'],en:['YELLOW','GREEN'],es:['AMARILLO','VERDE'],pt:['AMARELO','VERDE'],fr:['JAUNE','VERT']},bg:'#0f7fb0'},
  kinder:{room:SCN.kinder.room,col:hsl(130,160,50,52,48,50),zoom:SCN.kinder.zoom,pos:{x:405,y:990,r:90},g:{de:'m',fr:'m'},
   h0:{de:WL.kinderde.h0,en:WL.kinderen.h0,es:WL.kinderes.h0,pt:WL.kinderpt.h0,fr:WL.kinderfr.h0},
   nm:{de:['GRÜN','TÜRKIS'],en:['GREEN','TEAL'],es:['VERDE','TURQUESA'],pt:['VERDE','TURQUESA'],fr:['VERT','TURQUOISE']},bg:'#fdf0c4'},
@@ -118,6 +142,6 @@ const WN:React.FC<{k:string}>=({k})=>{
   {S.full&&<Img src={staticFile(`marke/${l}_96.png`)} style={{position:'absolute',left:40,top:1800}}/>}
  </AbsoluteFill>;
 };
-const KEYS=['aqua','markt','markt3','markt4','laden3','tal3','kinder','xmas'].flatMap(a=>['de','en','es','pt','fr'].map(b=>a+'_'+b));
+const KEYS=['aqua','markt','markt3','markt4','laden3','tal3','all3','riff3','kinder','xmas'].flatMap(a=>['de','en','es','pt','fr'].map(b=>a+'_'+b));
 const Root:React.FC=()=><>{KEYS.map(k=>{const [sc,l]=k.split('_');const V:any=VOI(l,SC[sc].g[l]||'m');return <Composition key={k} id={`WN${sc}${l.toUpperCase()}`} component={WN as any} defaultProps={{k}} durationInFrames={Math.ceil((V.duration+0.8)*30)} fps={30} width={1080} height={1920}/>})}</>;
 registerRoot(Root);

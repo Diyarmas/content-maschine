@@ -4,10 +4,10 @@ q=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'markt.py')).read
 RR=random.Random(5);NR=int(U);aug=mat('aug','#0d0b14',.06,coat=1);hell=mat('hell','#ffffff',.3,em=.9);skl=mat('skl','#ffffff',.18,coat=.8)
 def glas():
     m=mat('glas','#d8f4ff',.03,coat=1);b=m.node_tree.nodes['Principled BSDF'];b.inputs['Alpha'].default_value=.07;return m
-def ufo(i,zu=False):
-    k=leer(0,0,0);k.rotation_euler=(.10,0,0)
+def ufo(i,zu=False,ort=None,gr=1,kipp=0,hf=None,kf=None):
+    k=leer(*(ort or (0,0,0)));k.rotation_euler=(.10,kipp,0);k.scale=(gr,gr,gr)
     K=['#ff7a1a','#1e6bff','#ff6fb0','#ffd21f','#35b84a','#e8232f','#8b45e0','#f4f4f8','#18c4c0','#7a4a28'];H=['#ffd9a8','#bfe0ff','#fff0a8','#7a4adf','#ffe94a','#ffe0d0','#8ff07a','#ff9ad0','#ffb36b','#b8e986']
-    c='#7f8ba8' if zu else K[i];m=mat('ru'+c,c,.24,me=.1,coat=.55);d=mat('rd','#4c5674' if zu else '#e9edf6',.28,me=.5,coat=.5)
+    c='#7f8ba8' if zu else kf or K[i];m=mat('ru'+c,c,.24,me=.1,coat=.55);d=mat('rd','#4c5674' if zu else '#e9edf6',.28,me=.5,coat=.5)
     lathe([(0,-.17),(.20,-.165),(.34,-.12),(.56,-.045),(.60,0),(.56,.04),(.36,.105),(.29,.125),(0,.13)],0,0,-.13,m,72,k)
     torus(0,0,-.128,.587,.028,d,par=k);lathe([(0,-.235),(.12,-.235),(.19,-.2),(.21,-.155),(0,-.15)],0,0,-.13,d,48,k)
     for j in range(12): a=j*pi/6+.13;ball(.47*math.cos(a),.47*math.sin(a),-.055,.036,mat('la'+('z' if zu else str(j%2)),'#aab6d8' if zu else ['#fff6c0','#ffffff'][j%2],.2,em=.25 if zu else 1.3),par=k,seg=16)
@@ -15,7 +15,7 @@ def ufo(i,zu=False):
     if zu:
         ball(0,0,.0,1,mat('kup','#2b3560',.1,me=.55,coat=1),(.285,.285,.36),par=k,seg=64);kurve([(0,-.288,.02),(0,-.27,.16),(0,-.17,.3),(0,0,.365)],.012,d,k);return
     # Alien
-    h=mat('al'+str(i),H[i],.35,coat=.35,sss=.2);e=leer(0,-.02,.10);e.parent=k
+    h=mat('al'+str(i)+(hf or ''),hf or H[i],.35,coat=.35,sss=.2);e=leer(0,-.02,.10);e.parent=k
     ball(0,0,-.05,1,h,(.15,.12,.12),par=e,seg=30);fo={1:(.17,.15,.2),3:(.2,.16,.15),6:(.15,.14,.21),7:(.2,.16,.17)}.get(i,(.175,.155,.17));ball(0,0,.10,1,h,fo,par=e,seg=44);yv=-fo[1]
     def auge(x,z,r): ball(x,yv*.86,z,1,skl,(r,r*.6,r*1.1),(0,0,x*1.6),e,28);ball(x*.95,yv*.86-r*.42,z,1,aug,(r*.58,r*.35,r*.68),(0,0,x*1.6),e,22);ball(x*.95-r*.2,yv*.86-r*.76,z+r*.28,r*.17,hell,par=e,seg=10)
     if i in(1,4): auge(0,.125,.092)
@@ -77,16 +77,29 @@ def bg():
     lathe([(0,.18),(.2,.2),(.29,.5),(.3,.85),(.24,1.2)],0,0,0,w_,48,t);lathe([(.24,1.2),(.16,1.42),(.05,1.6),(0,1.64)],0,0,0,r_,48,t);torus(0,-.27,.88,.1,.028,gold,(pi/2,0,0),par=t);ball(0,-.265,.88,1,mat('rf','#58c8ff',.05,coat=1,em=.4),(.09,.03,.09),par=t,seg=24)
     for a in range(3): f=leer(0,0,0);f.parent=t;f.rotation_euler=(0,0,a*2*pi/3+.5);box(.33,0,.27,.26,.05,.42,r_,.03,(0,.35,0),f)
     for i in range(50): x=RR.uniform(-3.6,3.6);y=RR.uniform(-3,3);s=RR.uniform(.03,.1);ball(x,y,hz_(x,y)+.01,1,mat('ge'+str(i%2),['#8d88ad','#a9a3c9'][i%2],.9),(s*1.3,s,s*.75),(0,0,i),None,14)
+def misch(a,b,u): A,B=[tuple(int(h[i:i+2],16) for i in(1,3,5)) for h in(a,b)];return '#'+''.join('%02x'%round(p+(q_-p)*u) for p,q_ in zip(A,B))
+ZB=(1.95,-.4,3.75);ZG=1.75
+def ziel(o,g_): ufo(0,ort=o,gr=g_,kipp=-.08,hf=misch('#86e070','#4cc4ee',U),kf='#f4f4f8')
+def allw():
+    bg();ziel(ZB,ZG)
+    for i,o,g_,k_ in((0,(-2.05,0,5.45),1.65,.12),(1,(1.85,.8,5.75),1.6,-.1),(2,(-.25,1.2,4.75),1.55,.05),(5,(-2.0,.2,3.55),1.6,-.12),(8,(.05,2.6,6.75),1.6,.1)): ufo(i,ort=o,gr=g_,kipp=k_)
 w=bpy.data.worlds.new('W');sc.world=w;w.use_nodes=True;b_=w.node_tree.nodes['Background'];b_.inputs[0].default_value=lin('#b9b0ff');b_.inputs[1].default_value=.6
 licht('AREA',-3,-5,8.5,620,'#fff4ea',2.4,(0,1,0));licht('AREA',4.5,-4,3.5,230,'#ff9ae0',3,(0,0,.4));licht('AREA',-4.5,-2,2.5,170,'#7ad8ff',3,(0,0,.4))
 if MODE=='bg': bg()
+elif MODE in('all','all_a'): allw()
+elif MODE=='all_k': bg();ziel((0,-1.5,6.2),1.75)
 elif MODE=='ufo': ufo(NR)
 elif MODE=='zu': ufo(0,True)
 else: boss()
 cd=bpy.data.cameras.new('C');co=bpy.data.objects.new('C',cd);sc.collection.objects.link(co);sc.camera=co;r=sc.render;cd.sensor_fit='HORIZONTAL';cd.clip_end=80
-if MODE=='bg': r.resolution_x,r.resolution_y=1080,1920;cd.sensor_width=36;cd.lens=60;co.location=(0,-10.6,2.7);co.rotation_euler=(Vector((0,0,3.35))-co.location).to_track_quat('-Z','Y').to_euler()
+if MODE in('bg','all','all_a'): r.resolution_x,r.resolution_y=1080,1920;cd.sensor_width=36;cd.lens=60;co.location=(0,-10.6,2.7);co.rotation_euler=(Vector((0,0,3.35))-co.location).to_track_quat('-Z','Y').to_euler()
+elif MODE=='all_k': r.resolution_x=r.resolution_y=560;cd.sensor_width=36;cd.lens=85;co.location=(0,-6.6,6.7);co.rotation_euler=(Vector((0,-1.5,6.32))-co.location).to_track_quat('-Z','Y').to_euler()
 else:
     WH={'ufo':(300,280),'zu':(300,280),'boss':(1080,760)}[MODE];r.resolution_x,r.resolution_y=int(WH[0]*1.5),int(WH[1]*1.5);cd.type='ORTHO';cd.ortho_scale=(WH[0]/200)*(1 if MODE!='boss' else .98);el_=.2;co.location=(0,-20*math.cos(el_),20*math.sin(el_)+(.06 if MODE!='boss' else .5));co.rotation_euler=(pi/2-el_,0,0)
-r.engine='CYCLES';r.film_transparent=MODE!='bg';cy=sc.cycles;cy.device='CPU';cy.samples=SMP;cy.use_adaptive_sampling=True;cy.adaptive_threshold=.02;cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE';cy.max_bounces=6;cy.transparent_max_bounces=12;cy.sample_clamp_indirect=6;cy.seed=3
-r.resolution_percentage=PCT;r.image_settings.file_format='PNG';r.image_settings.color_mode='RGBA' if MODE!='bg' else 'RGB';r.filepath=OUT;sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Punchy';sc.view_settings.exposure=.5 if MODE=='bg' else .3
+r.engine='CYCLES';r.film_transparent=MODE in('ufo','zu','boss');cy=sc.cycles;cy.device='CPU';cy.samples=SMP;cy.use_adaptive_sampling=True;cy.adaptive_threshold=.02;cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE';cy.max_bounces=6;cy.transparent_max_bounces=12;cy.sample_clamp_indirect=6;cy.seed=3
+r.resolution_percentage=PCT;r.image_settings.file_format='PNG';r.image_settings.color_mode='RGBA' if MODE in('ufo','zu','boss') else 'RGB';r.filepath=OUT;sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Punchy';sc.view_settings.exposure=.5 if MODE in('bg','all','all_a','all_k') else .3
+if MODE in('all','all_a'):
+    from bpy_extras.object_utils import world_to_camera_view as wc
+    bpy.context.view_layer.update();z=Vector(ZB);q=[wc(sc,co,z+Vector((d*.30*ZG,0,h*ZG))) for d,h in((-1,-.05),(1,.46))];m=wc(sc,co,z+Vector((0,0,.18*ZG)));print('ZIEL',round(m.x*1080),round((1-m.y)*1920))
+    if MODE=='all_a': r.use_border=True;r.use_crop_to_border=False;r.border_min_x=max(0,q[0].x-.05);r.border_max_x=min(1,q[1].x+.05);r.border_min_y=q[0].y-.03;r.border_max_y=q[1].y+.03
 bpy.ops.render.render(write_still=True)

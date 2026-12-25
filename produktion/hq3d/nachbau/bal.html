@@ -13,13 +13,13 @@ const sim=(sd,st,D,v0)=>{const rn=rnd(sd);rn();rn();const n=Math.round(D*FS),p=s
   if(left<=E){const u=(E-left+1)/E,ED=E/FS;for(let f=0;f<M;f++){const [q,w]=h0[f],a=AN[as[f]],h=[2*u**3-3*u*u+1,u**3-2*u*u+u,-2*u**3+3*u*u];for(let d=0;d<2;d++)p[f][d]=h[0]*q[d]+h[1]*ED*w[d]+h[2]*a[d];}continue;}
   for(let f=0;f<M;f++){if(!tg[f]||tt[f]<=0||Math.hypot(tg[f][0]-p[f][0],tg[f][1]-p[f][1])<70){let q;do q=[XA+rn()*(XB-XA),YA+rn()*(YB-YA)];while(Math.hypot(q[0]-p[f][0],q[1]-p[f][1])<330);tg[f]=q;tt[f]=1+rn()*.8;}tt[f]-=1/FS;
    const dx=tg[f][0]-p[f][0],dy=tg[f][1]-p[f][1],L=Math.hypot(dx,dy)||1,S=v0*Math.min(1,i/20);let ax=(dx/L*S-v[f][0])*4.2,ay=(dy/L*S*.85-v[f][1])*4.2;
-   for(let o=0;o<M;o++)if(o!==f){const x=p[f][0]-p[o][0],y=(p[f][1]-p[o][1])*1.15,d=Math.hypot(x,y)||1;if(d<255){const k=(255-d)/255*5200;ax+=x/d*k;ay+=y/d*k;}}
+   for(let o=0;o<M;o++)if(o!==f){const x=p[f][0]-p[o][0],y=(p[f][1]-p[o][1])*1.15,d=Math.hypot(x,y)||1;if(d<285){const k=(285-d)/285*6200;ax+=x/d*k;ay+=y/d*k;}}
    ax+=p[f][0]<XA?(XA-p[f][0])*40:p[f][0]>XB?(XB-p[f][0])*40:0;ay+=p[f][1]<YA?(YA-p[f][1])*40:p[f][1]>YB?(YB-p[f][1])*40:0;v[f][0]+=ax/FS;v[f][1]+=ay/FS;const s=Math.hypot(...v[f]);if(s>v0*1.35){v[f][0]*=v0*1.35/s;v[f][1]*=v0*1.35/s;}}
   for(let f=0;f<M;f++){p[f][0]+=v[f][0]/FS;p[f][1]+=v[f][1]/FS;}}
  let mn=1e9,wg=T.map(()=>0),mx=0;for(let i=0;i<=n;i++)for(let f=0;f<M;f++){if(i){const s=Math.hypot(T[f][i][0]-T[f][i-1][0],T[f][i][1]-T[f][i-1][1]);wg[f]+=s;mx=Math.max(mx,s*FS);}for(let o=f+1;o<M;o++){const x=T[f][i][0]-T[o][i][0],y=(T[f][i][1]-T[o][i][1])*1.15;mn=Math.min(mn,Math.hypot(x,y));}}
  return {T,as,mn,wg:Math.min(...wg),mx};};
 const best=(s0,st,D,v0,n)=>{let b=null;for(let s=s0;s<s0+n;s++){const r=sim(s*7919,st,D,v0);if(!r.as||r.mx>v0*2.8)continue;r.fix=r.as.filter((k,f)=>k===st[f]).length;r.q=r.mn-r.fix*12-Math.max(0,r.mx-v0*1.9)*.05;if(!b||r.q>b.q)b=r;}return b;};
-const S1=best(5100,[...Array(M).keys()],J.th-J.c0,430,300),S2=best(6400,S1.as,J.q-J.go-.05,400,260);window.INFO=JSON.stringify([S1.mn,S1.mx,S1.fix,S2.mn,S2.mx,S2.wg,S2.fix].map(Math.round));
+const S1=best(5100,[...Array(M).keys()],J.th-J.c0,430,900),S2=best(6400,S1.as,J.q-J.go-.05,390,1500);window.INFO=JSON.stringify([S1.mn,S1.mx,S1.fix,S2.mn,S2.mx,S2.wg,S2.fix].map(Math.round));
 const OC=Array(M);S2.as.forEach((k,f)=>OC[k]=f);window.LOES=OC.map((f,k)=>k+1+' '+['rot-weiß gestreift','gelb-orange Ringe','blau mit Punkten','grün-gelb Karo','lila Zickzack','rosa mit Herz','türkis mit blauem Band','orange-braun Spirale','dunkelblau mit Stern','rot-blau-gelb bunt'][f]).join(' · ');
 const get=(T,t)=>{const x=Math.max(0,Math.min(T.length-1.001,t*FS)),i=x|0,u=x-i;return [T[i][0]+(T[i+1][0]-T[i][0])*u,T[i][1]+(T[i+1][1]-T[i][1])*u];};
 const pos=(f,t)=>{let p;if(t<J.c0)p=AN[f];else if(t<J.go)p=get(S1.T[f],t-J.c0);else p=get(S2.T[f],t-J.go);return [p[0],p[1]];};
