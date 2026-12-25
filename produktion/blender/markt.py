@@ -225,7 +225,7 @@ def schneemann(X,Y,s,rz):
     zyl(0,-.40,1.58,.045,.3,mat('karotte','#f0771a',.6,bump=.25,bs=30),(pi/2+.06,0,0),0,e,.004,20)
     for i in range(6): a=-.42+i*.168;ball(.265*math.sin(a),-.26*math.cos(a),1.475+.05*(abs(i-2.5)/2.5)**2,.017,kohle,par=e,seg=12)
     for z,q in((1.18,.355),(1.02,.37),(.72,.41)): ball(0,-q,z,.034,kohle,par=e,seg=16)
-    sch=mat('schal','#168c80',.9,bump=.6,bs=60);torus(0,0,1.355,.235,.068,sch,(.05,0,0),(1.05,1.05,.95),e);box(.17,-.3,1.13,.13,.05,.42,sch,.02,(.12,-.1,.1),e);[box(.12+.03*i,-.325,.905,.018,.03,.07,sch,.004,(.12,-.1,.1),e) for i in range(5)]
+    sch=mat('schal','#168c80' if MODE[:5]!='schal' or U<.5 else '#2358c8',.9,bump=.6,bs=60);torus(0,0,1.355,.235,.068,sch,(.05,0,0),(1.05,1.05,.95),e);box(.17,-.3,1.13,.13,.05,.42,sch,.02,(.12,-.1,.1),e);[box(.12+.03*i,-.325,.905,.018,.03,.07,sch,.004,(.12,-.1,.1),e) for i in range(5)]
     hut=mat('hut','#1b1c26',.65,bump=.2,bs=70);zyl(0,0,1.845,.34,.035,hut,(.06,.08,0),.012,e);zyl(.012,.0,2.03,.205,.36,hut,(.06,.08,0),.015,e,.22);zyl(.004,0,1.905,.215,.07,rot,(.06,.08,0),.004,e,.214);ball(.0,.02,2.215,.2,schnee,(1,1,.2),par=e)
     ast=mat('ast','#4b2f1c',.85,bump=.5,bs=30);kurve([(-.33,0,1.16),(-.58,-.05,1.3),(-.8,-.1,1.52)],.02,ast,e);kurve([(-.66,-.06,1.37),(-.82,-.02,1.36)],.012,ast,e);kurve([(-.7,-.08,1.41),(-.7,-.12,1.58)],.012,ast,e)
     kurve([(.33,-.02,1.14),(.55,-.14,1.12),(.74,-.26,1.2)],.02,ast,e)
@@ -304,8 +304,9 @@ if MODE=='tasse':
     r.resolution_x,r.resolution_y=560,560;p=S.matrix_basis@Vector((TX[2],-.27,1.24));co.location=p+Vector((.18,-2.2,.42));ziel=p+Vector((.03,0,-.0));cd.lens=112
     for o in list(sc.objects):
         if o.parent and o.parent.type=='EMPTY' and o.parent.parent==S and o.type=='MESH' and any(m and m.name.startswith('ta') for m in o.data.materials): pass
+elif MODE=='schalnah': r.resolution_x,r.resolution_y=560,560;co.location=(-1.36,-4.6,1.55);ziel=Vector((-1.36,-1.75,1.36));cd.lens=74
 else: co.location=(-.55,-7.35,1.98);ziel=Vector((.2,0,1.86));cd.lens=54*36/36*.93
-co.rotation_euler=(Vector(ziel)-co.location).to_track_quat('-Z','Y').to_euler();cd.dof.use_dof=True;cd.dof.focus_distance=(Vector(ziel)-co.location).length-(0 if MODE=='tasse' else .55);cd.dof.aperture_fstop=1.1 if MODE!='tasse' else 2.8
+co.rotation_euler=(Vector(ziel)-co.location).to_track_quat('-Z','Y').to_euler();cd.dof.use_dof=True;cd.dof.focus_distance=(Vector(ziel)-co.location).length-(0 if MODE=='tasse' else .3 if MODE=='schalnah' else .55);cd.dof.aperture_fstop=1.1 if MODE not in('tasse','schalnah') else 2.8
 r.engine='CYCLES';cy=sc.cycles;cy.device='CPU';cy.samples=SMP;cy.use_adaptive_sampling=True;cy.adaptive_threshold=.02;cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE';cy.max_bounces=6;cy.diffuse_bounces=3;cy.glossy_bounces=3;cy.transmission_bounces=2;cy.sample_clamp_indirect=6;cy.use_light_tree=True;cy.seed=3
 r.resolution_percentage=PCT;r.image_settings.file_format='PNG';r.filepath=OUT;sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Punchy';sc.view_settings.exposure=.55
 from bpy_extras.object_utils import world_to_camera_view as wc
@@ -313,4 +314,5 @@ bpy.context.view_layer.update()
 q=[wc(sc,co,S.matrix_basis@Vector((TX[2]+d,-.27,h))) for d,h in((-.15,1.06),(.24,1.41))];print('TASSE',[(round(v.x*1080),round((1-v.y)*1920)) for v in q])
 if MODE=='ausschnitt':
     r.use_border=True;r.use_crop_to_border=False;xs=[v.x for v in q];ys=[v.y for v in q];r.border_min_x=max(0,min(xs)-.1);r.border_max_x=min(1,max(xs)+.1);r.border_min_y=max(0,min(ys)-.06);r.border_max_y=min(1,max(ys)+.05)
+if MODE=='schal': r.use_border=True;r.use_crop_to_border=False;r.border_min_x,r.border_max_x,r.border_min_y,r.border_max_y=20/1080,300/1080,1-1330/1920,1-1080/1920
 bpy.ops.render.render(write_still=True)

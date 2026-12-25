@@ -12,6 +12,7 @@ import VEN from './wvn/v_m_en.json';import VES from './wvn/v_m_es.json';import V
 import VFRm from './wvn/v_m_fr.json';import VFRf from './wvn/v_f_fr.json';
 import M3D from './wvn/markt3d.json';
 import L3D from './wvn/laden3d.json';
+import S3D from './wvn/markt4d.json';
 // 3D-Weihnachtsmarkt (Blender, produktion/blender/markt.py): Standbild + Tassen-Ausschnitt, der linear eingeblendet wird; Schnee, Dampf, Laternenflackern darueber
 const rz=(i:number,k:number)=>{const v=Math.sin(i*12.9898+k*78.233)*43758.5453;return v-Math.floor(v);};
 const FL=[...Array(90)].map((_,i)=>{const z=i<46?0:i<76?1:2;return {z,x:rz(i,1)*1120-20,y:rz(i,2)*2000,r:[2.6,4.6,11][z]*(.8+.5*rz(i,3)),v:[62,105,190][z]*(.85+.3*rz(i,4)),d:[14,22,34][z],p:rz(i,5)*6.28,o:[.7,.8,.3][z]};});
@@ -43,6 +44,9 @@ const SC:any={
  markt3:{room:markt3,full:true,col:hsl(28,8,70,68,56,52),tile:(v:number)=><g><clipPath id={'tk'+v}><rect x={-226} y={-256} width={452} height={472} rx={26}/></clipPath><image href={(M3D as any)[v?'k1':'k0']} x={-236} y={-256} width={472} height={472} clipPath={`url(#tk${v})`} preserveAspectRatio="xMidYMid slice"/></g>,pos:{x:(M3D as any).pos[0],y:(M3D as any).pos[1],r:80},g:{de:'f',fr:'f'},
   h0:{de:WL.marktde.h0,en:WL.markten.h0,es:WL.marktes.h0,pt:WL.marktpt.h0,fr:WL.marktfr.h0},
   nm:{de:['ORANGE','ROT'],en:['ORANGE','RED'],es:['NARANJA','ROJA'],pt:['LARANJA','VERMELHA'],fr:['ORANGE','ROUGE']},bg:'#2a1a12'},
+ markt4:{room:markt3,full:true,D:S3D,dir:'markt4d',ziel:'schal.png',col:hsl(173,214,70,62,36,48),tile:(v:number)=><g><clipPath id={'ts'+v}><rect x={-226} y={-256} width={452} height={472} rx={26}/></clipPath><image href={(S3D as any)[v?'k1':'k0']} x={-236} y={-256} width={472} height={472} clipPath={`url(#ts${v})`} preserveAspectRatio="xMidYMid slice"/></g>,pos:{x:(S3D as any).pos[0],y:(S3D as any).pos[1],r:120},g:{de:'m',fr:'f'},
+  h0:{de:WL.marktde.h0,en:WL.markten.h0,es:WL.marktes.h0,pt:WL.marktpt.h0,fr:WL.marktfr.h0},
+  nm:{de:['GRÜN','BLAU'],en:['GREEN','BLUE'],es:['VERDE','AZUL'],pt:['VERDE','AZUL'],fr:['VERTE','BLEUE']},bg:'#2a1a12'},
  laden3:{room:laden3,full:true,D:L3D,dir:'laden3d',ziel:'creme.png',col:hsl(345,287,80,62,72,66),tile:(v:number)=><g><clipPath id={'tl'+v}><rect x={-226} y={-256} width={452} height={472} rx={26}/></clipPath><image href={(L3D as any)[v?'k1':'k0']} x={-236} y={-256} width={472} height={472} clipPath={`url(#tl${v})`} preserveAspectRatio="xMidYMid slice"/></g>,pos:{x:(L3D as any).pos[0],y:(L3D as any).pos[1],r:92},g:{de:'m',fr:'m'},
   h0:{de:[['DIESER',0],['BONBONLADEN',0],['VERÄNDERT SICH',1]],en:[['SOMETHING IN',0],['THIS CANDY SHOP',0],['IS CHANGING',1]],es:[['ALGO EN ESTA',0],['TIENDA DE DULCES',0],['ESTÁ CAMBIANDO',1]],pt:[['ALGO NESTA',0],['LOJA DE DOCES',0],['ESTÁ A MUDAR',1]],fr:[['QUELQUE CHOSE',0],['CHANGE DANS',0],['CETTE CONFISERIE',1]]},
   nm:{de:['ROSA','LILA'],en:['PINK','PURPLE'],es:['ROSA','MORADO'],pt:['ROSA','ROXO'],fr:['ROSE','VIOLET']},bg:'#f7b9c6'},
@@ -101,9 +105,9 @@ const WN:React.FC<{k:string}>=({k})=>{
    </g>}
    {scene!=='F'&&cap()}
   </svg>
-  {S.D&&<Img src={staticFile(`marke/${l}_96.png`)} style={{position:'absolute',left:40,top:1800}}/>}
+  {S.full&&<Img src={staticFile(`marke/${l}_96.png`)} style={{position:'absolute',left:40,top:1800}}/>}
  </AbsoluteFill>;
 };
-const KEYS=['aqua','markt','markt3','laden3','kinder','xmas'].flatMap(a=>['de','en','es','pt','fr'].map(b=>a+'_'+b));
+const KEYS=['aqua','markt','markt3','markt4','laden3','kinder','xmas'].flatMap(a=>['de','en','es','pt','fr'].map(b=>a+'_'+b));
 const Root:React.FC=()=><>{KEYS.map(k=>{const [sc,l]=k.split('_');const V:any=VOI(l,SC[sc].g[l]||'m');return <Composition key={k} id={`WN${sc}${l.toUpperCase()}`} component={WN as any} defaultProps={{k}} durationInFrames={Math.ceil((V.duration+0.8)*30)} fps={30} width={1080} height={1920}/>})}</>;
 registerRoot(Root);
