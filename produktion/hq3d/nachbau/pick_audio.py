@@ -12,7 +12,7 @@ for l in sys.argv[2:] or C:
         N=int(60*SR);vo=np.zeros(N);fx=np.zeros(N);q=MU.get(v) or [(147,175,220,262),(196,247,294,330),(165,208,247,330),(175,220,262,349),(131,165,196,262),(220,277,330,440)][sum(map(ord,v))%6]
         def add(b,x,t,g=1.): i=int(t*SR);b[i:i+len(x)]+=x*g;return t+len(x)/SR
         T={'m':1.35};HOOK=os.path.dirname(os.path.abspath(__file__))+f'/../../stimmen_bib/{l}/serie/r_wahl_0.flac'
-        if v in('bal',) and os.path.exists(HOOK):  # ab 25.12.: Stimme ab 0,1 s (Retention)
+        if (l,v) not in {('de','alien'),('fr','krake'),('es','donut'),('es','cupcake'),('fr','cupcake')} and os.path.exists(HOOK):  # ab 25.12.: Stimme ab 0,1 s (Retention)
             import subprocess;h=lev(np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',HOOK,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).astype(float).copy());t=add(vo,h,.1);T['m']=round(t-.25,2);t=add(vo,V['merk'],t+.12);T['c0']=round(t+.35,2)
         else: t=add(vo,V['merk'],1.4);T['c0']=round(max(t+.55,4.5),2);add(vo,V['aug'],T['c0']+.05)
         for i in range(2): add(fx,whoosh(.6,900),T['c0']+i*.9,.4)

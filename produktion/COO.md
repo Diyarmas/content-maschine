@@ -1399,3 +1399,9 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 41 neue Posts 08.-14.01. (jelly, wuerfel, tuer, mall, schach, springt_frosch, schatten DE, kaffee, gesch_lkw, gesch_pferd). kalender_check 05.-14.01.: 195 Dateien ok (nur Hoertest Hammer leiser, -21 LUFS).
 - Hora da Charada YouTube: Wohnsitzland Deutschland gespeichert (Diyar 17:06 ok).
 - Wer-war-es (lueg): 11 Einzelclips waren angeschnitten/unklar -> neu aufgenommen, Ton a-j neu gebaut, muss neu gerendert werden. Neue Pruefer: qc/clipkontrolle.py, qc/eigenton.py.
+
+## 25.12. 18:25 – Diyars Feedback: Optik
+- „Finde den Würfel“ gestrichen (Lösung sofort sichtbar) – in allen 5 Sprachen durch Katzen-Wimmelbild ersetzt (09.01.).
+- Flache Zeichnungen/Emoji-Geschichten sind raus („wie so eine Kinder-Comic-Zeichnung“). REGEL: Geschichten nur noch als echte 3D-Szene (Lack, Metall, Licht, Schatten) – Bausteine in nachbau/drei.js, Bilder einmal rechnen (cache3.mjs), Text/Stimme je Sprache darüber.
+- Neu: lkw3.html (Lkw unter der Brücke), sieb3.html (Wasser im Sieb, ersetzt die Pferd-Geschichte). Drei Fangfragen (fang_a, 15.01.) und Wer war es (lueg) nicht mehr in diesem Look bringen, fang_a noch ersetzen.
+- Spanisch: 4 Videos sagten „enlace en la descripción“ -> Abspann entfernt (26.12., 30.12., 31.12., 04.01.).
