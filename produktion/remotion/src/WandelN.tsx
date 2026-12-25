@@ -1,5 +1,5 @@
 import React from 'react';
-import {useCurrentFrame, AbsoluteFill, Composition, registerRoot} from 'remotion';
+import {useCurrentFrame, AbsoluteFill, Composition, registerRoot, Img, staticFile} from 'remotion';
 import {FONT} from './kit';
 import {WL,wHead as head,wBack as back,wEase as ease,wCl as cl,wXroom,wStar} from './Wandel';
 import {SCN} from './WandelV';
@@ -10,6 +10,16 @@ import {aquarium,seastar,STAR_POS} from './Aquarium';
 import VDEm from './wvn/v_m_de.json';import VDEf from './wvn/v_f_de.json';
 import VEN from './wvn/v_m_en.json';import VES from './wvn/v_m_es.json';import VPT from './wvn/v_m_pt.json';
 import VFRm from './wvn/v_m_fr.json';import VFRf from './wvn/v_f_fr.json';
+import M3D from './wvn/markt3d.json';
+// 3D-Weihnachtsmarkt (Blender, produktion/blender/markt.py): Standbild + Tassen-Ausschnitt, der linear eingeblendet wird; Schnee, Dampf, Laternenflackern darueber
+const rz=(i:number,k:number)=>{const v=Math.sin(i*12.9898+k*78.233)*43758.5453;return v-Math.floor(v);};
+const FL=[...Array(90)].map((_,i)=>{const z=i<46?0:i<76?1:2;return {z,x:rz(i,1)*1120-20,y:rz(i,2)*2000,r:[2.6,4.6,11][z]*(.8+.5*rz(i,3)),v:[62,105,190][z]*(.85+.3*rz(i,4)),d:[14,22,34][z],p:rz(i,5)*6.28,o:[.7,.8,.3][z]};});
+const markt3=(t:number,_c:string,_u=0,ph=false)=>ph?<image href={(M3D as any).phone} x={0} y={0} width={1080} height={1920}/>:<g>
+ <defs><radialGradient id="lat"><stop offset="0" stopColor="#ffb65a" stopOpacity={.55}/><stop offset="1" stopColor="#ffb65a" stopOpacity={0}/></radialGradient><linearGradient id="ob" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#0b1130" stopOpacity={.88}/><stop offset=".62" stopColor="#0b1130" stopOpacity={.5}/><stop offset="1" stopColor="#0b1130" stopOpacity={0}/></linearGradient><linearGradient id="un" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#0b1130" stopOpacity={0}/><stop offset=".5" stopColor="#0b1130" stopOpacity={.42}/><stop offset="1" stopColor="#0b1130" stopOpacity={.75}/></linearGradient><filter id="df" x="-100%" y="-50%" width="300%" height="200%"><feGaussianBlur stdDeviation="9"/></filter><filter id="sf"><feGaussianBlur stdDeviation="2.6"/></filter></defs>
+ <circle cx={(M3D as any).lat[0]} cy={(M3D as any).lat[1]} r={120} fill="url(#lat)" opacity={.55+.16*Math.sin(t*7.3)+.1*Math.sin(t*13.1+1)}/>
+ <g filter="url(#df)">{(M3D as any).tassen.map(([x,y]:number[],i:number)=>[0,1,2].map(k=>{const q=((t*.24+k/3+i*.17)%1);return <ellipse key={i+'-'+k} cx={x+Math.sin(q*5+i*2+k)*9} cy={y-8-q*88} rx={8+q*13} ry={13+q*14} fill="#fff" opacity={.24*Math.sin(Math.PI*q)}/>;}))}</g>
+ {[0,1,2].map(z=><g key={z} filter={z===2?'url(#sf)':undefined}>{FL.filter(f=>f.z===z).map((f,i)=><circle key={i} cx={f.x+Math.sin(t*.8+f.p)*f.d} cy={((f.y+t*f.v)%2000)-40} r={f.r} fill="#fff" opacity={f.o}/>)}</g>)}
+ <rect x={0} y={0} width={1080} height={520} fill="url(#ob)"/><rect x={0} y={1420} width={1080} height={500} fill="url(#un)"/></g>;
 const O='#ff8a1f',W='#ffffff',NAVY='#1d2540';
 const hsl=(h0:number,h1:number,s0:number,s1:number,l0:number,l1:number)=>(u:number)=>{u=cl(u);const h=h0+(h1-h0)*u;return `hsl(${((h%360)+360)%360},${s0+(s1-s0)*u}%,${l0+(l1-l0)*u}%)`;};
 const PRE:any={de:['VORHER: ','JETZT: '],en:['BEFORE: ','NOW: '],es:['ANTES: ','AHORA: '],pt:['ANTES: ','AGORA: '],fr:['AVANT\u00a0: ','APRÈS\u00a0: ']};
@@ -21,6 +31,9 @@ const SC:any={
  markt:{room:SCN.markt.room,col:hsl(28,8,70,68,56,52),zoom:SCN.markt.zoom,pos:{x:420,y:955,r:78},g:{de:'f',fr:'f'},
   h0:{de:WL.marktde.h0,en:WL.markten.h0,es:WL.marktes.h0,pt:WL.marktpt.h0,fr:WL.marktfr.h0},
   nm:{de:['ORANGE','ROT'],en:['ORANGE','RED'],es:['NARANJA','ROJA'],pt:['LARANJA','VERMELHA'],fr:['ORANGE','ROUGE']},bg:'#1f2f5c'},
+ markt3:{room:markt3,full:true,col:hsl(28,8,70,68,56,52),tile:(v:number)=><g><clipPath id={'tk'+v}><rect x={-226} y={-256} width={452} height={472} rx={26}/></clipPath><image href={(M3D as any)[v?'k1':'k0']} x={-236} y={-256} width={472} height={472} clipPath={`url(#tk${v})`} preserveAspectRatio="xMidYMid slice"/></g>,pos:{x:(M3D as any).pos[0],y:(M3D as any).pos[1],r:80},g:{de:'f',fr:'f'},
+  h0:{de:WL.marktde.h0,en:WL.markten.h0,es:WL.marktes.h0,pt:WL.marktpt.h0,fr:WL.marktfr.h0},
+  nm:{de:['ORANGE','ROT'],en:['ORANGE','RED'],es:['NARANJA','ROJA'],pt:['LARANJA','VERMELHA'],fr:['ORANGE','ROUGE']},bg:'#2a1a12'},
  kinder:{room:SCN.kinder.room,col:hsl(130,160,50,52,48,50),zoom:SCN.kinder.zoom,pos:{x:405,y:990,r:90},g:{de:'m',fr:'m'},
   h0:{de:WL.kinderde.h0,en:WL.kinderen.h0,es:WL.kinderes.h0,pt:WL.kinderpt.h0,fr:WL.kinderfr.h0},
   nm:{de:['GRÜN','TÜRKIS'],en:['GREEN','TEAL'],es:['VERDE','TURQUESA'],pt:['VERDE','TURQUESA'],fr:['VERT','TURQUOISE']},bg:'#fdf0c4'},
@@ -39,10 +52,11 @@ const WN:React.FC<{k:string}>=({k})=>{
  const scene=t<s(4)-.1?'A':t<s(9)-.1?'B':'F';
  const cur=SW.findIndex((ws,i)=>t>=ws[0].s-.05&&t<=(SW[i+1]?SW[i+1][0].s-.05:ws[ws.length-1].e+.6));
  const cap=()=>{if(cur<0||(t>g0-.2&&t<g1+.2))return null;const ws=SW[cur];const lines:Wd[][]=[[]];let n=0;for(const w of ws){if(n+w.w.length>20&&lines[lines.length-1].length){lines.push([]);n=0;}lines[lines.length-1].push(w);n+=w.w.length+1;}
-  return <g>{lines.map((ln,i)=><text key={i} x={540} y={1660+i*78} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={62} stroke={NAVY} strokeWidth={14} paintOrder="stroke" strokeLinejoin="round">{ln.map((w,j)=><tspan key={j} fill={t>=w.s-.03&&t<=w.e+.12?O:W}>{(j?' ':'')+w.w}</tspan>)}</text>)}</g>};
+  return <g>{lines.map((ln,i)=><text key={i} x={540} y={1660-(S.full?Math.max(0,lines.length-2)*78:0)+i*78} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={62} stroke={NAVY} strokeWidth={14} paintOrder="stroke" strokeLinejoin="round">{ln.map((w,j)=><tspan key={j} fill={t>=w.s-.03&&t<=w.e+.12?O:W}>{(j?' ':'')+w.w}</tspan>)}</text>)}</g>};
  const P=S.pos;const lab=(v:number)=>PRE[l][v]+S.nm[l][v];
  return <AbsoluteFill style={{background:NAVY}}>
-  <svg viewBox="0 0 1080 1920" width="100%" height="100%">
+  {S.full&&<div style={{opacity:scene==='F'?0:1}}><Img src={staticFile('markt3d/voll.jpg')} style={{position:'absolute',left:0,top:0,width:1080,height:1920}}/><Img src={staticFile('markt3d/tasse.png')} style={{position:'absolute',left:(M3D as any).box[0],top:(M3D as any).box[1],width:(M3D as any).box[2],height:(M3D as any).box[3],opacity:u}}/></div>}
+  <svg viewBox="0 0 1080 1920" width="100%" height="100%" style={{position:'absolute',left:0,top:0}}>
    <defs><mask id="hole"><rect width={1080} height={1920} fill="#fff"/><circle cx={P.x} cy={P.y} r={P.r*1.15} fill="#000"/></mask></defs>
    {scene!=='F'&&S.room(t,col)}
    {scene==='A'&&<g>
@@ -60,7 +74,7 @@ const WN:React.FC<{k:string}>=({k})=>{
      {spot&&!tiles&&<circle cx={P.x} cy={P.y} r={P.r*1.15*(1+.08*Math.sin((t-s(6))*8))} fill="none" stroke={O} strokeWidth={12} opacity={ease((t-s(6))/.25)}/>}
      {t<s(8)-.05?head(B.h4,150,92):head(B.h9,150,92,back((t-s(8))/.35))}
      {tiles&&[[290,0],[790,1]].map(([x,v],i)=>{const p=back((t-s(7)-i*.45)/.35);return <g key={i} transform={`translate(${x} 860) scale(${p})`}>
-       <rect x={-230} y={-260} width={460} height={480} rx={30} fill={S.bg} stroke={W} strokeWidth={8}/>{S.zoom(S.col(v))}
+       <rect x={-230} y={-260} width={460} height={480} rx={30} fill={S.bg} stroke={W} strokeWidth={8}/>{S.tile?S.tile(v):S.zoom(S.col(v))}
        <g transform="translate(0 290)"><rect x={-215} y={-44} width={430} height={88} rx={22} fill={NAVY} stroke={W} strokeWidth={6}/><text x={0} y={17} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={Math.min(44,380/(lab(v).length*.58))} fill={W}>{lab(v)}</text></g></g>})}
      {tiles&&t>=s(7)+.5&&<path d="M505 860 L575 860 M555 835 L580 860 L555 885" stroke={W} strokeWidth={12} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={ease((t-s(7)-.5)/.3)}/>}
      {tiles&&t>=s(7)+.9&&<g transform={`translate(540 1300) scale(${back((t-s(7)-.9)/.35)})`}><defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stopColor={S.col(0)}/><stop offset=".5" stopColor={S.col(.5)}/><stop offset="1" stopColor={S.col(1)}/></linearGradient></defs>
@@ -68,7 +82,7 @@ const WN:React.FC<{k:string}>=({k})=>{
    </g>})()}
    {scene==='F'&&<g>{head(B.h17,200,92,back((t-s(9))/.35))}
      <g transform="translate(540 1080)"><rect x={-250} y={-500} width={500} height={960} rx={60} fill="#11162b" stroke={W} strokeWidth={10}/><rect x={-60} y={-480} width={120} height={22} rx={11} fill="#2c3352"/>
-      <clipPath id="ph"><rect x={-232} y={-440} width={464} height={880} rx={30}/></clipPath><g clipPath="url(#ph)"><g transform="scale(.42) translate(-540 -960)"><rect x={0} y={400} width={1080} height={1120} fill={S.bg}/>{S.room(t,S.col(0))}</g></g>
+      <clipPath id="ph"><rect x={-232} y={-440} width={464} height={880} rx={30}/></clipPath><g clipPath="url(#ph)"><g transform="scale(.42) translate(-540 -960)"><rect x={0} y={400} width={1080} height={1120} fill={S.bg}/>{S.room(t,S.col(0),0,true)}</g></g>
       <g transform={`translate(${200+120*ease((t-s(9)-.4)/.8)} ${-430-160*ease((t-s(9)-.4)/.8)}) rotate(-20) scale(1.3)`}><path d="M-60 0 L60 -40 L20 50 L5 10Z" fill={O} stroke={W} strokeWidth={5} strokeLinejoin="round"/></g>
       {t>=s(10)-.05&&<g transform={`translate(0 540) scale(${back((t-s(10))/.35)})`}><rect x={-130} y={-46} width={260} height={92} rx={46} fill={O} stroke={W} strokeWidth={6}/><text x={0} y={18} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={50} fill={W}>{B.pill}</text></g>}</g>
      {t>=s(10)&&<text x={540} y={1790} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={64} fill={W}>{B.find}</text>}
@@ -77,6 +91,6 @@ const WN:React.FC<{k:string}>=({k})=>{
   </svg>
  </AbsoluteFill>;
 };
-const KEYS=['aqua','markt','kinder','xmas'].flatMap(a=>['de','en','es','pt','fr'].map(b=>a+'_'+b));
+const KEYS=['aqua','markt','markt3','kinder','xmas'].flatMap(a=>['de','en','es','pt','fr'].map(b=>a+'_'+b));
 const Root:React.FC=()=><>{KEYS.map(k=>{const [sc,l]=k.split('_');const V:any=VOI(l,SC[sc].g[l]||'m');return <Composition key={k} id={`WN${sc}${l.toUpperCase()}`} component={WN as any} defaultProps={{k}} durationInFrames={Math.ceil((V.duration+0.8)*30)} fps={30} width={1080} height={1920}/>})}</>;
 registerRoot(Root);
