@@ -1341,3 +1341,5 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - LEKTION: Blender läuft hier (pip bpy 5.3, Python 3.13) → neue Qualitätsstufe für „Was verändert sich“ und Bildrätsel: 1 Vollbild rechnen, Änderung als Ausschnitt einblenden.
 - Render-Hintergrundlauf b8yxqtkwn von mir für die Vorschauen gestoppt; Rest künftig in kleinen Paketen (2–4 Varianten), deutsche MP4s an Diyar schicken.
 - 25.12. 04:12 Paket 1 fertig + QC e32 ok: murmel o_yeti, flaeche kirschminz, seil s12 (deutsche MP4s an Diyar geschickt, noch nicht eingeplant). Offen: duell k2000x2h10, murmel o_vampir, turm m3n7f20, tank fk/pw, murmel o_schneemann, turm m2n5f24, seil s15, duell k100x10h01, murmel o_wichtel + Rest fabrik_22. Hauptreihe weiter ab 14.08.2027.
+- 25.12. 04:25 Hauptreihe bis 16.08.2027 (weiter 17.08.).
+- 25.12. 04:36 Paket 2 fertig: murmel o_vampir, tank fk, duell k2000x2h10, turm m3n7f20 (tank pw angefangen). IDEE COO: Blender-Szenen für die nächsten „Was verändert sich“-Folgen (Format stark, FR Weihnachtsmarkt IG 2.618 in 5 h).
