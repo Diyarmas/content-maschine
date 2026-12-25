@@ -5,13 +5,16 @@ C={'de':'drei_sekunden_merk_ihn_dir_gut lass_ihn_nicht_aus_den_augen jetzt_sehen
 'pt':'tres_segundos_memoriza_bem nao_o_percas_de_vista agora_sao_todos_iguais vamos escreve_o_numero_dele_nos_comentarios a_solucao acertaste toca_duas_vezes_se_o_encontraste',
 'fr':'trois_secondes_retiens_le_bien ne_le_quitte_pas_des_yeux maintenant_ils_se_ressemblent_tous c_est_parti ecris_son_numero_en_commentaire la_solution tu_l_avais alors_tape_deux_fois'}
 K='merk aug gl los num sol had tap'.split()
-MU={'hase':(147,175,220,262),'geist':(139,165,196,233),'hamster':(196,247,294,330),'roboter':(131,196,175,233),'pinguin':(220,277,330,415),'baer':(175,220,262,330),'affe':(165,220,247,330),'hund':(196,262,330,392),'donut':(233,294,349,440),'igel':(147,185,220,277),'drache':(123,147,185,220),'vogel':(220,262,330,440),'loewe':(196,233,294,349),'elefant':(110,147,165,220),'dino':(123,165,185,247),'alien':(156,208,233,311),'panda':(196,220,294,330),'koala':(175,220,262,294),'krake':(147,175,220,262),'hai':(98,110,147,165),'kaktus':(220,247,330,370),'papagei':(233,294,349,392),'cupcake':(262,330,392,494),'ninja':(147,196,220,294),'sushi':(220,247,330,370),'riff':(147,196,247,294)}
+MU={'bal':(196,247,294,392),'hase':(147,175,220,262),'geist':(139,165,196,233),'hamster':(196,247,294,330),'roboter':(131,196,175,233),'pinguin':(220,277,330,415),'baer':(175,220,262,330),'affe':(165,220,247,330),'hund':(196,262,330,392),'donut':(233,294,349,440),'igel':(147,185,220,277),'drache':(123,147,185,220),'vogel':(220,262,330,440),'loewe':(196,233,294,349),'elefant':(110,147,165,220),'dino':(123,165,185,247),'alien':(156,208,233,311),'panda':(196,220,294,330),'koala':(175,220,262,294),'krake':(147,175,220,262),'hai':(98,110,147,165),'kaktus':(220,247,330,370),'papagei':(233,294,349,392),'cupcake':(262,330,392,494),'ninja':(147,196,220,294),'sushi':(220,247,330,370),'riff':(147,196,247,294)}
 for l in sys.argv[2:] or C:
     setlang(l);V={k:lev(trim(load(n))) for k,n in zip(K,C[l].split())};cd=load('countdown_3_2_1');e=env(cd);on=np.where(e>e.max()*.07)[0];seg=[s for s in np.split(on,np.where(np.diff(on)>14)[0]+1) if len(s)>7][:3];assert len(seg)==3
     for v in (MU if sys.argv[1]=='alle' else sys.argv[1].split(',')):
         N=int(60*SR);vo=np.zeros(N);fx=np.zeros(N);q=MU.get(v) or [(147,175,220,262),(196,247,294,330),(165,208,247,330),(175,220,262,349),(131,165,196,262),(220,277,330,440)][sum(map(ord,v))%6]
         def add(b,x,t,g=1.): i=int(t*SR);b[i:i+len(x)]+=x*g;return t+len(x)/SR
-        T={'m':1.35};t=add(vo,V['merk'],1.4);T['c0']=round(max(t+.55,4.5),2);add(vo,V['aug'],T['c0']+.05)
+        T={'m':1.35};HOOK=os.path.dirname(os.path.abspath(__file__))+f'/../../stimmen_bib/{l}/serie/r_wahl_0.flac'
+        if v in('bal',) and os.path.exists(HOOK):  # ab 25.12.: Stimme ab 0,1 s (Retention)
+            import subprocess;h=lev(np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',HOOK,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).astype(float).copy());t=add(vo,h,.1);T['m']=round(t-.25,2);t=add(vo,V['merk'],t+.12);T['c0']=round(t+.35,2)
+        else: t=add(vo,V['merk'],1.4);T['c0']=round(max(t+.55,4.5),2);add(vo,V['aug'],T['c0']+.05)
         for i in range(2): add(fx,whoosh(.6,900),T['c0']+i*.9,.4)
         T['th']=round(T['c0']+2.0,2);T['hi']=round(T['th']+1.05,2);add(fx,whoosh(.9,300),T['th']-.1,1.);add(fx,thud(52,.8),T['th']+.35,1.)
         x=tt(.9);add(fx,np.sin(6.283*np.cumsum(180+60*np.sin(6.283*9*x))/SR)*np.exp(-2*x),T['th']+.3,.22)

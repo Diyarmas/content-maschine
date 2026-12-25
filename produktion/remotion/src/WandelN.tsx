@@ -12,6 +12,7 @@ import VEN from './wvn/v_m_en.json';import VES from './wvn/v_m_es.json';import V
 import VFRm from './wvn/v_m_fr.json';import VFRf from './wvn/v_f_fr.json';
 import M3D from './wvn/markt3d.json';
 import L3D from './wvn/laden3d.json';
+import T3D from './wvn/tal3d.json';
 import S3D from './wvn/markt4d.json';
 // 3D-Weihnachtsmarkt (Blender, produktion/blender/markt.py): Standbild + Tassen-Ausschnitt, der linear eingeblendet wird; Schnee, Dampf, Laternenflackern darueber
 const rz=(i:number,k:number)=>{const v=Math.sin(i*12.9898+k*78.233)*43758.5453;return v-Math.floor(v);};
@@ -30,6 +31,12 @@ const laden3=(t:number,_c:string,_u=0,ph=false)=>ph?<image href={(L3D as any).ph
  {GZ.map(([x,y],i)=>{const q=Math.max(0,Math.sin(t*1.5+i*2.4))**6;return <path key={i} transform={`translate(${x} ${y}) scale(${q}) rotate(${t*25+i*20})`} d="M0 -17 Q2 -2 17 0 Q2 2 0 17 Q-2 2 -17 0 Q-2 -2 0 -17Z" fill="#fff" opacity={.9}/>;})}
  {SB.map((b,i)=>{const x=b.x+Math.sin(t*.7+b.p)*30,y=2010-((b.y+t*b.v)%2100);return <g key={i} transform={`translate(${x} ${y})`} opacity={.85}><circle r={b.r} fill="url(#bl)" stroke="#fff" strokeOpacity={.55} strokeWidth={1.6}/><ellipse cx={-b.r*.38} cy={-b.r*.45} rx={b.r*.2} ry={b.r*.11} transform={`rotate(-38 ${-b.r*.38} ${-b.r*.45})`} fill="#fff" opacity={.9}/></g>;})}
  <rect x={0} y={0} width={1080} height={560} fill="url(#ob2)"/><rect x={0} y={1480} width={1080} height={440} fill="url(#un2)"/></g>;
+// 3D-Ballontal (Blender, produktion/blender/ballone.py tal): Voegel darueber, gestreifter Ballon rosa -> lila
+const VG=[...Array(8)].map((_,i)=>({x:(i*173)%1080,y:430+(i*97)%360,v:40+(i*31)%38,p:i*1.7}));
+const tal3=(t:number,_c:string,_u=0,ph=false)=>ph?<image href={(T3D as any).phone} x={0} y={0} width={1080} height={1920}/>:<g>
+ <defs><linearGradient id="ob3" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#0c2a5a" stopOpacity={.6}/><stop offset=".6" stopColor="#0c2a5a" stopOpacity={.28}/><stop offset="1" stopColor="#0c2a5a" stopOpacity={0}/></linearGradient></defs>
+ {VG.map((b,i)=>{const x=(b.x+b.v*t)%1240-80,y=b.y+Math.sin(t*1.4+b.p)*12,f=Math.sin(t*9+b.p)*9;return <path key={i} d={`M${x-20} ${y-f}Q${x-9} ${y-6-f*.3} ${x} ${y}Q${x+9} ${y-6-f*.3} ${x+20} ${y-f}`} fill="none" stroke="#22365f" strokeOpacity={.7} strokeWidth={5} strokeLinecap="round"/>;})}
+ <rect x={0} y={0} width={1080} height={520} fill="url(#ob3)"/></g>;
 const O='#ff8a1f',W='#ffffff',NAVY='#1d2540';
 const hsl=(h0:number,h1:number,s0:number,s1:number,l0:number,l1:number)=>(u:number)=>{u=cl(u);const h=h0+(h1-h0)*u;return `hsl(${((h%360)+360)%360},${s0+(s1-s0)*u}%,${l0+(l1-l0)*u}%)`;};
 const PRE:any={de:['VORHER: ','JETZT: '],en:['BEFORE: ','NOW: '],es:['ANTES: ','AHORA: '],pt:['ANTES: ','AGORA: '],fr:['AVANT\u00a0: ','APRÈS\u00a0: ']};
@@ -50,6 +57,9 @@ const SC:any={
  laden3:{room:laden3,full:true,D:L3D,dir:'laden3d',ziel:'creme.png',col:hsl(345,287,80,62,72,66),tile:(v:number)=><g><clipPath id={'tl'+v}><rect x={-226} y={-256} width={452} height={472} rx={26}/></clipPath><image href={(L3D as any)[v?'k1':'k0']} x={-236} y={-256} width={472} height={472} clipPath={`url(#tl${v})`} preserveAspectRatio="xMidYMid slice"/></g>,pos:{x:(L3D as any).pos[0],y:(L3D as any).pos[1],r:92},g:{de:'m',fr:'m'},
   h0:{de:[['DIESER',0],['BONBONLADEN',0],['VERÄNDERT SICH',1]],en:[['SOMETHING IN',0],['THIS CANDY SHOP',0],['IS CHANGING',1]],es:[['ALGO EN ESTA',0],['TIENDA DE DULCES',0],['ESTÁ CAMBIANDO',1]],pt:[['ALGO NESTA',0],['LOJA DE DOCES',0],['ESTÁ A MUDAR',1]],fr:[['QUELQUE CHOSE',0],['CHANGE DANS',0],['CETTE CONFISERIE',1]]},
   nm:{de:['ROSA','LILA'],en:['PINK','PURPLE'],es:['ROSA','MORADO'],pt:['ROSA','ROXO'],fr:['ROSE','VIOLET']},bg:'#f7b9c6'},
+ tal3:{room:tal3,full:true,D:T3D,dir:'tal3d',ziel:'ballon.png',col:hsl(331,277,100,78,73,64),tile:(v:number)=><g><clipPath id={'tb'+v}><rect x={-226} y={-256} width={452} height={472} rx={26}/></clipPath><image href={(T3D as any)[v?'k1':'k0']} x={-236} y={-256} width={472} height={472} clipPath={`url(#tb${v})`} preserveAspectRatio="xMidYMid slice"/></g>,pos:{x:(T3D as any).pos[0],y:(T3D as any).pos[1],r:112},g:{de:'m',fr:'m'},
+  h0:{de:[['DIESES',0],['BALLONTAL',0],['VERÄNDERT SICH',1]],en:[['SOMETHING IN',0],['THIS VALLEY',0],['IS CHANGING',1]],es:[['ALGO EN',0],['ESTE VALLE',0],['ESTÁ CAMBIANDO',1]],pt:[['ALGO NESTE',0],['VALE',0],['ESTÁ A MUDAR',1]],fr:[['QUELQUE CHOSE',0],['CHANGE DANS',0],['CETTE VALLÉE',1]]},
+  nm:{de:['ROSA','LILA'],en:['PINK','PURPLE'],es:['ROSA','MORADO'],pt:['ROSA','ROXO'],fr:['ROSE','VIOLET']},bg:'#bfe0f5'},
  kinder:{room:SCN.kinder.room,col:hsl(130,160,50,52,48,50),zoom:SCN.kinder.zoom,pos:{x:405,y:990,r:90},g:{de:'m',fr:'m'},
   h0:{de:WL.kinderde.h0,en:WL.kinderen.h0,es:WL.kinderes.h0,pt:WL.kinderpt.h0,fr:WL.kinderfr.h0},
   nm:{de:['GRÜN','TÜRKIS'],en:['GREEN','TEAL'],es:['VERDE','TURQUESA'],pt:['VERDE','TURQUESA'],fr:['VERT','TURQUOISE']},bg:'#fdf0c4'},
@@ -108,6 +118,6 @@ const WN:React.FC<{k:string}>=({k})=>{
   {S.full&&<Img src={staticFile(`marke/${l}_96.png`)} style={{position:'absolute',left:40,top:1800}}/>}
  </AbsoluteFill>;
 };
-const KEYS=['aqua','markt','markt3','markt4','laden3','kinder','xmas'].flatMap(a=>['de','en','es','pt','fr'].map(b=>a+'_'+b));
+const KEYS=['aqua','markt','markt3','markt4','laden3','tal3','kinder','xmas'].flatMap(a=>['de','en','es','pt','fr'].map(b=>a+'_'+b));
 const Root:React.FC=()=><>{KEYS.map(k=>{const [sc,l]=k.split('_');const V:any=VOI(l,SC[sc].g[l]||'m');return <Composition key={k} id={`WN${sc}${l.toUpperCase()}`} component={WN as any} defaultProps={{k}} durationInFrames={Math.ceil((V.duration+0.8)*30)} fps={30} width={1080} height={1920}/>})}</>;
 registerRoot(Root);
