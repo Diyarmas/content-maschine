@@ -1,9 +1,9 @@
 # kalender_check.py : prueft ALLE geplanten Medien direkt bei Metricool (roh/k*.json): Bild/Ton-Laenge, Lautheit, stumm?, gleiche Laenge wie die Schwesterposts anderer Sprachen (gleicher Tag, aehnliche Laenge)
-import json,glob,subprocess,re
+import json,glob,subprocess,re,sys
 from concurrent.futures import ThreadPoolExecutor
 S={'7925556':'DE','8100147':'EN','8382915':'ES','8441257':'PT','8586907':'FR'};X={}
-for p in sorted(glob.glob('/home/claude/hq/jahr/roh/k*.json')):
-    b=p[-12:-5]
+for p in sorted(glob.glob('/home/claude/hq/jahr/roh/'+(sys.argv[1] if len(sys.argv)>1 else 'k*')+'.json')):
+    b=p.split('_')[-1][:-5]
     for x in json.load(open(p))['data']: X[x['uuid']]=(b,x)
 def c(it):
     b,x=it;u=x['media'][0]
