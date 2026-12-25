@@ -148,6 +148,22 @@ _G=dict(
   ('Ciudades sin casas y ríos sin agua 🤯','Tiene ciudades sin casas y ríos sin agua 🤯 ¿Qué hay debajo de la tela roja? Escribe tu respuesta antes de que salga volando 👇','¿Qué es? 🤯'),
   ('Cidades sem casas e rios sem água 🤯','Tem cidades sem casas e rios sem água 🤯 O que está debaixo do pano vermelho? Escreve o teu palpite antes de ele voar 👇','O que é? 🤯'),
   ('Des villes sans maisons, des rivières sans eau 🤯',"Il y a des villes sans maisons et des rivières sans eau 🤯 Que cache le tissu rouge ? Écris ta réponse avant qu'il s'envole 👇","C'est quoi ? 🤯")))
+_G.update(
+ alter=(('Geht nur hoch, kommt nie wieder runter ⬆️','Es geht immer nur hoch und kommt nie wieder runter ⬆️ Jeder hat es, auch du. Was ist es? Schreib deinen Tipp, bevor das Tuch wegfliegt 👇','Was geht nur nach oben? ⬆️'),
+  ('It goes up and never comes down ⬆️ What is it?','It goes up and never comes back down ⬆️ Everybody has one, even you. What is it? Comment your guess before the cloth flies off 👇','What only goes up? ⬆️'),
+  ('Sube y nunca baja ⬆️ ¿Qué es?','Sube y nunca vuelve a bajar ⬆️ Todo el mundo la tiene, también tú. ¿Qué es? Escribe tu respuesta antes de que la tela salga volando 👇','¿Qué solo sube? ⬆️'),
+  ('Sobe e nunca desce ⬆️ O que é?','Sobe e nunca mais volta a descer ⬆️ Toda a gente a tem, até tu. O que é? Escreve o teu palpite antes de o pano voar 👇','O que é que só sobe? ⬆️'),
+  ('Ça monte et ça ne redescend jamais ⬆️','Ça monte et ça ne redescend jamais ⬆️ Tout le monde en a un, même toi. C’est quoi ? Écris ta réponse avant que le tissu s’envole 👇','Qu’est-ce qui ne fait que monter ? ⬆️')),
+ schnupfen=(('Du kannst es fangen, aber nie werfen ⚾','Fangen geht ganz leicht, werfen geht nie ⚾ Ein Ball ist es also nicht. Was liegt unter dem Tuch? Schreib deinen Tipp, bevor es wegfliegt 👇','Wann hattest du es zuletzt? 😏'),
+  ('You can catch it but never throw it ⚾','Easy to catch, impossible to throw ⚾ So it is not a ball. What is hiding under the cloth? Comment your guess before it flies off 👇','When did you last catch one? 😏'),
+  ('Lo agarras, pero no lo puedes lanzar ⚾','Agarrarlo es muy fácil, lanzarlo es imposible ⚾ Así que no es una pelota. ¿Qué se esconde debajo de la tela? Escribe tu respuesta antes de que salga volando 👇','¿Cuándo fue la última vez? 😏'),
+  ('Podes apanhar, mas nunca atirar ⚾','Apanhar é muito fácil, atirar é impossível ⚾ Logo, não é uma bola. O que se esconde debaixo do pano? Escreve o teu palpite antes de ele voar 👇','Quando foi a última vez? 😏'),
+  ('Tu peux l’attraper, jamais le lancer ⚾','Facile à attraper, impossible à lancer ⚾ Donc ce n’est pas un ballon. Qu’est-ce qui se cache sous le tissu ? Écris ta réponse avant qu’il s’envole 👇','C’était quand, la dernière fois ? 😏')),
+ hand=(('Tee umrühren: mit links oder rechts? ☕','Links oder rechts, mit welcher Hand rührt man Tee besser um? ☕ Klingt einfach, ist aber eine Falle. Schreib deine Antwort VOR der Lösung 👇','Team links oder Team rechts? ☕'),
+  ('Stirring tea: left hand or right hand? ☕','Left or right, which hand is better for stirring tea? ☕ Sounds easy, but it is a trap. Comment your answer BEFORE the reveal 👇','Team left or team right? ☕'),
+  ('Revolver el té: ¿izquierda o derecha? ☕','¿Con qué mano se revuelve mejor el té, izquierda o derecha? ☕ Parece fácil, pero es una trampa. Escribe tu respuesta ANTES de la solución 👇','¿Equipo izquierda o derecha? ☕'),
+  ('Mexer o chá: esquerda ou direita? ☕','Com que mão se mexe melhor o chá, esquerda ou direita? ☕ Parece fácil, mas é uma armadilha. Escreve a tua resposta ANTES da solução 👇','Equipa esquerda ou direita? ☕'),
+  ('Remuer le thé : main gauche ou droite ? ☕','Gauche ou droite, avec quelle main remue-t-on mieux le thé ? ☕ Ça a l’air facile, mais c’est un piège. Écris ta réponse AVANT la solution 👇','Team gauche ou team droite ? ☕')))
 _H=dict(de=['rätsel','wasbinich'],en=['riddle','whatami'],es=['adivinanza','retomental'],pt=['adivinha','charada'],fr=['devinette','énigme'])
 for _k,_v in _G.items(): XV[_k+'3']={l:(t[0],t[1],t[2],_H[l]) for l,t in zip(('de','en','es','pt','fr'),_v)}
 XV['jelly3']=XV.get('jelly') or X['jelly']

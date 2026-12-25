@@ -36,10 +36,13 @@ for k in sys.argv[1:]:
             v=np.where(t<lo,1,1);ph=2*np.pi*np.cumsum(92+18*np.sin(2*np.pi*.12*t))/sr;fx+=(np.sin(ph)+.5*np.sin(2*ph)+.25*np.sin(5*ph))*.014+f(rng.standard_normal(n),200,2200)*.014
             q=.1
             while q<Z['end']-.3: ger(q,120,900,.12,.07,40);ger(q+.13,120,900,.12,.05,40);q+=.72
-        if k in('karte','kamm','schwamm','tuch'):
+        if k in('karte','kamm','schwamm','tuch','alter','schnupfen'):
             ger(lo,250,2600,.75,.16,3.6)
             for b in(.05,1.7,3.6,5.2):
                 if b<lo-.6: ger(b,90,500,.16,.10,16);ger(b+.13,90,500,.14,.06,18)
+        if k=='alter':
+            for j in range(12): ger(lo+.55+j*.045,900,5000,.10,.045,30);ton(lo+.6+j*.06,784*2**([0,4,7,12][j%4]/12),.5,.018,8)
+        if k=='schnupfen': ger(lo+.35,1500,7000,.5,.06,7);ton(lo+1.0,2100,.14,.03,14);ton(lo+1.2,2100,.14,.03,14)
         if k=='hand':
             q=.2
             while q<lo: ton(q,2650*rng.uniform(.97,1.03),.35,.018,14);q+=.42

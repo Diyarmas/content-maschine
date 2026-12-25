@@ -1427,3 +1427,12 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 5 Prüfungen 20.01.: Texte enthalten noch „nur 5 %“ (DE 482144505, EN 482144542, ES 482144570, PT 482144601) → beim Neubau in 3D-Optik ersetzen.
 - Kommentare 20:00: KZ 23, RT 1, ES 1; PT/FR nichts Neues.
 - Werkzeuge: laden/auf.sh (hochladen+prüfen+eintragen), druck.py <clip> (Texte kompakt), live.py (Metricool gegen Ledger).
+
+## 25.12.2026 21:30 – Ton-Prüfung bis 25.01. + Dubletten
+- Auftrag Diyar 20:31: bis 25.01. alle Videos mit Ton, danach Puffer. Alle Posts per Whisper abgehört (kalender_hoeren.py mit ALLE=1, Auswertung leer.py).
+- Lücken: Stopp-Videos, Hörtests, Farb-/Monatsrennen, Jacke hatten nur Musik/Countdown → Stimme ergänzt (stm_nt_*), live ausgetauscht; auch Pizza/Dschungel/Hupe/Flut (27./31.01.).
+- 34 doppelt eingeplante Januar-Slots gefunden (Clips liefen schon Ende Dez./Anfang Jan.) und ersetzt. Ab jetzt vor jedem Einplanen doppelt.py.
+- FR-Lücken 13., 25., 29.01. geschlossen: schulte_f3 (vom 08.04.), spender_achtzehn (vom 29.03.), seil_s2 (vom 30.03.) vorgezogen → dort sind wieder Slots frei.
+- Vorgezogene Clips, deren späterer Termin noch ersetzt werden muss: murmel_tiger 10.11., schnitt_panda 20.05., flaeche_katzehund 21.02., pixel_vulkan FR 10.03., haus_katze 23.02., farbe_ozean 21.03., seil_s2 30.03. (DE/EN/ES/PT), murmel_o_alien 26.08.
+- Puffer fertig mit Stimme, nicht eingeplant: alter3 (5), schnupfen3 EN/ES/PT/FR, hand3 DE/FR, karte3+apfel3 DE/EN/ES/PT, zaehl_frosch+pingu_frosch DE/EN/ES/PT, pingu_hase, pingu_panda, springt_baer/hund/katze/panda, schulte_f3+spender_achtzehn DE/EN/ES/PT (stehen 08.04./29.03. ohne Stimme).
+- ElevenLabs frei 60.118 (Reserve 30.000).

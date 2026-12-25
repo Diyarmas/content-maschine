@@ -913,5 +913,245 @@
    "w24_3",
    35.6
   ]
+ ],
+ "nt_krone": [
+  [
+   "r_krone_0",
+   0.05
+  ]
+ ],
+ "nt_herz": [
+  [
+   "r_stopp_0",
+   0.05
+  ]
+ ],
+ "nt_stecker": [
+  [
+   "r_stopp_0",
+   0.05
+  ]
+ ],
+ "nt_auto": [
+  [
+   "r_stopp_0",
+   0.05
+  ]
+ ],
+ "nt_rakete": [
+  [
+   "r_rakete_0",
+   0.05
+  ]
+ ],
+ "nt_flasche": [
+  [
+   "r_flasche_0",
+   0.05
+  ]
+ ],
+ "nt_pizza": [
+  [
+   "r_pizza_0",
+   0.05
+  ]
+ ],
+ "nt_glocke": [
+  [
+   "r_glocke_0",
+   0.05
+  ]
+ ],
+ "nt_hammer": [
+  [
+   "r_hammer_0",
+   0.05
+  ]
+ ],
+ "nt_loeffel": [
+  [
+   "r_loeffel_0",
+   0.05
+  ]
+ ],
+ "nt_trommel": [
+  [
+   "r_trommel_0",
+   0.05
+  ]
+ ],
+ "nt_hupe": [
+  [
+   "r_auto_0",
+   0.05
+  ]
+ ],
+ "nt_herz_de": [
+  [
+   "r_passt_0",
+   0.05
+  ]
+ ],
+ "nt_stecker_de": [
+  [
+   "r_passt_0",
+   0.05
+  ]
+ ],
+ "nt_auto_de": [
+  [
+   "r_passt_0",
+   0.05
+  ]
+ ],
+ "nt_lava": [
+  [
+   "r_lava_0",
+   3.1
+  ],
+  [
+   "r_rennen_1",
+   31.3
+  ],
+  [
+   "r_rennen_2",
+   48.68
+  ]
+ ],
+ "nt_lava_de": [
+  [
+   "r_lava_0k",
+   3.1
+  ],
+  [
+   "r_rennen_1",
+   31.3
+  ],
+  [
+   "r_rennen_2",
+   48.68
+  ]
+ ],
+ "nt_flut": [
+  [
+   "r_lava_0",
+   3.1
+  ],
+  [
+   "r_rennen_1",
+   31.5
+  ],
+  [
+   "r_rennen_2",
+   49.02
+  ]
+ ],
+ "nt_flut_de": [
+  [
+   "r_lava_0k",
+   3.1
+  ],
+  [
+   "r_rennen_1",
+   31.5
+  ],
+  [
+   "r_rennen_2",
+   49.02
+  ]
+ ],
+ "nt_spirale": [
+  [
+   "r_rennen_0",
+   3.1
+  ],
+  [
+   "r_rennen_1",
+   36.0
+  ],
+  [
+   "r_rennen_2",
+   56.72
+  ]
+ ],
+ "nt_labyrinth": [
+  [
+   "r_rennen_0",
+   0.1
+  ],
+  [
+   "r_rennen_1",
+   48.0
+  ],
+  [
+   "r_rennen_2",
+   76.22
+  ]
+ ],
+ "nt_torte12": [
+  [
+   "r_monat_0",
+   4.4
+  ],
+  [
+   "r_monat_1",
+   27.0
+  ],
+  [
+   "r_rennen_2",
+   48.0
+  ]
+ ],
+ "nt_nacht": [
+  [
+   "r_monat_0",
+   4.4
+  ],
+  [
+   "r_monat_1",
+   20.5
+  ],
+  [
+   "r_rennen_2",
+   36.0
+  ]
+ ],
+ "nt_dschungel": [
+  [
+   "r_monat_0",
+   4.4
+  ],
+  [
+   "r_monat_1",
+   23.5
+  ],
+  [
+   "r_rennen_2",
+   42.0
+  ]
+ ],
+ "nt_herz_pt": [
+  [
+   "r_passt_0",
+   0.05
+  ]
+ ],
+ "nt_stecker_pt": [
+  [
+   "r_passt_0",
+   0.05
+  ]
+ ],
+ "nt_auto_pt": [
+  [
+   "r_passt_0",
+   0.05
+  ]
+ ],
+ "nt_jacke": [
+  [
+   "r_jacke_0",
+   0.05
+  ]
  ]
 }
