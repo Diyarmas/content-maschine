@@ -1,7 +1,7 @@
 # tausch.py <blogId|sprache> <zeit YYYY-MM-DDTHH:MM> <datei_{l}.mp4 | clip>  -> id uuid blogId + fertige info (Medium/Texte getauscht); bei "clip" werden Texte aus post.py genommen
 import json,sys,glob;sys.path.insert(0,'/home/claude/hq/jahr')
 LB={'de':'7925556','en':'8100147','es':'8382915','pt':'8441257','fr':'8586907'};A={}
-for f in glob.glob('/home/claude/hq/jahr/roh/n[pqrstu]_*.json'):
+for f in glob.glob('/home/claude/hq/jahr/roh/nv?_*.json'):
     for x in json.load(open(f))['data']: A[x['uuid']]=(f[-12:-5],x)
 S=json.load(open('/home/claude/voice/shas.json'));a=sys.argv[1:]
 from post import info

@@ -1,5 +1,5 @@
 // Titel, Beschreibung (100–200 Zeichen), erster Kommentar je Format/Sprache. {e} Emoji, {a}/{b} Werte, kein Hinweis auf Lösungen
-export const L=['de','en','es','pt','fr'];const HT=['#knobelzeit','#riddletime','#horadeacertijos','#horadacharada','#heuredesenigmes'];
+export const L=['de','en','es','pt','fr'];const HT=['#knobelzeit','#riddletime','#horadeacertijos','#horadacharada','#lheuredesenigmes'];
 const EM={rakete:'👀',auto:'👀',zug:'👀',segelboot:'👀',ballon:'👀',burg:'👀',leuchtturm:'👀',windmuehle:'👀',ananas:'👀',erdbeere:'👀',melone:'👀',eis:'👀',gitarre:'👀',uhr:'👀',krone:'👀',schatz:'👀',falter:'👀',schildi:'👀',hai:'👀',flamingo:'👀',fuchs:'🦊',frosch:'🐸',krebs:'🦀',kaefer:'🐞',stier:'🐂',delfin:'🐬',gummi:'🧸',yeti:'🏔️',zyklop:'👁️',ritter:'🛡️',pirat:'🏴‍☠️',astronaut:'👨‍🚀',cowboy:'🤠',zauberer:'🧙',wikinger:'⚔️',tiger:'🐯',waschbaer:'🦝',elch:'🫎',hahn:'🐓',burger:'🍔',pilz:'🍄',ballon:'🎈',vampir:'🧛',wichtel:'🎅',clown:'🤡',schneemann:'⛄',loewe:'🦁',elefant:'🐘',dino:'🦖',alien:'👽',krake:'🐙',hai:'🦈',kaktus:'🌵',papagei:'🦜',panda:'🐼',koala:'🐨',cupcake:'🧁',ninja:'🥷',
 strand:'🏖️',pilzwald:'🍄',wiese:'🌼',eis:'🧊',oase:'🌴',vulkan:'🌋',herbst:'🍂',mond:'🌙',candy:'🍭',friedhof:'🪦',santa:'🎅',drache:'🐉',erntezeit:'🌾',insel:'🏝️',elfen:'🧝',marsmann:'👽',torte:'🎂',gruft:'🦇',einhorn:'🦄',eule:'🦉',geist:'👻',roboter:'🤖',rasen:'🌱',schnee:'❄️',pool:'🏊',maler:'🎨',feld:'🚜'};
 const X={
@@ -46,11 +46,11 @@ seil:[
 [['Que país sobrevive? 🌍','Que país sobrevive? 🌍 Cada bola corta as cordas das outras até só restar uma. Escreve a tua aposta antes do fim 👇','Por que país torcias? 🏆'],['Só resta um país 🏆','Só resta um país 🏆 Todos estão pendurados numa corda e o final é renhido. Com quem estás? Deixa a tua bandeira 👇','Deixa a tua bandeira 👇']],
 [['Quel pays survit ? 🌍','Quel pays survit ? 🌍 Chaque bille coupe les cordes des autres jusqu’à ce qu’il n’en reste qu’une. Écris ton pari avant la fin 👇','Tu étais pour quel pays ? 🏆'],['Il ne reste qu’un pays 🏆','Il ne reste qu’un pays 🏆 Tous sont suspendus à une corde et la fin est très serrée. Tu es avec qui ? Mets ton drapeau 👇','Mets ton drapeau 👇']]],
 tank:[
-[['Welcher Tank ist zuerst leer? 💧','Gleich viel drin, gleiches Loch, andere Form 💧 Welcher Tank ist zuerst leer? Die meisten tippen falsch. Schreib deinen Buchstaben 👇','Welcher Buchstabe? Erst tippen! 💧']],
-[['Which tank empties first? 💧','Same amount, same hole, different shape 💧 Which tank empties first? Most people guess wrong. Drop your letter before the end 👇','Which letter? Guess first! 💧']],
-[['¿Qué tanque se vacía primero? 💧','Misma cantidad, mismo agujero, distinta forma 💧 ¿Qué tanque se vacía primero? La mayoría se equivoca. Escribe tu letra 👇','¿Qué letra? ¡Elige primero! 💧']],
-[['Que tanque esvazia primeiro? 💧','A mesma quantidade, o mesmo buraco, outra forma 💧 Que tanque esvazia primeiro? A maioria engana-se. Escreve a tua letra 👇','Que letra? Escolhe primeiro! 💧']],
-[['Quel réservoir se vide en premier ? 💧','Même quantité, même trou, autre forme 💧 Quel réservoir se vide en premier ? La plupart se trompent. Écris ta lettre 👇','Quelle lettre ? Choisis d’abord ! 💧']]],
+[['Welcher Tank ist zuerst leer? 💧','Gleich viel drin, gleiches Loch, andere Form 💧 Welcher Tank ist zuerst leer? Viele tippen hier falsch. Schreib deinen Buchstaben 👇','Welcher Buchstabe? Erst tippen! 💧']],
+[['Which tank empties first? 💧','Same amount, same hole, different shape 💧 Which tank empties first? Many guess wrong here. Drop your letter before the end 👇','Which letter? Guess first! 💧']],
+[['¿Qué tanque se vacía primero? 💧','Misma cantidad, mismo agujero, distinta forma 💧 ¿Qué tanque se vacía primero? Muchos se equivocan. Escribe tu letra 👇','¿Qué letra? ¡Elige primero! 💧']],
+[['Que tanque esvazia primeiro? 💧','A mesma quantidade, o mesmo buraco, outra forma 💧 Que tanque esvazia primeiro? Muitos enganam-se. Escreve a tua letra 👇','Que letra? Escolhe primeiro! 💧']],
+[['Quel réservoir se vide en premier ? 💧','Même quantité, même trou, autre forme 💧 Quel réservoir se vide en premier ? Beaucoup se trompent. Écris ta lettre 👇','Quelle lettre ? Choisis d’abord ! 💧']]],
 murmel:[
 [['Was entsteht aus {m} Murmeln? 🤯','{m} Murmeln fallen und bilden ein Bild 🤯 Bei welcher Zahl erkennst du es? Schreib sie auf und schick es jemandem, der das sehen muss 👇','Bei welcher Zahl hast du es erkannt? 👀'],['Erkennst du es vor 512? 👀','Erkennst du das Bild, bevor 512 Murmeln da sind? 👀 Jede Runde wird es klarer. Schreib deine Zahl, aber ehrlich 👇','Vor 512 oder danach? Sei ehrlich 😏']],
 [['What do {m} marbles make? 🤯','{m} marbles fall and form a picture 🤯 At which number do you recognize it? Write it down and send it to someone who has to see this 👇','At which number did you get it? 👀'],['Can you see it before 512? 👀','Can you see the picture before 512 marbles are down? 👀 It gets clearer every round. Drop your number, but be honest 👇','Before 512 or after? Be honest 😏']],
@@ -141,7 +141,7 @@ export function text(f,v,i,n=0){let k=f,a='',b='',e=EM[v]||EM[(v||'').replace(/^
  if(f==='schnitt'&&v.startsWith('o_'))k='schnitto';if(f==='streu'){const[w,m]=v.split('_');k='streu'+(m==='u'?'g':m);e=SE[w];}if(f==='schulte'&&/^a/.test(v))k='schultea';if(f==='schulte'&&/^r/.test(v))k='schulter';
  if(f==='haus')a=HQ[v.replace(/\d|_n/g,'')][i];
  if(f==='spender'){a=SPm.SP[v].A;b=SPm.SP[v].M;}if(f==='turm'){a=nf(TVm.TV[v].N0,i);b=TVm.TV[v].M;}if(f==='duell')a=nf(DVm.DV[v].N,i);
- if(f==='flaeche')[a,b]=THm.TH[v].nn[i].map(kl);
+ if(f==='flaeche')[a,b]=THm.TH[v].nn[i].map(kl).map(q=>q==='Süss'?'Süß':q);
  const o=(f==='robo'&&ROBO3.includes(v)?R3:X)[k][i],r=o[n%o.length].map(s=>s.replaceAll('{a}',a).replaceAll('{b}',b).replaceAll('{e}',e).replaceAll('{m}',nf(f==='murmel'&&v.length%2?8192:16384,i)));
  const tg=TG[TK[f]][i],t=r[1]+'\n\n'+tg.map(x=>'#'+x).join(' ')+' '+HT[i];return{title:r[0].slice(0,99),text:t,first:r[2],tags:[...tg,HT[i].slice(1)]};}
 if(process.argv[2]==='test'){const fs=await import('fs');const V=fs.readFileSync('fabrik.tsv','utf8').trim().split('\n').map(z=>z.split('\t'));let mn=999,mx=0;const bad=new Set();for(const[f,v]of V){if(['dj','raum','stau2'].includes(f)||v==='x'||v==='original')continue;for(let i=0;i<5;i++)for(const n of[0,1]){let r;try{r=text(f,v,i,n)}catch(z){bad.add(f+' '+v+' '+z.message);continue}const L=[...r.text].length;mn=Math.min(mn,L);mx=Math.max(mx,L);if(L<100||L>200)bad.add(f+' '+i+' '+n+' '+L);}}console.log(mn,mx,[...bad]);for(const q of[['turm','m4n9f20',0],['flaeche','bienebaer',4],['haus','katze2',2],['pick','fuchs',3]])console.log(text(...q));}
