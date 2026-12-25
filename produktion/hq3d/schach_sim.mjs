@@ -1,0 +1,18 @@
+// Briefing 13: 100 Laeufer gegen 100 Tuerme, 20x20. Eigene Zugfolge, jeder Zug geprueft (keine Spruenge ueber Figuren). node schach_sim.mjs -> nachbau/schach_plan.js
+import fs from 'fs';const B=20;const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};
+const DL=[[1,1],[1,-1],[-1,1],[-1,-1]],DT=[[1,0],[-1,0],[0,1],[0,-1]];
+const zuege=(F,x,y,typ,side)=>{const o=[];for(const [a,b] of typ?DT:DL){let X=x+a,Y=y+b;while(X>=0&&Y>=0&&X<B&&Y<B){const q=F[Y*B+X];if(q===0){o.push([X,Y,0]);}else{if((q>0)!==(side>0))o.push([X,Y,1]);break;}X+=a;Y+=b;}}return o;};
+const bedroht=(F,x,y,side)=>{for(const [T,typ] of[[DL,0],[DT,1]])for(const [a,b] of T){let X=x+a,Y=y+b;while(X>=0&&Y>=0&&X<B&&Y<B){const q=F[Y*B+X];if(q!==0){if((q>0)!==(side>0)&&((q>0)===(typ===0)))return true;break;}X+=a;Y+=b;}}return false;};// q>0 Laeufer, q<0 Turm
+export const spiel=(seed,mem)=>{const R=rng(seed),F=new Int16Array(B*B),P={};for(let i=0;i<100;i++){F[(19-(i/20|0))*B+i%20]=i+1;P[i+1]=[i%20,19-(i/20|0)];F[(i/20|0)*B+i%20]=-(i+1);P[-(i+1)]=[i%20,i/20|0];}
+ const L=[];let nl=100,nt=100,side=1;for(let n=0;n<4000&&nl&&nt;n++){const mine=Object.keys(P).map(Number).filter(q=>(q>0)===(side>0));let best=null,bs=-1e9;const few=nl+nt<=14;
+  let cand=mine;if(!few&&mine.length>26){cand=[];for(let i=0;i<26;i++)cand.push(mine[R()*mine.length|0]);}
+  for(const id of cand){const [x,y]=P[id];const inG=few&&bedroht(F,x,y,side);for(const [X,Y,c] of zuege(F,x,y,side<0?1:0,side)){let s=R()*2;const ziel=F[Y*B+X];F[y*B+x]=0;F[Y*B+X]=id;const g=bedroht(F,X,Y,side);if(c)s+=g?6:14;if(g&&!c)s-=few?40:7;if(inG&&!g)s+=30;
+     if(few&&side<0&&nl<=2&&!g){// Tuerme: sichere Felder des Laeufers klein halten
+       let frei=0;for(const k in P)if(+k>0&&!(P[k][0]===X&&P[k][1]===Y)){const [a,b]=P[k];const att=bedroht(F,a,b,1);let sf=0;for(const [u,v,cc] of zuege(F,a,b,0,1)){const old=F[v*B+u];F[b*B+a]=0;F[v*B+u]=+k;if(!bedroht(F,u,v,1))sf+=cc?3:1;F[v*B+u]=old;F[b*B+a]=+k;}frei+=sf-(att?1.5:0);if(att&&sf===0)frei-=60;}s-=frei*1.6;}
+     if(!few){s+=side>0?-(Y-y)*.05:(Y-y)*.05;}
+     F[Y*B+X]=ziel;F[y*B+x]=id;if(s>bs){bs=s;best=[id,x,y,X,Y,ziel];}}}
+  if(!best){return null;}const [id,x,y,X,Y,z]=best;F[y*B+x]=0;F[Y*B+X]=id;P[id]=[X,Y];if(z){delete P[z];if(z>0)nl--;else nt--;}L.push([id,X,Y,z,nl,nt]);side=-side;}
+ return{L,nl,nt};};
+export const pruefe=L=>{const F=new Int16Array(B*B),P={};for(let i=0;i<100;i++){F[(19-(i/20|0))*B+i%20]=i+1;P[i+1]=[i%20,19-(i/20|0)];F[(i/20|0)*B+i%20]=-(i+1);P[-(i+1)]=[i%20,i/20|0];}let s=1,a=100,b=100;for(const [id,X,Y,z,nl,nt] of L){if((id>0)!==(s>0))return'Reihenfolge';const [x,y]=P[id]||[];if(x===undefined)return'tot';const dx=X-x,dy=Y-y;if(id>0?Math.abs(dx)!==Math.abs(dy)||!dx:(dx!==0)===(dy!==0))return'Zugart';const n=Math.max(Math.abs(dx),Math.abs(dy)),u=Math.sign(dx),v=Math.sign(dy);for(let i=1;i<n;i++)if(F[(y+v*i)*B+x+u*i])return'Sprung';if(F[Y*B+X]!==z)return'Ziel';if(z){if((z>0)===(id>0))return'eigene';delete P[z];z>0?a--:b--;}F[y*B+x]=0;F[Y*B+X]=id;P[id]=[X,Y];if(a!==nl||b!==nt)return'Zaehler';s=-s;}return'ok';};
+if(process.argv[2]==='suche'){for(let s=1;s<=+process.argv[3];s++){const r=spiel(s);if(!r)continue;const f=k=>r.L.findIndex(q=>k(q))+1;const e1=f(q=>q[4]===1);if(r.nl===0)console.log(s,'Zuege',r.L.length,'Tuerme',r.nt,'letzter Laeufer ab',e1,'Stand dann',e1?r.L[e1-1][5]:'','Jagd',r.L.length-e1);}}
+if(process.argv[2]==='nimm'){const r=spiel(+process.argv[3]);console.log(pruefe(r.L),r.L.length,r.nl,r.nt,[1,2,50,117,184,252].map(i=>r.L[i-1]&&r.L[i-1].slice(4).join(':')).join(' '));fs.writeFileSync('nachbau/schach_plan.js','export const Z='+JSON.stringify(r.L)+';');}

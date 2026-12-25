@@ -493,5 +493,178 @@
    "Si tu ne cherches que des points, tu rates même un gorille !",
    "Et avec ton téléphone dans la rue ? Tu vois la voiture ?"
   ]
+ },
+ "b_flaschen": {
+  "de": [
+   "Tausend Flaschen, und eine ist verzaubert.",
+   "Wie wenige Prüflampen reichen, um sie zu finden?",
+   "Das Licht geht aber erst morgen an!",
+   "Eine Lampe pro Flasche? Tausend sind viel zu viele.",
+   "Zehn reichen! Mit null und eins.",
+   "Erst mal klein: vier Flaschen, zwei Lampen.",
+   "Jede bekommt ihren eigenen Code.",
+   "Steht da eine Eins, kommt sie an die Lampe.",
+   "Am nächsten Tag: an, aus. Also Flasche B!",
+   "Mit jeder Lampe verdoppelt sich die Zahl. Zehn Lampen schaffen tausendvierundzwanzig!",
+   "Flasche hundert? Vierundsechzig plus zweiunddreißig plus vier.",
+   "So hängt an Lampe eins fast die Hälfte.",
+   "Und jetzt ablesen: Jede Lampe halbiert den Rest.",
+   "Gefunden! Nummer sechshundertsechsundsechzig.",
+   "Und wenn du zwei Nächte hast? Reichen dann sieben?"
+  ],
+  "en": [
+   "A thousand bottles, and one is enchanted.",
+   "How few test lamps do you need to find it?",
+   "But the light only turns on tomorrow!",
+   "One lamp per bottle? A thousand is way too many.",
+   "Ten are enough! With zeros and ones.",
+   "Start small: four bottles, two lamps.",
+   "Each one gets its own code.",
+   "If there is a one, it goes to that lamp.",
+   "The next day: on, off. So it's bottle B!",
+   "Every lamp doubles the number. Ten lamps handle one thousand twenty-four!",
+   "Bottle one hundred? Sixty-four plus thirty-two plus four.",
+   "So lamp one covers almost half of them.",
+   "Now read them: each lamp cuts the rest in half.",
+   "Found it! Number six hundred sixty-six.",
+   "And if you have two nights? Are seven enough then?"
+  ],
+  "es": [
+   "Mil botellas, y una está encantada.",
+   "¿Cuántas lámparas bastan para encontrarla?",
+   "¡Pero la luz se enciende mañana!",
+   "¿Una por botella? Mil son demasiadas.",
+   "¡Bastan diez! Con ceros y unos.",
+   "En pequeño: cuatro botellas, dos lámparas.",
+   "Cada una recibe su propio código.",
+   "Si hay un uno, se conecta a esa lámpara.",
+   "Al día siguiente: encendida, apagada. ¡Es la B!",
+   "Cada lámpara duplica el número. ¡Diez lámparas llegan a mil veinticuatro!",
+   "¿Botella cien? Sesenta y cuatro más treinta y dos más cuatro.",
+   "Así, la lámpara uno cubre casi la mitad.",
+   "Ahora lee: cada lámpara deja la mitad.",
+   "¡Encontrada! La seiscientos sesenta y seis.",
+   "¿Y si tienes dos noches? ¿Bastan siete?"
+  ],
+  "pt": [
+   "Mil garrafas, e uma está encantada.",
+   "Quantas lâmpadas chegam para a encontrar?",
+   "Mas a luz só acende amanhã!",
+   "Uma por garrafa? Mil são demasiadas.",
+   "Bastam dez! Com zeros e uns.",
+   "Em pequeno: quatro garrafas, duas lâmpadas.",
+   "Cada uma recebe o seu código.",
+   "Se houver um um, liga-se a essa lâmpada.",
+   "No dia seguinte: acesa, apagada. É a B!",
+   "Cada lâmpada duplica o número. Dez lâmpadas chegam a mil e vinte e quatro!",
+   "Garrafa cem? Sessenta e quatro mais trinta e dois mais quatro.",
+   "Assim, a lâmpada um cobre quase metade.",
+   "Agora lê: cada lâmpada corta para metade.",
+   "Encontrada! A seiscentos e sessenta e seis.",
+   "E se tiveres duas noites? Bastam sete?"
+  ],
+  "fr": [
+   "Mille bouteilles, et une est enchantée.",
+   "Combien de lampes suffisent pour la trouver ?",
+   "Mais la lumière ne s'allume que demain !",
+   "Une par bouteille ? Mille, c'est beaucoup trop.",
+   "Dix suffisent ! Avec des zéros et des uns.",
+   "En petit : quatre bouteilles, deux lampes.",
+   "Chacune reçoit son propre code.",
+   "S'il y a un un, on la branche à la lampe.",
+   "Le lendemain : allumée, éteinte. C'est la B !",
+   "Chaque lampe double le nombre. Dix lampes, ça fait mille vingt-quatre !",
+   "Bouteille cent ? Soixante-quatre plus trente-deux plus quatre.",
+   "Ainsi, la lampe un en couvre presque la moitié.",
+   "Maintenant, lis : chaque lampe coupe le reste en deux.",
+   "Trouvée ! La six cent soixante-six.",
+   "Et si tu as deux nuits ? Sept suffisent ?"
+  ]
+ },
+ "b_mall": {
+  "de": [
+   "Hier verstecken sich acht Aliens. Schaffst du alle?"
+  ],
+  "en": [
+   "Eight aliens are hiding here. Can you get them all?"
+  ],
+  "es": [
+   "Aquí se esconden ocho aliens. ¿Los encuentras todos?"
+  ],
+  "pt": [
+   "Aqui escondem-se oito aliens. Consegues encontrá-los todos?"
+  ],
+  "fr": [
+   "Huit aliens se cachent ici. Tu les trouves tous ?"
+  ]
+ },
+ "b_sink": {
+  "de": [
+   "Wo bleibt die Kugel stecken?",
+   "Karamell braucht rund fünfzehn Sekunden.",
+   "Im Pech sinkt sie doch! Nur eben über zwei Jahre lang.",
+   "Zahnpasta gewinnt!"
+  ],
+  "en": [
+   "Where does the ball get stuck?",
+   "Caramel takes about fifteen seconds.",
+   "In pitch it does sink! It just takes over two years.",
+   "Toothpaste wins!"
+  ],
+  "es": [
+   "¿Dónde se queda atascada la bola?",
+   "El caramelo tarda unos quince segundos.",
+   "¡En la brea sí se hunde! Solo que tarda más de dos años.",
+   "¡Gana el dentífrico!"
+  ],
+  "pt": [
+   "Onde é que a bola fica presa?",
+   "O caramelo leva uns quinze segundos.",
+   "No pez ela afunda! Só que leva mais de dois anos.",
+   "Ganha o dentífrico!"
+  ],
+  "fr": [
+   "Où la bille reste-t-elle coincée ?",
+   "Le caramel met environ quinze secondes.",
+   "Dans la poix, elle coule ! Mais en plus de deux ans.",
+   "Le dentifrice gagne !"
+  ]
+ },
+ "b_schach": {
+  "de": [
+   "Hundert Läufer gegen hundert Türme. Wer gewinnt?",
+   "Jetzt geht es richtig los!",
+   "Ein einziger Läufer ist übrig. Gegen vier Türme!",
+   "Er entwischt immer wieder!",
+   "Erwischt! Die Türme gewinnen."
+  ],
+  "en": [
+   "One hundred bishops versus one hundred rooks. Who wins?",
+   "It's getting wild!",
+   "Just one bishop is left. Against four rooks!",
+   "It keeps slipping away!",
+   "Got it! The rooks win."
+  ],
+  "es": [
+   "Cien alfiles contra cien torres. ¿Quién gana?",
+   "¡Esto se pone salvaje!",
+   "Solo queda un alfil. ¡Contra cuatro torres!",
+   "¡Se escapa una y otra vez!",
+   "¡Atrapado! Ganan las torres."
+  ],
+  "pt": [
+   "Cem bispos contra cem torres. Quem ganha?",
+   "Isto está a aquecer!",
+   "Só resta um bispo. Contra quatro torres!",
+   "Ele escapa sempre!",
+   "Apanhado! Ganham as torres."
+  ],
+  "fr": [
+   "Cent fous contre cent tours. Qui gagne ?",
+   "Ça devient fou !",
+   "Il ne reste qu'un fou. Contre quatre tours !",
+   "Il s'échappe à chaque fois !",
+   "Attrapé ! Les tours gagnent."
+  ]
  }
 }
