@@ -167,3 +167,10 @@ _G.update(
 _H=dict(de=['rätsel','wasbinich'],en=['riddle','whatami'],es=['adivinanza','retomental'],pt=['adivinha','charada'],fr=['devinette','énigme'])
 for _k,_v in _G.items(): XV[_k+'3']={l:(t[0],t[1],t[2],_H[l]) for l,t in zip(('de','en','es','pt','fr'),_v)}
 XV['jelly3']=XV.get('jelly') or X['jelly']
+_P=dict(
+de=('5 Prüfungen für dein Gehirn 🧠 Schaffst du alle?','Fünf Prüfungen, keine Pause 🧠 Prüfung 1: Kommentar-Button gedrückt halten und Emoji wählen! Wie viele schaffst du? 0 bis 5 👇','Welches Emoji ist es geworden? Und dein Ergebnis: 0 bis 5? 🧠',['gehirntraining','rätsel']),
+en=('5 tests for your brain 🧠 Can you pass them all?','Five tests, no break 🧠 Test 1: press and hold the comment button and pick an emoji! How many can you pass? 0 to 5 👇','Which emoji did you pick? And your score: 0 to 5? 🧠',['braintraining','riddle']),
+es=('5 pruebas para tu cerebro 🧠 ¿Las superas todas?','Cinco pruebas sin pausa 🧠 Prueba 1: ¡mantén pulsado el botón de comentarios y elige un emoji! ¿Cuántas superas? De 0 a 5 👇','¿Qué emoji elegiste? ¿Y tu resultado: de 0 a 5? 🧠',['retomental','acertijos']),
+pt=('5 testes para o teu cérebro 🧠 Passas em todos?','Cinco testes sem pausa 🧠 Teste 1: segura o botão de comentários e escolhe um emoji! Em quantos passas? De 0 a 5 👇','Que emoji escolheste? E o teu resultado: de 0 a 5? 🧠',['treinomental','charada']),
+fr=('5 tests pour ton cerveau 🧠 Tu les réussis tous ?','Cinq tests sans pause 🧠 Test 1 : appuie longtemps sur le bouton commentaire et choisis un emoji ! Tu en réussis combien ? De 0 à 5 👇','Quel emoji as-tu choisi ? Et ton score : de 0 à 5 ? 🧠',['testdattention','énigme']))
+XV['pruef3']=_P

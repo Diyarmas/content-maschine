@@ -1,7 +1,7 @@
 # kalender_hoeren.py <von> <bis>: hoert alle geplanten Videos ab, deren Ton noch nicht einzeln geprueft ist (Ledger ohne 'stimme'), Ergebnis /home/claude/voice/hoeren.json
 import sys,json,glob,subprocess,os;v,b=sys.argv[1:3];sys.path.insert(0,'/home/claude/content-maschine/produktion');sys.argv=['x'];import nachaufnahme as N,numpy as np
 L=json.load(open('/home/claude/hq/jahr/ledger.json'));LA={'7925556':'de','8100147':'en','8382915':'es','8441257':'pt','8586907':'fr'};P='/home/claude/voice/hoeren.json';R=json.load(open(P)) if os.path.exists(P) else {};A={}
-for f in sorted(glob.glob('/home/claude/hq/jahr/roh/*.json'),key=lambda f:'/n' in f):
+for f in sorted(glob.glob('/home/claude/hq/jahr/roh/*.json'),key=lambda f:('/n' in f,f)):
     for x in json.load(open(f))['data']: A[x['uuid']]=(f.rsplit('_',1)[1][:7],x)
 S=sorted((x['publicationDate']['dateTime'],B,u,(x.get('youtubeData') or {}).get('title') or x['text'][:40],x['media'][0]) for u,(B,x) in A.items() if v<=x['publicationDate']['dateTime']<b and not x['draft'] and (os.environ.get('ALLE') or not L.get(u,{}).get('stimme')) and x['media'] and x['media'][0].endswith('.mp4'))
 import re
