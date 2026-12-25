@@ -267,3 +267,5 @@ murmel	o_ritter
 pick	wikinger
 murmel	hund
 murmel	tiger
+streu	ballon_n
+streu	billard_n
