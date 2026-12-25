@@ -1,5 +1,5 @@
-import sys;L=sys.argv[1:] or ['de'];sys.argv=['x','none'];exec(open(__file__.replace('graben_audio','nb_audio')).read().split("if w=='1':")[0])
-D=12.6;o=buf(D);TF,TA,TB=7.15,9.15,9.95;t=.05
+import sys;L=sys.argv[1:] or ['x'];sys.argv=['x','none'];exec(open(__file__.replace('graben_audio','nb_audio')).read().split("if w=='1':")[0])
+D=11.4;o=buf(D);TF,TA,TB=7.15,9.15,9.95;t=.05
 while t<3.1: add(o,thud(150,.08),t,.28);add(o,hat(.04),t+.04,.2);t+=.37
 t=.1
 while t<TB:  add(o,thud(110,.1),t,.24);t+=.7

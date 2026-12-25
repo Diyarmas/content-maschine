@@ -1,0 +1,341 @@
+{
+ "b_versteck": {
+  "de": [
+   "Versteck dich in einem der neun Zimmer. Ich finde dich!",
+   "Merk dir deine Zimmernummer.",
+   "Deine Nummer ist deine Schrittzahl.",
+   "Hoch, runter, links oder rechts. Niemals schräg! Zurück ist erlaubt.",
+   "Los! Geh jetzt genau deine Zahl.",
+   "Eins und neun sind zu. Da bist du nicht, stimmt's?",
+   "Geh jetzt genau drei Schritte.",
+   "Zwei und vier: zu!",
+   "Noch genau ein Schritt.",
+   "Drei und sieben: zu!",
+   "Letzte Chance! Ein Schritt.",
+   "Hab dich! Zimmer fünf!",
+   "Na, was ist der Trick?"
+  ],
+  "en": [
+   "Hide in one of the nine rooms. I will find you!",
+   "Remember your room number.",
+   "Your number is how many steps you take.",
+   "Up, down, left or right. Never diagonal! Going back is fine.",
+   "Go! Walk exactly your number.",
+   "One and nine are closed. You're not in there, right?",
+   "Now go exactly three steps.",
+   "Two and four: closed!",
+   "Now exactly one step.",
+   "Three and seven: closed!",
+   "Last chance! One step.",
+   "Got you! Room five!",
+   "So, what's the trick?"
+  ],
+  "es": [
+   "Escóndete en una de las nueve habitaciones. ¡Te encontraré!",
+   "Recuerda tu número.",
+   "Tu número son los pasos que das.",
+   "Arriba, abajo, izquierda o derecha. ¡Nunca en diagonal! Puedes volver atrás.",
+   "¡Ya! Da exactamente tu número de pasos.",
+   "Uno y nueve, cerradas. No estás ahí, ¿verdad?",
+   "Ahora da tres pasos exactos.",
+   "Dos y cuatro: ¡cerradas!",
+   "Ahora, un paso exacto.",
+   "Tres y siete: ¡cerradas!",
+   "¡Última oportunidad! Un paso.",
+   "¡Te pillé! ¡Habitación cinco!",
+   "¿Cuál es el truco?"
+  ],
+  "pt": [
+   "Esconde-te num dos nove quartos. Vou encontrar-te!",
+   "Memoriza o teu número.",
+   "O teu número são os passos que dás.",
+   "Cima, baixo, esquerda ou direita. Nunca na diagonal! Podes voltar atrás.",
+   "Já! Dá exatamente o teu número de passos.",
+   "Um e nove, fechados. Não estás aí, pois não?",
+   "Agora dá exatamente três passos.",
+   "Dois e quatro: fechados!",
+   "Agora, exatamente um passo.",
+   "Três e sete: fechados!",
+   "Última hipótese! Um passo.",
+   "Apanhei-te! Quarto cinco!",
+   "Então, qual é o truque?"
+  ],
+  "fr": [
+   "Cache-toi dans une des neuf pièces. Je te trouverai !",
+   "Retiens ton numéro.",
+   "Ton numéro, c'est ton nombre de pas.",
+   "Haut, bas, gauche ou droite. Jamais en diagonale ! Revenir est permis.",
+   "Vas-y ! Fais exactement ton nombre de pas.",
+   "La une et la neuf sont fermées. Tu n'y es pas, hein ?",
+   "Maintenant, fais exactement trois pas.",
+   "La deux et la quatre : fermées !",
+   "Encore exactement un pas.",
+   "La trois et la sept : fermées !",
+   "Dernière chance ! Un pas.",
+   "Trouvé ! Pièce cinq !",
+   "Alors, c'est quoi le truc ?"
+  ]
+ },
+ "b_saug": {
+  "de": [
+   "Welche Form saugt am besten? Alle vier sind gleich breit.",
+   "Test eins: jede Krume.",
+   "Test zwei: die enge Ecke.",
+   "Der Kreis kommt nicht in die Ecken.",
+   "Aber er kommt locker rum.",
+   "Das Quadrat erwischt alles.",
+   "Nur leider passt es nicht um die Kurve!",
+   "Das runde Dreieck schafft fast alles.",
+   "Fast! Ein Krümel bleibt.",
+   "Und der Halbkreis? Alles sauber!",
+   "Falscher Drehpunkt!",
+   "Dreh ihn um die Mitte der geraden Kante.",
+   "Und plötzlich passt es genau!",
+   "Nur D schafft beides!"
+  ],
+  "en": [
+   "Which shape cleans best? All four are equally wide.",
+   "Test one: every crumb.",
+   "Test two: the tight corner.",
+   "The circle can't reach the corners.",
+   "But it turns with ease.",
+   "The square gets everything.",
+   "But it can't make the turn!",
+   "The round triangle gets almost everything.",
+   "Almost! One crumb stays.",
+   "And the half circle? All clean!",
+   "Wrong pivot!",
+   "Turn it around the middle of the straight edge.",
+   "And suddenly it fits perfectly!",
+   "Only D passes both!"
+  ],
+  "es": [
+   "¿Qué forma limpia mejor? Las cuatro miden igual de ancho.",
+   "Prueba uno: cada miga.",
+   "Prueba dos: la esquina.",
+   "El círculo no llega a las esquinas.",
+   "Pero dobla sin problema.",
+   "El cuadrado lo coge todo.",
+   "¡Pero no puede girar!",
+   "El triángulo curvo limpia casi todo.",
+   "¡Casi! Queda una miga.",
+   "¿Y el semicírculo? ¡Todo limpio!",
+   "¡Mal punto de giro!",
+   "Gíralo sobre el centro del borde recto.",
+   "¡Y de repente encaja perfecto!",
+   "¡Solo la D pasa las dos!"
+  ],
+  "pt": [
+   "Que forma limpa melhor? As quatro têm a mesma largura.",
+   "Teste um: cada migalha.",
+   "Teste dois: a curva apertada.",
+   "O círculo não chega aos cantos.",
+   "Mas faz a curva à vontade.",
+   "O quadrado apanha tudo.",
+   "Mas não consegue virar!",
+   "O triângulo curvo limpa quase tudo.",
+   "Quase! Fica uma migalha.",
+   "E o semicírculo? Tudo limpo!",
+   "Ponto de rotação errado!",
+   "Roda-o à volta do meio da borda reta.",
+   "E de repente encaixa mesmo!",
+   "Só a D passa nas duas!"
+  ],
+  "fr": [
+   "Quelle forme aspire le mieux ? Les quatre ont la même largeur.",
+   "Test un : chaque miette.",
+   "Test deux : le virage serré.",
+   "Le cercle n'atteint pas les coins.",
+   "Mais il tourne sans problème.",
+   "Le carré ramasse tout.",
+   "Mais il ne peut pas tourner !",
+   "Le triangle arrondi ramasse presque tout.",
+   "Presque ! Il reste une miette.",
+   "Et le demi-cercle ? Tout propre !",
+   "Mauvais pivot !",
+   "Fais-le tourner autour du milieu du bord droit.",
+   "Et d'un coup, ça passe pile !",
+   "Seul le D réussit les deux !"
+  ]
+ },
+ "b_damen": {
+  "de": [
+   "Acht Damen, und keine darf eine andere angreifen.",
+   "Zack, Konflikt!",
+   "Sackgasse? Einfach einen Schritt zurück.",
+   "Alle acht stehen!"
+  ],
+  "en": [
+   "Eight queens, and none may attack another.",
+   "Oops, conflict!",
+   "Dead end? Just take one step back.",
+   "All eight are placed!"
+  ],
+  "es": [
+   "Ocho damas, y ninguna puede atacar a otra.",
+   "¡Uy, conflicto!",
+   "¿Callejón sin salida? Un paso atrás.",
+   "¡Las ocho colocadas!"
+  ],
+  "pt": [
+   "Oito damas, e nenhuma pode atacar outra.",
+   "Ups, conflito!",
+   "Beco sem saída? Um passo atrás.",
+   "As oito no lugar!"
+  ],
+  "fr": [
+   "Huit dames, et aucune ne doit en attaquer une autre.",
+   "Oups, conflit !",
+   "Impasse ? On recule d'un pas.",
+   "Les huit sont placées !"
+  ]
+ },
+ "b_springer": {
+  "de": [
+   "Schafft ein Springer alle vierundsechzig Felder?",
+   "Einfach drauflos springen? Er bleibt immer wieder stecken.",
+   "Der Trick: Geh dahin, wo danach am wenigsten Sprünge übrig sind.",
+   "Und jetzt schau zu!",
+   "Alle vierundsechzig!"
+  ],
+  "en": [
+   "Can one knight visit all sixty-four squares?",
+   "Just jump around? It keeps getting stuck.",
+   "The trick: go where the fewest jumps are left.",
+   "Now watch this!",
+   "All sixty-four!"
+  ],
+  "es": [
+   "¿Puede un caballo pisar las sesenta y cuatro casillas?",
+   "¿Saltar al azar? Se queda atascado una y otra vez.",
+   "El truco: ve donde queden menos saltos.",
+   "¡Y ahora mira!",
+   "¡Las sesenta y cuatro!"
+  ],
+  "pt": [
+   "Um cavalo consegue pisar as sessenta e quatro casas?",
+   "Saltar ao acaso? Fica sempre preso.",
+   "O truque: vai para onde restam menos saltos.",
+   "Agora olha só!",
+   "Todas as sessenta e quatro!"
+  ],
+  "fr": [
+   "Un cavalier peut-il visiter les soixante-quatre cases ?",
+   "Sauter au hasard ? Il reste toujours coincé.",
+   "L'astuce : va là où il reste le moins de sauts.",
+   "Et maintenant, regarde !",
+   "Les soixante-quatre !"
+  ]
+ },
+ "b_kaffee": {
+  "de": [
+   "Stopp das Video genau bei null!",
+   "Nochmal!",
+   "Übergelaufen! Welche Zahl hattest du?"
+  ],
+  "en": [
+   "Pause the video exactly at zero!",
+   "Again!",
+   "It boiled over! What number did you get?"
+  ],
+  "es": [
+   "¡Pausa el video justo en cero!",
+   "¡Otra vez!",
+   "¡Se derramó! ¿Qué número sacaste?"
+  ],
+  "pt": [
+   "Pausa o vídeo mesmo no zero!",
+   "Outra vez!",
+   "Transbordou! Que número tiveste?"
+  ],
+  "fr": [
+   "Mets pause pile à zéro !",
+   "Encore !",
+   "Ça déborde ! Tu as eu combien ?"
+  ]
+ },
+ "b_graben": {
+  "de": [
+   "Wer bekommt zuerst das Geld?",
+   "Glück gehabt!"
+  ],
+  "en": [
+   "Who gets the money first?",
+   "Lucky!"
+  ],
+  "es": [
+   "¿Quién consigue el dinero primero?",
+   "¡Qué suerte!"
+  ],
+  "pt": [
+   "Quem apanha o dinheiro primeiro?",
+   "Que sorte!"
+  ],
+  "fr": [
+   "Qui aura l'argent en premier ?",
+   "Quelle chance !"
+  ]
+ },
+ "b_neuner": {
+  "de": [
+   "Neunerreihe ohne Rechnen! Du brauchst nur deine Hände.",
+   "Zähl deine Finger von eins bis zehn.",
+   "Neun mal sieben? Klapp Finger sieben um.",
+   "Links sechs Finger: sechs Zehner.",
+   "Rechts drei.",
+   "Dreiundsechzig!",
+   "Jetzt neun mal vier: Finger vier runter.",
+   "Drei links, sechs rechts.",
+   "Sechsunddreißig!",
+   "Jetzt du! Neun mal acht?"
+  ],
+  "en": [
+   "Nine times table without math! You only need your hands.",
+   "Count your fingers from one to ten.",
+   "Nine times seven? Fold down finger seven.",
+   "Six fingers on the left: six tens.",
+   "Three on the right.",
+   "Sixty-three!",
+   "Now nine times four: finger four down.",
+   "Three left, six right.",
+   "Thirty-six!",
+   "Your turn! Nine times eight?"
+  ],
+  "es": [
+   "¡La tabla del nueve sin calcular! Solo necesitas tus manos.",
+   "Cuenta tus dedos del uno al diez.",
+   "¿Nueve por siete? Dobla el dedo siete.",
+   "Seis dedos a la izquierda: seis decenas.",
+   "Tres a la derecha.",
+   "¡Sesenta y tres!",
+   "Ahora nueve por cuatro: baja el dedo cuatro.",
+   "Tres a la izquierda, seis a la derecha.",
+   "¡Treinta y seis!",
+   "¡Ahora tú! ¿Nueve por ocho?"
+  ],
+  "pt": [
+   "A tabuada do nove sem contas! Só precisas das tuas mãos.",
+   "Conta os teus dedos de um a dez.",
+   "Nove vezes sete? Dobra o dedo sete.",
+   "Seis dedos à esquerda: seis dezenas.",
+   "Três à direita.",
+   "Sessenta e três!",
+   "Agora nove vezes quatro: baixa o dedo quatro.",
+   "Três à esquerda, seis à direita.",
+   "Trinta e seis!",
+   "Agora tu! Nove vezes oito?"
+  ],
+  "fr": [
+   "La table de neuf sans calculer ! Il te faut juste tes mains.",
+   "Compte tes doigts de un à dix.",
+   "Neuf fois sept ? Plie le doigt sept.",
+   "Six doigts à gauche : six dizaines.",
+   "Trois à droite.",
+   "Soixante-trois !",
+   "Maintenant neuf fois quatre : plie le doigt quatre.",
+   "Trois à gauche, six à droite.",
+   "Trente-six !",
+   "À toi ! Neuf fois huit ?"
+  ]
+ }
+}

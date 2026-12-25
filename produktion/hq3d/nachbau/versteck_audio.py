@@ -1,6 +1,6 @@
-import sys;L=sys.argv[1:] or ['de'];sys.argv=['x','none'];exec(open(__file__.replace('versteck_audio','nb_audio')).read().split("if w=='1':")[0])
-D=62.3;o=buf(D);S1,S2,S3,LA,RE=30,40.6,46.6,52,55.3
-for t in(0,6.2,12,22,35,42.4,48.2,RE,RE+3.4): add(o,whoosh(.4,1300),max(0,t-.05),.4);add(o,bell(523,.7),t+.05,.25)
+import sys;L=sys.argv[1:] or ['x'];sys.argv=['x','none'];exec(open(__file__.replace('versteck_audio','nb_audio')).read().split("if w=='1':")[0])
+D=57.6;o=buf(D);S1,S2,S3,LA,RE=30,40.6,46.6,52,54.8
+for t in(0,6.2,12,22,35,42.4,48.2,RE): add(o,whoosh(.4,1300),max(0,t-.05),.4);add(o,bell(523,.7),t+.05,.25)
 for k in range(9): add(o,pluck(330*2**([0,2,4,5,7,9,11,12,14][k]/12),.2),.6+k/2.2,.3)
 for i in range(4): add(o,pluck(440*2**(i*3/12),.2),15.2+i*.18,.4)
 add(o,thud(80,.3),17.8,.5);add(o,bell(784,.6),19.2,.3)

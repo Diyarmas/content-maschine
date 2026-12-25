@@ -1,7 +1,7 @@
 <!DOCTYPE html><html><body><script type="module">
 // Briefing 15: Grabrennen „Wer bekommt zuerst das Geld?“ (25.12.2026), 12 s, flach. ?l=
 import {g,U,layer,go,rr,el,tx,cl,eo,eio,bk,rnd,star,shade,N,Y} from '/nachbau/nb.js';import {l} from '/nachbau/t.js';
-const P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)];const LI='#141433',END=12.6;const BW=270,TOP=668,ZIEL=1610;// Tiefe: Fuesse von TOP bis ZIEL
+const P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)];const LI='#141433',END=11.4;const BW=270,TOP=668,ZIEL=1610;// Tiefe: Fuesse von TOP bis ZIEL
 const NAM=P(['TALENT','GELD','HARTE ARBEIT','GLÜCK'],['TALENT','MONEY','HARD WORK','LUCK'],['TALENTO','DINERO','TRABAJO DURO','SUERTE'],['TALENTO','DINHEIRO','TRABALHO DURO','SORTE'],['TALENT','ARGENT','TRAVAIL','CHANCE']);const KF=['#8a5cf0','#2fb86a','#ff8a2f','#ffd23f'];
 // Tiefe je Bahn 0..1 (1 = Schatzkammer)
 const seg=(K,t)=>{for(let i=1;i<K.length;i++)if(t<=K[i][0]){const [a,b]=K[i-1],[c,d]=K[i];return b+(d-b)*(t-a)/(c-a);}return K.at(-1)[1];};
@@ -28,7 +28,7 @@ const fig=(k,x,y,o)=>{const c=KF[k],t=o.t;g.save();g.translate(x,y);if(o.rot)g.r
  g.restore();g.restore();};
 const spaten=(x,y,r)=>{g.save();g.translate(x,y);g.rotate(r);rr(g,-6,-96,12,92,5,'#c48a48',LI,5);rr(g,-19,-108,38,13,6,'#c48a48',LI,5);g.beginPath();g.moveTo(-23,-8);g.lineTo(23,-8);g.lineTo(21,22);g.quadraticCurveTo(0,50,-21,22);g.closePath();g.fillStyle='#c4ccda';g.fill();g.lineWidth=6;g.strokeStyle=LI;g.stroke();g.restore();};
 const dreck=(x,y,t,s,n=7,f='#c48a58')=>{for(let i=0;i<n;i++){const u=(t*2.3+i/n)%1,a=-1.57+(((i*37)%10)/10-.45)*1.9,v=90+(i*53)%60;g.save();g.translate(x+Math.cos(a)*v*u*s,y+Math.sin(a)*v*u*s+150*u*u*s);g.rotate(u*6+i);g.globalAlpha=1-u;rr(g,-8,-7,16,14,4,f,LI,3);g.restore();}};
-go(END,'gb_'+l,[.05,1.6,2.8,4.6,6.6,7.4,8.4,9.3,10,10.9,11.6,12.4],t=>{g.drawImage(BG,0,0);
+go(END,'gb_x',[.05,1.6,2.8,4.6,6.6,7.4,8.4,9.3,10,10.9,11.3],t=>{g.drawImage(BG,0,0);
  const wk=t>TF&&t<TF+.5?Math.sin(t*60)*6*(1-(t-TF)/.5):0;g.save();g.translate(wk,wk*.6);
  for(let k=0;k<4;k++){const cx=BW*k+BW/2,d=tief[k](t),y=yv(d);
   // Gang

@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><body><script type="module">
+// Briefing 04: Neuner-Trick mit den Fingern (25.12.2026). 9x7=63, 9x4=36, 9x8 bleibt offen. ?l=
+import {g,U,layer,go,rr,el,tx,cl,eo,eio,bk,rnd,star,shade,N,Y} from '/nachbau/nb.js';import {l} from '/nachbau/t.js';
+const P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)];const LI='#2a1838',OR='#ff8a2f',TK='#17c9b2',RO='#ff4d6a';const END=40;
+const A=[{n:7,num:6,fold:10.4,trenn:11.6,l:16.2,r:18.6,erg:20.3,ende:22.2},{n:4,num:0,fold:26.2,trenn:27.2,l:28.2,r:29.4,erg:30.9,ende:32.3}];window.LOES=A.map(a=>({mal:a.n,links:a.n-1,rechts:10-a.n,summe:(a.n-1)*10+10-a.n,ok:(a.n-1)*10+10-a.n===9*a.n}));
+const FRAGE=32.3;const BG=layer(x=>{const q=x.createLinearGradient(0,0,0,1920);q.addColorStop(0,'#6a3df0');q.addColorStop(.55,'#8f5bff');q.addColorStop(1,'#c77bff');x.fillStyle=q;x.fillRect(0,0,1080,1920);const R=rnd(3);R();x.globalAlpha=.10;for(let i=0;i<26;i++){const X=R()*1080,Q=300+R()*1500,s=44+R()*60;tx(x,['+','×','9','=','3','7','÷'][i%7],X,Q,s*1.4,'#fff');}x.globalAlpha=1;rr(x,-30,1500,1140,460,60,'#ffb84d',LI,11);rr(x,-30,1500,1140,60,30,'#ffd085',null,0);x.lineWidth=5;x.strokeStyle='rgba(120,60,10,.25)';for(let i=0;i<5;i++){x.beginPath();x.moveTo(0,1610+i*70);x.bezierCurveTo(300,1590+i*70,700,1640+i*70,1080,1606+i*70);x.stroke();}});
+// Finger 1..10 v. l. n. r.: Handruecken zum Zuschauer, Daumen innen
+const H=[-1,1];const FD=[[-164,-86,250,66,-.16],[-72,-132,322,72,-.05],[24,-140,352,74,.03],[118,-118,306,72,.12],[172,60,190,80,.36]];// x,y,Laenge,Breite,Winkel fuer linke Hand: klein..Zeige, Daumen
+const HX=[268,812],HY=1180,SC=.90;const SK='#ffcf9e',SK2='#f0ac74';
+const spitze=(k)=>{const h=k<=5?0:1,i=h?10-k:k-1,[x,y,L,,w]=FD[i],s=h?-1:1;return[HX[h]+s*SC*(x+Math.sin(w)*L),HY+SC*(y-Math.cos(w)*L),h,i];};
+const hand=(h,t,fo,col)=>{const s=h?-1:1;g.save();g.translate(HX[h],HY+6*Math.sin(t*1.6+h));g.scale(s*SC,SC);g.lineCap=g.lineJoin='round';
+ // Aermel + Unterarm
+ rr(g,-104,200,208,300,40,SK,LI,11);rr(g,-150,372,300,240,40,h?TK:OR,LI,11);rr(g,-160,350,320,72,34,h?'#0fa593':'#e06f16',LI,11);
+ const fin=i=>{const k=h?10-i:i+1,[x,y,L0,b,w]=FD[i],f=fo(k),L=L0*(1-.74*f),c=col(k)||SK;g.save();g.translate(x,y);g.rotate(w);const bb=b*(1+.10*f);g.beginPath();g.roundRect(-bb/2,-L,bb,L+70,bb/2);g.fillStyle=c;g.fill();g.lineWidth=11;g.strokeStyle=LI;g.stroke();if(f<.5){g.globalAlpha=1-f*2;rr(g,-bb*.27,-L+13,bb*.54,b*.62,bb*.25,'#ffe9d6','rgba(42,24,56,.5)',5);g.lineWidth=6;g.strokeStyle='rgba(120,60,30,.45)';for(const q of[.46,.56]){g.beginPath();g.moveTo(-bb*.2,-L*(1-q));g.quadraticCurveTo(0,-L*(1-q)-7,bb*.2,-L*(1-q));g.stroke();}g.globalAlpha=1;}else{g.lineWidth=6;g.strokeStyle='rgba(120,60,30,.5)';g.beginPath();g.moveTo(-bb*.22,-L*.5);g.quadraticCurveTo(0,-L*.5-9,bb*.22,-L*.5);g.stroke();}g.restore();};
+ fin(4);for(let i=0;i<4;i++)fin(i);
+ g.beginPath();g.moveTo(-206,-60);g.quadraticCurveTo(-214,-110,-160,-116);g.lineTo(130,-150);g.quadraticCurveTo(172,-140,170,-70);g.quadraticCurveTo(196,30,214,90);g.quadraticCurveTo(170,240,104,262);g.lineTo(-104,262);g.quadraticCurveTo(-206,150,-206,-60);g.closePath();g.fillStyle=SK;g.fill();
+ g.save();g.clip();g.fillStyle='rgba(240,150,90,.22)';g.beginPath();g.ellipse(20,250,220,90,0,0,7);g.fill();g.restore();
+ g.lineWidth=11;g.strokeStyle=LI;g.beginPath();g.moveTo(-206,-70);g.quadraticCurveTo(-206,150,-108,232);g.moveTo(108,232);g.quadraticCurveTo(168,190,200,128);g.stroke();g.lineWidth=6;g.strokeStyle='rgba(120,60,30,.4)';for(const [x,y] of[[-150,-62],[-62,-88],[30,-96],[112,-78]]){g.beginPath();g.arc(x,y,20,3.6,5.8);g.stroke();}
+ g.restore();};
+const karte=(s,y,p,z=190,f='#fff')=>{if(p<=0)return;g.save();g.translate(540,y);g.scale(p,p);const w=Math.min(960,g.measureText?0:0)||760;rr(g,-w/2,-130,w,250,50,f,LI,12);tx(g,s,0,4,U.fit(s,z,w-70),LI);g.restore();};
+go(END,'nt_x',[.05,3,7.5,11.3,13.8,17.5,19.4,21.2,24.2,28.9,31.4,33.5,36.5,39.5],t=>{g.drawImage(BG,0,0);
+ let a=null;for(const q of A)if(t>=q.num-(q.num?0:-22.2)&&t<q.ende)a=q;if(t<A[0].ende)a=t>=6?A[0]:null;else if(t<FRAGE)a=t>=22.2?A[1]:null;else a=null;
+ const nl=a?cl((t-a.l)/.3/ (a.n-1)*1):0;// Zaehlfortschritt
+ const step=.36;const cntL=a&&t>=a.l?Math.min(a.n-1,Math.floor((t-a.l)/(a===A[0]?step:.3))+1):0,cntR=a&&t>=a.r?Math.min(10-a.n,Math.floor((t-a.r)/(a===A[0]?step:.22))+1):0;
+ const fo=k=>a&&k===a.n&&t>=a.fold?eio(cl((t-a.fold)/.55)):0;const col=k=>{if(!a)return null;if(k<a.n&&k<=cntL)return'#ffb066';if(k>a.n&&k-a.n<=cntR)return'#7fe6d6';return null;};
+ const wink=t<6?Math.sin(t*5)*8:0;g.save();g.translate(0,wink);hand(0,t,fo,col);hand(1,t,fo,col);
+ // Trennlinie
+ if(a&&t>=a.trenn){const u=eo((t-a.trenn)/.35),[x]=spitze(a.n);const X=x;g.setLineDash([26,20]);g.lineWidth=13;g.lineCap='round';g.strokeStyle=RO;g.beginPath();g.moveTo(X,720);g.lineTo(X,720+u*320);g.stroke();g.setLineDash([]);}
+ // Nummern
+ for(let k=1;k<=10;k++){const [x,y]=spitze(k),u=bk((t-(6.2+k*.32))/.25),f=fo(k);if(u<=0)continue;const nach=t>=FRAGE;const Q=y-52,dy=f*150;const an=t<10&&Math.abs(t-6.35-k*.32)<.22;g.save();g.translate(x,Q+dy*0);g.scale(u*(an?1.25:1),u*(an?1.25:1));const c=a&&k<a.n&&k<=cntL?OR:a&&k>a.n&&k-a.n<=cntR?TK:a&&k===a.n&&t>=a.fold?RO:'#fff';el(g,0,0,37,37,c,LI,8);tx(g,k,0,3,k===10?42:50,c==='#fff'?LI:'#fff',0);g.restore();}g.restore();
+ // Zaehler
+ if(a&&t>=a.trenn){const [X]=spitze(a.n);const yy=1640;const kart=(x,n,lab,c,on,p)=>{if(p<=0)return;g.save();g.translate(x,yy);g.scale(p,p);rr(g,-190,-112,380,240,40,on?c:'#fff',LI,11);tx(g,on?n:'?',0,-26,150,on?'#fff':'#c8b8e0',on?14:0);tx(g,lab,0,82,50,on?'#fff':LI,on?9:0);g.restore();};
+  kart(285,cntL,P('ZEHNER','TENS','DECENAS','DEZENAS','DIZAINES'),OR,cntL>0,bk((t-a.trenn-.2)/.3));kart(795,cntR,P('EINER','ONES','UNIDADES','UNIDADES','UNITÉS'),TK,cntR>0,bk((t-a.trenn-.35)/.3));}
+ // Oben
+ if(t<6){U.title(P(['9ER-REIHE','OHNE RECHNEN!'],['9 TIMES TABLE','WITHOUT MATH!'],['LA TABLA DEL 9','¡SIN CALCULAR!'],['TABUADA DO 9','SEM CONTAS!'],['TABLE DE 9','SANS CALCULER !']),1,190,112,1010);karte('9 × 7 = ?',480,t<.1?1:1+.03*Math.sin(t*6));U.pill(P('Du brauchst nur deine Hände','All you need is your hands','Solo necesitas tus manos','Só precisas das tuas mãos','Il te faut juste tes mains'),540,1720,54,bk((t-1.2)/.3));}
+ else if(a){const e=t>=a.erg;karte(e?`9 × ${a.n} = ${9*a.n}`:`9 × ${a.n} = ?`,430,e?bk((t-a.erg)/.3)*.12+.88:1,190,e?'#b9ffd0':'#fff');
+  const T=e?P('Fertig!','Done!','¡Listo!','Pronto!','Fini !'):t>=a.r?P('Rechts zählen','Count the right','Cuenta a la derecha','Conta à direita','Compte à droite'):t>=a.l?P('Links zählen','Count the left','Cuenta a la izquierda','Conta à esquerda','Compte à gauche'):t>=a.fold-.4?P(`Klapp Finger ${a.n} um!`,`Fold down finger ${a.n}!`,`¡Dobla el dedo ${a.n}!`,`Dobra o dedo ${a.n}!`,`Plie le doigt ${a.n} !`):a===A[0]?P('Finger 1 bis 10','Fingers 1 to 10','Dedos del 1 al 10','Dedos de 1 a 10','Doigts de 1 à 10'):P('Nächste Aufgabe!','Next one!','¡La siguiente!','A próxima!','La suivante !');U.title([T],1,205,100,1000);if(e)U.conf(t-a.erg,540,430);}
+ else if(t>=FRAGE){const c=FRAGE+1.8,n=Math.ceil(5-(t-c));U.title(P(['JETZT DU!'],['YOUR TURN!'],['¡AHORA TÚ!'],['AGORA TU!'],['À TOI !']),bk((t-FRAGE)/.3),195,124,1000);karte('9 × 8 = ?',430,1+.03*Math.sin(t*6));if(t>=c&&n>0){const u=(t-c)%1;g.save();g.translate(540,1690);const s=1+.25*(1-eo(u/.25));g.scale(s,s);el(g,0,0,118,118,n<=2?RO:'#fff',LI,12);tx(g,n,0,6,150,n<=2?'#fff':LI);g.restore();}else if(n<=0)U.pill(P('Schreib dein Ergebnis!','Write your answer!','¡Escribe tu resultado!','Escreve o teu resultado!','Écris ton résultat !'),540,1690,66,bk((t-c-5)/.3));}
+ U.bar(t/END);});
+</script></body></html>
