@@ -1,0 +1,37 @@
+<!DOCTYPE html><html><body><script type="module">
+// Vorlage 21: Welcher Wurfwinkel traegt am weitesten? Ideales Modell. ?l=
+import {g,U,layer,go,rr,el,tx,cl,eio,eo,bk,rnd,shade,guy} from '/nachbau/nb.js';import {l} from '/nachbau/t.js';import {W,X0,Y0,TF,landung,punkt,N,D} from '/nachbau/wurf_plan.js';
+const P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)];const LI='#151a3d';
+const T=P(['WELCHER WINKEL','FLIEGT AM WEITESTEN?'],['WHICH ANGLE','FLIES THE FARTHEST?'],['¿QUÉ ÁNGULO','LLEGA MÁS LEJOS?'],['QUE ÂNGULO','VAI MAIS LONGE?'],['QUEL ANGLE','VA LE PLUS LOIN ?']);
+const A=P('WINKEL','ANGLE','ÁNGULO','ÂNGULO','ANGLE'),B=P('AM WEITESTEN','FARTHEST','MÁS LEJOS','MAIS LONGE','LE PLUS LOIN'),K=P('Gleiches Tempo, gleiche Höhe, ohne Luftwiderstand','Same speed, same height, no air resistance','Misma velocidad, misma altura, sin aire','Mesma velocidade, mesma altura, sem ar','Même vitesse, même hauteur, sans air'),H=P('Weiter geht es nicht','The limit: it can\'t get past this','El límite: de aquí no pasa','O limite: daqui não passa','La limite : impossible d\'aller au-delà');
+const col=a=>{const u=(a-10)/80;return `hsl(${205+u*150},${88}%,${62-6*Math.sin(Math.PI*u)}%)`;};
+const BG=layer(x=>{const a=x.createLinearGradient(0,0,0,1920);a.addColorStop(0,'#fdf1d6');a.addColorStop(1,'#ffe0a6');x.fillStyle=a;x.fillRect(0,0,1080,1920);x.strokeStyle='rgba(21,26,61,.07)';x.lineWidth=3;for(let i=0;i<=1080;i+=60){x.beginPath();x.moveTo(i,330);x.lineTo(i,Y0);x.stroke();}for(let i=Y0;i>330;i-=60){x.beginPath();x.moveTo(0,i);x.lineTo(1080,i);x.stroke();}
+ x.fillStyle='#2f9d6b';x.fillRect(0,Y0,1080,1920-Y0);x.fillStyle='#37b57b';x.fillRect(0,Y0,1080,34);x.fillStyle=LI;x.fillRect(0,Y0-4,1080,8);});
+const bogen=(a,bis,w,c,al=1)=>{g.globalAlpha=al;g.strokeStyle=c;g.lineWidth=w;g.lineCap='round';g.lineJoin='round';g.beginPath();const n=40;for(let i=0;i<=n;i++){const [x,y]=punkt(a,bis*i/n);i?g.lineTo(x,y):g.moveTo(x,y);}g.stroke();g.globalAlpha=1;};
+const ST=[0,1.4,4,5.9,7.5,9.5,11.9,13,15.4];
+go(D,'wu',ST,t=>{g.drawImage(BG,0,0);const weg=t>14.2?eio(cl((t-14.2)/1.5)):0;
+ let akt=null,rek=null,rx=-1,rt=0;for(let i=0;i<N;i++){const s=W[i].t;if(t>=s)akt=W[i];const la=landung(i);if(t>=la.t&&la.x>rx+.5){rx=la.x;rek=W[i];rt=la.t;}}
+ // Boegen, spaeter zuerst wieder verschwinden
+ for(let i=0;i<N;i++){const w=W[i];if(t<w.t)continue;const u=(t-w.t)/TF(w.a);if(weg&&i/N>1-weg*1.02)continue;const hell=rek===w&&!weg;bogen(w.a,cl(u),hell?13:7,hell?'#ffffff':'rgba(255,255,255,.55)');bogen(w.a,cl(u),hell?9:5,col(w.a),u<1||hell?1:.8);
+  if(u>=1){const la=landung(i),z=(t-la.t);el(g,la.x,Y0,9,9,col(w.a),LI,4);if(z<.35){g.globalAlpha=1-z/.35;g.strokeStyle=col(w.a);g.lineWidth=7;g.beginPath();g.ellipse(la.x,Y0,14+60*z/.35,6+18*z/.35,0,0,7);g.stroke();g.globalAlpha=1;}}}
+ // Huellkurve
+ const hu=weg?1-weg:eo(cl((t-12)/1.1));if(t>12&&hu>.06){g.save();g.setLineDash([22,16]);g.strokeStyle=LI;g.lineWidth=13;const zug=()=>{g.beginPath();for(let i=0;i<=60*hu;i++){const x=i/60*950*1,R=820;const X=x*R/950;const y=R/2-X*X/(2*R);i?g.lineTo(X0+X,Y0-y):g.moveTo(X0+X,Y0-y);}g.stroke();};zug();g.strokeStyle='#fff';g.lineWidth=7;zug();g.restore();if(hu>.8&&!weg)U.pill(H,560,Y0-478,44,bk((hu-.8)/.2),'#ffffff');}
+ // Rekordfahne
+ if(rek&&!weg){const p=bk(cl((t-rt)/.25)),x=landung(W.indexOf(rek)).x;g.save();g.translate(x,Y0);g.scale(p,p);g.strokeStyle=LI;g.lineWidth=9;g.lineCap='round';g.beginPath();g.moveTo(0,0);g.lineTo(0,-104);g.stroke();g.beginPath();g.moveTo(0,-104);g.lineTo(-72,-84);g.lineTo(0,-62);g.closePath();g.fillStyle='#ff4256';g.fill();g.lineWidth=7;g.lineJoin='round';g.stroke();g.restore();}
+ // Baelle in der Luft
+ for(let i=0;i<N;i++){const w=W[i],u=(t-w.t)/TF(w.a);if(u>=0&&u<1){const [x,y]=punkt(w.a,u);el(g,x,y,17,17,col(w.a),LI,6);el(g,x-5,y-6,5,4,'rgba(255,255,255,.85)',null,0);}}
+ // Werfer
+ const nx=W.find(w=>w.t>t-.12),d=nx?t-nx.t:9;const awg=(akt?akt.a:10)*(1-weg)+10*weg,aw=awg*Math.PI/180;g.save();g.translate(X0-46,Y0);const sw=Math.abs(d)<.16?1-Math.abs(d)/.16:0;g.lineCap=g.lineJoin='round';const L=(p,w,c)=>{for(const [lw,cc] of[[w+12,LI],[w,c]]){g.strokeStyle=cc;g.lineWidth=lw;g.beginPath();p.forEach((q,i)=>i?g.lineTo(...q):g.moveTo(...q));g.stroke();}};
+ L([[-4,-66],[-22,-34],[-26,-6]],17,'#31408a');L([[4,-66],[20,-34],[24,-6]],17,'#31408a');L([[0,-72],[-4,-122]],40,'#ff9a3a');L([[-6,-124],[-34,-98],[-30,-72]],13,'#f3c69f');el(g,2,-166,30,31,'#f3c69f',LI,6);el(g,13,-168,4,6,LI,null,0);g.beginPath();g.arc(2,-172,30,Math.PI*1.02,Math.PI*1.98);g.closePath();g.fillStyle='#2fd0b8';g.fill();g.lineWidth=6;g.strokeStyle=LI;g.stroke();rr(g,20,-182,34,11,5,'#2fd0b8',LI,5);
+ const ha=[4+Math.cos(aw)*(48+sw*14),-124-Math.sin(aw)*(48+sw*14)];L([[2,-120],ha],13,'#f3c69f');g.restore();
+ // Anzeigen
+ const wert=weg?null:akt;const kasten=(x,s,v,c,p=1)=>{rr(g,x-225,1330,450,226,40,'#fff',LI,8);tx(g,s,x,1378,U.fit(s,44,400),LI);g.save();g.translate(x,1478);g.scale(p,p);tx(g,v,0,0,124,c,14,'center',LI);g.restore();};
+ kasten(290,A,wert?Math.round(wert.a)+'°':'10°',wert?col(wert.a):col(10));kasten(790,B,rek&&!weg?Math.round(rek.a)+'°':'–','#ff4256',rek?1+.18*Math.max(0,1-(t-rt)/.25):1);
+ tx(g,K,540,1628,U.fit(K,38,900),'#ffffff',9,'center','#1c6b48');
+ // Winkelmesser
+ {const X=720,Y=600,r=205;g.save();g.translate(X,Y);g.beginPath();g.moveTo(0,0);g.arc(0,0,r,-Math.PI/2,0);g.closePath();g.fillStyle='#fff';g.fill();g.strokeStyle=LI;g.lineWidth=8;g.lineJoin='round';g.stroke();for(let a=0;a<=90;a+=15){const w=-a*Math.PI/180;g.lineWidth=a%45?4:6;g.beginPath();g.moveTo(Math.cos(w)*(r-26),Math.sin(w)*(r-26));g.lineTo(Math.cos(w)*(r-6),Math.sin(w)*(r-6));g.stroke();}
+  const w=-aw;g.beginPath();g.moveTo(0,0);g.arc(0,0,r*.55,w,0);g.closePath();g.fillStyle=col(Math.max(10,awg));g.globalAlpha=.8;g.fill();g.globalAlpha=1;for(const [lw,c] of[[22,LI],[11,'#ffd23f']]){g.strokeStyle=c;g.lineWidth=lw;g.lineCap='round';g.beginPath();g.moveTo(0,0);g.lineTo(Math.cos(w)*(r+24),Math.sin(w)*(r+24));g.stroke();}el(g,0,0,17,17,'#ffd23f',LI,7);g.restore();}
+ for(const [x,y,z,vv] of[[190,430,1,9],[330,610,.7,-6]]){const X=x+Math.sin(t*.3+z*5)*22;g.fillStyle='#fff';g.beginPath();g.ellipse(X,y,78*z,30*z,0,0,7);g.ellipse(X-34*z,y-16*z,40*z,34*z,0,0,7);g.ellipse(X+22*z,y-24*z,46*z,40*z,0,0,7);g.fill();}
+ U.title(T,1,196,96);
+});
+</script></body></html>

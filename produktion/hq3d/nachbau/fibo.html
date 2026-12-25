@@ -1,0 +1,38 @@
+<!DOCTYPE html><html><body><script type="module">
+// Vorlage 22: Quadrat gegen Fibonacci, Wuerfelbauten auf spiegelnder Buehne. ?l=
+import {g,U,layer,go,rr,el,tx,cl,eio,eo,bk,rnd,shade} from '/nachbau/nb.js';import {l} from '/nachbau/t.js';import {L,R,T,D,FIB,runde,LB} from '/nachbau/fibo_plan.js';
+const P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)];const LI='#0b0f2c';const CL='#2fd0b8',CR='#ff9a3a';
+const TI=P(['WER BAUT','MEHR?'],['WHICH BUILDS','MORE?'],['¿CUÁL CONSTRUYE','MÁS?'],['QUEM CONSTRÓI','MAIS?'],['QUI CONSTRUIT','LE PLUS ?']),NL=P('QUADRAT','SQUARE','CUADRADO','QUADRADO','CARRÉ'),RN=P('Runde','Round','Ronda','Ronda','Tour'),GL=P('GLEICHSTAND!','IT\'S A TIE!','¡EMPATE!','EMPATE!','ÉGALITÉ !');
+// Wuerfel als Sprite: Vorderseite, Oberseite, rechte Seite (Schraegsicht), S = Kante im Sprite
+const S=96,Q=.34;const wu=(c,hell=0)=>layer(x=>{x.translate(6,6+S*Q);const F=(p,f)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(...q):x.moveTo(...q));x.closePath();x.fillStyle=f;x.fill();x.strokeStyle=LI;x.lineWidth=5;x.lineJoin='round';x.stroke();};const o=S*Q;
+ let a=x.createLinearGradient(0,-o,S,0);a.addColorStop(0,shade(c,1.38+hell));a.addColorStop(1,shade(c,1.16+hell));F([[0,0],[o,-o],[S+o,-o],[S,0]],a);a=x.createLinearGradient(S,0,S+o,S);a.addColorStop(0,shade(c,.7+hell));a.addColorStop(1,shade(c,.48+hell));F([[S,0],[S+o,-o],[S+o,S-o],[S,S]],a);
+ a=x.createLinearGradient(0,0,S*.7,S);a.addColorStop(0,shade(c,1.12+hell));a.addColorStop(1,shade(c,.82+hell));F([[0,0],[S,0],[S,S],[0,S]],a);x.strokeStyle='rgba(255,255,255,.5)';x.lineWidth=4;x.beginPath();x.moveTo(12,S-16);x.lineTo(12,12);x.lineTo(S-16,12);x.stroke();},S*(1+Q)+12,S*(1+Q)+12);
+const SL=wu(CL),SR=wu(CR),HL=wu('#7df5e2',.05),HR=wu('#ffc98a',.05);
+const BO=1390;
+const BG=layer(x=>{const a=x.createLinearGradient(0,0,0,1920);a.addColorStop(0,'#0c1033');a.addColorStop(.72,'#1b2358');a.addColorStop(.725,'#141a46');a.addColorStop(1,'#080b24');x.fillStyle=a;x.fillRect(0,0,1080,1920);for(const [X,c] of[[280,'47,208,184'],[800,'255,154,58']]){const r=x.createRadialGradient(X,BO,20,X,BO,520);r.addColorStop(0,`rgba(${c},.28)`);r.addColorStop(1,`rgba(${c},0)`);x.fillStyle=r;x.fillRect(0,300,1080,1500);const s=x.createLinearGradient(0,300,0,BO);s.addColorStop(0,`rgba(${c},.0)`);s.addColorStop(1,`rgba(${c},.10)`);x.fillStyle=s;x.beginPath();x.moveTo(X-60,300);x.lineTo(X+60,300);x.lineTo(X+270,BO);x.lineTo(X-270,BO);x.fill();}});
+// Zoom: Kante in px je Zeit, passt Runde n ein
+const kante=n=>Math.min(n===1?215:118,450/Math.max(n+.4,n===1?1.4:3),460/(Math.min(LB,FIB[n])+.4),840/Math.max(n,Math.ceil(FIB[n]/LB)+.6));
+const ZO=t=>{const n=runde(t),z=Math.min(14,n+1);if(n>=14)return kante(14);const a=n===1?0:T[n],b=T[n+1];const u=eio(cl((t-a)/Math.max(.3,(b-a)*.55)));const v=n<=1&&t<2.2?0:u;return kante(n)+(kante(z)-kante(n))*v;};
+const REG=P('+ was vor 2 Runden da war','+ what it had 2 rounds ago','+ lo que había hace 2 rondas','+ o que havia há 2 rondas','+ le total d\'il y a 2 tours'),REL=P('+ 1 Reihe und 1 Spalte','+ 1 row and 1 column','+ 1 fila y 1 columna','+ 1 linha e 1 coluna','+ 1 ligne et 1 colonne');
+const bau=(A,x0,k,t,sp,he,mir)=>{const s=k/S;for(const c of A){if(t<c.t)continue;const u=cl((t-c.t)/.26),h=(1-eo(u))*k*5+(c.n===1&&t<2.3?Math.abs(Math.sin((t+(A===RO?.32:0))*4.9))*70*cl((2.3-t)*3):0);const x=x0+c.x*k,y=BO-(c.y+1)*k-h;const jung=t-T[c.n]<.22&&c.n>1;const im=jung?he:sp;if(mir){g.save();g.globalAlpha=.2*u;g.translate(0,2*BO);g.scale(1,-1);g.drawImage(im,x-6*s,y-(6+S*Q)*s,im.width*s,im.height*s);g.restore();}else{g.globalAlpha=Math.min(1,u*3);g.drawImage(im,x-6*s,y-(6+S*Q)*s,im.width*s,im.height*s);}}g.globalAlpha=1;};
+const ord=A=>[...A].sort((a,b)=>a.y-b.y||a.x-b.x);const LO=ord(L),RO=ord(R);
+go(D,'fi',[0,1.6,4.3,7,9.6,10.6,12.1,13.4,14.8,18],t=>{g.drawImage(BG,0,0);const n=runde(t),k=ZO(t);const wl=Math.max(1,ZO(t)?1:1);
+ const br=(c,m)=>{let w=0;for(const q of c)if(t>=q.t)w=Math.max(w,q.x+1);return w;};const bl=Math.max(1,Math.min(14,n+(t>T[n+1]-.6?1:0)));
+ // Breite weich ueber die Zeit
+ const wb=(f)=>{const a=f(n),b=f(Math.min(14,n+1));const e=T[Math.min(14,n+1)];return n>=14?a:a+(b-a)*eio(cl((t-(e-.8))/.7));};const wL=wb(m=>m),wR=wb(m=>Math.min(LB,FIB[m]));
+ const xL=276-wL*k/2-k*Q/2,xR=806-wR*k/2-k*Q/2;
+ bau(LO,xL,k,t,SL,HL,1);bau(RO,xR,k,t,SR,HR,1);const fg=g.createLinearGradient(0,BO,0,BO+440);fg.addColorStop(0,'rgba(12,16,46,.15)');fg.addColorStop(1,'rgba(8,11,36,1)');g.fillStyle=fg;g.fillRect(0,BO,1080,530);
+ g.fillStyle='rgba(255,255,255,.22)';g.fillRect(0,BO-1,1080,3);bau(LO,xL,k,t,SL,HL,0);bau(RO,xR,k,t,SR,HR,0);
+ // Zahlen
+ const p=1+.2*Math.max(0,1-(t-T[n])/.25)*(n>1?1:0);const ende=t>T[14]+.25;const vor=n*n>FIB[n]?0:n*n<FIB[n]?1:2;
+ const kast=(x,nam,z,c,fuehrt,un)=>{rr(g,x-232,1452,464,262,42,'rgba(8,11,36,.88)',fuehrt?'#ffd23f':'rgba(255,255,255,.55)',fuehrt?10:5);tx(g,nam,x,1498,46,c);g.save();g.translate(x,1592);g.scale(p,p);tx(g,String(z),0,0,ende?150:136,'#fff',16,'center',LI);g.restore();if(un)tx(g,un,x,1682,U.fit(un,38,420),'#cdd6ff');};
+ const eck=n>=3&&!ende;kast(276,NL,n*n,CL,vor===0&&n>1,n<3?null:`${n} × ${n}`);kast(806,'FIBONACCI',FIB[n],CR,vor===1&&n>1,n<3?null:`${FIB[n-1]} + ${FIB[n-2]}`);
+ {const pp=(1-cl((t-2.1)/.25));if(pp>0)for(const [x,s,c,o] of[[276,P('LINKS?','LEFT?','¿IZQUIERDA?','ESQUERDA?','GAUCHE ?'),CL,0],[806,P('RECHTS?','RIGHT?','¿DERECHA?','DIREITA?','DROITE ?'),CR,1]])U.pill(s,x,1000,64,pp*(1+.07*Math.sin(t*9+o*3)),c);}
+ if(t>3.2&&t<9.2){const a=bk(cl((t-3.2)/.3))*(1-cl((t-8.9)/.3));U.pill(REL,276,1764,34,a,CL);U.pill(REG,806,1764,34,a,CR);}
+ const gs=t>=T[12]&&t<T[13]-.55;
+ if(gs){U.title([GL],bk(cl((t-T[12])/.25)),330,120);}
+ else U.title(TI,1,200,110);
+ if(!gs&&t<T[14]){U.pill(`${RN} ${n}`,540,t<T[12]?368:368,52,1+.12*Math.max(0,1-(t-T[n])/.2)*(n>1?1:0),'#fff');}
+ if(ende)U.pill(`${n*n} : ${FIB[n]}`,540,372,76,bk(cl((t-T[14]-.25)/.3)));
+});
+</script></body></html>

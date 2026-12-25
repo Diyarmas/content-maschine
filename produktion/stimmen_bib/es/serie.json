@@ -2048,5 +2048,110 @@
   "datei": "serie/g_sieb_2.flac",
   "text": "¡Congelas el agua antes!",
   "dauer_s": 2.3
+ },
+ {
+  "datei": "serie/w17_0.flac",
+  "text": "¿Qué país es este?",
+  "dauer_s": 3.37
+ },
+ {
+  "datei": "serie/w17_1.flac",
+  "text": "¡Japón! ¿En qué corte lo reconociste?",
+  "dauer_s": 3.01
+ },
+ {
+  "datei": "serie/w18_0.flac",
+  "text": "Uno de estos gatos te está mirando. ¿Cuál?",
+  "dauer_s": 2.93
+ },
+ {
+  "datei": "serie/w19_0.flac",
+  "text": "Una de estas sombras se mueve sola. ¿Cuál?",
+  "dauer_s": 3.18
+ },
+ {
+  "datei": "serie/w21_0.flac",
+  "text": "¿Con qué ángulo llega más lejos la bola?",
+  "dauer_s": 2.22
+ },
+ {
+  "datei": "serie/w21_1.flac",
+  "text": "45 grados. Más inclinada sube más, pero no llega más lejos.",
+  "dauer_s": 5.61
+ },
+ {
+  "datei": "serie/w21_2.flac",
+  "text": "¿Cuál fue tu primera idea? Escríbela en los comentarios.",
+  "dauer_s": 3.77
+ },
+ {
+  "datei": "serie/w22_0.flac",
+  "text": "¿Cuál construye más? ¡Elige un lado ya!",
+  "dauer_s": 2.62
+ },
+ {
+  "datei": "serie/w22_1.flac",
+  "text": "A la izquierda se suma siempre una fila y una columna. A la derecha, tantos cubos como había hace dos rondas.",
+  "dauer_s": 6.2
+ },
+ {
+  "datei": "serie/w22_2.flac",
+  "text": "¡Empate!",
+  "dauer_s": 0.95
+ },
+ {
+  "datei": "serie/w22_3.flac",
+  "text": "¡Y ahora la derecha se escapa! ¿Te lo esperabas?",
+  "dauer_s": 2.85
+ },
+ {
+  "datei": "serie/w23_0.flac",
+  "text": "¡No pierdas de vista al pez dorado!",
+  "dauer_s": 1.81
+ },
+ {
+  "datei": "serie/w23_1.flac",
+  "text": "¿Qué número tiene?",
+  "dauer_s": 2.73
+ },
+ {
+  "datei": "serie/w23_2.flac",
+  "text": "¡El número siete! ¿Dónde lo perdiste?",
+  "dauer_s": 2.46
+ },
+ {
+  "datei": "serie/w24_0.flac",
+  "text": "¡Encuentra el dado de cobre!",
+  "dauer_s": 1.92
+ },
+ {
+  "datei": "serie/w24_1.flac",
+  "text": "¡Ahora el dado de oro!",
+  "dauer_s": 1.23
+ },
+ {
+  "datei": "serie/w24_2.flac",
+  "text": "¡Y ahora el dado de madera!",
+  "dauer_s": 2.03
+ },
+ {
+  "datei": "serie/w24_3.flac",
+  "text": "¿Cuántos encontraste?",
+  "dauer_s": 1.34
+ },
+ {
+  "datei": "serie/w25_0.flac",
+  "text": "¡Adivina el animal!",
+  "dauer_s": 2.81
+ },
+ {
+  "datei": "serie/w25_1.flac",
+  "text": "¡Gorila! ¿Con cuántos píxeles lo supiste?",
+  "dauer_s": 4.38
+ },
+ {
+  "datei": "serie/w21_1.flac",
+  "text": "45 grados. Más inclinada sube más, pero no más lejos.",
+  "dauer_s": 5.52
  }
 ]

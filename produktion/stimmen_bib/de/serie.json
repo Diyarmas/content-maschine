@@ -2048,5 +2048,115 @@
   "datei": "serie/g_sieb_2.flac",
   "text": "Du lässt das Wasser vorher gefrieren!",
   "dauer_s": 2.68
+ },
+ {
+  "datei": "serie/w17_0.flac",
+  "text": "Welches Land ist das?",
+  "dauer_s": 2.53
+ },
+ {
+  "datei": "serie/w17_1.flac",
+  "text": "Japan! Bei welchem Schnitt hast du es erkannt?",
+  "dauer_s": 2.68
+ },
+ {
+  "datei": "serie/w18_0.flac",
+  "text": "Eine dieser Katzen schaut dich an. Welche?",
+  "dauer_s": 3.21
+ },
+ {
+  "datei": "serie/w19_0.flac",
+  "text": "Einer dieser Schatten bewegt sich von selbst. Welcher?",
+  "dauer_s": 4.12
+ },
+ {
+  "datei": "serie/w21_0.flac",
+  "text": "Bei welchem Winkel fliegt die Kugel am weitesten?",
+  "dauer_s": 3.64
+ },
+ {
+  "datei": "serie/w21_1.flac",
+  "text": "45 Grad. Steiler fliegt sie höher, aber nicht weiter.",
+  "dauer_s": 4.7
+ },
+ {
+  "datei": "serie/w21_2.flac",
+  "text": "Was war dein erster Tipp? Schreib ihn in die Kommentare.",
+  "dauer_s": 3.67
+ },
+ {
+  "datei": "serie/w22_0.flac",
+  "text": "Wer baut mehr? Entscheide dich jetzt!",
+  "dauer_s": 2.86
+ },
+ {
+  "datei": "serie/w22_1.flac",
+  "text": "Links kommt immer eine neue Reihe und Spalte dazu. Rechts immer so viele Würfel, wie vor zwei Runden da waren.",
+  "dauer_s": 8.23
+ },
+ {
+  "datei": "serie/w22_2.flac",
+  "text": "Gleichstand!",
+  "dauer_s": 1.16
+ },
+ {
+  "datei": "serie/w22_3.flac",
+  "text": "Und jetzt zieht rechts vorbei! Hättest du das gedacht?",
+  "dauer_s": 5.21
+ },
+ {
+  "datei": "serie/w23_0.flac",
+  "text": "Verlier den goldenen Fisch nicht!",
+  "dauer_s": 1.98
+ },
+ {
+  "datei": "serie/w23_1.flac",
+  "text": "Welche Nummer hat er?",
+  "dauer_s": 1.29
+ },
+ {
+  "datei": "serie/w23_2.flac",
+  "text": "Nummer sieben! Wo hast du ihn verloren?",
+  "dauer_s": 3.93
+ },
+ {
+  "datei": "serie/w24_0.flac",
+  "text": "Finde den Kupferwürfel!",
+  "dauer_s": 1.81
+ },
+ {
+  "datei": "serie/w24_1.flac",
+  "text": "Jetzt den Goldwürfel!",
+  "dauer_s": 1.62
+ },
+ {
+  "datei": "serie/w24_2.flac",
+  "text": "Und jetzt den Holzwürfel!",
+  "dauer_s": 2.06
+ },
+ {
+  "datei": "serie/w24_3.flac",
+  "text": "Wie viele hast du gefunden?",
+  "dauer_s": 1.72
+ },
+ {
+  "datei": "serie/w25_0.flac",
+  "text": "Errate das Tier!",
+  "dauer_s": 1.67
+ },
+ {
+  "datei": "serie/w25_1.flac",
+  "text": "Gorilla! Bei wie vielen Pixeln hattest du es?",
+  "dauer_s": 4.79
+ },
+ {
+  "datei": "serie/w22_1.flac",
+  "text": "Links kommt immer eine Reihe und Spalte dazu. Rechts so viele wie vor zwei Runden.",
+  "dauer_s": 8.5
+ },
+ {
+  "datei": "serie/w22_1.flac",
+  "text": "Links kommt immer eine Reihe und Spalte dazu. Rechts so viele wie vor zwei Runden.",
+  "dauer_s": 6.67
  }
 ]

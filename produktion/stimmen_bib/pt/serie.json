@@ -1,0 +1,2157 @@
+[
+ {
+  "datei": "serie/schnitt_0.flac",
+  "text": "O que se esconde aqui?",
+  "dauer_s": 1.69
+ },
+ {
+  "datei": "serie/schnitt_1.flac",
+  "text": "Já consegues ver?",
+  "dauer_s": 1.24
+ },
+ {
+  "datei": "serie/schnitt_2.flac",
+  "text": "Acertaste? Então toca duas vezes!",
+  "dauer_s": 2.69
+ },
+ {
+  "datei": "serie/murmel_0.flac",
+  "text": "Adivinha a imagem antes de estar completa!",
+  "dauer_s": 2.52
+ },
+ {
+  "datei": "serie/murmel_1.flac",
+  "text": "Já consegues ver?",
+  "dauer_s": 1.78
+ },
+ {
+  "datei": "serie/flaeche_0.flac",
+  "text": "Em quem apostas?",
+  "dauer_s": 1.24
+ },
+ {
+  "datei": "serie/flaeche_1.flac",
+  "text": "Ui, isto está renhido!",
+  "dauer_s": 1.82
+ },
+ {
+  "datei": "serie/flaeche_2.flac",
+  "text": "E então? Acertaste?",
+  "dauer_s": 1.4
+ },
+ {
+  "datei": "serie/duell_0.flac",
+  "text": "Uma contra todas: quem ganha?",
+  "dauer_s": 1.95
+ },
+ {
+  "datei": "serie/duell_1.flac",
+  "text": "Espera, isto já vai mudar!",
+  "dauer_s": 1.52
+ },
+ {
+  "datei": "serie/duell_2.flac",
+  "text": "Estavas à espera disto?",
+  "dauer_s": 1.31
+ },
+ {
+  "datei": "serie/turm_0.flac",
+  "text": "Esquerda ou direita? Quem chega primeiro ao fundo?",
+  "dauer_s": 2.92
+ },
+ {
+  "datei": "serie/turm_1.flac",
+  "text": "Olha com atenção!",
+  "dauer_s": 1.29
+ },
+ {
+  "datei": "serie/turm_2.flac",
+  "text": "Acertaste?",
+  "dauer_s": 1.02
+ },
+ {
+  "datei": "serie/tank_0.flac",
+  "text": "Que tanque fica vazio primeiro?",
+  "dauer_s": 2.33
+ },
+ {
+  "datei": "serie/tank_1.flac",
+  "text": "Escreve a tua letra!",
+  "dauer_s": 1.52
+ },
+ {
+  "datei": "serie/tank_2.flac",
+  "text": "Escolheste o certo?",
+  "dauer_s": 1.34
+ },
+ {
+  "datei": "serie/seil_0.flac",
+  "text": "Quem sobrevive?",
+  "dauer_s": 1.35
+ },
+ {
+  "datei": "serie/seil_1.flac",
+  "text": "Só resta uma corda!",
+  "dauer_s": 3.01
+ },
+ {
+  "datei": "serie/seil_2.flac",
+  "text": "Que loucura! Acertaste?",
+  "dauer_s": 2.64
+ },
+ {
+  "datei": "serie/pixel_0.flac",
+  "text": "Pausa no momento exato!",
+  "dauer_s": 2.04
+ },
+ {
+  "datei": "serie/schulte_0.flac",
+  "text": "Por ordem, só com os olhos. Já!",
+  "dauer_s": 2.37
+ },
+ {
+  "datei": "serie/schulte_1.flac",
+  "text": "Mais depressa, o tempo está a passar!",
+  "dauer_s": 2.29
+ },
+ {
+  "datei": "serie/schulte_2.flac",
+  "text": "Para! Até onde chegaste?",
+  "dauer_s": 1.57
+ },
+ {
+  "datei": "serie/sort_0.flac",
+  "text": "Em cima ou em baixo? Quem acaba primeiro?",
+  "dauer_s": 4.57
+ },
+ {
+  "datei": "serie/sort_1.flac",
+  "text": "Acertaste?",
+  "dauer_s": 1.4
+ },
+ {
+  "datei": "serie/spender_0.flac",
+  "text": "Somar ou multiplicar? Quem ganha?",
+  "dauer_s": 4.14
+ },
+ {
+  "datei": "serie/spender_1.flac",
+  "text": "Agora repara!",
+  "dauer_s": 1.11
+ },
+ {
+  "datei": "serie/spender_2.flac",
+  "text": "Não estavas à espera, pois não?",
+  "dauer_s": 1.82
+ },
+ {
+  "datei": "serie/robo_0.flac",
+  "text": "Qual acaba primeiro?",
+  "dauer_s": 1.54
+ },
+ {
+  "datei": "serie/robo_1.flac",
+  "text": "Em qual apostaste?",
+  "dauer_s": 1.45
+ },
+ {
+  "datei": "serie/farbe_0.flac",
+  "text": "Que ponto é diferente?",
+  "dauer_s": 1.65
+ },
+ {
+  "datei": "serie/farbe_1.flac",
+  "text": "Até que nível chegas?",
+  "dauer_s": 1.83
+ },
+ {
+  "datei": "serie/haus_buch_0.flac",
+  "text": "Quem está a ler um livro?",
+  "dauer_s": 1.56
+ },
+ {
+  "datei": "serie/haus_katze_0.flac",
+  "text": "Quem tem um gato ao colo?",
+  "dauer_s": 1.88
+ },
+ {
+  "datei": "serie/haus_pizza_0.flac",
+  "text": "Quem está a comer pizza?",
+  "dauer_s": 1.75
+ },
+ {
+  "datei": "serie/haus_blume_0.flac",
+  "text": "Quem tem flores na mão?",
+  "dauer_s": 1.77
+ },
+ {
+  "datei": "serie/haus_schlaf_0.flac",
+  "text": "Quem adormeceu?",
+  "dauer_s": 2.26
+ },
+ {
+  "datei": "serie/schnitt_h_0.flac",
+  "text": "Adivinha o que é!",
+  "dauer_s": 1.6
+ },
+ {
+  "datei": "serie/schnitt_h_1.flac",
+  "text": "A cada corte vês mais!",
+  "dauer_s": 2.5
+ },
+ {
+  "datei": "serie/murmel_h_0.flac",
+  "text": "O que é? Diz antes de toda a gente!",
+  "dauer_s": 2.6
+ },
+ {
+  "datei": "serie/duell_h_0.flac",
+  "text": "Uma única bola tem hipótese?",
+  "dauer_s": 1.99
+ },
+ {
+  "datei": "serie/turm_h_0.flac",
+  "text": "Uma bola contra milhões. Quem parte tudo?",
+  "dauer_s": 4.44
+ },
+ {
+  "datei": "serie/tank_h_0.flac",
+  "text": "Têm o mesmo lá dentro, mas um esvazia antes. Qual?",
+  "dauer_s": 4.04
+ },
+ {
+  "datei": "serie/seil_h_0.flac",
+  "text": "Três bolas e só fica uma. Qual?",
+  "dauer_s": 3.08
+ },
+ {
+  "datei": "serie/neutral_0.flac",
+  "text": "Qual deles não se mexe?",
+  "dauer_s": 2.29
+ },
+ {
+  "datei": "serie/neutral_1.flac",
+  "text": "Memoriza o teu favorito!",
+  "dauer_s": 2.32
+ },
+ {
+  "datei": "serie/neutral_2.flac",
+  "text": "Onde está agora?",
+  "dauer_s": 1.4
+ },
+ {
+  "datei": "serie/neutral_3.flac",
+  "text": "Vê o que mudou!",
+  "dauer_s": 1.13
+ },
+ {
+  "datei": "serie/neutral_4.flac",
+  "text": "A solução está na imagem.",
+  "dauer_s": 2.22
+ },
+ {
+  "datei": "serie/neutral_5.flac",
+  "text": "Acertaste?",
+  "dauer_s": 1.0
+ },
+ {
+  "datei": "serie/neutral_6.flac",
+  "text": "Escreve o teu palpite nos comentários!",
+  "dauer_s": 2.14
+ },
+ {
+  "datei": "serie/zahl_0.flac",
+  "text": "Um!",
+  "dauer_s": 0.62
+ },
+ {
+  "datei": "serie/zahl_1.flac",
+  "text": "Dois!",
+  "dauer_s": 0.99
+ },
+ {
+  "datei": "serie/zahl_2.flac",
+  "text": "Três!",
+  "dauer_s": 1.02
+ },
+ {
+  "datei": "serie/zahl_3.flac",
+  "text": "Quatro!",
+  "dauer_s": 1.8
+ },
+ {
+  "datei": "serie/zahl_4.flac",
+  "text": "Cinco!",
+  "dauer_s": 1.01
+ },
+ {
+  "datei": "serie/zahl_5.flac",
+  "text": "Seis!",
+  "dauer_s": 1.12
+ },
+ {
+  "datei": "serie/zahl_6.flac",
+  "text": "Sete!",
+  "dauer_s": 0.86
+ },
+ {
+  "datei": "serie/zahl_7.flac",
+  "text": "Oito!",
+  "dauer_s": 1.61
+ },
+ {
+  "datei": "serie/zahl_8.flac",
+  "text": "Nove!",
+  "dauer_s": 0.97
+ },
+ {
+  "datei": "serie/zahl_9.flac",
+  "text": "Dez!",
+  "dauer_s": 0.93
+ },
+ {
+  "datei": "serie/zahl_10.flac",
+  "text": "Onze!",
+  "dauer_s": 0.86
+ },
+ {
+  "datei": "serie/zahl_11.flac",
+  "text": "Doze!",
+  "dauer_s": 0.86
+ },
+ {
+  "datei": "serie/b_versteck_0.flac",
+  "text": "Esconde-te num dos nove quartos. Vou encontrar-te!",
+  "dauer_s": 3.52
+ },
+ {
+  "datei": "serie/b_versteck_1.flac",
+  "text": "Memoriza o teu número.",
+  "dauer_s": 1.35
+ },
+ {
+  "datei": "serie/b_versteck_2.flac",
+  "text": "O teu número são os passos que dás.",
+  "dauer_s": 2.49
+ },
+ {
+  "datei": "serie/b_versteck_3.flac",
+  "text": "Cima, baixo, esquerda ou direita. Nunca na diagonal! Podes voltar atrás.",
+  "dauer_s": 6.12
+ },
+ {
+  "datei": "serie/b_versteck_4.flac",
+  "text": "Já! Dá exatamente o teu número de passos.",
+  "dauer_s": 3.01
+ },
+ {
+  "datei": "serie/b_versteck_5.flac",
+  "text": "Um e nove, fechados. Não estás aí, pois não?",
+  "dauer_s": 3.32
+ },
+ {
+  "datei": "serie/b_versteck_6.flac",
+  "text": "Agora dá exatamente três passos.",
+  "dauer_s": 2.29
+ },
+ {
+  "datei": "serie/b_versteck_7.flac",
+  "text": "Dois e quatro: fechados!",
+  "dauer_s": 2.4
+ },
+ {
+  "datei": "serie/b_versteck_8.flac",
+  "text": "Agora, exatamente um passo.",
+  "dauer_s": 2.49
+ },
+ {
+  "datei": "serie/b_versteck_9.flac",
+  "text": "Três e sete: fechados!",
+  "dauer_s": 2.2
+ },
+ {
+  "datei": "serie/b_versteck_10.flac",
+  "text": "Última hipótese! Um passo.",
+  "dauer_s": 2.36
+ },
+ {
+  "datei": "serie/b_versteck_11.flac",
+  "text": "Apanhei-te! Quarto cinco!",
+  "dauer_s": 2.31
+ },
+ {
+  "datei": "serie/b_versteck_12.flac",
+  "text": "Então, qual é o truque?",
+  "dauer_s": 1.29
+ },
+ {
+  "datei": "serie/b_saug_0.flac",
+  "text": "Que forma limpa melhor? As quatro têm a mesma largura.",
+  "dauer_s": 3.8
+ },
+ {
+  "datei": "serie/b_saug_1.flac",
+  "text": "Teste um: cada migalha.",
+  "dauer_s": 1.99
+ },
+ {
+  "datei": "serie/b_saug_2.flac",
+  "text": "Teste dois: a curva apertada.",
+  "dauer_s": 2.7
+ },
+ {
+  "datei": "serie/b_saug_3.flac",
+  "text": "O círculo não chega aos cantos.",
+  "dauer_s": 3.08
+ },
+ {
+  "datei": "serie/b_saug_4.flac",
+  "text": "Mas faz a curva à vontade.",
+  "dauer_s": 2.49
+ },
+ {
+  "datei": "serie/b_saug_5.flac",
+  "text": "O quadrado apanha tudo.",
+  "dauer_s": 1.62
+ },
+ {
+  "datei": "serie/b_saug_6.flac",
+  "text": "Mas não consegue virar!",
+  "dauer_s": 1.71
+ },
+ {
+  "datei": "serie/b_saug_7.flac",
+  "text": "O triângulo curvo limpa quase tudo.",
+  "dauer_s": 3.21
+ },
+ {
+  "datei": "serie/b_saug_8.flac",
+  "text": "Quase! Fica uma migalha.",
+  "dauer_s": 2.44
+ },
+ {
+  "datei": "serie/b_saug_9.flac",
+  "text": "E o semicírculo? Tudo limpo!",
+  "dauer_s": 2.52
+ },
+ {
+  "datei": "serie/b_saug_10.flac",
+  "text": "Ponto de rotação errado!",
+  "dauer_s": 1.64
+ },
+ {
+  "datei": "serie/b_saug_11.flac",
+  "text": "Roda-o à volta do meio da borda reta.",
+  "dauer_s": 2.46
+ },
+ {
+  "datei": "serie/b_saug_12.flac",
+  "text": "E de repente encaixa mesmo!",
+  "dauer_s": 3.0
+ },
+ {
+  "datei": "serie/b_saug_13.flac",
+  "text": "Só a D passa nas duas!",
+  "dauer_s": 2.09
+ },
+ {
+  "datei": "serie/b_damen_0.flac",
+  "text": "Oito damas, e nenhuma pode atacar outra.",
+  "dauer_s": 2.92
+ },
+ {
+  "datei": "serie/b_damen_1.flac",
+  "text": "Ups, conflito!",
+  "dauer_s": 1.61
+ },
+ {
+  "datei": "serie/b_damen_2.flac",
+  "text": "Beco sem saída? Um passo atrás.",
+  "dauer_s": 2.61
+ },
+ {
+  "datei": "serie/b_damen_3.flac",
+  "text": "As oito no lugar!",
+  "dauer_s": 1.83
+ },
+ {
+  "datei": "serie/b_springer_0.flac",
+  "text": "Um cavalo consegue pisar as sessenta e quatro casas?",
+  "dauer_s": 3.09
+ },
+ {
+  "datei": "serie/b_springer_1.flac",
+  "text": "Saltar ao acaso? Fica sempre preso.",
+  "dauer_s": 2.76
+ },
+ {
+  "datei": "serie/b_springer_2.flac",
+  "text": "O truque: vai para onde restam menos saltos.",
+  "dauer_s": 3.37
+ },
+ {
+  "datei": "serie/b_springer_3.flac",
+  "text": "Agora olha só!",
+  "dauer_s": 1.03
+ },
+ {
+  "datei": "serie/b_springer_4.flac",
+  "text": "Todas as sessenta e quatro!",
+  "dauer_s": 1.7
+ },
+ {
+  "datei": "serie/b_kaffee_0.flac",
+  "text": "Pausa o vídeo mesmo no zero!",
+  "dauer_s": 1.98
+ },
+ {
+  "datei": "serie/b_kaffee_1.flac",
+  "text": "Outra vez!",
+  "dauer_s": 0.94
+ },
+ {
+  "datei": "serie/b_kaffee_2.flac",
+  "text": "Transbordou! Que número tiveste?",
+  "dauer_s": 2.34
+ },
+ {
+  "datei": "serie/b_graben_0.flac",
+  "text": "Quem apanha o dinheiro primeiro?",
+  "dauer_s": 1.73
+ },
+ {
+  "datei": "serie/b_graben_1.flac",
+  "text": "Que sorte!",
+  "dauer_s": 2.0
+ },
+ {
+  "datei": "serie/b_neuner_0.flac",
+  "text": "A tabuada do nove sem contas! Só precisas das tuas mãos.",
+  "dauer_s": 3.61
+ },
+ {
+  "datei": "serie/b_neuner_1.flac",
+  "text": "Conta os teus dedos de um a dez.",
+  "dauer_s": 1.89
+ },
+ {
+  "datei": "serie/b_neuner_2.flac",
+  "text": "Nove vezes sete? Dobra o dedo sete.",
+  "dauer_s": 3.0
+ },
+ {
+  "datei": "serie/b_neuner_3.flac",
+  "text": "Seis dedos à esquerda: seis dezenas.",
+  "dauer_s": 3.53
+ },
+ {
+  "datei": "serie/b_neuner_4.flac",
+  "text": "Três à direita.",
+  "dauer_s": 1.64
+ },
+ {
+  "datei": "serie/b_neuner_5.flac",
+  "text": "Sessenta e três!",
+  "dauer_s": 1.44
+ },
+ {
+  "datei": "serie/b_neuner_6.flac",
+  "text": "Agora nove vezes quatro: baixa o dedo quatro.",
+  "dauer_s": 3.32
+ },
+ {
+  "datei": "serie/b_neuner_7.flac",
+  "text": "Três à esquerda, seis à direita.",
+  "dauer_s": 3.01
+ },
+ {
+  "datei": "serie/b_neuner_8.flac",
+  "text": "Trinta e seis!",
+  "dauer_s": 1.32
+ },
+ {
+  "datei": "serie/b_neuner_9.flac",
+  "text": "Agora tu! Nove vezes oito?",
+  "dauer_s": 2.09
+ },
+ {
+  "datei": "serie/b_pingu_0.flac",
+  "text": "Três pinguins sem cachecol e um animal intruso. Consegues vê-los?",
+  "dauer_s": 4.28
+ },
+ {
+  "datei": "serie/b_tuer_0.flac",
+  "text": "Só tens dois segundos. Memoriza tudo!",
+  "dauer_s": 2.68
+ },
+ {
+  "datei": "serie/b_tuer_1.flac",
+  "text": "De que cor era o gato?",
+  "dauer_s": 1.56
+ },
+ {
+  "datei": "serie/b_tuer_2.flac",
+  "text": "Laranja!",
+  "dauer_s": 1.08
+ },
+ {
+  "datei": "serie/b_tuer_3.flac",
+  "text": "Quantos copos havia?",
+  "dauer_s": 1.45
+ },
+ {
+  "datei": "serie/b_tuer_4.flac",
+  "text": "Três!",
+  "dauer_s": 1.02
+ },
+ {
+  "datei": "serie/b_tuer_5.flac",
+  "text": "As cortinas estavam abertas?",
+  "dauer_s": 2.32
+ },
+ {
+  "datei": "serie/b_tuer_6.flac",
+  "text": "Sim, abertas!",
+  "dauer_s": 1.82
+ },
+ {
+  "datei": "serie/b_tuer_7.flac",
+  "text": "Que horas marcava o relógio?",
+  "dauer_s": 2.01
+ },
+ {
+  "datei": "serie/b_tuer_8.flac",
+  "text": "Dez para as três!",
+  "dauer_s": 1.86
+ },
+ {
+  "datei": "serie/b_tuer_9.flac",
+  "text": "E agora: o que havia no quadro?",
+  "dauer_s": 2.33
+ },
+ {
+  "datei": "serie/b_tuer_10.flac",
+  "text": "Nada! A moldura estava vazia.",
+  "dauer_s": 2.57
+ },
+ {
+  "datei": "serie/b_tuer_11.flac",
+  "text": "Quantas acertaste? Sê sincero!",
+  "dauer_s": 2.37
+ },
+ {
+  "datei": "serie/b_plus_0.flac",
+  "text": "Conta quantas vezes as bolas brancas tocam na borda.",
+  "dauer_s": 3.25
+ },
+ {
+  "datei": "serie/b_plus_1.flac",
+  "text": "As pretas não contam. Já!",
+  "dauer_s": 2.21
+ },
+ {
+  "datei": "serie/b_plus_2.flac",
+  "text": "Para! Quantas foram?",
+  "dauer_s": 1.71
+ },
+ {
+  "datei": "serie/b_plus_3.flac",
+  "text": "Dezassete!",
+  "dauer_s": 1.34
+ },
+ {
+  "datei": "serie/b_plus_4.flac",
+  "text": "E viste o sinal de mais?",
+  "dauer_s": 2.81
+ },
+ {
+  "datei": "serie/b_plus_5.flac",
+  "text": "Ali estava! Pelo meio do campo.",
+  "dauer_s": 2.37
+ },
+ {
+  "datei": "serie/b_plus_6.flac",
+  "text": "Ronda dois: as brancas outra vez.",
+  "dauer_s": 2.68
+ },
+ {
+  "datei": "serie/b_plus_7.flac",
+  "text": "Desta vez vês logo.",
+  "dauer_s": 1.82
+ },
+ {
+  "datei": "serie/b_plus_8.flac",
+  "text": "Chama-se cegueira por desatenção.",
+  "dauer_s": 2.36
+ },
+ {
+  "datei": "serie/b_plus_9.flac",
+  "text": "Se só procuras pontos, nem vês um gorila!",
+  "dauer_s": 2.67
+ },
+ {
+  "datei": "serie/b_plus_10.flac",
+  "text": "E com o telemóvel na rua? Vês o carro?",
+  "dauer_s": 3.21
+ },
+ {
+  "datei": "serie/b_flaschen_0.flac",
+  "text": "Mil garrafas, e uma está encantada.",
+  "dauer_s": 2.93
+ },
+ {
+  "datei": "serie/b_flaschen_1.flac",
+  "text": "Quantas lâmpadas chegam para a encontrar?",
+  "dauer_s": 2.3
+ },
+ {
+  "datei": "serie/b_flaschen_2.flac",
+  "text": "Mas a luz só acende amanhã!",
+  "dauer_s": 2.13
+ },
+ {
+  "datei": "serie/b_flaschen_3.flac",
+  "text": "Uma por garrafa? Mil são demasiadas.",
+  "dauer_s": 3.49
+ },
+ {
+  "datei": "serie/b_flaschen_4.flac",
+  "text": "Bastam dez! Com zeros e uns.",
+  "dauer_s": 2.97
+ },
+ {
+  "datei": "serie/b_flaschen_5.flac",
+  "text": "Em pequeno: quatro garrafas, duas lâmpadas.",
+  "dauer_s": 3.29
+ },
+ {
+  "datei": "serie/b_flaschen_6.flac",
+  "text": "Cada uma recebe o seu código.",
+  "dauer_s": 2.68
+ },
+ {
+  "datei": "serie/b_flaschen_7.flac",
+  "text": "Se houver um um, liga-se a essa lâmpada.",
+  "dauer_s": 3.12
+ },
+ {
+  "datei": "serie/b_flaschen_8.flac",
+  "text": "No dia seguinte: acesa, apagada. É a B!",
+  "dauer_s": 3.72
+ },
+ {
+  "datei": "serie/b_flaschen_9.flac",
+  "text": "Cada lâmpada duplica o número. Dez lâmpadas chegam a mil e vinte e quatro!",
+  "dauer_s": 5.08
+ },
+ {
+  "datei": "serie/b_flaschen_10.flac",
+  "text": "Garrafa cem? Sessenta e quatro mais trinta e dois mais quatro.",
+  "dauer_s": 5.57
+ },
+ {
+  "datei": "serie/b_flaschen_11.flac",
+  "text": "Assim, a lâmpada um cobre quase metade.",
+  "dauer_s": 3.67
+ },
+ {
+  "datei": "serie/b_flaschen_12.flac",
+  "text": "Agora lê: cada lâmpada corta para metade.",
+  "dauer_s": 3.24
+ },
+ {
+  "datei": "serie/b_flaschen_13.flac",
+  "text": "Encontrada! A seiscentos e sessenta e seis.",
+  "dauer_s": 2.93
+ },
+ {
+  "datei": "serie/b_flaschen_14.flac",
+  "text": "E se tiveres duas noites? Bastam sete?",
+  "dauer_s": 3.15
+ },
+ {
+  "datei": "serie/b_mall_0.flac",
+  "text": "Aqui escondem-se oito aliens. Consegues encontrá-los todos?",
+  "dauer_s": 4.46
+ },
+ {
+  "datei": "serie/b_sink_0.flac",
+  "text": "Onde é que a bola fica presa?",
+  "dauer_s": 2.12
+ },
+ {
+  "datei": "serie/b_sink_1.flac",
+  "text": "O caramelo leva uns quinze segundos.",
+  "dauer_s": 2.97
+ },
+ {
+  "datei": "serie/b_sink_2.flac",
+  "text": "No pez ela afunda! Só que leva mais de dois anos.",
+  "dauer_s": 3.8
+ },
+ {
+  "datei": "serie/b_sink_3.flac",
+  "text": "Ganha o dentífrico!",
+  "dauer_s": 1.8
+ },
+ {
+  "datei": "serie/b_schach_0.flac",
+  "text": "Cem bispos contra cem torres. Quem ganha?",
+  "dauer_s": 3.16
+ },
+ {
+  "datei": "serie/b_schach_1.flac",
+  "text": "Isto está a aquecer!",
+  "dauer_s": 1.56
+ },
+ {
+  "datei": "serie/b_schach_2.flac",
+  "text": "Só resta um bispo. Contra quatro torres!",
+  "dauer_s": 3.56
+ },
+ {
+  "datei": "serie/b_schach_3.flac",
+  "text": "Ele escapa sempre!",
+  "dauer_s": 1.45
+ },
+ {
+  "datei": "serie/b_schach_4.flac",
+  "text": "Apanhado! Ganham as torres.",
+  "dauer_s": 2.47
+ },
+ {
+  "datei": "serie/b_tuer_b_0.flac",
+  "text": "Que animal estava lá?",
+  "dauer_s": 1.14
+ },
+ {
+  "datei": "serie/b_tuer_b_1.flac",
+  "text": "O cão!",
+  "dauer_s": 1.1
+ },
+ {
+  "datei": "serie/b_tuer_b_2.flac",
+  "text": "Quantos balões eram?",
+  "dauer_s": 1.69
+ },
+ {
+  "datei": "serie/b_tuer_b_3.flac",
+  "text": "Quatro!",
+  "dauer_s": 1.02
+ },
+ {
+  "datei": "serie/b_tuer_b_4.flac",
+  "text": "A lâmpada, acesa ou apagada?",
+  "dauer_s": 4.25
+ },
+ {
+  "datei": "serie/b_tuer_b_5.flac",
+  "text": "Apagada!",
+  "dauer_s": 1.08
+ },
+ {
+  "datei": "serie/b_tuer_b_6.flac",
+  "text": "Que número estava no tapete?",
+  "dauer_s": 2.28
+ },
+ {
+  "datei": "serie/b_tuer_b_7.flac",
+  "text": "O sete!",
+  "dauer_s": 1.16
+ },
+ {
+  "datei": "serie/b_tuer_b_8.flac",
+  "text": "E agora: de que cor era a porta?",
+  "dauer_s": 3.03
+ },
+ {
+  "datei": "serie/b_tuer_b_9.flac",
+  "text": "Verde! Foi o que viste mais tempo.",
+  "dauer_s": 2.49
+ },
+ {
+  "datei": "serie/b_tuer_c_0.flac",
+  "text": "De que cor era o frigorífico?",
+  "dauer_s": 1.69
+ },
+ {
+  "datei": "serie/b_tuer_c_1.flac",
+  "text": "Rosa!",
+  "dauer_s": 0.57
+ },
+ {
+  "datei": "serie/b_tuer_c_2.flac",
+  "text": "Quantas maçãs havia?",
+  "dauer_s": 1.62
+ },
+ {
+  "datei": "serie/b_tuer_c_3.flac",
+  "text": "Cinco!",
+  "dauer_s": 0.78
+ },
+ {
+  "datei": "serie/b_tuer_c_4.flac",
+  "text": "A torneira estava aberta?",
+  "dauer_s": 2.08
+ },
+ {
+  "datei": "serie/b_tuer_c_5.flac",
+  "text": "Sim!",
+  "dauer_s": 0.69
+ },
+ {
+  "datei": "serie/b_tuer_c_6.flac",
+  "text": "O que estava no fogão?",
+  "dauer_s": 1.69
+ },
+ {
+  "datei": "serie/b_tuer_c_7.flac",
+  "text": "A chaleira!",
+  "dauer_s": 1.4
+ },
+ {
+  "datei": "serie/b_tuer_c_8.flac",
+  "text": "E agora: onde estava o cão?",
+  "dauer_s": 2.57
+ },
+ {
+  "datei": "serie/b_tuer_c_9.flac",
+  "text": "Em lado nenhum! Não havia cão nenhum.",
+  "dauer_s": 2.77
+ },
+ {
+  "datei": "serie/b_pingu_tier_0.flac",
+  "text": "A três falta alguma coisa e há um animal intruso. Consegues vê-los?",
+  "dauer_s": 5.08
+ },
+ {
+  "datei": "serie/b_kaffee_ballon_0.flac",
+  "text": "Rebentou! Que número tiveste?",
+  "dauer_s": 2.38
+ },
+ {
+  "datei": "serie/b_kaffee_mond_0.flac",
+  "text": "Acabou! Que número tiveste?",
+  "dauer_s": 1.85
+ },
+ {
+  "datei": "serie/b_zaehl_0.flac",
+  "text": "Conta bem! Quantas vezes tocam na borda?",
+  "dauer_s": 2.46
+ },
+ {
+  "datei": "serie/b_zaehl_1.flac",
+  "text": "Para! Quantas?",
+  "dauer_s": 1.36
+ },
+ {
+  "datei": "serie/b_zaehl_2.flac",
+  "text": "Mas viste isto?",
+  "dauer_s": 1.17
+ },
+ {
+  "datei": "serie/b_zaehl_3.flac",
+  "text": "Ali estava!",
+  "dauer_s": 1.09
+ },
+ {
+  "datei": "serie/flaeche_tagnacht_0.flac",
+  "text": "Dia contra Noite: em quem apostas?",
+  "dauer_s": 2.33
+ },
+ {
+  "datei": "serie/flaeche_katzehund_0.flac",
+  "text": "Gato contra Cão: em quem apostas?",
+  "dauer_s": 3.41
+ },
+ {
+  "datei": "serie/flaeche_pizzaburger_0.flac",
+  "text": "Pizza contra Burger: em quem apostas?",
+  "dauer_s": 2.8
+ },
+ {
+  "datei": "serie/flaeche_sommerwinter_0.flac",
+  "text": "Verão contra Inverno: em quem apostas?",
+  "dauer_s": 2.94
+ },
+ {
+  "datei": "serie/flaeche_goldsilber_0.flac",
+  "text": "Ouro contra Prata: em quem apostas?",
+  "dauer_s": 3.0
+ },
+ {
+  "datei": "serie/flaeche_ketchupmayo_0.flac",
+  "text": "Ketchup contra Maionese: em quem apostas?",
+  "dauer_s": 3.63
+ },
+ {
+  "datei": "serie/flaeche_apfelbanane_0.flac",
+  "text": "Maçã contra Banana: em quem apostas?",
+  "dauer_s": 3.07
+ },
+ {
+  "datei": "serie/flaeche_waldwueste_0.flac",
+  "text": "Floresta contra Deserto: em quem apostas?",
+  "dauer_s": 4.79
+ },
+ {
+  "datei": "serie/flaeche_engelteufel_0.flac",
+  "text": "Anjo contra Diabo: em quem apostas?",
+  "dauer_s": 3.65
+ },
+ {
+  "datei": "serie/flaeche_avotomate_0.flac",
+  "text": "Abacate contra Tomate: em quem apostas?",
+  "dauer_s": 3.49
+ },
+ {
+  "datei": "serie/flaeche_orangeblau_0.flac",
+  "text": "Laranja contra Mirtilo: em quem apostas?",
+  "dauer_s": 3.43
+ },
+ {
+  "datei": "serie/flaeche_roboalien_0.flac",
+  "text": "Robô contra Alien: em quem apostas?",
+  "dauer_s": 3.02
+ },
+ {
+  "datei": "serie/flaeche_piratninja_0.flac",
+  "text": "Pirata contra Ninja: em quem apostas?",
+  "dauer_s": 3.2
+ },
+ {
+  "datei": "serie/flaeche_dinodrache_0.flac",
+  "text": "Dino contra Dragão: em quem apostas?",
+  "dauer_s": 2.73
+ },
+ {
+  "datei": "serie/flaeche_kirschminz_0.flac",
+  "text": "Cereja contra Menta: em quem apostas?",
+  "dauer_s": 2.73
+ },
+ {
+  "datei": "serie/flaeche_jupitermars_0.flac",
+  "text": "Júpiter contra Marte: em quem apostas?",
+  "dauer_s": 3.1
+ },
+ {
+  "datei": "serie/flaeche_colalimo_0.flac",
+  "text": "Cola contra Limonada: em quem apostas?",
+  "dauer_s": 2.86
+ },
+ {
+  "datei": "serie/flaeche_popnacho_0.flac",
+  "text": "Pipocas contra Nachos: em quem apostas?",
+  "dauer_s": 3.19
+ },
+ {
+  "datei": "serie/flaeche_fuchswolf_0.flac",
+  "text": "Raposa contra Lobo: em quem apostas?",
+  "dauer_s": 2.82
+ },
+ {
+  "datei": "serie/flaeche_haikrake_0.flac",
+  "text": "Tubarão contra Polvo: em quem apostas?",
+  "dauer_s": 3.25
+ },
+ {
+  "datei": "serie/flaeche_bienebaer_0.flac",
+  "text": "Abelha contra Urso: em quem apostas?",
+  "dauer_s": 2.63
+ },
+ {
+  "datei": "serie/flaeche_lilagelb_0.flac",
+  "text": "Roxo contra Amarelo: em quem apostas?",
+  "dauer_s": 2.63
+ },
+ {
+  "datei": "serie/flaeche_kuerbisgeist_0.flac",
+  "text": "Abóbora contra Fantasma: em quem apostas?",
+  "dauer_s": 3.15
+ },
+ {
+  "datei": "serie/flaeche_rotgruen_0.flac",
+  "text": "Vermelho contra Verde: em quem apostas?",
+  "dauer_s": 2.71
+ },
+ {
+  "datei": "serie/flaeche_mangokiwi_0.flac",
+  "text": "Mango contra Kiwi: em quem apostas?",
+  "dauer_s": 2.76
+ },
+ {
+  "datei": "serie/flaeche_blitzwolke_0.flac",
+  "text": "Raio contra Nuvem: em quem apostas?",
+  "dauer_s": 2.79
+ },
+ {
+  "datei": "serie/flaeche_schwarzweiss_0.flac",
+  "text": "Preto contra Branco: em quem apostas?",
+  "dauer_s": 2.86
+ },
+ {
+  "datei": "serie/flaeche_suesssalzig_0.flac",
+  "text": "Doce contra Salgado: em quem apostas?",
+  "dauer_s": 3.11
+ },
+ {
+  "datei": "serie/flaeche_kaffeetee_0.flac",
+  "text": "Café contra Chá: em quem apostas?",
+  "dauer_s": 2.56
+ },
+ {
+  "datei": "serie/flaeche_sonnemond_0.flac",
+  "text": "Sol contra Lua: em quem apostas?",
+  "dauer_s": 3.02
+ },
+ {
+  "datei": "serie/flaeche_feuereis_0.flac",
+  "text": "Fogo contra Gelo: em quem apostas?",
+  "dauer_s": 2.87
+ },
+ {
+  "datei": "serie/flaeche_stadtland_0.flac",
+  "text": "Cidade contra Campo: em quem apostas?",
+  "dauer_s": 2.89
+ },
+ {
+  "datei": "serie/flaeche_meerberge_0.flac",
+  "text": "Mar contra Montanha: em quem apostas?",
+  "dauer_s": 2.86
+ },
+ {
+  "datei": "serie/flaeche_pommesnudeln_0.flac",
+  "text": "Batatas contra Massa: em quem apostas?",
+  "dauer_s": 3.25
+ },
+ {
+  "datei": "serie/flaeche_hexefee_0.flac",
+  "text": "Bruxa contra Fada: em quem apostas?",
+  "dauer_s": 3.41
+ },
+ {
+  "datei": "serie/flaeche_zuckerchili_0.flac",
+  "text": "Açúcar contra Chili: em quem apostas?",
+  "dauer_s": 3.33
+ },
+ {
+  "datei": "serie/flaeche_loewebaer_0.flac",
+  "text": "Leão contra Urso: em quem apostas?",
+  "dauer_s": 3.18
+ },
+ {
+  "datei": "serie/flaeche_mauselefant_0.flac",
+  "text": "Rato contra Elefante: em quem apostas?",
+  "dauer_s": 3.05
+ },
+ {
+  "datei": "serie/flaeche_montagfreitag_0.flac",
+  "text": "Segunda contra Sexta: em quem apostas?",
+  "dauer_s": 3.58
+ },
+ {
+  "datei": "serie/flaeche_erdemars_0.flac",
+  "text": "Terra contra Marte: em quem apostas?",
+  "dauer_s": 3.19
+ },
+ {
+  "datei": "serie/flaeche_donutkeks_0.flac",
+  "text": "Donut contra Bolacha: em quem apostas?",
+  "dauer_s": 3.58
+ },
+ {
+  "datei": "serie/flaeche_sofasport_0.flac",
+  "text": "Sofá contra Desporto: em quem apostas?",
+  "dauer_s": 3.13
+ },
+ {
+  "datei": "serie/flaeche_rosalila_0.flac",
+  "text": "Rosa contra Roxo: em quem apostas?",
+  "dauer_s": 2.8
+ },
+ {
+  "datei": "serie/a_stroh_0.flac",
+  "text": "Quantos buracos tem uma palhinha?",
+  "dauer_s": 2.23
+ },
+ {
+  "datei": "serie/a_stroh_1.flac",
+  "text": "Zero, um ou dois? Comenta o teu número!",
+  "dauer_s": 2.94
+ },
+ {
+  "datei": "serie/a_stroh_2.flac",
+  "text": "Só um! Espalma-a e fica um anel, como um donut.",
+  "dauer_s": 3.67
+ },
+ {
+  "datei": "serie/a_spiegel_0.flac",
+  "text": "Vês este relógio num espelho. Que horas são de verdade daqui a uma hora?",
+  "dauer_s": 4.14
+ },
+ {
+  "datei": "serie/a_spiegel_1.flac",
+  "text": "Dez, quatro ou oito? Escreve nos comentários!",
+  "dauer_s": 3.66
+ },
+ {
+  "datei": "serie/a_spiegel_2.flac",
+  "text": "Quatro horas! No espelho, as nove são na verdade as três.",
+  "dauer_s": 3.86
+ },
+ {
+  "datei": "serie/a_matrix_0.flac",
+  "text": "Consegues ver o padrão? O que vai no quadrado vazio?",
+  "dauer_s": 2.97
+ },
+ {
+  "datei": "serie/a_matrix_1.flac",
+  "text": "A, B, C ou D? Comenta a tua letra!",
+  "dauer_s": 4.06
+ },
+ {
+  "datei": "serie/a_matrix_2.flac",
+  "text": "A B! Cada linha tem as três formas e a coluna três tem sempre três peças.",
+  "dauer_s": 6.52
+ },
+ {
+  "datei": "serie/a_orange_0.flac",
+  "text": "Em que caixa cabem mais laranjas?",
+  "dauer_s": 2.52
+ },
+ {
+  "datei": "serie/a_orange_1.flac",
+  "text": "A: Despejar e pronto.",
+  "dauer_s": 1.87
+ },
+ {
+  "datei": "serie/a_orange_2.flac",
+  "text": "Quatrocentas e seis.",
+  "dauer_s": 1.64
+ },
+ {
+  "datei": "serie/a_orange_3.flac",
+  "text": "B: Em filas direitas.",
+  "dauer_s": 2.01
+ },
+ {
+  "datei": "serie/a_orange_4.flac",
+  "text": "Trezentas e noventa e seis!",
+  "dauer_s": 1.81
+ },
+ {
+  "datei": "serie/a_orange_5.flac",
+  "text": "C: Desencontradas.",
+  "dauer_s": 1.43
+ },
+ {
+  "datei": "serie/a_orange_6.flac",
+  "text": "Quatrocentas e sessenta e três! Ganha a C!",
+  "dauer_s": 3.22
+ },
+ {
+  "datei": "serie/a_orange_7.flac",
+  "text": "Cada laranja cai num buraco. Kepler já o suspeitava em mil seiscentos e onze.",
+  "dauer_s": 5.28
+ },
+ {
+  "datei": "serie/a_orange_8.flac",
+  "text": "Só foi provado em mil novecentos e noventa e oito.",
+  "dauer_s": 3.09
+ },
+ {
+  "datei": "serie/a_orange_9.flac",
+  "text": "A mesma caixa, só que empilhada de outra maneira.",
+  "dauer_s": 3.49
+ },
+ {
+  "datei": "serie/a_orange_10.flac",
+  "text": "Escolheste a C?",
+  "dauer_s": 1.32
+ },
+ {
+  "datei": "serie/a_gear_0.flac",
+  "text": "O balde sobe ou desce?",
+  "dauer_s": 2.44
+ },
+ {
+  "datei": "serie/a_gear_1.flac",
+  "text": "Escreve a tua resposta!",
+  "dauer_s": 1.52
+ },
+ {
+  "datei": "serie/a_gear_2.flac",
+  "text": "A solução: rodas vizinhas giram sempre ao contrário.",
+  "dauer_s": 4.28
+ },
+ {
+  "datei": "serie/a_gear_3.flac",
+  "text": "Sobe!",
+  "dauer_s": 0.81
+ },
+ {
+  "datei": "serie/a_gear_4.flac",
+  "text": "Desce!",
+  "dauer_s": 1.85
+ },
+ {
+  "datei": "serie/r_ball_0.flac",
+  "text": "Não percas a bola laranja!",
+  "dauer_s": 2.25
+ },
+ {
+  "datei": "serie/r_ball_1.flac",
+  "text": "Agora ficam todas iguais!",
+  "dauer_s": 2.27
+ },
+ {
+  "datei": "serie/r_ball_2.flac",
+  "text": "Onde está agora?",
+  "dauer_s": 2.12
+ },
+ {
+  "datei": "serie/r_geb_0.flac",
+  "text": "Trezentos e sessenta e seis aniversários, só um ganha!",
+  "dauer_s": 3.97
+ },
+ {
+  "datei": "serie/r_geb_1.flac",
+  "text": "O teu ainda está em jogo?",
+  "dauer_s": 1.72
+ },
+ {
+  "datei": "serie/r_geb_2.flac",
+  "text": "Tiveste sorte?",
+  "dauer_s": 1.37
+ },
+ {
+  "datei": "serie/r_rennen_0.flac",
+  "text": "Rápido, aposta numa cor!",
+  "dauer_s": 1.63
+ },
+ {
+  "datei": "serie/r_rennen_1.flac",
+  "text": "Isto está muito renhido!",
+  "dauer_s": 1.78
+ },
+ {
+  "datei": "serie/r_rennen_2.flac",
+  "text": "Tinhas razão?",
+  "dauer_s": 1.25
+ },
+ {
+  "datei": "serie/r_stopp_0.flac",
+  "text": "Pausa o vídeo quando encaixar mesmo!",
+  "dauer_s": 1.92
+ },
+ {
+  "datei": "serie/r_stopp_1.flac",
+  "text": "Outra vez! Agora consegues!",
+  "dauer_s": 1.97
+ },
+ {
+  "datei": "serie/r_stoppvier_0.flac",
+  "text": "Pausa quando os quatro encaixarem!",
+  "dauer_s": 2.49
+ },
+ {
+  "datei": "serie/r_krone_0.flac",
+  "text": "Pausa o vídeo quando a coroa encaixar!",
+  "dauer_s": 2.7
+ },
+ {
+  "datei": "serie/r_dieb_0.flac",
+  "text": "A câmara apanhou o ladrão. Consegues vê-lo?",
+  "dauer_s": 3.54
+ },
+ {
+  "datei": "serie/r_hoer_0.flac",
+  "text": "Ouve bem! Qual é que faz o som?",
+  "dauer_s": 2.39
+ },
+ {
+  "datei": "serie/r_monat_0.flac",
+  "text": "Procura o teu mês de nascimento e torce por ele!",
+  "dauer_s": 3.17
+ },
+ {
+  "datei": "serie/r_monat_1.flac",
+  "text": "O teu ainda está na corrida?",
+  "dauer_s": 1.88
+ },
+ {
+  "datei": "serie/r_wahl_0.flac",
+  "text": "Escolhe um e não o percas de vista!",
+  "dauer_s": 2.78
+ },
+ {
+  "datei": "serie/r_wahl_1.flac",
+  "text": "Onde está o teu agora?",
+  "dauer_s": 2.2
+ },
+ {
+  "datei": "serie/r_wahl_2.flac",
+  "text": "Encontraste-o?",
+  "dauer_s": 1.25
+ },
+ {
+  "datei": "serie/r_glas_0.flac",
+  "text": "Que copo enche primeiro?",
+  "dauer_s": 1.88
+ },
+ {
+  "datei": "serie/r_glas_1.flac",
+  "text": "Escreve o teu número!",
+  "dauer_s": 1.48
+ },
+ {
+  "datei": "serie/r_split_0.flac",
+  "text": "Duas bolas ao mesmo tempo. Consegues?",
+  "dauer_s": 3.45
+ },
+ {
+  "datei": "serie/r_split_1.flac",
+  "text": "Acertaste as duas?",
+  "dauer_s": 2.29
+ },
+ {
+  "datei": "serie/r_becher_0.flac",
+  "text": "Em que copo cai a bola?",
+  "dauer_s": 1.64
+ },
+ {
+  "datei": "serie/r_land_0.flac",
+  "text": "Escolhe um país. Só um sobrevive!",
+  "dauer_s": 2.52
+ },
+ {
+  "datei": "serie/r_lava_0.flac",
+  "text": "Que cor escapa? Aposta já!",
+  "dauer_s": 2.28
+ },
+ {
+  "datei": "serie/r_latte_0.flac",
+  "text": "Latte contra espresso: em quem apostas?",
+  "dauer_s": 2.62
+ },
+ {
+  "datei": "serie/r_stau_0.flac",
+  "text": "Mudar de faixa cedo ou só no fim? O que é mais rápido?",
+  "dauer_s": 3.91
+ },
+ {
+  "datei": "serie/r_stau_1.flac",
+  "text": "Estavas à espera disto?",
+  "dauer_s": 1.45
+ },
+ {
+  "datei": "serie/s_frosch_0.flac",
+  "text": "Que sapo não salta?",
+  "dauer_s": 1.72
+ },
+ {
+  "datei": "serie/s_hase_0.flac",
+  "text": "Que coelho não salta?",
+  "dauer_s": 1.8
+ },
+ {
+  "datei": "serie/s_ente_0.flac",
+  "text": "Que pato não salta?",
+  "dauer_s": 1.45
+ },
+ {
+  "datei": "serie/s_katze_0.flac",
+  "text": "Que gato não salta?",
+  "dauer_s": 2.16
+ },
+ {
+  "datei": "serie/s_baer_0.flac",
+  "text": "Que urso não salta?",
+  "dauer_s": 1.8
+ },
+ {
+  "datei": "serie/s_panda_0.flac",
+  "text": "Que panda não salta?",
+  "dauer_s": 1.53
+ },
+ {
+  "datei": "serie/s_hund_0.flac",
+  "text": "Que cão não salta?",
+  "dauer_s": 1.76
+ },
+ {
+  "datei": "serie/s_fuchs_0.flac",
+  "text": "Que raposa não salta?",
+  "dauer_s": 2.36
+ },
+ {
+  "datei": "serie/s_huhn_0.flac",
+  "text": "Que galinha não salta?",
+  "dauer_s": 1.88
+ },
+ {
+  "datei": "serie/s_schwer_0.flac",
+  "text": "Foi fácil. Agora fica mesmo difícil!",
+  "dauer_s": 2.94
+ },
+ {
+  "datei": "serie/f_zweiter_0.flac",
+  "text": "Numa corrida ultrapassas o segundo. Em que lugar estás agora?",
+  "dauer_s": 3.88
+ },
+ {
+  "datei": "serie/f_zweiter_1.flac",
+  "text": "Em segundo!",
+  "dauer_s": 1.13
+ },
+ {
+  "datei": "serie/f_hahn_0.flac",
+  "text": "Um galo põe um ovo mesmo no topo do telhado. Para que lado rola?",
+  "dauer_s": 4.8
+ },
+ {
+  "datei": "serie/f_hahn_1.flac",
+  "text": "Para nenhum. Os galos não põem ovos!",
+  "dauer_s": 2.95
+ },
+ {
+  "datei": "serie/f_holz_0.flac",
+  "text": "Tens um fósforo, uma vela, uma lamparina e um fogão. O que acendes primeiro?",
+  "dauer_s": 5.8
+ },
+ {
+  "datei": "serie/f_holz_1.flac",
+  "text": "O fósforo!",
+  "dauer_s": 1.31
+ },
+ {
+  "datei": "serie/f_schafe_0.flac",
+  "text": "Um agricultor tem dezassete ovelhas. Fogem todas menos nove. Com quantas fica?",
+  "dauer_s": 6.27
+ },
+ {
+  "datei": "serie/f_schafe_1.flac",
+  "text": "Nove!",
+  "dauer_s": 0.81
+ },
+ {
+  "datei": "serie/f_arche_0.flac",
+  "text": "Quantos animais de cada espécie levou Moisés na arca?",
+  "dauer_s": 4.31
+ },
+ {
+  "datei": "serie/f_arche_1.flac",
+  "text": "Nenhum. Foi o Noé!",
+  "dauer_s": 1.8
+ },
+ {
+  "datei": "serie/f_drei_0.flac",
+  "text": "Dão-te três rebuçados e comes um a cada meia hora. Quanto tempo duram?",
+  "dauer_s": 5.03
+ },
+ {
+  "datei": "serie/f_drei_1.flac",
+  "text": "Uma hora. O primeiro comes logo!",
+  "dauer_s": 2.25
+ },
+ {
+  "datei": "serie/f_maria_0.flac",
+  "text": "O pai da Maria tem cinco filhas: Lala, Lele, Lili, Lolo e … Como se chama a quinta?",
+  "dauer_s": 8.68
+ },
+ {
+  "datei": "serie/f_maria_1.flac",
+  "text": "Maria!",
+  "dauer_s": 1.42
+ },
+ {
+  "datei": "serie/f_erde_0.flac",
+  "text": "Quanta terra há num buraco com um metro de fundo e um metro de largura?",
+  "dauer_s": 5.44
+ },
+ {
+  "datei": "serie/f_erde_1.flac",
+  "text": "Nenhuma. É um buraco!",
+  "dauer_s": 1.91
+ },
+ {
+  "datei": "serie/f_zug_0.flac",
+  "text": "Um comboio elétrico vai para norte e o vento vem de oeste. Para onde vai o fumo?",
+  "dauer_s": 6.12
+ },
+ {
+  "datei": "serie/f_zug_1.flac",
+  "text": "Para lado nenhum. Não deita fumo!",
+  "dauer_s": 2.61
+ },
+ {
+  "datei": "serie/f_kilo_0.flac",
+  "text": "O que pesa mais: um quilo de penas ou um quilo de ferro?",
+  "dauer_s": 4.16
+ },
+ {
+  "datei": "serie/f_kilo_1.flac",
+  "text": "O mesmo. Um quilo é um quilo!",
+  "dauer_s": 2.49
+ },
+ {
+  "datei": "serie/f_apfel_0.flac",
+  "text": "Há três maçãs. Tu tiras duas. Com quantas ficas?",
+  "dauer_s": 5.01
+ },
+ {
+  "datei": "serie/f_apfel_1.flac",
+  "text": "Duas. As que tiraste!",
+  "dauer_s": 1.98
+ },
+ {
+  "datei": "serie/f_minus_0.flac",
+  "text": "Quantas vezes podes tirar cinco de vinte e cinco?",
+  "dauer_s": 3.25
+ },
+ {
+  "datei": "serie/f_minus_1.flac",
+  "text": "Uma. Depois já são vinte!",
+  "dauer_s": 2.14
+ },
+ {
+  "datei": "serie/f_tuch_0.flac",
+  "text": "O que fica mais molhado quanto mais seca?",
+  "dauer_s": 3.17
+ },
+ {
+  "datei": "serie/f_tuch_1.flac",
+  "text": "Uma toalha!",
+  "dauer_s": 2.44
+ },
+ {
+  "datei": "serie/f_kamm_0.flac",
+  "text": "O que tem dentes mas não morde?",
+  "dauer_s": 3.0
+ },
+ {
+  "datei": "serie/f_kamm_1.flac",
+  "text": "Um pente!",
+  "dauer_s": 1.32
+ },
+ {
+  "datei": "serie/f_alter_0.flac",
+  "text": "O que sobe e nunca desce?",
+  "dauer_s": 2.44
+ },
+ {
+  "datei": "serie/f_alter_1.flac",
+  "text": "A tua idade!",
+  "dauer_s": 1.48
+ },
+ {
+  "datei": "serie/f_name_0.flac",
+  "text": "O que é teu, mas os outros usam muito mais do que tu?",
+  "dauer_s": 4.01
+ },
+ {
+  "datei": "serie/f_name_1.flac",
+  "text": "O teu nome!",
+  "dauer_s": 1.69
+ },
+ {
+  "datei": "serie/f_loch_0.flac",
+  "text": "Quanto mais tiras, maior fica. O que é?",
+  "dauer_s": 3.41
+ },
+ {
+  "datei": "serie/f_loch_1.flac",
+  "text": "Um buraco!",
+  "dauer_s": 1.24
+ },
+ {
+  "datei": "serie/f_karte_0.flac",
+  "text": "O que tem cidades sem casas e rios sem água?",
+  "dauer_s": 4.15
+ },
+ {
+  "datei": "serie/f_karte_1.flac",
+  "text": "Um mapa!",
+  "dauer_s": 1.17
+ },
+ {
+  "datei": "serie/f_schnupfen_0.flac",
+  "text": "O que podes apanhar mas não atirar?",
+  "dauer_s": 2.66
+ },
+ {
+  "datei": "serie/f_schnupfen_1.flac",
+  "text": "Uma constipação!",
+  "dauer_s": 1.59
+ },
+ {
+  "datei": "serie/f_schwamm_0.flac",
+  "text": "O que está cheio de buracos e mesmo assim guarda água?",
+  "dauer_s": 3.68
+ },
+ {
+  "datei": "serie/f_schwamm_1.flac",
+  "text": "Uma esponja!",
+  "dauer_s": 1.93
+ },
+ {
+  "datei": "serie/f_und_0.flac",
+  "text": "O que está entre o céu e a terra?",
+  "dauer_s": 2.68
+ },
+ {
+  "datei": "serie/f_und_1.flac",
+  "text": "A letra e!",
+  "dauer_s": 1.6
+ },
+ {
+  "datei": "serie/f_baer_0.flac",
+  "text": "As quatro paredes de uma casa estão viradas a sul. Passa um urso. De que cor é?",
+  "dauer_s": 6.0
+ },
+ {
+  "datei": "serie/f_baer_1.flac",
+  "text": "Branco. A casa está no Polo Norte!",
+  "dauer_s": 2.97
+ },
+ {
+  "datei": "serie/f_fische_0.flac",
+  "text": "Dois pais e dois filhos pescam um peixe cada um. Mas só há três peixes. Porquê?",
+  "dauer_s": 6.68
+ },
+ {
+  "datei": "serie/f_fische_1.flac",
+  "text": "São avô, pai e filho!",
+  "dauer_s": 2.31
+ },
+ {
+  "datei": "serie/f_hand_0.flac",
+  "text": "Com que mão se mexe melhor o chá?",
+  "dauer_s": 2.28
+ },
+ {
+  "datei": "serie/f_hand_1.flac",
+  "text": "Com nenhuma. É melhor usares uma colher!",
+  "dauer_s": 2.77
+ },
+ {
+  "datei": "serie/f_rahmen_0.flac",
+  "text": "Três perguntas com rasteira. Acertas todas?",
+  "dauer_s": 3.32
+ },
+ {
+  "datei": "serie/f_rahmen_1.flac",
+  "text": "Quantas acertaste?",
+  "dauer_s": 1.21
+ },
+ {
+  "datei": "serie/l_t_kuchen_0.flac",
+  "text": "Alguém comeu o bolo!",
+  "dauer_s": 1.65
+ },
+ {
+  "datei": "serie/l_t_vase_0.flac",
+  "text": "Alguém partiu o vaso!",
+  "dauer_s": 1.82
+ },
+ {
+  "datei": "serie/l_t_fahrrad_0.flac",
+  "text": "Alguém levou a bicicleta!",
+  "dauer_s": 1.89
+ },
+ {
+  "datei": "serie/l_t_kekse_0.flac",
+  "text": "Alguém roubou as bolachas todas!",
+  "dauer_s": 3.21
+ },
+ {
+  "datei": "serie/l_t_schluessel_0.flac",
+  "text": "Alguém escondeu a chave!",
+  "dauer_s": 1.88
+ },
+ {
+  "datei": "serie/l_t_torte_0.flac",
+  "text": "Alguém mordeu o bolo de anos!",
+  "dauer_s": 2.38
+ },
+ {
+  "datei": "serie/l_t_fenster_0.flac",
+  "text": "Alguém partiu a janela!",
+  "dauer_s": 1.89
+ },
+ {
+  "datei": "serie/l_t_schatz_0.flac",
+  "text": "Alguém levou o diamante!",
+  "dauer_s": 1.97
+ },
+ {
+  "datei": "serie/l_t_pizza_0.flac",
+  "text": "Alguém comeu a última fatia de pizza!",
+  "dauer_s": 2.85
+ },
+ {
+  "datei": "serie/l_t_kissen_0.flac",
+  "text": "Alguém rasgou a almofada!",
+  "dauer_s": 2.05
+ },
+ {
+  "datei": "serie/l_regel_0.flac",
+  "text": "Só um diz a verdade.",
+  "dauer_s": 2.0
+ },
+ {
+  "datei": "serie/l_regel_1.flac",
+  "text": "Só um mente.",
+  "dauer_s": 1.09
+ },
+ {
+  "datei": "serie/l_sagt_0.flac",
+  "text": "Leo diz:",
+  "dauer_s": 1.27
+ },
+ {
+  "datei": "serie/l_sagt_1.flac",
+  "text": "Mia diz:",
+  "dauer_s": 1.18
+ },
+ {
+  "datei": "serie/l_sagt_2.flac",
+  "text": "Tom diz:",
+  "dauer_s": 1.98
+ },
+ {
+  "datei": "serie/l_sagt_3.flac",
+  "text": "Emma diz:",
+  "dauer_s": 1.28
+ },
+ {
+  "datei": "serie/l_ich_0.flac",
+  "text": "Não fui eu!",
+  "dauer_s": 1.24
+ },
+ {
+  "datei": "serie/l_war_0.flac",
+  "text": "Foi o Leo!",
+  "dauer_s": 1.05
+ },
+ {
+  "datei": "serie/l_war_1.flac",
+  "text": "Foi a Mia!",
+  "dauer_s": 1.97
+ },
+ {
+  "datei": "serie/l_war_2.flac",
+  "text": "Foi o Tom!",
+  "dauer_s": 1.32
+ },
+ {
+  "datei": "serie/l_war_3.flac",
+  "text": "Foi a Emma!",
+  "dauer_s": 1.18
+ },
+ {
+  "datei": "serie/l_nicht_0.flac",
+  "text": "Não foi o Leo!",
+  "dauer_s": 1.33
+ },
+ {
+  "datei": "serie/l_nicht_1.flac",
+  "text": "Não foi a Mia!",
+  "dauer_s": 1.37
+ },
+ {
+  "datei": "serie/l_nicht_2.flac",
+  "text": "Não foi o Tom!",
+  "dauer_s": 2.57
+ },
+ {
+  "datei": "serie/l_nicht_3.flac",
+  "text": "Não foi a Emma!",
+  "dauer_s": 2.15
+ },
+ {
+  "datei": "serie/l_luegt_0.flac",
+  "text": "O Leo está a mentir!",
+  "dauer_s": 2.87
+ },
+ {
+  "datei": "serie/l_luegt_1.flac",
+  "text": "A Mia está a mentir!",
+  "dauer_s": 1.75
+ },
+ {
+  "datei": "serie/l_luegt_2.flac",
+  "text": "O Tom está a mentir!",
+  "dauer_s": 1.83
+ },
+ {
+  "datei": "serie/l_luegt_3.flac",
+  "text": "A Emma está a mentir!",
+  "dauer_s": 1.75
+ },
+ {
+  "datei": "serie/l_frage_0.flac",
+  "text": "Quem foi?",
+  "dauer_s": 0.97
+ },
+ {
+  "datei": "serie/l_loes_0.flac",
+  "text": "Foi mesmo o Leo!",
+  "dauer_s": 1.49
+ },
+ {
+  "datei": "serie/l_loes_1.flac",
+  "text": "Foi mesmo a Mia!",
+  "dauer_s": 1.51
+ },
+ {
+  "datei": "serie/l_loes_2.flac",
+  "text": "Foi mesmo o Tom!",
+  "dauer_s": 1.55
+ },
+ {
+  "datei": "serie/l_loes_3.flac",
+  "text": "Foi mesmo a Emma!",
+  "dauer_s": 1.56
+ },
+ {
+  "datei": "serie/l_grund_0.flac",
+  "text": "Só assim apenas um diz a verdade.",
+  "dauer_s": 2.64
+ },
+ {
+  "datei": "serie/l_grund_1.flac",
+  "text": "Só assim apenas um mente.",
+  "dauer_s": 2.17
+ },
+ {
+  "datei": "serie/l_ende_0.flac",
+  "text": "Acertaste?",
+  "dauer_s": 1.08
+ },
+ {
+  "datei": "serie/g_lkw_0.flac",
+  "text": "Um camião está preso debaixo de uma ponte. É só um centímetro alto demais!",
+  "dauer_s": 5.23
+ },
+ {
+  "datei": "serie/g_lkw_1.flac",
+  "text": "Como é que sai sem partir nada?",
+  "dauer_s": 1.77
+ },
+ {
+  "datei": "serie/g_lkw_2.flac",
+  "text": "Basta tirar um pouco de ar dos pneus!",
+  "dauer_s": 2.23
+ },
+ {
+  "datei": "serie/g_friseur_0.flac",
+  "text": "Numa aldeia só há dois barbeiros. Um tem um corte perfeito, o outro um corte horrível.",
+  "dauer_s": 5.76
+ },
+ {
+  "datei": "serie/g_friseur_1.flac",
+  "text": "A qual vais?",
+  "dauer_s": 1.21
+ },
+ {
+  "datei": "serie/g_friseur_2.flac",
+  "text": "Ao do corte horrível! Foi ele que fez o corte perfeito ao outro.",
+  "dauer_s": 4.15
+ },
+ {
+  "datei": "serie/g_chirurg_0.flac",
+  "text": "Um menino tem de ser operado já. Na sala alguém grita: Não posso, é meu filho!",
+  "dauer_s": 4.6
+ },
+ {
+  "datei": "serie/g_chirurg_1.flac",
+  "text": "Mas o pai está lá fora, na sala de espera. Como é possível?",
+  "dauer_s": 4.03
+ },
+ {
+  "datei": "serie/g_chirurg_2.flac",
+  "text": "É a mãe dele, a cirurgiã!",
+  "dauer_s": 2.2
+ },
+ {
+  "datei": "serie/g_einbahn_0.flac",
+  "text": "Um motorista de autocarro vai em sentido contrário numa rua. Um polícia vê e não diz nada.",
+  "dauer_s": 4.88
+ },
+ {
+  "datei": "serie/g_einbahn_1.flac",
+  "text": "Porque é que não leva multa?",
+  "dauer_s": 3.69
+ },
+ {
+  "datei": "serie/g_einbahn_2.flac",
+  "text": "Ele vai a pé!",
+  "dauer_s": 2.13
+ },
+ {
+  "datei": "serie/g_pferd_0.flac",
+  "text": "Um cowboy chega à cidade na sexta. Fica exatamente três dias e vai embora na sexta.",
+  "dauer_s": 5.16
+ },
+ {
+  "datei": "serie/g_pferd_1.flac",
+  "text": "Como é possível?",
+  "dauer_s": 1.29
+ },
+ {
+  "datei": "serie/g_pferd_2.flac",
+  "text": "O cavalo chama-se Sexta!",
+  "dauer_s": 2.04
+ },
+ {
+  "datei": "serie/g_mitternacht_0.flac",
+  "text": "É meia-noite e chove a potes. A Mia pergunta: Vai haver sol daqui a setenta e duas horas?",
+  "dauer_s": 5.09
+ },
+ {
+  "datei": "serie/g_mitternacht_1.flac",
+  "text": "O avô sabe logo a resposta. E tu?",
+  "dauer_s": 2.41
+ },
+ {
+  "datei": "serie/g_mitternacht_2.flac",
+  "text": "Não! Daqui a setenta e duas horas é outra vez meia-noite.",
+  "dauer_s": 3.2
+ },
+ {
+  "datei": "serie/g_schwestern_0.flac",
+  "text": "Quatro irmãs estão sozinhas em casa. A Ana lê, a Bea cozinha e a Clara joga xadrez.",
+  "dauer_s": 5.74
+ },
+ {
+  "datei": "serie/g_schwestern_1.flac",
+  "text": "O que faz a Dora?",
+  "dauer_s": 1.25
+ },
+ {
+  "datei": "serie/g_schwestern_2.flac",
+  "text": "Também joga xadrez. A Clara precisa de uma adversária!",
+  "dauer_s": 3.56
+ },
+ {
+  "datei": "serie/g_sieb_0.flac",
+  "text": "O rei promete-te o tesouro todo. Só tens de levar água num coador pelo castelo!",
+  "dauer_s": 4.84
+ },
+ {
+  "datei": "serie/g_sieb_1.flac",
+  "text": "Como consegues?",
+  "dauer_s": 1.87
+ },
+ {
+  "datei": "serie/g_sieb_2.flac",
+  "text": "Congelas a água antes!",
+  "dauer_s": 1.76
+ },
+ {
+  "datei": "serie/w17_0.flac",
+  "text": "Que país é este?",
+  "dauer_s": 1.53
+ },
+ {
+  "datei": "serie/w17_1.flac",
+  "text": "Japão! Em que corte é que percebeste?",
+  "dauer_s": 2.4
+ },
+ {
+  "datei": "serie/w18_0.flac",
+  "text": "Um destes gatos está a olhar para ti. Qual?",
+  "dauer_s": 2.84
+ },
+ {
+  "datei": "serie/w19_0.flac",
+  "text": "Uma destas sombras mexe-se sozinha. Qual?",
+  "dauer_s": 3.01
+ },
+ {
+  "datei": "serie/w21_0.flac",
+  "text": "Com que ângulo é que a bola vai mais longe?",
+  "dauer_s": 2.33
+ },
+ {
+  "datei": "serie/w21_1.flac",
+  "text": "45 graus. Mais inclinada sobe mais, mas não vai mais longe.",
+  "dauer_s": 3.69
+ },
+ {
+  "datei": "serie/w21_2.flac",
+  "text": "Qual foi o teu primeiro palpite? Escreve nos comentários.",
+  "dauer_s": 3.91
+ },
+ {
+  "datei": "serie/w22_0.flac",
+  "text": "Quem constrói mais? Escolhe já um lado!",
+  "dauer_s": 3.18
+ },
+ {
+  "datei": "serie/w22_1.flac",
+  "text": "À esquerda entra sempre uma nova linha e uma coluna. À direita, tantos cubos como havia há duas rondas.",
+  "dauer_s": 8.04
+ },
+ {
+  "datei": "serie/w22_2.flac",
+  "text": "Empate!",
+  "dauer_s": 1.02
+ },
+ {
+  "datei": "serie/w22_3.flac",
+  "text": "E agora a direita dispara! Estavas à espera?",
+  "dauer_s": 3.64
+ },
+ {
+  "datei": "serie/w23_0.flac",
+  "text": "Não percas o peixe dourado!",
+  "dauer_s": 2.29
+ },
+ {
+  "datei": "serie/w23_1.flac",
+  "text": "Que número tem ele?",
+  "dauer_s": 1.29
+ },
+ {
+  "datei": "serie/w23_2.flac",
+  "text": "Número sete! Onde é que o perdeste?",
+  "dauer_s": 2.92
+ },
+ {
+  "datei": "serie/w24_0.flac",
+  "text": "Encontra o dado de cobre!",
+  "dauer_s": 1.88
+ },
+ {
+  "datei": "serie/w24_1.flac",
+  "text": "Agora o dado de ouro!",
+  "dauer_s": 1.63
+ },
+ {
+  "datei": "serie/w24_2.flac",
+  "text": "E agora o dado de madeira!",
+  "dauer_s": 1.78
+ },
+ {
+  "datei": "serie/w24_3.flac",
+  "text": "Quantos encontraste?",
+  "dauer_s": 1.5
+ },
+ {
+  "datei": "serie/w25_0.flac",
+  "text": "Adivinha o animal!",
+  "dauer_s": 1.37
+ },
+ {
+  "datei": "serie/w25_1.flac",
+  "text": "Gorila! Com quantos píxeis é que acertaste?",
+  "dauer_s": 2.86
+ },
+ {
+  "datei": "serie/w22_1.flac",
+  "text": "À esquerda, uma linha e uma coluna. À direita, tantos como há duas rondas.",
+  "dauer_s": 4.97
+ }
+]

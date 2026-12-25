@@ -15,7 +15,7 @@ def auf(x,z,f=1.0):  # Punkt auf der vorderen Koerperseite
     return (x*B[0],-B[1]*math.sqrt(max(0,1-x*x-z*z))*f,z*B[2])
 def fisch(i,tinte=False):
     e=leer(0,0,0);k=leer(0,0,0);k.parent=e;k.rotation_euler=(0,0,.32)
-    K=['#ff7a1a','#1e6bff','#ff6fb0','#ffd21f','#35b84a','#e8232f','#8b45e0','#ffffff','#18c4c0','#7a4a28'];F=['#ff9a3a','#ffd21f','#ff9ccb','#ffb300','#8ade5a','#ff6a5a','#c79bff','#ff8a3a','#0d8f9e','#c99a62']
+    K=['#ff7a1a','#1e6bff','#ff6fb0','#ffd21f','#35b84a','#e8232f','#8b45e0','#ffffff','#18c4c0','#7a4a28','#8fa9d6','#ffc21a'];F=['#ff9a3a','#ffd21f','#ff9ccb','#ffb300','#8ade5a','#ff6a5a','#c79bff','#ff8a3a','#0d8f9e','#c99a62','#c6d6f2','#ffe07a']
     if tinte: k1=mat('ti','#2b3560',.22,coat=.9);k2=mat('tif','#3a4678',.3,coat=.6)
     else:
         k2=mat('fl'+str(i),F[i],.35,coat=.4,sss=.2)

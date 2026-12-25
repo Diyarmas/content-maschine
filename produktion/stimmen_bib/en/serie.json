@@ -2048,5 +2048,110 @@
   "datei": "serie/g_sieb_2.flac",
   "text": "You freeze the water first!",
   "dauer_s": 2.13
+ },
+ {
+  "datei": "serie/w17_0.flac",
+  "text": "Can you guess the country?",
+  "dauer_s": 2.49
+ },
+ {
+  "datei": "serie/w17_1.flac",
+  "text": "Japan! At which cut did you get it?",
+  "dauer_s": 2.07
+ },
+ {
+  "datei": "serie/w18_0.flac",
+  "text": "One of these cats is watching you. Which one?",
+  "dauer_s": 3.29
+ },
+ {
+  "datei": "serie/w19_0.flac",
+  "text": "One of these shadows is alive. Which one?",
+  "dauer_s": 3.81
+ },
+ {
+  "datei": "serie/w21_0.flac",
+  "text": "At which angle does the ball fly the farthest?",
+  "dauer_s": 2.92
+ },
+ {
+  "datei": "serie/w21_1.flac",
+  "text": "45 degrees. Steeper goes higher, but not farther.",
+  "dauer_s": 4.27
+ },
+ {
+  "datei": "serie/w21_2.flac",
+  "text": "What was your first guess? Tell me in the comments.",
+  "dauer_s": 3.13
+ },
+ {
+  "datei": "serie/w22_0.flac",
+  "text": "Which one builds more? Pick a side now!",
+  "dauer_s": 3.54
+ },
+ {
+  "datei": "serie/w22_1.flac",
+  "text": "The left adds a new row and column every time. The right adds as many cubes as it had two rounds ago.",
+  "dauer_s": 8.32
+ },
+ {
+  "datei": "serie/w22_2.flac",
+  "text": "It's a tie!",
+  "dauer_s": 1.16
+ },
+ {
+  "datei": "serie/w22_3.flac",
+  "text": "And now the right one takes off! Did you see that coming?",
+  "dauer_s": 4.2
+ },
+ {
+  "datei": "serie/w23_0.flac",
+  "text": "Don't lose the golden fish!",
+  "dauer_s": 1.74
+ },
+ {
+  "datei": "serie/w23_1.flac",
+  "text": "Which number is it?",
+  "dauer_s": 1.13
+ },
+ {
+  "datei": "serie/w23_2.flac",
+  "text": "Number seven! Where did you lose it?",
+  "dauer_s": 2.23
+ },
+ {
+  "datei": "serie/w24_0.flac",
+  "text": "Find the copper die!",
+  "dauer_s": 1.58
+ },
+ {
+  "datei": "serie/w24_1.flac",
+  "text": "Now the gold die!",
+  "dauer_s": 1.41
+ },
+ {
+  "datei": "serie/w24_2.flac",
+  "text": "And now the wooden die!",
+  "dauer_s": 1.8
+ },
+ {
+  "datei": "serie/w24_3.flac",
+  "text": "How many did you find?",
+  "dauer_s": 1.36
+ },
+ {
+  "datei": "serie/w25_0.flac",
+  "text": "Guess the animal!",
+  "dauer_s": 1.19
+ },
+ {
+  "datei": "serie/w25_1.flac",
+  "text": "Gorilla! How many pixels did it take you?",
+  "dauer_s": 2.56
+ },
+ {
+  "datei": "serie/w22_1.flac",
+  "text": "Left adds a row and a column. Right adds what it had two rounds ago.",
+  "dauer_s": 4.6
  }
 ]

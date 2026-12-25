@@ -36,9 +36,10 @@ for f,v in zip(A[::2],A[1::2]):
         if os.path.exists(o): continue
         u=f'{OUT}q_{f}_{v}_{l}.mp4';lok=f'/home/claude/b16/out/neu_{f}_{v}_{l}.mp4'
         if os.path.exists(lok): subprocess.run(['cp',lok,u],check=True)
+        elif (f,v) not in TSV: print('FEHLT Medium',f,v,l);continue
         else: subprocess.run(['curl','-sfL','-o',u,f"https://raw.githubusercontent.com/Diyarmas/content-maschine/{TSV[(f,v)]}/neu_{f}_{v}_{l}.mp4"],check=True)
         m=rd(u,2);D=len(m)/SR;vo=np.zeros(len(m),np.float32);log=[];le=0
-        for k,t in plan(f,v,D):
+        for k,t in (ZT.get(f'{f}_{v}_{l}') or plan(f,v,D)):
             c=clip(l,k);t=max(t,le+.12);t=min(t,D-len(c)/SR-.05);assert t>=0 and t>=le-.01,(f,v,l,k,t,le,D);i=int(t*SR);vo[i:i+len(c)]+=c[:len(vo)-i];le=t+len(c)/SR;log.append((k,round(t,1),round(le,1)))
         e=np.repeat(np.convolve((env(vo)>.01).astype(np.float32),np.ones(18)/18,'same'),441);e=np.pad(e,(0,len(m)-len(e)),mode='edge') if len(e)<len(m) else e[:len(m)]
         r=np.sqrt((m**2).mean())+1e-6;m*=min(1,.075/r);x=m*(1-.62*np.clip(e,0,1))[:,None]+vo[:,None]*1.0;p='/tmp/mx.f32';x.astype(np.float32).tofile(p)

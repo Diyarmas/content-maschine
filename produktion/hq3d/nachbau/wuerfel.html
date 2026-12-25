@@ -1,0 +1,33 @@
+<!DOCTYPE html><html><body><script type="module">
+// Vorlage 24: Drei Wuerfelsuchen (Kupfer, Gold, Holz). ?l=   Angezeigte Zahl = echte Zahl.
+import {g,U,layer,go,rr,el,tx,cl,eio,eo,bk,rnd} from '/nachbau/nb.js';import {l} from '/nachbau/t.js';
+const P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)];const LI='#0d1230',D=38.6;
+const lad=async n=>{const i=new Image();i.src='/nachbau/dice/'+n+'.png';await i.decode();return i;};const klein=(i,s)=>layer(x=>{x.imageSmoothingQuality='high';x.drawImage(i,0,0,s,s);},s,s);
+const T=[P(['FINDE DEN','KUPFERWÜRFEL!'],['FIND THE','COPPER DIE!'],['¡ENCUENTRA EL','DADO DE COBRE!'],['ENCONTRA O','DADO DE COBRE!'],['TROUVE LE DÉ','EN CUIVRE !']),P(['FINDE DEN','GOLDWÜRFEL!'],['FIND THE','GOLD DIE!'],['¡ENCUENTRA EL','DADO DE ORO!'],['ENCONTRA O','DADO DE OURO!'],['TROUVE LE DÉ','EN OR !']),P(['FINDE DEN','HOLZWÜRFEL!'],['FIND THE','WOODEN DIE!'],['¡ENCUENTRA EL','DADO DE MADERA!'],['ENCONTRA O','DADO DE MADEIRA!'],['TROUVE LE DÉ','EN BOIS !'])];
+const ST=P(['LEICHT','SCHWER','UNMÖGLICH'],['EASY','HARD','IMPOSSIBLE'],['FÁCIL','DIFÍCIL','IMPOSIBLE'],['FÁCIL','DIFÍCIL','IMPOSSÍVEL'],['FACILE','DIFFICILE','IMPOSSIBLE']),VO=P('von','of','de','de','sur'),WU=P('Würfel','dice','dados','dados','dés'),EN=P(['WIE VIELE HAST','DU GEFUNDEN?'],['HOW MANY','DID YOU FIND?'],['¿CUÁNTOS','ENCONTRASTE?'],['QUANTOS','ENCONTRASTE?'],['TU EN AS','TROUVÉ COMBIEN ?']);
+const zahl=n=>{const s=String(n);return l==='en'?s.replace(/\B(?=(\d{3})+$)/g,','):l==='fr'?s.replace(/\B(?=(\d{3})+$)/g,' '):s.replace(/\B(?=(\d{3})+$)/g,'.');};
+// Runden: a Start, r Ruhe (Timer startet), z Zoom, e Ende
+const RU=[{a:0,r:1.5,z:4.6,e:7.2,n:34,k:'a',s:236,x:742,y:1010,zf:3.1,sd:3,c:'#2fd677'},{a:7.2,r:9.4,z:17,e:20.6,n:4600,k:'b',s:66,x:287,y:1322,zf:10,sd:17,c:'#ffb02e'},{a:20.6,r:23.8,z:33.4,e:D,n:14000,k:'c',s:37,x:818,y:842,zf:15,sd:29,c:'#ff4256'}];
+for(const R of RU){R.gr=[];for(let i=0;i<10;i++)R.gr.push(await lad(R.k+i));R.zg=await lad(R.k+'z');const px=R.n<100?300:Math.ceil(R.s*1.35);R.im=R.gr.map(i=>klein(i,px));R.zk=klein(R.zg,px);
+ const q=rnd(R.sd*771+5),W=1080,H=1360,Y0=430;const L=[];if(R.n<100){const c=5,rw=7;const z=[];for(let j=0;j<rw;j++)for(let i=0;i<c;i++)z.push([i,j]);z.splice(33,1);z.forEach(([i,j],n)=>{let x=120+i*210+(q()-.5)*54,y=Y0+90+j*196+(q()-.5)*46;L.push({x,y});});let b=0;L.forEach((d,i)=>{if(Math.hypot(d.x-R.x,d.y-R.y)<Math.hypot(L[b].x-R.x,L[b].y-R.y))b=i;});R.x=L[b].x;R.y=L[b].y;L.splice(b,1);}
+ else{const ce=Math.sqrt((W+40)*(H+30)/(R.n-1)),nx=Math.round((W+40)/ce),ny=Math.ceil((R.n-1)/nx);for(let i=0;i<R.n-1;i++){const c=i%nx,j=Math.floor(i/nx);L.push({x:-20+(c+.5+(q()-.5)*1.5)*(W+40)/nx,y:Y0-10+(j+.5+(q()-.5)*1.5)*(H+30)/ny});}
+  for(const d of L){const dx=d.x-R.x,dy=d.y-R.y,e=Math.hypot(dx,dy),m=R.s*.50;if(e<m){const w=e<1?0:Math.atan2(dy,dx);d.x=R.x+Math.cos(w)*m;d.y=R.y+Math.sin(w)*m;}}
+  for(let i=L.length-1;i>0;i--){const j=Math.floor(q()*(i+1));[L[i],L[j]]=[L[j],L[i]];}}
+ for(const d of L){d.v=Math.floor(q()*10);d.w=q()*6.283;const an=Math.atan2(d.y-1100,d.x-540)+(q()-.5)*.9;d.sx=540+Math.cos(an)*1500;d.sy=1100+Math.sin(an)*1700;d.t0=q()*.55;d.d=.38+q()*.07;d.sp=(q()<.5?-1:1)*(5+q()*6);}
+ R.L=L;R.zi={x:R.x,y:R.y,w:.35,sx:R.x>540?1700:-620,sy:1700,t0:.12,d:.42,sp:7};R.zahl=L.length+1;
+ R.bild=layer(x=>{x.imageSmoothingQuality='high';for(const d of L){x.setTransform(Math.cos(d.w),Math.sin(d.w),-Math.sin(d.w),Math.cos(d.w),d.x,d.y);if(R.n<100){x.shadowColor='rgba(0,0,0,.5)';x.shadowBlur=26;x.shadowOffsetX=10;x.shadowOffsetY=16;}x.drawImage(R.im[d.v],-R.s/2,-R.s/2,R.s,R.s);}x.setTransform(Math.cos(.35),Math.sin(.35),-Math.sin(.35),Math.cos(.35),R.x,R.y);x.drawImage(R.zk,-R.s/2,-R.s/2,R.s,R.s);});}
+window.zaehlung=RU.map(R=>[R.zahl,R.L.length+1]);
+const BG=layer(x=>{const a=x.createRadialGradient(540,1050,80,540,1050,1200);a.addColorStop(0,'#303a5e');a.addColorStop(1,'#0e1330');x.fillStyle=a;x.fillRect(0,0,1080,1920);});
+const eins=(R,d,im,x,y,w,s)=>{g.save();g.translate(x,y);g.rotate(w);g.drawImage(im,-s/2,-s/2,s,s);g.restore();};
+go(D,'wf',[.5,2.6,6.4,8.4,13,19.6,22,28,35.2,37.6],t=>{let ri=0;while(ri<2&&t>=RU[ri].e)ri++;const R=RU[ri],u=t-R.a;g.drawImage(BG,0,0);const dur=R.r-R.a;g.imageSmoothingQuality='high';
+ if(t<R.r){const uu=u/dur;const Z=(d,im)=>{const f=cl((uu-d.t0)/d.d);if(f<=0)return;const e=1-Math.pow(1-f,2.2);const x=d.sx+(d.x-d.sx)*e,y=d.sy+(d.y-d.sy)*e;if(x<-90||x>1170||y<-90||y>2010)return;const w=d.w+d.sp*(1-e);const ho=f<1?1+.22*Math.abs(Math.sin(f*11))*(1-f):1;const c=Math.cos(w)*ho,s=Math.sin(w)*ho;g.setTransform(c,s,-s,c,x,y);g.drawImage(f<.97&&d!==R.zi?R.im[(d.v+Math.floor(f*14))%10]:im,-R.s/2,-R.s/2,R.s,R.s);};
+  for(const d of R.L)Z(d,R.im[d.v]);Z(R.zi,R.zk);g.setTransform(1,0,0,1,0,0);}
+ else{const zo=eio(cl((t-R.z)/1.5)),k=Math.pow(R.zf,zo);if(zo<=0)g.drawImage(R.bild,0,0);else{const X=R.x+(540-R.x)*0,ox=R.x*(1-zo)+R.x*zo;const cx=540*(1-zo)+540*zo,cy=1080;/* Zielpunkt wandert zur Bildmitte */const px=R.x+(cx-R.x)*zo,py=R.y+(cy-R.y)*zo;const hs=R.s*k>90;for(const d of R.L){const x=px+(d.x-R.x)*k,y=py+(d.y-R.y)*k,s=R.s*k;if(x<-s||x>1080+s||y<-s||y>1920+s)continue;const c=Math.cos(d.w),z=Math.sin(d.w);g.setTransform(c,z,-z,c,x,y);g.drawImage(hs?R.gr[d.v]:R.im[d.v],-s/2,-s/2,s,s);}g.setTransform(1,0,0,1,0,0);eins(R,0,R.zg,px,py,.35,R.s*k);
+   const ra=eo(cl((t-R.z-1.2)/.35));if(ra>0){g.strokeStyle='#ffd23f';g.lineWidth=16;g.globalAlpha=ra;g.beginPath();g.arc(px,py,R.s*k*(.47+.03*Math.sin(t*8))+(1-ra)*200,0,7);g.stroke();g.globalAlpha=1;}}}
+ // Kopf
+ const h=g.createLinearGradient(0,0,0,440);h.addColorStop(0,'rgba(9,12,34,.97)');h.addColorStop(.82,'rgba(9,12,34,.9)');h.addColorStop(1,'rgba(9,12,34,0)');g.fillStyle=h;g.fillRect(0,0,1080,440);
+ const fr=ri===2&&t>R.z+2.2;U.title(fr?EN:T[ri],fr?bk((t-R.z-2.2)/.3):ri?bk(u/.3):1,162,98);
+ if(!fr){tx(g,`${ST[ri]}  ·  ${ri+1} ${VO} 3  ·  ${zahl(R.zahl)} ${WU}`,540,306,U.fit(`${ST[ri]}  ·  ${ri+1} ${VO} 3  ·  ${zahl(R.zahl)} ${WU}`,46,980),R.c,11,'center',LI);
+  const re=t<R.r?1:cl(1-(t-R.r)/(R.z-R.r));rr(g,150,348,780,36,18,LI,'#fff',5);if(re>0){g.fillStyle=re<.25?'#ff4256':R.c;g.beginPath();g.roundRect(156,354,Math.max(22,768*re),24,12);g.fill();}}
+});
+</script></body></html>
