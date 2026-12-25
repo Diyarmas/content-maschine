@@ -115,7 +115,38 @@ XV['holz3']=dict(
  fr=("Tu n'as qu'1 allumette 🔥 Tu allumes quoi ?","Il fait froid et noir, et tu n'as qu'une seule allumette 🔥 Bougie, lampe ou poêle : tu allumes quoi en premier ? Écris ta réponse AVANT la solution 👇",'Bougie, lampe ou poêle ? 🔥',['énigme','devinette']))
 XV['zug3']=dict(
  de=('Wohin zieht der Rauch? 🚄 Achtung, Falle!','Ein Elektrozug rast nach Norden, der Wind kommt von Westen 🚄 Wohin zieht der Rauch? Die meisten antworten viel zu schnell. Schreib deine Richtung VOR der Lösung 👇','Deine Richtung? 🚄',['rätsel','fangfrage']),
- en=('Where does the smoke go? 🚄 Careful!','An electric train races north and the wind blows from the west 🚄 Where does the smoke go? Most people answer way too fast. Comment your direction BEFORE the answer 👇','Your direction? 🚄',['riddle','trickquestion']),
- es=('¿Hacia dónde va el humo? 🚄 ¡Cuidado!','Un tren eléctrico corre hacia el norte y el viento viene del oeste 🚄 ¿Hacia dónde va el humo? Casi todos responden demasiado rápido. Escribe tu dirección ANTES de la solución 👇','¿Tu dirección? 🚄',['acertijos','retomental']),
- pt=('Para onde vai o fumo? 🚄 Cuidado!','Um comboio elétrico vai a toda a velocidade para norte e o vento vem de oeste 🚄 Para onde vai o fumo? Quase todos respondem depressa demais. Escreve ANTES da solução 👇','A tua direção? 🚄',['charada','desafio']),
- fr=('Où va la fumée ? 🚄 Attention au piège !',"Un train électrique file vers le nord et le vent vient de l'ouest 🚄 Où va la fumée ? Presque tout le monde répond trop vite. Écris ta direction AVANT la solution 👇",'Ta direction ? 🚄',['énigme','devinette']))
+ en=('Where does the smoke go? 🚄 Careful!','An electric train races north and the wind blows from the west 🚄 Where does the smoke go? Most people answer too fast. Comment your direction BEFORE the answer 👇','Your direction? 🚄',['riddle','trickquestion']),
+ es=('¿Hacia dónde va el humo? 🚄 ¡Cuidado!','Un tren eléctrico va hacia el norte y el viento viene del oeste 🚄 ¿Hacia dónde va el humo? Muchos responden muy rápido. Escribe tu dirección ANTES de la solución 👇','¿Tu dirección? 🚄',['acertijos','retomental']),
+ pt=('Para onde vai o fumo? 🚄 Cuidado!','Um comboio elétrico vai para norte e o vento vem de oeste 🚄 Para onde vai o fumo? Quase todos respondem depressa demais. Escreve ANTES da solução 👇','A tua direção? 🚄',['charada','desafio']),
+ fr=('Où va la fumée ? 🚄 Attention au piège !',"Un train électrique file vers le nord et le vent vient de l'ouest 🚄 Où va la fumée ? Beaucoup répondent trop vite. Écris ta direction AVANT la solution 👇",'Ta direction ? 🚄',['énigme','devinette']))
+
+XV['apfel3']=dict(
+ de=('3 Äpfel, du nimmst 2 weg 🍎 Wie viele hast du?','Klingt nach Grundschule, ist aber eine Falle 🍎 Da liegen drei Äpfel, du nimmst zwei weg. Wie viele hast DU? Schreib deine Zahl VOR der Lösung 👇','Deine Zahl? 🍎',['rätsel','fangfrage']),
+ en=('3 apples, you take 2 🍎 How many do you have?','Sounds like first grade, but it is a trap 🍎 There are three apples and you take two away. How many do YOU have? Comment your number BEFORE the answer 👇','Your number? 🍎',['riddle','trickquestion']),
+ es=('3 manzanas, tomas 2 🍎 ¿Cuántas tienes?','Parece de primaria, pero es una trampa 🍎 Hay tres manzanas y tú tomas dos. ¿Cuántas tienes TÚ? Escribe tu número ANTES de la solución 👇','¿Tu número? 🍎',['acertijos','retomental']),
+ pt=('3 maçãs, tiras 2 🍎 Com quantas ficas?','Parece da primária, mas é uma armadilha 🍎 Há três maçãs e tu tiras duas. Com quantas ficas TU? Escreve o teu número ANTES da solução 👇','O teu número? 🍎',['charada','desafio']),
+ fr=('3 pommes, tu en prends 2 🍎 Combien en as-tu ?',"On dirait un exercice de CP, mais c'est un piège 🍎 Il y a trois pommes, tu en prends deux. Combien en as-TU ? Écris ton chiffre AVANT la solution 👇",'Ton chiffre ? 🍎',['énigme','devinette']))
+
+_G=dict(
+ kamm=(('Hat Zähne, aber beißt nie 🦷 Was ist das?','Unter dem Tuch liegt etwas mit ganz vielen Zähnen, und trotzdem beißt es nie 🦷 Was ist es? Schreib deinen Tipp, bevor das Tuch wegfliegt 👇','Was liegt unter dem Tuch? 🦷'),
+  ('It has teeth but never bites 🦷 What is it?','Something with lots of teeth is hiding under this cloth, and it never bites 🦷 What is it? Comment your guess before the cloth flies off 👇','What is under the cloth? 🦷'),
+  ('Tiene dientes y no muerde 🦷 ¿Qué es?','Debajo de la tela hay algo con muchos dientes que nunca muerde 🦷 ¿Qué es? Escribe tu respuesta antes de que la tela salga volando 👇','¿Qué hay debajo? 🦷'),
+  ('Tem dentes e não morde 🦷 O que é?','Debaixo do pano está algo com muitos dentes que nunca morde 🦷 O que é? Escreve o teu palpite antes de o pano voar 👇','O que está debaixo do pano? 🦷'),
+  ("Des dents, mais il ne mord pas 🦷",'Sous le tissu se cache quelque chose avec plein de dents, et ça ne mord jamais 🦷 C’est quoi ? Écris ta réponse avant que le tissu s’envole 👇','Il y a quoi sous le tissu ? 🦷')),
+ schwamm=(('Voller Löcher, hält aber Wasser 💧 Was?','Es ist voller Löcher und trotzdem läuft kein Wasser raus 💧 Was steckt unter dem Tuch? Schreib deinen Tipp, bevor es wegfliegt 👇','Was steckt drunter? 💧'),
+  ('Full of holes but holds water 💧 What is it?','It is full of holes and still holds water 💧 What is hiding under the cloth? Comment your guess before it flies off 👇','What is under there? 💧'),
+  ('Lleno de agujeros y guarda agua 💧 ¿Qué es?','Está lleno de agujeros y aun así guarda agua 💧 ¿Qué se esconde debajo de la tela? Escribe tu respuesta antes de que salga volando 👇','¿Qué hay debajo? 💧'),
+  ('Cheio de buracos e guarda água 💧 O que é?','Está cheio de buracos e mesmo assim guarda água 💧 O que se esconde debaixo do pano? Escreve o teu palpite antes de ele voar 👇','O que está ali? 💧'),
+  ("Plein de trous, il retient l'eau 💧 Quoi ?","C'est plein de trous et ça retient quand même l'eau 💧 Qu'est-ce qui se cache sous le tissu ? Écris ta réponse avant qu'il s'envole 👇",'Il y a quoi dessous ? 💧')),
+ tuch=(('Wird nasser, je mehr es trocknet 🤔 Was?','Es trocknet und wird dabei immer nasser 🤔 Klingt unmöglich, liegt aber unter diesem Tuch. Schreib deinen Tipp, bevor es wegfliegt 👇','Dein Tipp? 🤔'),
+  ('Gets wetter the more it dries 🤔 What is it?','It dries and gets wetter and wetter 🤔 Sounds impossible, but it is right under this cloth. Comment your guess before it flies off 👇','Your guess? 🤔'),
+  ('Se moja más cuanto más seca 🤔 ¿Qué es?','Seca y al mismo tiempo se moja cada vez más 🤔 Parece imposible, pero está debajo de esta tela. Escribe tu respuesta antes de que salga volando 👇','¿Tu respuesta? 🤔'),
+  ('Fica mais molhado quanto mais seca 🤔','Seca e fica cada vez mais molhado 🤔 Parece impossível, mas está debaixo deste pano. Escreve o teu palpite antes de ele voar 👇','O teu palpite? 🤔'),
+  ('Plus ça sèche, plus ça se mouille 🤔',"Ça sèche et ça devient de plus en plus mouillé 🤔 Impossible ? C'est pourtant sous ce tissu. Écris ta réponse avant qu'il s'envole 👇",'Ta réponse ? 🤔')),
+ karte=(('Städte ohne Häuser, Flüsse ohne Wasser 🤯','Es hat Städte ohne Häuser und Flüsse ohne Wasser 🤯 Was liegt unter dem roten Tuch? Schreib deinen Tipp, bevor es wegfliegt 👇','Was ist es? 🤯'),
+  ('Cities without houses, rivers without water 🤯','It has cities without houses and rivers without water 🤯 What is under the red cloth? Comment your guess before it flies off 👇','What is it? 🤯'),
+  ('Ciudades sin casas y ríos sin agua 🤯','Tiene ciudades sin casas y ríos sin agua 🤯 ¿Qué hay debajo de la tela roja? Escribe tu respuesta antes de que salga volando 👇','¿Qué es? 🤯'),
+  ('Cidades sem casas e rios sem água 🤯','Tem cidades sem casas e rios sem água 🤯 O que está debaixo do pano vermelho? Escreve o teu palpite antes de ele voar 👇','O que é? 🤯'),
+  ('Des villes sans maisons, des rivières sans eau 🤯',"Il y a des villes sans maisons et des rivières sans eau 🤯 Que cache le tissu rouge ? Écris ta réponse avant qu'il s'envole 👇","C'est quoi ? 🤯")))
+_H=dict(de=['rätsel','wasbinich'],en=['riddle','whatami'],es=['adivinanza','retomental'],pt=['adivinha','charada'],fr=['devinette','énigme'])
+for _k,_v in _G.items(): XV[_k+'3']={l:(t[0],t[1],t[2],_H[l]) for l,t in zip(('de','en','es','pt','fr'),_v)}
