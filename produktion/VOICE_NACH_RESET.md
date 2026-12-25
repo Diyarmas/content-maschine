@@ -17,11 +17,11 @@ Stimmen: DE Christian NBqeXKdZHweef6y0B67V · EN Eric cjVigY5qzO86Huf0OWal · ES
 - FR: Tu vois cette horloge dans un miroir. Quelle heure est-il vraiment dans une heure ? | Dix, quatre ou huit ? Écris-le en commentaire ! | Quatre heures ! Dans le miroir, neuf heures, c'est en vrai trois heures.
 
 ## Matrix.tsx (noch nicht geplant) – Lösung @8,4 (Regeln @9,2/10,4)
-- DE: Nur zwei Prozent sehen das Muster. Was gehört ins leere Feld? | A, B, C oder D? Schreib deinen Buchstaben! | B! Jede Reihe hat alle drei Formen, und in Spalte drei sind es immer drei Stück.
-- EN: Only two percent see the pattern. What goes in the empty box? | A, B, C or D? Comment your letter! | B! Every row has all three shapes, and column three always has three pieces.
-- ES: Solo el dos por ciento ve el patrón. ¿Qué va en la casilla vacía? | ¿A, B, C o D? ¡Comenta tu letra! | ¡La B! Cada fila tiene las tres formas y la columna tres siempre tiene tres piezas.
-- PT: Só dois por cento veem o padrão. O que vai no quadrado vazio? | A, B, C ou D? Comenta a tua letra! | A B! Cada linha tem as três formas e a coluna três tem sempre três peças.
-- FR: Seuls deux pour cent voient le motif. Que mettre dans la case vide ? | A, B, C ou D ? Commente ta lettre ! | La B ! Chaque ligne a les trois formes, et la colonne trois a toujours trois pièces.
+- DE: Siehst du das Muster? Was gehört ins leere Feld? | A, B, C oder D? Schreib deinen Buchstaben! | B! Jede Reihe hat alle drei Formen, und in Spalte drei sind es immer drei Stück.
+- EN: Can you see the pattern? What goes in the empty box? | A, B, C or D? Comment your letter! | B! Every row has all three shapes, and column three always has three pieces.
+- ES: ¿Ves el patrón? ¿Qué va en la casilla vacía? | ¿A, B, C o D? ¡Comenta tu letra! | ¡La B! Cada fila tiene las tres formas y la columna tres siempre tiene tres piezas.
+- PT: Consegues ver o padrão? O que vai no quadrado vazio? | A, B, C ou D? Comenta a tua letra! | A B! Cada linha tem as três formas e a coluna três tem sempre três peças.
+- FR: Tu vois la logique ? Que mettre dans la case vide ? | A, B, C ou D ? Commente ta lettre ! | La B ! Chaque ligne a les trois formes, et la colonne trois a toujours trois pièces.
 
 ## 23.12. NEU: Stimmen für Orangen-Clip, Zahnräder, Drei Kisten + Absichtlich falsch (EN/ES/PT/FR), 5 Prüfungen FR
 Zeiten = Sekunde im fertigen Video. Bild ist fertig gerendert, nur Ton drüberlegen (kein Neu-Rendern): Stimme lev(), Musik ducken, −14 LUFS. NIE strecken.
@@ -42,5 +42,5 @@ Zeiten = Sekunde im fertigen Video. Bild ist fertig gerendert, nur Ton drüberle
 - ES: Solo uno dice la verdad. ¿Dónde están las llaves? | ¡Las llaves las tengo yo! | ¡Yo no las tengo! | ¡No están en la caja uno! | ¿Caja uno, dos o tres?
 - PT: Só um diz a verdade. Onde estão as chaves? | As chaves estão comigo! | Comigo não estão! | Não estão na caixa um! | Caixa um, dois ou três?
 - FR: Un seul dit la vérité. Où sont les clés ? | C'est moi qui ai les clés ! | Moi, je ne les ai pas ! | Elles ne sont pas dans la caisse un ! | Caisse un, deux ou trois ?
-### 5 PRÜFUNGEN FR (pr2.html A/B/C, pr2_audio.py): Cinq tests ! | Seuls cinq pour cent les réussissent tous. | Test un. | Appuie longtemps sur le bouton commentaire | et choisis ton emoji ! | Test deux. | Regarde bien. | Test trois. | Test quatre. | Dernier test. | Et si tu as été assez malin, | envoie ça à un ami ! | Combien de tests as-tu réussis ?
+### 5 PRÜFUNGEN FR (pr2.html A/B/C, pr2_audio.py): Cinq tests ! | Tu les réussis tous ? | Test un. | Appuie longtemps sur le bouton commentaire | et choisis ton emoji ! | Test deux. | Regarde bien. | Test trois. | Test quatre. | Dernier test. | Et si tu as été assez malin, | envoie ça à un ami ! | Combien de tests as-tu réussis ?
 ### ABSICHTLICH FALSCH (falsch.html/falsch_plan.py): Buchstabenfrage je Sprache anpassen (sun/sol/soleil) – EN/ES/PT/FR am 25.12. übersetzen.
