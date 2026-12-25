@@ -1,0 +1,3 @@
+cd /home/claude/content-maschine/produktion/blender;P=/home/claude/bl/v/bin/python;Z=../hq3d/nachbau/ufo;T=/home/claude/ufo
+for i in 0 1 2 3 4 5 6 7 8 9; do [ -f $T/f$i.png ] || $P ufo.py $T/f$i.png 100 72 $i ufo; done; [ -f $T/fti.png ] || $P ufo.py $T/fti.png 100 72 0 zu; [ -f $T/fkr.png ] || $P ufo.py $T/fkr.png 100 72 0 boss; [ -f $T/fbg.png ] || $P ufo.py $T/fbg.png 100 80 0 bg
+for i in 0 1 2 3 4 5 6 7 8 9 ti kr; do n=$i; [ ${#i} = 1 ] && n=i$i; convert $T/f$i.png -channel RGB -gamma 1.04 -modulate 104,135 +channel $Z/$n.png; done; convert $T/fbg.png -gamma 1.08 -modulate 104,122 -quality 94 $Z/bg.jpg; touch $T/done
