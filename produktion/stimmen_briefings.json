@@ -337,5 +337,161 @@
    "Trente-six !",
    "À toi ! Neuf fois huit ?"
   ]
+ },
+ "b_pingu": {
+  "de": [
+   "Drei Pinguine ohne Schal und ein fremdes Tier. Siehst du sie?"
+  ],
+  "en": [
+   "Three penguins without a scarf, and one odd animal. See them?"
+  ],
+  "es": [
+   "Tres pingüinos sin bufanda y un animal intruso. ¿Los ves?"
+  ],
+  "pt": [
+   "Três pinguins sem cachecol e um animal intruso. Consegues vê-los?"
+  ],
+  "fr": [
+   "Trois pingouins sans écharpe et un animal intrus. Tu les vois ?"
+  ]
+ },
+ "b_tuer": {
+  "de": [
+   "Du hast nur zwei Sekunden. Merk dir alles!",
+   "Welche Farbe hatte die Katze?",
+   "Orange!",
+   "Wie viele Gläser standen da?",
+   "Drei!",
+   "Waren die Vorhänge offen?",
+   "Ja, offen!",
+   "Wie spät war es auf der Uhr?",
+   "Zehn vor drei!",
+   "Und jetzt: Was war auf dem Bild?",
+   "Nichts! Der Rahmen war leer.",
+   "Wie viele hattest du? Ehrlich!"
+  ],
+  "en": [
+   "You only get two seconds. Remember everything!",
+   "What color was the cat?",
+   "Orange!",
+   "How many glasses were there?",
+   "Three!",
+   "Were the curtains open?",
+   "Yes, open!",
+   "What time was on the clock?",
+   "Ten to three!",
+   "And now: what was in the picture?",
+   "Nothing! The frame was empty.",
+   "How many did you get? Be honest!"
+  ],
+  "es": [
+   "Solo tienes dos segundos. ¡Recuérdalo todo!",
+   "¿De qué color era el gato?",
+   "¡Naranja!",
+   "¿Cuántos vasos había?",
+   "¡Tres!",
+   "¿Las cortinas estaban abiertas?",
+   "¡Sí, abiertas!",
+   "¿Qué hora marcaba el reloj?",
+   "¡Las tres menos diez!",
+   "Y ahora: ¿qué había en el cuadro?",
+   "¡Nada! El marco estaba vacío.",
+   "¿Cuántas acertaste? ¡Sé sincero!"
+  ],
+  "pt": [
+   "Só tens dois segundos. Memoriza tudo!",
+   "De que cor era o gato?",
+   "Laranja!",
+   "Quantos copos havia?",
+   "Três!",
+   "As cortinas estavam abertas?",
+   "Sim, abertas!",
+   "Que horas marcava o relógio?",
+   "Dez para as três!",
+   "E agora: o que havia no quadro?",
+   "Nada! A moldura estava vazia.",
+   "Quantas acertaste? Sê sincero!"
+  ],
+  "fr": [
+   "Tu n'as que deux secondes. Retiens tout !",
+   "De quelle couleur était le chat ?",
+   "Orange !",
+   "Combien de verres y avait-il ?",
+   "Trois !",
+   "Les rideaux étaient ouverts ?",
+   "Oui, ouverts !",
+   "Quelle heure était-il à l'horloge ?",
+   "Trois heures moins dix !",
+   "Et maintenant : qu'y avait-il sur le tableau ?",
+   "Rien ! Le cadre était vide.",
+   "Combien de bonnes ? Sois honnête !"
+  ]
+ },
+ "b_plus": {
+  "de": [
+   "Zähl, wie oft die weißen Kugeln den Rand berühren.",
+   "Die schwarzen sind egal. Los!",
+   "Stopp! Wie viele waren es?",
+   "Siebzehn!",
+   "Und hast du das Plus gesehen?",
+   "Da war es! Mitten durchs Feld.",
+   "Runde zwei: wieder die weißen.",
+   "Diesmal siehst du es sofort.",
+   "Das heißt Unaufmerksamkeitsblindheit.",
+   "Wer nur Punkte sucht, übersieht sogar einen Gorilla!",
+   "Und mit dem Handy an der Straße? Siehst du das Auto?"
+  ],
+  "en": [
+   "Count how often the white balls hit the edge.",
+   "Ignore the black ones. Go!",
+   "Stop! How many?",
+   "Seventeen!",
+   "And did you see the plus?",
+   "There it was! Right through the field.",
+   "Round two: the white ones again.",
+   "This time you spot it at once.",
+   "It's called inattentional blindness.",
+   "If you only look for dots, you even miss a gorilla!",
+   "And with your phone at the crossing? Do you see the car?"
+  ],
+  "es": [
+   "Cuenta cuántas veces tocan el borde las bolas blancas.",
+   "Las negras no cuentan. ¡Ya!",
+   "¡Alto! ¿Cuántas fueron?",
+   "¡Diecisiete!",
+   "¿Y viste el signo más?",
+   "¡Ahí estaba! Por el medio.",
+   "Ronda dos: otra vez las blancas.",
+   "Esta vez lo ves enseguida.",
+   "Se llama ceguera por falta de atención.",
+   "Si solo buscas puntos, ¡no ves ni un gorila!",
+   "¿Y con el móvil en la calle? ¿Ves el coche?"
+  ],
+  "pt": [
+   "Conta quantas vezes as bolas brancas tocam na borda.",
+   "As pretas não contam. Já!",
+   "Para! Quantas foram?",
+   "Dezassete!",
+   "E viste o sinal de mais?",
+   "Ali estava! Pelo meio do campo.",
+   "Ronda dois: as brancas outra vez.",
+   "Desta vez vês logo.",
+   "Chama-se cegueira por desatenção.",
+   "Se só procuras pontos, nem vês um gorila!",
+   "E com o telemóvel na rua? Vês o carro?"
+  ],
+  "fr": [
+   "Compte combien de fois les boules blanches touchent le bord.",
+   "Les noires ne comptent pas. Go !",
+   "Stop ! Combien ?",
+   "Dix-sept !",
+   "Et tu as vu le plus ?",
+   "Il était là ! En plein milieu.",
+   "Manche deux : encore les blanches.",
+   "Cette fois, tu le vois direct.",
+   "Ça s'appelle la cécité d'inattention.",
+   "Si tu ne cherches que des points, tu rates même un gorille !",
+   "Et avec ton téléphone dans la rue ? Tu vois la voiture ?"
+  ]
  }
 }
