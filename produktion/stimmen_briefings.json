@@ -841,5 +841,37 @@
   "fr": [
    "C'est fini ! Tu as eu combien ?"
   ]
+ },
+ "b_zaehl": {
+  "de": [
+   "Zähl genau mit! Wie oft berühren sie den Rand?",
+   "Stopp! Wie viele?",
+   "Aber hast du das hier gesehen?",
+   "Da war es!"
+  ],
+  "en": [
+   "Count carefully! How often do they hit the edge?",
+   "Stop! How many?",
+   "But did you see this?",
+   "There it was!"
+  ],
+  "es": [
+   "¡Cuenta bien! ¿Cuántas veces tocan el borde?",
+   "¡Alto! ¿Cuántas?",
+   "¿Pero viste esto?",
+   "¡Ahí estaba!"
+  ],
+  "pt": [
+   "Conta bem! Quantas vezes tocam na borda?",
+   "Para! Quantas?",
+   "Mas viste isto?",
+   "Ali estava!"
+  ],
+  "fr": [
+   "Compte bien ! Combien de fois touchent-elles le bord ?",
+   "Stop ! Combien ?",
+   "Mais tu as vu ça ?",
+   "C'était là !"
+  ]
  }
 }
