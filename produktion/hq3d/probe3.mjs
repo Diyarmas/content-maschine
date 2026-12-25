@@ -1,0 +1,2 @@
+// probe3.mjs <seite?query> <out> <tk…> : einzelne 3D-Bilder (100+lo = nach der Loesung)
+import fs from 'fs';import {start,open,W} from './srv.mjs';const [u,o,...T]=process.argv.slice(2);const [s,p]=await start();const [b,g]=await open(`http://localhost:${p}/${u}`);let i=0;for(const t of T)fs.writeFileSync(`${W}/${o}_${i++}.jpg`,Buffer.from(await g.evaluate(t=>roh(t,.9),+t),'base64'));await b.close();s.close();

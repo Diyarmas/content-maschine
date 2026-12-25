@@ -85,3 +85,37 @@ if __name__=='__main__':
             if (l,b) in seen: print('DOPPELT',k,l)
             seen[(l,b)]=1
     print(len(XV),'Varianten')
+
+# --- 3D-Geschichten (25.12.) ---
+XV['lkw3']=X_['gesch_lkw'] if 'X_' in globals() else XV['gesch_lkw']
+XV['sieb3']=dict(
+ de=('Trag Wasser im Sieb zum Schatz! Wie? 👑','Der König schenkt dir seinen ganzen Schatz 👑 Du musst nur Wasser in einem Sieb durchs Schloss tragen. Unmöglich? Schreib deinen Trick VOR der Lösung 👇','Dein Trick? 👑',['rätsel','logikrätsel']),
+ en=('Carry water in a sieve. How? 👑','The king gives you his whole treasure 👑 All you have to do is carry water through the castle in a sieve. Impossible? Comment your trick BEFORE the answer 👇','What is your trick? 👑',['riddle','logicpuzzle']),
+ es=('Lleva agua en un colador. ¿Cómo? 👑','El rey te regala todo su tesoro 👑 Solo tienes que llevar agua por el castillo en un colador. ¿Imposible? Escribe tu truco ANTES de la solución 👇','¿Cuál es tu truco? 👑',['acertijos','retomental']),
+ pt=('Leva água num coador. Como? 👑','O rei dá-te o tesouro todo 👑 Só tens de levar água pelo castelo num coador. Impossível? Escreve o teu truque ANTES da solução 👇','Qual é o teu truque? 👑',['charada','desafio']),
+ fr=("Porte de l'eau dans une passoire ! 👑","Le roi t'offre tout son trésor 👑 Il suffit de porter de l'eau dans une passoire à travers le château. Impossible ? Écris ton astuce AVANT la solution 👇",'Ton astuce ? 👑',['énigme','devinette']))
+XV['mitter3']=dict(
+ de=('Scheint in 72 Stunden die Sonne? ⏰','Es ist Mitternacht und es schüttet wie aus Eimern ⛈️ Scheint in 72 Stunden die Sonne? Die Uhr verrät dir alles. Schreib JA oder NEIN vor der Lösung 👇','JA oder NEIN? ⏰',['rätsel','fangfrage']),
+ en=('Will the sun shine in 72 hours? ⏰','It is midnight and pouring outside ⛈️ Will the sun shine in 72 hours? The clock gives it away. Comment YES or NO before the answer 👇','YES or NO? ⏰',['riddle','trickquestion']),
+ es=('¿Brillará el sol en 72 horas? ⏰','Es medianoche y llueve a cántaros ⛈️ ¿Brillará el sol dentro de 72 horas? El reloj lo dice todo. Escribe SÍ o NO antes de la solución 👇','¿SÍ o NO? ⏰',['acertijos','retomental']),
+ pt=('Vai haver sol daqui a 72 horas? ⏰','É meia-noite e chove a potes ⛈️ Vai haver sol daqui a 72 horas? O relógio diz tudo. Escreve SIM ou NÃO antes da solução 👇','SIM ou NÃO? ⏰',['charada','desafio']),
+ fr=('Du soleil dans 72 heures ? ⏰',"Il est minuit et il pleut à verse ⛈️ Y aura-t-il du soleil dans 72 heures ? L'horloge dit tout. Écris OUI ou NON avant la solution 👇",'OUI ou NON ? ⏰',['énigme','devinette']))
+XV['lkw3']=dict(XV['lkw3'],de=XV['lkw3']['de'][:3]+(['rätsel'],))
+XV['kilo3']=dict(
+ de=('Federn oder Eisen: Was ist schwerer? ⚖️','Ein Kilo Federn gegen ein Kilo Eisen ⚖️ Die Waage wackelt schon. Was ist schwerer? Schreib FEDERN oder EISEN, bevor sie stehen bleibt 👇','FEDERN oder EISEN? ⚖️',['rätsel','fangfrage']),
+ en=('Feathers or iron: what is heavier? ⚖️','A kilo of feathers against a kilo of iron ⚖️ The scale is already swinging. What is heavier? Comment FEATHERS or IRON before it stops 👇','FEATHERS or IRON? ⚖️',['riddle','trickquestion']),
+ es=('¿Plumas o hierro: qué pesa más? ⚖️','Un kilo de plumas contra un kilo de hierro ⚖️ La balanza ya se mueve. ¿Qué pesa más? Escribe PLUMAS o HIERRO antes de que se detenga 👇','¿PLUMAS o HIERRO? ⚖️',['acertijos','retomental']),
+ pt=('Penas ou ferro: o que pesa mais? ⚖️','Um quilo de penas contra um quilo de ferro ⚖️ A balança já está a mexer. O que pesa mais? Escreve PENAS ou FERRO antes de ela parar 👇','PENAS ou FERRO? ⚖️',['charada','desafio']),
+ fr=('Plumes ou fer : le plus lourd ? ⚖️',"Un kilo de plumes contre un kilo de fer ⚖️ La balance bouge déjà. Qu'est-ce qui est le plus lourd ? Écris PLUMES ou FER avant qu'elle s'arrête 👇",'PLUMES ou FER ? ⚖️',['énigme','devinette']))
+XV['holz3']=dict(
+ de=('Du hast nur 1 Streichholz 🔥 Was zuerst?','Es ist kalt und dunkel und du hast nur ein Streichholz 🔥 Kerze, Öllampe oder Ofen: Was zündest du zuerst an? Schreib deine Antwort VOR der Auflösung 👇','Kerze, Lampe oder Ofen? 🔥',['rätsel','fangfrage']),
+ en=('You only have 1 match 🔥 What first?','It is cold and dark and you have just one match 🔥 Candle, oil lamp or stove: what do you light first? Comment your answer BEFORE the reveal 👇','Candle, lamp or stove? 🔥',['riddle','trickquestion']),
+ es=('Solo tienes 1 fósforo 🔥 ¿Qué enciendes?','Hace frío, está oscuro y solo tienes un fósforo 🔥 Vela, lámpara o estufa: ¿qué enciendes primero? Escribe tu respuesta ANTES de la solución 👇','¿Vela, lámpara o estufa? 🔥',['acertijos','retomental']),
+ pt=('Só tens 1 fósforo 🔥 O que acendes?','Está frio e escuro e só tens um fósforo 🔥 Vela, lamparina ou fogão: o que acendes primeiro? Escreve a tua resposta ANTES da solução 👇','Vela, lamparina ou fogão? 🔥',['charada','desafio']),
+ fr=("Tu n'as qu'1 allumette 🔥 Tu allumes quoi ?","Il fait froid et noir, et tu n'as qu'une seule allumette 🔥 Bougie, lampe ou poêle : tu allumes quoi en premier ? Écris ta réponse AVANT la solution 👇",'Bougie, lampe ou poêle ? 🔥',['énigme','devinette']))
+XV['zug3']=dict(
+ de=('Wohin zieht der Rauch? 🚄 Achtung, Falle!','Ein Elektrozug rast nach Norden, der Wind kommt von Westen 🚄 Wohin zieht der Rauch? Die meisten antworten viel zu schnell. Schreib deine Richtung VOR der Lösung 👇','Deine Richtung? 🚄',['rätsel','fangfrage']),
+ en=('Where does the smoke go? 🚄 Careful!','An electric train races north and the wind blows from the west 🚄 Where does the smoke go? Most people answer way too fast. Comment your direction BEFORE the answer 👇','Your direction? 🚄',['riddle','trickquestion']),
+ es=('¿Hacia dónde va el humo? 🚄 ¡Cuidado!','Un tren eléctrico corre hacia el norte y el viento viene del oeste 🚄 ¿Hacia dónde va el humo? Casi todos responden demasiado rápido. Escribe tu dirección ANTES de la solución 👇','¿Tu dirección? 🚄',['acertijos','retomental']),
+ pt=('Para onde vai o fumo? 🚄 Cuidado!','Um comboio elétrico vai a toda a velocidade para norte e o vento vem de oeste 🚄 Para onde vai o fumo? Quase todos respondem depressa demais. Escreve ANTES da solução 👇','A tua direção? 🚄',['charada','desafio']),
+ fr=('Où va la fumée ? 🚄 Attention au piège !',"Un train électrique file vers le nord et le vent vient de l'ouest 🚄 Où va la fumée ? Presque tout le monde répond trop vite. Écris ta direction AVANT la solution 👇",'Ta direction ? 🚄',['énigme','devinette']))

@@ -1405,3 +1405,10 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - Flache Zeichnungen/Emoji-Geschichten sind raus („wie so eine Kinder-Comic-Zeichnung“). REGEL: Geschichten nur noch als echte 3D-Szene (Lack, Metall, Licht, Schatten) – Bausteine in nachbau/drei.js, Bilder einmal rechnen (cache3.mjs), Text/Stimme je Sprache darüber.
 - Neu: lkw3.html (Lkw unter der Brücke), sieb3.html (Wasser im Sieb, ersetzt die Pferd-Geschichte). Drei Fangfragen (fang_a, 15.01.) und Wer war es (lueg) nicht mehr in diesem Look bringen, fang_a noch ersetzen.
 - Spanisch: 4 Videos sagten „enlace en la descripción“ -> Abspann entfernt (26.12., 30.12., 31.12., 04.01.).
+
+## 25.12. 19:05 – 3D-Reihe läuft
+- lkw3 in 5 Sprachen live im Plan (ersetzt gesch_lkw). 32 „Wähle deinen“-Posts (Pinguin–Roboter, 09.–29.01.) mit geprüfter Stimme ersetzt; Sushi/Riff haben eigene Seiten (noch offen).
+- Neue 3D-Szenen: sieb3, mitter3 (72 Stunden), kilo3 (Federn/Eisen), holz3 (Streichholz), zug3 (Elektrozug). Texte in texte_var.py. Stimmen für 24 Fangfragen liegen fertig vor (f_*): weitere Kandidaten hand, apfel, karte, schwamm, kamm, tuch, loch, fische.
+- Ablauf: frage_bau.py <k> -> frage3_audio.py <k> -> Szene nachbau/<k>3.html -> probe3.mjs (Standbilder) -> b16/liste3.txt „<k>3 <cache> <NA> <NB>“ -> kette3.sh.
+- Zwischenspeicher-Fehler behoben (await go): Sprachfassung jetzt ~30 s statt 11 min.
+- CSV-Import von Metricool hat keine Spalte für TikTok-/YouTube-KI-Kennzeichnung -> nicht nutzbar, weiter per API.
