@@ -1,7 +1,7 @@
 # luegner_bau.py <a…j>: Zeiten + Ton aus Stimmclips -> /home/claude/hq/w/lueg_<v>_<l>.{json,wav}
-import sys;AA=sys.argv[1:];sys.argv=['fang_bau'];src=open(__file__.replace('luegner_bau','fang_bau')).read().split("for v in AA:")[0].replace("__file__","'"+__file__.replace('luegner_bau','fang_bau')+"'");exec(src)
+import sys;VV=sys.argv[1:];sys.argv=['fang_bau'];src=open(__file__.replace('luegner_bau','fang_bau')).read().split("for v in AA:")[0].replace("__file__","'"+__file__.replace('luegner_bau','fang_bau')+"'");exec(src)
 RR={r['v']:r for r in json.load(open(H+'/nachbau/luegner.json'))}
-for v in AA:
+for v in VV:
     r=RR[v];ri=0 if r['k']==1 else 1
     for l in ['de','en','es','pt','fr']:
         c=lambda k:lev(rd(f'{H}/../stimmen_bib/{l}/serie/{k}.flac'));d=lambda x:len(x)/SR;V=[];t=.1;x=c('l_t_'+r['th']+'_0');V.append((t,x));t+=d(x)+.12;Z=dict(regel=round(t-.1,3),s=[],sd=[]);x=c(f'l_regel_{ri}');V.append((t,x));t+=d(x)+.3

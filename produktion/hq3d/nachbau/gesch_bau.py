@@ -1,6 +1,6 @@
 # gesch_bau.py <variante…>: Zeiten + Ton aus Stimmclips -> /home/claude/hq/w/gesch_<v>_<l>.{json,wav}
-import sys;AA=sys.argv[1:];sys.argv=['fang_bau'];src=open(__file__.replace('gesch_bau','fang_bau')).read().split("for v in AA:")[0].replace("__file__","'"+__file__.replace('gesch_bau','fang_bau')+"'");exec(src)
-for v in AA:
+import sys;VV=sys.argv[1:];sys.argv=['fang_bau'];src=open(__file__.replace('gesch_bau','fang_bau')).read().split("for v in AA:")[0].replace("__file__","'"+__file__.replace('gesch_bau','fang_bau')+"'");exec(src)
+for v in VV:
     for l in ['de','en','es','pt','fr']:
         c=lambda i:lev(rd(f'{H}/../stimmen_bib/{l}/serie/g_{v}_{i}.flac'));d=lambda x:len(x)/SR;a,b,s=c(0),c(1),c(2);V=[(.08,a)];t=.08+d(a)+.22;Z=dict(frage=round(t,3));V.append((t,b));t+=d(b)+.1;Z['cd']=round(t,3);t+=4.;Z['loes']=round(t,3);V.append((t+.12,s));t+=.12+d(s)+1.5;Z['end']=round(t,3);D=t
         json.dump(Z,open(f'{W}gesch_{v}_{l}.json','w'));vo=buf(D);m=buf(D);fx=buf(D)
