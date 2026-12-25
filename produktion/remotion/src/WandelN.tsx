@@ -11,6 +11,7 @@ import VDEm from './wvn/v_m_de.json';import VDEf from './wvn/v_f_de.json';
 import VEN from './wvn/v_m_en.json';import VES from './wvn/v_m_es.json';import VPT from './wvn/v_m_pt.json';
 import VFRm from './wvn/v_m_fr.json';import VFRf from './wvn/v_f_fr.json';
 import M3D from './wvn/markt3d.json';
+import L3D from './wvn/laden3d.json';
 // 3D-Weihnachtsmarkt (Blender, produktion/blender/markt.py): Standbild + Tassen-Ausschnitt, der linear eingeblendet wird; Schnee, Dampf, Laternenflackern darueber
 const rz=(i:number,k:number)=>{const v=Math.sin(i*12.9898+k*78.233)*43758.5453;return v-Math.floor(v);};
 const FL=[...Array(90)].map((_,i)=>{const z=i<46?0:i<76?1:2;return {z,x:rz(i,1)*1120-20,y:rz(i,2)*2000,r:[2.6,4.6,11][z]*(.8+.5*rz(i,3)),v:[62,105,190][z]*(.85+.3*rz(i,4)),d:[14,22,34][z],p:rz(i,5)*6.28,o:[.7,.8,.3][z]};});
@@ -20,6 +21,14 @@ const markt3=(t:number,_c:string,_u=0,ph=false)=>ph?<image href={(M3D as any).ph
  <g filter="url(#df)">{(M3D as any).tassen.map(([x,y]:number[],i:number)=>[0,1,2].map(k=>{const q=((t*.24+k/3+i*.17)%1);return <ellipse key={i+'-'+k} cx={x+Math.sin(q*5+i*2+k)*9} cy={y-8-q*88} rx={8+q*13} ry={13+q*14} fill="#fff" opacity={.24*Math.sin(Math.PI*q)}/>;}))}</g>
  {[0,1,2].map(z=><g key={z} filter={z===2?'url(#sf)':undefined}>{FL.filter(f=>f.z===z).map((f,i)=><circle key={i} cx={f.x+Math.sin(t*.8+f.p)*f.d} cy={((f.y+t*f.v)%2000)-40} r={f.r} fill="#fff" opacity={f.o}/>)}</g>)}
  <rect x={0} y={0} width={1080} height={520} fill="url(#ob)"/><rect x={0} y={1420} width={1080} height={500} fill="url(#un)"/></g>;
+// 3D-Bonbonladen (Blender, produktion/blender/laden.py): Seifenblasen und Glitzern darueber, Creme des 2. Cupcakes rosa -> lila
+const SB=[...Array(15)].map((_,i)=>({x:rz(i,11)*1080,y:rz(i,12)*2100,r:14+rz(i,13)*34,v:38+rz(i,14)*46,p:rz(i,15)*6.28}));
+const GZ=[[172,772],[316,846],[455,766],[598,848],[742,764],[905,850],[540,512],[120,1010],[905,1085],[506,1428]];
+const laden3=(t:number,_c:string,_u=0,ph=false)=>ph?<image href={(L3D as any).phone} x={0} y={0} width={1080} height={1920}/>:<g>
+ <defs><radialGradient id="bl" cx=".35" cy=".3" r=".75"><stop offset="0" stopColor="#fff" stopOpacity={.55}/><stop offset=".25" stopColor="#fff" stopOpacity={.08}/><stop offset=".8" stopColor="#bfe9ff" stopOpacity={.1}/><stop offset="1" stopColor="#fff" stopOpacity={.6}/></radialGradient><linearGradient id="ob2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#3a1230" stopOpacity={.62}/><stop offset=".6" stopColor="#3a1230" stopOpacity={.3}/><stop offset="1" stopColor="#3a1230" stopOpacity={0}/></linearGradient><linearGradient id="un2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#3a1230" stopOpacity={0}/><stop offset="1" stopColor="#3a1230" stopOpacity={.6}/></linearGradient></defs>
+ {GZ.map(([x,y],i)=>{const q=Math.max(0,Math.sin(t*1.5+i*2.4))**6;return <path key={i} transform={`translate(${x} ${y}) scale(${q}) rotate(${t*25+i*20})`} d="M0 -17 Q2 -2 17 0 Q2 2 0 17 Q-2 2 -17 0 Q-2 -2 0 -17Z" fill="#fff" opacity={.9}/>;})}
+ {SB.map((b,i)=>{const x=b.x+Math.sin(t*.7+b.p)*30,y=2010-((b.y+t*b.v)%2100);return <g key={i} transform={`translate(${x} ${y})`} opacity={.85}><circle r={b.r} fill="url(#bl)" stroke="#fff" strokeOpacity={.55} strokeWidth={1.6}/><ellipse cx={-b.r*.38} cy={-b.r*.45} rx={b.r*.2} ry={b.r*.11} transform={`rotate(-38 ${-b.r*.38} ${-b.r*.45})`} fill="#fff" opacity={.9}/></g>;})}
+ <rect x={0} y={0} width={1080} height={560} fill="url(#ob2)"/><rect x={0} y={1480} width={1080} height={440} fill="url(#un2)"/></g>;
 const O='#ff8a1f',W='#ffffff',NAVY='#1d2540';
 const hsl=(h0:number,h1:number,s0:number,s1:number,l0:number,l1:number)=>(u:number)=>{u=cl(u);const h=h0+(h1-h0)*u;return `hsl(${((h%360)+360)%360},${s0+(s1-s0)*u}%,${l0+(l1-l0)*u}%)`;};
 const PRE:any={de:['VORHER: ','JETZT: '],en:['BEFORE: ','NOW: '],es:['ANTES: ','AHORA: '],pt:['ANTES: ','AGORA: '],fr:['AVANT\u00a0: ','APRÈS\u00a0: ']};
@@ -34,6 +43,9 @@ const SC:any={
  markt3:{room:markt3,full:true,col:hsl(28,8,70,68,56,52),tile:(v:number)=><g><clipPath id={'tk'+v}><rect x={-226} y={-256} width={452} height={472} rx={26}/></clipPath><image href={(M3D as any)[v?'k1':'k0']} x={-236} y={-256} width={472} height={472} clipPath={`url(#tk${v})`} preserveAspectRatio="xMidYMid slice"/></g>,pos:{x:(M3D as any).pos[0],y:(M3D as any).pos[1],r:80},g:{de:'f',fr:'f'},
   h0:{de:WL.marktde.h0,en:WL.markten.h0,es:WL.marktes.h0,pt:WL.marktpt.h0,fr:WL.marktfr.h0},
   nm:{de:['ORANGE','ROT'],en:['ORANGE','RED'],es:['NARANJA','ROJA'],pt:['LARANJA','VERMELHA'],fr:['ORANGE','ROUGE']},bg:'#2a1a12'},
+ laden3:{room:laden3,full:true,D:L3D,dir:'laden3d',ziel:'creme.png',col:hsl(345,287,80,62,72,66),tile:(v:number)=><g><clipPath id={'tl'+v}><rect x={-226} y={-256} width={452} height={472} rx={26}/></clipPath><image href={(L3D as any)[v?'k1':'k0']} x={-236} y={-256} width={472} height={472} clipPath={`url(#tl${v})`} preserveAspectRatio="xMidYMid slice"/></g>,pos:{x:(L3D as any).pos[0],y:(L3D as any).pos[1],r:92},g:{de:'m',fr:'m'},
+  h0:{de:[['DIESER',0],['BONBONLADEN',0],['VERÄNDERT SICH',1]],en:[['SOMETHING IN',0],['THIS CANDY SHOP',0],['IS CHANGING',1]],es:[['ALGO EN ESTA',0],['TIENDA DE DULCES',0],['ESTÁ CAMBIANDO',1]],pt:[['ALGO NESTA',0],['LOJA DE DOCES',0],['ESTÁ A MUDAR',1]],fr:[['QUELQUE CHOSE',0],['CHANGE DANS',0],['CETTE CONFISERIE',1]]},
+  nm:{de:['ROSA','LILA'],en:['PINK','PURPLE'],es:['ROSA','MORADO'],pt:['ROSA','ROXO'],fr:['ROSE','VIOLET']},bg:'#f7b9c6'},
  kinder:{room:SCN.kinder.room,col:hsl(130,160,50,52,48,50),zoom:SCN.kinder.zoom,pos:{x:405,y:990,r:90},g:{de:'m',fr:'m'},
   h0:{de:WL.kinderde.h0,en:WL.kinderen.h0,es:WL.kinderes.h0,pt:WL.kinderpt.h0,fr:WL.kinderfr.h0},
   nm:{de:['GRÜN','TÜRKIS'],en:['GREEN','TEAL'],es:['VERDE','TURQUESA'],pt:['VERDE','TURQUESA'],fr:['VERT','TURQUOISE']},bg:'#fdf0c4'},
@@ -55,7 +67,7 @@ const WN:React.FC<{k:string}>=({k})=>{
   return <g>{lines.map((ln,i)=><text key={i} x={540} y={1660-(S.full?Math.max(0,lines.length-2)*78:0)+i*78} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={62} stroke={NAVY} strokeWidth={14} paintOrder="stroke" strokeLinejoin="round">{ln.map((w,j)=><tspan key={j} fill={t>=w.s-.03&&t<=w.e+.12?O:W}>{(j?' ':'')+w.w}</tspan>)}</text>)}</g>};
  const P=S.pos;const lab=(v:number)=>PRE[l][v]+S.nm[l][v];
  return <AbsoluteFill style={{background:NAVY}}>
-  {S.full&&<div style={{opacity:scene==='F'?0:1}}><Img src={staticFile('markt3d/voll.jpg')} style={{position:'absolute',left:0,top:0,width:1080,height:1920}}/><Img src={staticFile('markt3d/tasse.png')} style={{position:'absolute',left:(M3D as any).box[0],top:(M3D as any).box[1],width:(M3D as any).box[2],height:(M3D as any).box[3],opacity:u}}/></div>}
+  {S.full&&(()=>{const D:any=S.D||M3D,dir=S.dir||'markt3d',b=D.box;return <div style={{opacity:scene==='F'?0:1}}><Img src={staticFile(dir+'/voll.jpg')} style={{position:'absolute',left:0,top:0,width:1080,height:1920}}/><Img src={staticFile(dir+'/'+(S.ziel||'tasse.png'))} style={{position:'absolute',left:b[0],top:b[1],width:b[2],height:b[3],opacity:u}}/></div>;})()}
   <svg viewBox="0 0 1080 1920" width="100%" height="100%" style={{position:'absolute',left:0,top:0}}>
    <defs><mask id="hole"><rect width={1080} height={1920} fill="#fff"/><circle cx={P.x} cy={P.y} r={P.r*1.15} fill="#000"/></mask></defs>
    {scene!=='F'&&S.room(t,col)}
@@ -89,8 +101,9 @@ const WN:React.FC<{k:string}>=({k})=>{
    </g>}
    {scene!=='F'&&cap()}
   </svg>
+  {S.D&&<Img src={staticFile(`marke/${l}_96.png`)} style={{position:'absolute',left:40,top:1800}}/>}
  </AbsoluteFill>;
 };
-const KEYS=['aqua','markt','markt3','kinder','xmas'].flatMap(a=>['de','en','es','pt','fr'].map(b=>a+'_'+b));
+const KEYS=['aqua','markt','markt3','laden3','kinder','xmas'].flatMap(a=>['de','en','es','pt','fr'].map(b=>a+'_'+b));
 const Root:React.FC=()=><>{KEYS.map(k=>{const [sc,l]=k.split('_');const V:any=VOI(l,SC[sc].g[l]||'m');return <Composition key={k} id={`WN${sc}${l.toUpperCase()}`} component={WN as any} defaultProps={{k}} durationInFrames={Math.ceil((V.duration+0.8)*30)} fps={30} width={1080} height={1920}/>})}</>;
 registerRoot(Root);
