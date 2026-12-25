@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Legt Bibliotheks-Stimme auf fertige Fabrik-Videos (Bild wird kopiert, Musik geduckt, -14 LUFS).
+python3 mix_stimme.py <format> <variante> [<format> <variante> …] -> /home/claude/voice/out/stm_<f>_<v>_<l>.mp4 ; --test nutzt Ersatzclips aus neutral/"""
+import sys,os,json,subprocess,numpy as np
+H=os.path.dirname(os.path.abspath(__file__));SR=44100;OUT='/home/claude/voice/out/';os.makedirs(OUT,exist_ok=True);TEST='--test' in sys.argv;A=[a for a in sys.argv[1:] if not a.startswith('--')]
+TSV={tuple(l.split('\t')[:2]):l.split('\t')[2] for l in open(H+'/hq3d/fabrik.tsv')}
+if os.path.exists(H+'/hq3d/marke.tsv'): TSV.update({tuple(l.split('\t')[:2]):l.split('\t')[2].strip() for l in open(H+'/hq3d/marke.tsv')})
+def rd(p,ch=1): return np.frombuffer(subprocess.run(['ffmpeg','-nostdin','-v','error','-i',p,'-ac',str(ch),'-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,ch).copy()
+def env(x,w=441): n=len(x)//w;return np.sqrt((x[:n*w].reshape(n,w)**2).mean(1)+1e-12)
+def lev(x): e=env(x);v=e[e>e.max()*.2];return x*(.16/np.sqrt((v**2).mean()))
+def clip(l,k,i=0):
+    if TEST: p=f'{H}/stimmen_bib/{l}/neutral/countdown_3_2_1.flac'
+    else: p=f'{H}/stimmen_bib/{l}/serie/{k}.flac'
+    return lev(rd(p)[:,0])
+def plan(f,v,D):
+    n=sum(map(ord,v));hk=lambda c:([f+'_0']+[f'{f}_h_{i}' for i in range(c)])[n%(c+1)]
+    if f=='schnitt': return [(hk(2),.1),('schnitt_1',20.5),('schnitt_2',31.7)]
+    if f=='murmel': return [(hk(1),.15),('murmel_1',D*.44)]
+    if f=='flaeche': return [(f'flaeche_{v}_0',.1),('flaeche_1',D*.62),('flaeche_2',D-3.7)]
+    if f in('schulte','streu'): return [('schulte_0',.05),('schulte_1',15.2),('schulte_2',26.1)]
+    if f=='ringe': return [('schulte_0',.05),('schulte_1',62.),('schulte_2',91.1)]
+    if f=='seil':
+        t=json.load(open('/home/claude/voice/seil_eins.json')).get(v);return [(hk(1),.1)]+([('seil_1',t)] if t and 3<t<D-6 else [])+[('seil_2',D-3.2)]
+    if f in('duell','turm'): return [(hk(1),.1),(f+'_1',D*.6),(f+'_2',D-2.7)]
+    if f=='tank': return [(hk(1),.1),('tank_1',10.),('tank_2',D-2.6)]
+    if f=='spender': return [('spender_0',.1),('spender_1',D*.42),('spender_2',D-2.4)]
+    if f=='haus': return [('haus_'+v.replace('_n','').rstrip('0123456789')+'_0',.05)]
+    if f in('sort','robo','farbe'): return [(f+'_0',.1),(f+'_1',D-2.3)]
+    if f=='pixel': return [('pixel_0',.1)]
+    raise SystemExit('kein Plan '+f)
+for f,v in zip(A[::2],A[1::2]):
+    for l in ('de','en','es','pt','fr'):
+        o=f'{OUT}stm_{f}_{v}_{l}.mp4'
+        if os.path.exists(o): continue
+        u=f'{OUT}q_{f}_{v}_{l}.mp4';subprocess.run(['curl','-sfL','-o',u,f"https://raw.githubusercontent.com/Diyarmas/content-maschine/{TSV[(f,v)]}/neu_{f}_{v}_{l}.mp4"],check=True)
+        m=rd(u,2);D=len(m)/SR;vo=np.zeros(len(m),np.float32);log=[];le=0
+        for k,t in plan(f,v,D):
+            c=clip(l,k);t=max(t,le+.12);t=min(t,D-len(c)/SR-.05);assert t>=0 and t>=le-.01,(f,v,l,k,t,le,D);i=int(t*SR);vo[i:i+len(c)]+=c[:len(vo)-i];le=t+len(c)/SR;log.append((k,round(t,1),round(le,1)))
+        e=np.repeat(np.convolve((env(vo)>.01).astype(np.float32),np.ones(18)/18,'same'),441);e=np.pad(e,(0,len(m)-len(e)),mode='edge') if len(e)<len(m) else e[:len(m)]
+        r=np.sqrt((m**2).mean())+1e-6;m*=min(1,.075/r);x=m*(1-.62*np.clip(e,0,1))[:,None]+vo[:,None]*1.0;p='/tmp/mx.f32';x.astype(np.float32).tofile(p)
+        q=subprocess.run(['ffmpeg','-nostdin','-f','f32le','-ar',str(SR),'-ac','2','-i',p,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr;I=float([z for z in q.splitlines() if 'I:' in z][-1].split()[1])
+        subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',u,'-f','f32le','-ar',str(SR),'-ac','2','-i',p,'-map','0:v','-map','1:a','-c:v','copy','-af',f'volume={-14-I:.2f}dB,alimiter=limit=0.84:level=0','-c:a','aac','-b:a','192k','-movflags','+faststart',o],check=True);os.unlink(u);os.unlink(p)
+        print(f,v,l,round(D,1),'LUFS vorher',I,log,flush=True)

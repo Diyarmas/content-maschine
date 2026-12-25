@@ -1,0 +1,16 @@
+streu ballon_n
+streu billard_n
+streu planet_g
+streu blase_z
+streu ente_n
+streu keks_u
+streu kaefer_r
+streu ballon_z
+streu billard_r
+streu planet_n
+streu keks_n
+streu ente_r
+streu kaefer_n
+streu blase_g
+streu billard_g
+streu planet_z

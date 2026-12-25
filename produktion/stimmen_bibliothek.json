@@ -1,14 +1,635 @@
-{"_info":"Einmal aufnehmen, in jeder Folge des Formats wiederverwenden. h=Hook ab 0,1 s, m=Mitte, e=Ende. Keine Prozentzahlen, keine Loesung verraten. Nie strecken, kein Hall, lebendig, eher schnell.",
-"schnitt":{"de":["Was versteckt sich hier?","Erkennst du es schon?","Hattest du es? Dann tippe doppelt!"],"en":["What's hiding here?","Can you see it yet?","Did you get it? Then double tap!"],"es":["¿Qué se esconde aquí?","¿Ya lo reconoces?","¿Lo tenías? ¡Entonces toca dos veces!"],"pt":["O que se esconde aqui?","Já consegues ver?","Acertaste? Então toca duas vezes!"],"fr":["Qu'est-ce qui se cache ici ?","Tu le reconnais déjà ?","Tu avais trouvé ? Alors tape deux fois !"]},
-"murmel":{"de":["Rate das Bild, bevor es fertig ist!","Erkennst du es schon?"],"en":["Guess the picture before it's done!","Can you see it yet?"],"es":["¡Adivina la imagen antes de que se complete!","¿Ya lo reconoces?"],"pt":["Adivinha a imagem antes de estar completa!","Já consegues ver?"],"fr":["Devine l'image avant la fin !","Tu le reconnais déjà ?"]},
-"flaeche":{"de":["Auf wen setzt du?","Oh, das wird knapp!","Und? Hattest du recht?"],"en":["Who are you betting on?","Ooh, this is getting close!","So, were you right?"],"es":["¿Por quién apuestas?","¡Uy, esto está muy igualado!","¿Y? ¿Acertaste?"],"pt":["Em quem apostas?","Ui, isto está renhido!","E então? Acertaste?"],"fr":["Tu mises sur qui ?","Oh, ça se joue à rien !","Alors ? Tu avais raison ?"]},
-"duell":{"de":["Eine gegen alle: Wer gewinnt?","Warte ab, gleich kippt es!","Hättest du das gedacht?"],"en":["One against all: who wins?","Wait for it, it's about to flip!","Did you see that coming?"],"es":["Una contra todas: ¿quién gana?","¡Espera, que ahora cambia todo!","¿Te lo esperabas?"],"pt":["Uma contra todas: quem ganha?","Espera, isto já vai mudar!","Estavas à espera disto?"],"fr":["Une contre toutes : qui gagne ?","Attends, ça va basculer !","Tu l'avais vu venir ?"]},
-"turm":{"de":["Links oder rechts: Wer ist zuerst unten?","Schau genau hin!","Hattest du recht?"],"en":["Left or right: who reaches the bottom first?","Watch closely!","Were you right?"],"es":["¿Izquierda o derecha? ¿Quién llega abajo primero?","¡Fíjate bien!","¿Acertaste?"],"pt":["Esquerda ou direita? Quem chega primeiro ao fundo?","Olha com atenção!","Acertaste?"],"fr":["Gauche ou droite : qui arrive en bas le premier ?","Regarde bien !","Tu avais raison ?"]},
-"tank":{"de":["Welcher Tank ist zuerst leer?","Schreib deinen Buchstaben!","Hattest du den richtigen?"],"en":["Which tank runs empty first?","Comment your letter!","Did you pick the right one?"],"es":["¿Qué tanque se vacía primero?","¡Escribe tu letra!","¿Elegiste el correcto?"],"pt":["Que tanque fica vazio primeiro?","Escreve a tua letra!","Escolheste o certo?"],"fr":["Quel réservoir se vide en premier ?","Écris ta lettre !","Tu avais choisi le bon ?"]},
-"seil":{"de":["Wer überlebt?","Nur noch ein Seil!","Wahnsinn! Hattest du recht?"],"en":["Who survives?","Only one rope left!","Crazy! Were you right?"],"es":["¿Quién sobrevive?","¡Solo le queda una cuerda!","¡Qué locura! ¿Acertaste?"],"pt":["Quem sobrevive?","Só resta uma corda!","Que loucura! Acertaste?"],"fr":["Qui survit ?","Plus qu'une seule corde !","Incroyable ! Tu avais raison ?"]},
-"pixel":{"de":["Stopp genau im richtigen Moment!"],"en":["Pause at exactly the right moment!"],"es":["¡Pausa justo en el momento exacto!"],"pt":["Pausa no momento exato!"],"fr":["Mets pause pile au bon moment !"]},
-"schulte":{"de":["Finde alle Zahlen der Reihe nach. Los!","Die Zeit läuft!","Stopp! Wie weit bist du gekommen?"],"en":["Find all the numbers in order. Go!","The clock is ticking!","Stop! How far did you get?"],"es":["Encuentra todos los números en orden. ¡Ya!","¡El tiempo corre!","¡Alto! ¿Hasta dónde llegaste?"],"pt":["Encontra todos os números por ordem. Já!","O tempo está a passar!","Para! Até onde chegaste?"],"fr":["Trouve tous les nombres dans l'ordre. Go !","Le temps file !","Stop ! Tu es allé jusqu'où ?"]},
-"sort":{"de":["Oben oder unten: Wer ist schneller fertig?","Hattest du recht?"],"en":["Top or bottom: who finishes first?","Were you right?"],"es":["¿Arriba o abajo? ¿Quién termina primero?","¿Acertaste?"],"pt":["Em cima ou em baixo? Quem acaba primeiro?","Acertaste?"],"fr":["En haut ou en bas : qui finit en premier ?","Tu avais raison ?"]},
-"spender":{"de":["Plus oder mal: Wer gewinnt?","Jetzt pass auf!","Damit hast du nicht gerechnet, oder?"],"en":["Plus or times: who wins?","Now watch this!","Didn't expect that, did you?"],"es":["¿Sumar o multiplicar? ¿Quién gana?","¡Ahora fíjate!","No te lo esperabas, ¿verdad?"],"pt":["Somar ou multiplicar? Quem ganha?","Agora repara!","Não estavas à espera, pois não?"],"fr":["Plus ou fois : qui gagne ?","Maintenant, regarde !","Tu ne t'y attendais pas, hein ?"]},
-"robo":{"de":["Welcher ist zuerst fertig?","Auf welchen hattest du gesetzt?"],"en":["Which one finishes first?","Which one did you bet on?"],"es":["¿Cuál termina primero?","¿Por cuál apostaste?"],"pt":["Qual acaba primeiro?","Em qual apostaste?"],"fr":["Lequel finit en premier ?","Tu avais misé sur lequel ?"]},
-"farbe":{"de":["Welcher Punkt ist anders?","Bis zu welchem Level kommst du?"],"en":["Which dot is different?","What level can you reach?"],"es":["¿Qué punto es diferente?","¿Hasta qué nivel llegas?"],"pt":["Que ponto é diferente?","Até que nível chegas?"],"fr":["Quel point est différent ?","Tu vas jusqu'à quel niveau ?"]}}
+{
+ "_info": "Einmal aufnehmen, in jeder Folge des Formats wiederverwenden. h=Hook ab 0,1 s, m=Mitte, e=Ende. Keine Prozentzahlen, keine Loesung verraten. Nie strecken, kein Hall, lebendig, eher schnell.",
+ "schnitt": {
+  "de": [
+   "Was versteckt sich hier?",
+   "Erkennst du es schon?",
+   "Hattest du es? Dann tippe doppelt!"
+  ],
+  "en": [
+   "What's hiding here?",
+   "Can you see it yet?",
+   "Did you get it? Then double tap!"
+  ],
+  "es": [
+   "¿Qué se esconde aquí?",
+   "¿Ya lo reconoces?",
+   "¿Lo tenías? ¡Entonces toca dos veces!"
+  ],
+  "pt": [
+   "O que se esconde aqui?",
+   "Já consegues ver?",
+   "Acertaste? Então toca duas vezes!"
+  ],
+  "fr": [
+   "Qu'est-ce qui se cache ici ?",
+   "Tu le reconnais déjà ?",
+   "Tu avais trouvé ? Alors tape deux fois !"
+  ]
+ },
+ "murmel": {
+  "de": [
+   "Rate das Bild, bevor es fertig ist!",
+   "Erkennst du es schon?"
+  ],
+  "en": [
+   "Guess the picture before it's done!",
+   "Can you see it yet?"
+  ],
+  "es": [
+   "¡Adivina la imagen antes de que se complete!",
+   "¿Ya lo reconoces?"
+  ],
+  "pt": [
+   "Adivinha a imagem antes de estar completa!",
+   "Já consegues ver?"
+  ],
+  "fr": [
+   "Devine l'image avant la fin !",
+   "Tu le reconnais déjà ?"
+  ]
+ },
+ "flaeche": {
+  "de": [
+   "Auf wen setzt du?",
+   "Oh, das wird knapp!",
+   "Und? Hattest du recht?"
+  ],
+  "en": [
+   "Who are you betting on?",
+   "Ooh, this is getting close!",
+   "So, were you right?"
+  ],
+  "es": [
+   "¿Por quién apuestas?",
+   "¡Uy, esto está muy igualado!",
+   "¿Y? ¿Acertaste?"
+  ],
+  "pt": [
+   "Em quem apostas?",
+   "Ui, isto está renhido!",
+   "E então? Acertaste?"
+  ],
+  "fr": [
+   "Tu mises sur qui ?",
+   "Oh, ça se joue à rien !",
+   "Alors ? Tu avais raison ?"
+  ]
+ },
+ "duell": {
+  "de": [
+   "Eine gegen alle: Wer gewinnt?",
+   "Warte ab, gleich kippt es!",
+   "Hättest du das gedacht?"
+  ],
+  "en": [
+   "One against all: who wins?",
+   "Wait for it, it's about to flip!",
+   "Did you see that coming?"
+  ],
+  "es": [
+   "Una contra todas: ¿quién gana?",
+   "¡Espera, que ahora cambia todo!",
+   "¿Te lo esperabas?"
+  ],
+  "pt": [
+   "Uma contra todas: quem ganha?",
+   "Espera, isto já vai mudar!",
+   "Estavas à espera disto?"
+  ],
+  "fr": [
+   "Une contre toutes : qui gagne ?",
+   "Attends, ça va basculer !",
+   "Tu l'avais vu venir ?"
+  ]
+ },
+ "turm": {
+  "de": [
+   "Links oder rechts: Wer ist zuerst unten?",
+   "Schau genau hin!",
+   "Hattest du recht?"
+  ],
+  "en": [
+   "Left or right: who reaches the bottom first?",
+   "Watch closely!",
+   "Were you right?"
+  ],
+  "es": [
+   "¿Izquierda o derecha? ¿Quién llega abajo primero?",
+   "¡Fíjate bien!",
+   "¿Acertaste?"
+  ],
+  "pt": [
+   "Esquerda ou direita? Quem chega primeiro ao fundo?",
+   "Olha com atenção!",
+   "Acertaste?"
+  ],
+  "fr": [
+   "Gauche ou droite : qui arrive en bas le premier ?",
+   "Regarde bien !",
+   "Tu avais raison ?"
+  ]
+ },
+ "tank": {
+  "de": [
+   "Welcher Tank ist zuerst leer?",
+   "Schreib deinen Buchstaben!",
+   "Hattest du den richtigen?"
+  ],
+  "en": [
+   "Which tank runs empty first?",
+   "Comment your letter!",
+   "Did you pick the right one?"
+  ],
+  "es": [
+   "¿Qué tanque se vacía primero?",
+   "¡Escribe tu letra!",
+   "¿Elegiste el correcto?"
+  ],
+  "pt": [
+   "Que tanque fica vazio primeiro?",
+   "Escreve a tua letra!",
+   "Escolheste o certo?"
+  ],
+  "fr": [
+   "Quel réservoir se vide en premier ?",
+   "Écris ta lettre !",
+   "Tu avais choisi le bon ?"
+  ]
+ },
+ "seil": {
+  "de": [
+   "Wer überlebt?",
+   "Nur noch ein Seil!",
+   "Wahnsinn! Hattest du recht?"
+  ],
+  "en": [
+   "Who survives?",
+   "Only one rope left!",
+   "Crazy! Were you right?"
+  ],
+  "es": [
+   "¿Quién sobrevive?",
+   "¡Solo le queda una cuerda!",
+   "¡Qué locura! ¿Acertaste?"
+  ],
+  "pt": [
+   "Quem sobrevive?",
+   "Só resta uma corda!",
+   "Que loucura! Acertaste?"
+  ],
+  "fr": [
+   "Qui survit ?",
+   "Plus qu'une seule corde !",
+   "Incroyable ! Tu avais raison ?"
+  ]
+ },
+ "pixel": {
+  "de": [
+   "Stopp genau im richtigen Moment!"
+  ],
+  "en": [
+   "Pause at exactly the right moment!"
+  ],
+  "es": [
+   "¡Pausa justo en el momento exacto!"
+  ],
+  "pt": [
+   "Pausa no momento exato!"
+  ],
+  "fr": [
+   "Mets pause pile au bon moment !"
+  ]
+ },
+ "schulte": {
+  "de": [
+   "Der Reihe nach, nur mit den Augen. Los!",
+   "Schneller, die Zeit läuft!",
+   "Stopp! Wie weit bist du gekommen?"
+  ],
+  "en": [
+   "In order, eyes only. Go!",
+   "Faster, the clock is ticking!",
+   "Stop! How far did you get?"
+  ],
+  "es": [
+   "En orden, solo con los ojos. ¡Ya!",
+   "¡Más rápido, el tiempo corre!",
+   "¡Alto! ¿Hasta dónde llegaste?"
+  ],
+  "pt": [
+   "Por ordem, só com os olhos. Já!",
+   "Mais depressa, o tempo está a passar!",
+   "Para! Até onde chegaste?"
+  ],
+  "fr": [
+   "Dans l'ordre, rien qu'avec les yeux. Go !",
+   "Plus vite, le temps file !",
+   "Stop ! Tu es allé jusqu'où ?"
+  ]
+ },
+ "sort": {
+  "de": [
+   "Oben oder unten: Wer ist schneller fertig?",
+   "Hattest du recht?"
+  ],
+  "en": [
+   "Top or bottom: who finishes first?",
+   "Were you right?"
+  ],
+  "es": [
+   "¿Arriba o abajo? ¿Quién termina primero?",
+   "¿Acertaste?"
+  ],
+  "pt": [
+   "Em cima ou em baixo? Quem acaba primeiro?",
+   "Acertaste?"
+  ],
+  "fr": [
+   "En haut ou en bas : qui finit en premier ?",
+   "Tu avais raison ?"
+  ]
+ },
+ "spender": {
+  "de": [
+   "Plus oder mal: Wer gewinnt?",
+   "Jetzt pass auf!",
+   "Damit hast du nicht gerechnet, oder?"
+  ],
+  "en": [
+   "Plus or times: who wins?",
+   "Now watch this!",
+   "Didn't expect that, did you?"
+  ],
+  "es": [
+   "¿Sumar o multiplicar? ¿Quién gana?",
+   "¡Ahora fíjate!",
+   "No te lo esperabas, ¿verdad?"
+  ],
+  "pt": [
+   "Somar ou multiplicar? Quem ganha?",
+   "Agora repara!",
+   "Não estavas à espera, pois não?"
+  ],
+  "fr": [
+   "Plus ou fois : qui gagne ?",
+   "Maintenant, regarde !",
+   "Tu ne t'y attendais pas, hein ?"
+  ]
+ },
+ "robo": {
+  "de": [
+   "Welcher ist zuerst fertig?",
+   "Auf welchen hattest du gesetzt?"
+  ],
+  "en": [
+   "Which one finishes first?",
+   "Which one did you bet on?"
+  ],
+  "es": [
+   "¿Cuál termina primero?",
+   "¿Por cuál apostaste?"
+  ],
+  "pt": [
+   "Qual acaba primeiro?",
+   "Em qual apostaste?"
+  ],
+  "fr": [
+   "Lequel finit en premier ?",
+   "Tu avais misé sur lequel ?"
+  ]
+ },
+ "farbe": {
+  "de": [
+   "Welcher Punkt ist anders?",
+   "Bis zu welchem Level kommst du?"
+  ],
+  "en": [
+   "Which dot is different?",
+   "What level can you reach?"
+  ],
+  "es": [
+   "¿Qué punto es diferente?",
+   "¿Hasta qué nivel llegas?"
+  ],
+  "pt": [
+   "Que ponto é diferente?",
+   "Até que nível chegas?"
+  ],
+  "fr": [
+   "Quel point est différent ?",
+   "Tu vas jusqu'à quel niveau ?"
+  ]
+ },
+ "haus_buch": {
+  "de": [
+   "Wer liest hier ein Buch?"
+  ],
+  "en": [
+   "Who's reading a book?"
+  ],
+  "es": [
+   "¿Quién está leyendo un libro?"
+  ],
+  "pt": [
+   "Quem está a ler um livro?"
+  ],
+  "fr": [
+   "Qui est en train de lire ?"
+  ]
+ },
+ "haus_katze": {
+  "de": [
+   "Wer hält eine Katze?"
+  ],
+  "en": [
+   "Who's holding a cat?"
+  ],
+  "es": [
+   "¿Quién tiene un gato?"
+  ],
+  "pt": [
+   "Quem tem um gato ao colo?"
+  ],
+  "fr": [
+   "Qui tient un chat ?"
+  ]
+ },
+ "haus_pizza": {
+  "de": [
+   "Wer isst gerade Pizza?"
+  ],
+  "en": [
+   "Who's eating pizza?"
+  ],
+  "es": [
+   "¿Quién está comiendo pizza?"
+  ],
+  "pt": [
+   "Quem está a comer pizza?"
+  ],
+  "fr": [
+   "Qui mange une pizza ?"
+  ]
+ },
+ "haus_blume": {
+  "de": [
+   "Wer hat Blumen in der Hand?"
+  ],
+  "en": [
+   "Who's holding flowers?"
+  ],
+  "es": [
+   "¿Quién tiene flores en la mano?"
+  ],
+  "pt": [
+   "Quem tem flores na mão?"
+  ],
+  "fr": [
+   "Qui tient des fleurs ?"
+  ]
+ },
+ "haus_schlaf": {
+  "de": [
+   "Wer ist eingeschlafen?"
+  ],
+  "en": [
+   "Who fell asleep?"
+  ],
+  "es": [
+   "¿Quién se ha dormido?"
+  ],
+  "pt": [
+   "Quem adormeceu?"
+  ],
+  "fr": [
+   "Qui s'est endormi ?"
+  ]
+ },
+ "schnitt_h": {
+  "de": [
+   "Rate mal, was das wird!",
+   "Mit jedem Schnitt siehst du mehr!"
+  ],
+  "en": [
+   "Guess what this is!",
+   "Every cut shows you more!"
+  ],
+  "es": [
+   "¡Adivina qué es!",
+   "¡Con cada corte ves más!"
+  ],
+  "pt": [
+   "Adivinha o que é!",
+   "A cada corte vês mais!"
+  ],
+  "fr": [
+   "Devine ce que c'est !",
+   "À chaque coupe, tu en vois plus !"
+  ]
+ },
+ "murmel_h": {
+  "de": [
+   "Was wird das? Sag es vor allen anderen!"
+  ],
+  "en": [
+   "What is it? Say it before everyone else!"
+  ],
+  "es": [
+   "¿Qué es? ¡Dilo antes que nadie!"
+  ],
+  "pt": [
+   "O que é? Diz antes de toda a gente!"
+  ],
+  "fr": [
+   "C'est quoi ? Dis-le avant tout le monde !"
+  ]
+ },
+ "duell_h": {
+  "de": [
+   "Hat eine einzige Kugel eine Chance?"
+  ],
+  "en": [
+   "Does one single ball stand a chance?"
+  ],
+  "es": [
+   "¿Tiene alguna oportunidad una sola bola?"
+  ],
+  "pt": [
+   "Uma única bola tem hipótese?"
+  ],
+  "fr": [
+   "Une seule bille a-t-elle une chance ?"
+  ]
+ },
+ "turm_h": {
+  "de": [
+   "Eine Kugel gegen Millionen. Wer bricht durch?"
+  ],
+  "en": [
+   "One ball against millions. Who breaks through?"
+  ],
+  "es": [
+   "Una bola contra millones. ¿Quién rompe todo?"
+  ],
+  "pt": [
+   "Uma bola contra milhões. Quem parte tudo?"
+  ],
+  "fr": [
+   "Une bille contre des millions. Qui passe ?"
+  ]
+ },
+ "tank_h": {
+  "de": [
+   "Gleich viel drin, aber einer ist schneller leer. Welcher?"
+  ],
+  "en": [
+   "Same amount inside, but one empties faster. Which one?"
+  ],
+  "es": [
+   "Tienen lo mismo, pero uno se vacía antes. ¿Cuál?"
+  ],
+  "pt": [
+   "Têm o mesmo lá dentro, mas um esvazia antes. Qual?"
+  ],
+  "fr": [
+   "Même quantité, mais l'un se vide plus vite. Lequel ?"
+  ]
+ },
+ "seil_h": {
+  "de": [
+   "Drei Kugeln, nur eine bleibt. Welche?"
+  ],
+  "en": [
+   "Three balls, only one survives. Which one?"
+  ],
+  "es": [
+   "Tres bolas y solo queda una. ¿Cuál?"
+  ],
+  "pt": [
+   "Três bolas e só fica uma. Qual?"
+  ],
+  "fr": [
+   "Trois billes, une seule reste. Laquelle ?"
+  ]
+ },
+ "neutral": {
+  "de": [
+   "Welcher bewegt sich nicht?",
+   "Merk dir deinen Favoriten!",
+   "Wo ist er jetzt?",
+   "Schau, was sich verändert hat!",
+   "Die Lösung siehst du im Bild.",
+   "Hattest du recht?",
+   "Schreib deinen Tipp in die Kommentare!"
+  ],
+  "en": [
+   "Which one isn't moving?",
+   "Remember your favorite!",
+   "Where is it now?",
+   "Look what changed!",
+   "The answer is on screen.",
+   "Were you right?",
+   "Comment your guess!"
+  ],
+  "es": [
+   "¿Cuál no se mueve?",
+   "¡Recuerda tu favorito!",
+   "¿Dónde está ahora?",
+   "¡Mira lo que cambió!",
+   "La solución está en la imagen.",
+   "¿Acertaste?",
+   "¡Escribe tu apuesta en los comentarios!"
+  ],
+  "pt": [
+   "Qual deles não se mexe?",
+   "Memoriza o teu favorito!",
+   "Onde está agora?",
+   "Vê o que mudou!",
+   "A solução está na imagem.",
+   "Acertaste?",
+   "Escreve o teu palpite nos comentários!"
+  ],
+  "fr": [
+   "Lequel ne bouge pas ?",
+   "Retiens ton favori !",
+   "Il est où maintenant ?",
+   "Regarde ce qui a changé !",
+   "La réponse est à l'image.",
+   "Tu avais raison ?",
+   "Écris ton pari en commentaire !"
+  ]
+ },
+ "zahl": {
+  "de": [
+   "Eins!",
+   "Zwei!",
+   "Drei!",
+   "Vier!",
+   "Fünf!",
+   "Sechs!",
+   "Sieben!",
+   "Acht!",
+   "Neun!",
+   "Zehn!",
+   "Elf!",
+   "Zwölf!"
+  ],
+  "en": [
+   "One!",
+   "Two!",
+   "Three!",
+   "Four!",
+   "Five!",
+   "Six!",
+   "Seven!",
+   "Eight!",
+   "Nine!",
+   "Ten!",
+   "Eleven!",
+   "Twelve!"
+  ],
+  "es": [
+   "¡Uno!",
+   "¡Dos!",
+   "¡Tres!",
+   "¡Cuatro!",
+   "¡Cinco!",
+   "¡Seis!",
+   "¡Siete!",
+   "¡Ocho!",
+   "¡Nueve!",
+   "¡Diez!",
+   "¡Once!",
+   "¡Doce!"
+  ],
+  "pt": [
+   "Um!",
+   "Dois!",
+   "Três!",
+   "Quatro!",
+   "Cinco!",
+   "Seis!",
+   "Sete!",
+   "Oito!",
+   "Nove!",
+   "Dez!",
+   "Onze!",
+   "Doze!"
+  ],
+  "fr": [
+   "Un !",
+   "Deux !",
+   "Trois !",
+   "Quatre !",
+   "Cinq !",
+   "Six !",
+   "Sept !",
+   "Huit !",
+   "Neuf !",
+   "Dix !",
+   "Onze !",
+   "Douze !"
+  ]
+ }
+}

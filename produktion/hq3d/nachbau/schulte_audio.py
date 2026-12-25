@@ -1,7 +1,7 @@
 import sys;A=sys.argv[1:];sys.argv=['x','none'];exec(open(__file__.replace('schulte_audio','nb_audio')).read().split("if w=='1':")[0])
 D=41;TG,TZ,TW,TE=1,26,27.2,35.2;ST=.29
 for v in A:
-    r=0 if v=='original' else int(v[1:])%6-2;m=2**(r/12);o=buf(D);add(o,whoosh(.4,1500),.02,.35);add(o,bell(660*m,.35),.3,.35);add(o,bell(660*m,.35),.65,.35)
+    r=0 if v=='original' else (int(v[1:])%6-2 if v[1:].isdigit() else sum(map(ord,v))%6-2);m=2**(r/12);o=buf(D);add(o,whoosh(.4,1500),.02,.35);add(o,bell(660*m,.35),.3,.35);add(o,bell(660*m,.35),.65,.35)
     for i,f in enumerate((784,1047,1319)): add(o,bell(f*m,.9),TG+i*.03,.35)
     add(o,thud(70,.4),TG,.8)
     for k in range(50):                                    # ruhiger Puls, zieht zum Ende an
