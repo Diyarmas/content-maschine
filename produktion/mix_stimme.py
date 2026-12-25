@@ -40,9 +40,9 @@ for f,v in zip(A[::2],A[1::2]):
         else: subprocess.run(['curl','-sfL','-o',u,f"https://raw.githubusercontent.com/Diyarmas/content-maschine/{TSV[(f,v)]}/neu_{f}_{v}_{l}.mp4"],check=True)
         m=rd(u,2);D=len(m)/SR;vo=np.zeros(len(m),np.float32);log=[];le=0
         for k,t in (ZT.get(f'{f}_{v}_{l}') or plan(f,v,D)):
-            c=clip(l,k);t=max(t,le+.12);t=min(t,D-len(c)/SR-.05);assert t>=0 and t>=le-.01,(f,v,l,k,t,le,D);i=int(t*SR);vo[i:i+len(c)]+=c[:len(vo)-i];le=t+len(c)/SR;log.append((k,round(t,1),round(le,1)))
-        e=np.repeat(np.convolve((env(vo)>.01).astype(np.float32),np.ones(18)/18,'same'),441);e=np.pad(e,(0,len(m)-len(e)),mode='edge') if len(e)<len(m) else e[:len(m)]
-        r=np.sqrt((m**2).mean())+1e-6;m*=min(1,.075/r);x=m*(1-.62*np.clip(e,0,1))[:,None]+vo[:,None]*1.0;p='/tmp/mx.f32';x.astype(np.float32).tofile(p)
+            c=clip(l,k);t0=t;t=max(t,le+.12);t=min(t,D-len(c)/SR-.05);(t<t0-.25 or t>t0+.8) and print('  ACHTUNG',f,v,l,k,'geplant',round(t0,1),'ist',round(t,1));assert t>=0 and t>=le-.01,(f,v,l,k,t,le,D);i=int(t*SR);vo[i:i+len(c)]+=c[:len(vo)-i];le=t+len(c)/SR;log.append((k,round(t,1),round(le,1)))
+        g=(env(vo)>.01).astype(np.float32);g=np.maximum.reduce([np.roll(np.pad(g,40),-k)[40:-40] for k in range(0,26,2)]+[np.roll(np.pad(g,40),k)[40:-40] for k in range(2,14,2)]);e=np.repeat(np.convolve(g,np.ones(14)/14,'same'),441);e=np.pad(e,(0,len(m)-len(e)),mode='edge') if len(e)<len(m) else e[:len(m)]
+        r=np.sqrt((m**2).mean())+1e-6;m*=min(1,.075/r);x=m*(1-.80*np.clip(e,0,1))[:,None]+vo[:,None]*1.0;mm=m.mean(1)*(1-.80*np.clip(e,0,1));SN=[(k,round(20*np.log10((np.sqrt((vo[int(t*SR):int((t+.5)*SR)]**2).mean())+1e-6)/(np.sqrt((mm[int(t*SR):int((t+.5)*SR)]**2).mean())+1e-6)))) for k,t,_ in log];print('  STIMME/MUSIK dB',f,v,l,SN) if min(q for _,q in SN)<9 else None;p='/tmp/mx.f32';x.astype(np.float32).tofile(p)
         q=subprocess.run(['ffmpeg','-nostdin','-f','f32le','-ar',str(SR),'-ac','2','-i',p,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr;I=float([z for z in q.splitlines() if 'I:' in z][-1].split()[1])
         subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',u,'-f','f32le','-ar',str(SR),'-ac','2','-i',p,'-map','0:v','-map','1:a','-c:v','copy','-af',f'volume={-14-I:.2f}dB,alimiter=limit=0.84:level=0','-c:a','aac','-b:a','192k','-movflags','+faststart',o],check=True);os.unlink(u);os.unlink(p)
         print(f,v,l,round(D,1),'LUFS vorher',I,log,flush=True)
