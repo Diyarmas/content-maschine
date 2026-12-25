@@ -57,3 +57,24 @@ Index = Views / Median des jeweiligen Kanals, Median über alle Sprachen, Videos
 | Murmelrennen (erst 11 h) | 0,9 | 1,0 | 9,6 (winzige Basis) | – |
 Skip IG hoch = Einstieg schwach: Zahl fehlt 64 %, Murmelrennen 60 %, 5 Sehtests 59 %, Goldenes Geschenk 56 %.
 Nächste Tests, sobald Diyar die neuen Formate freigibt (gleicher Slot, zwei Sprachen getauscht, je ≥3 Paare): (A) Kugel im Blick gegen Split Brain; (B) Schulte 25 s gegen Ringe 90 s = Länge; (C) Murmelrennen mit Startknall in Sekunde 0 gegen Original; (D) mit/ohne Countdown.
+
+## 25.12.2026 23:00 – GROSSE AUSWERTUNG (IG/TT/FB/YT × 5 Sprachen, 28.11.–24.12., Skripte skripte/retention/ab.py, idx.py, fmt.py)
+Wichtig: Das sind Vergleiche aus dem Bestand (kein sauberes A/B), Format/Uhrzeit/Datum sind vermischt. YouTube-Zahlen nur bis 22.12.
+| Frage | Ergebnis | Entscheidung |
+|---|---|---|
+| Laenge | <30 s: Watch ~9 s, Skip 45–51 %, Index 0,9 · 30–45 s: Watch 16 s, Skip 38 %, Index 1,07 · 45–60 s: 0,99 | Ziel 30–45 s (entschieden) |
+| „Nur X %“ im Text | IG 0,94 / TT 0,99 / FB 1,0 / YT 1,12 | bringt nichts, weglassen (entschieden) |
+| Textlaenge 100–200 gegen laenger | IG 0,99 zu 1,00 · TT 0,98 zu 1,01 · FB 0,99 zu 1,0 | kein Unterschied messbar; 100–200 bleibt (Diyar) |
+| Wochentag | alle 0,94–1,03 | egal |
+| Uhrzeit | EN 07:00 Berlin 1,5 · PT 13:00 1,28 · Rest ~1,0 (18:00 ES/PT hoch, aber dort lief „Such dir einen aus“) | EN 07:00 und PT 13:00 mit starken Formaten belegen; ES-Nachtslot 03:00 laeuft ab 26.12. als Test |
+| Formate | „Such dir einen aus“ 2,24 · Frosch springt nicht 1,51 · Nur einer lebt 1,27 · Veraenderung 1,10 (20 Hits von 88) | ausbauen |
+| | Zahnrad 1,01 (IG 1,5) · Glas 1,21 · Kinder-5-Sek (TT 2,2) | halten |
+| | Split Brain 1,00, 1 Hit aus 70, Watch 9 s | aus Januar/Februar tauschen |
+| | Zahl fehlt (Skip +21), Goldenes Geschenk (+20), T-/Kreis-Puzzle (+12), Ein Strich (+12), Buchstabe (+7) | KILL |
+| 5 Pruefungen | laengste Watchtime aller Formate (19,3 s), Skip 4 Punkte unter Median, aber Views nur Mittel (10 Hits von 90) | neuer 3D-Look + Einstiegs-Test, siehe unten |
+YouTube-Alter (25.11.–25.12.): 35–44 ist ueberall gross (DE 31, EN 28, ES 29, FR 32 %), ES juenger (25–34 30 %, 13–17 nur 7 %), EN/DE 13–17 mit 19/15 %. PT keine Daten. Alter gibt es nur je Kanal, nicht je Video.
+
+## TEST 11: „5 Pruefungen“ – welcher Einstieg zieht? (Diyar 25.12. 22:43) – Start 27.12.
+- Baukasten hq3d/nachbau/pruef4 (3 Raetsel + Emoji + Teilen, 3D). Einstieg = erste Pruefung; alle ausser c/i ohne Titelkarte.
+- becher: a, k · wort/farbe: b · emoji mit Titel: c, i (+ pruef3 20.01.) · pause: d, l · wuerfel: e · simon: f · fehlt: g · anders: h · gold: j
+- Messen: IG Skip-Rate gegen Sprach-Median, IG/FB Watchtime, Views-Index je Plattform. Urteil je Einstieg erst ab 2 Folgen ODER 1 Folge × 5 Sprachen mit gleichem Bild (≥4 von 5 besser). Gewinner-Einstieg wird Standard, Verlierer kommt nach hinten.

@@ -20,7 +20,7 @@ Der Jahresplan ist ein VORRAT, kein fester Plan. Jede Runde darf und soll ihn ä
 - AUSBAUEN: Such dir einen aus (2,24; 14 von 30 = Hit; keine schwache Zelle) · Frosch springt nicht (1,58; keine schwache Zelle) · nur einer bewegt sich/lebt (1,26) · Veränderung (18 Hits aus 71).
 - HALTEN: Zahnrad, Gläser, Kinder-5-Sek (TT 2,2), 5 Prüfungen (Sprache PT/ES), Figuren-Geschichten.
 - DROSSELN: Split Brain (1 Hit aus 54, IG-Watchtime 9 s) → ab 10.01. ersetzen, max. 1 pro 10 Tage. Sehtests, Fangfragen max. 1 pro 2 Wochen.
-- KILL: Zahl fehlt (0,71) · Goldenes Geschenk · T-/Kreis-Puzzle (stumm) · Uhr/Papier/Seil um die Erde (keine gute Zelle).
+- KILL (25.12. 23:00 bestaetigt, siehe AB_TESTS.md): Zahl fehlt · Goldenes Geschenk · T-/Kreis-Puzzle (stumm) · Uhr/Papier/Seil um die Erde (keine gute Zelle).
 - BEOBACHTEN (erst 1 Folge): Murmelrennen mit Zahlen (0,79) – nächste Folge nur mit Stimme und Start ab Bild 1.
 - NEU als Antwort gebaut: springt.html (9 Tiere, 2 Runden), gesch.html (8 Kurzgeschichten), luegner.html, Verfolgen-Folgen laufen weiter.
 

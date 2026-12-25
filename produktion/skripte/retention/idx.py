@@ -9,7 +9,7 @@ for l in ['de','en','es','pt','fr']:
         except Exception: continue
         for r in R:
             t=P(r[0]);v=f(r[j])
-            if t>=D.datetime(2026,11,28) and t<D.datetime(2026,12,24,20) and v>0: V.append(dict(l=l,p=pl,t=t,v=v,x=r[i],f=next((n for n,q in fmt.F if re.search(q,r[i],0 if n=='Split Brain' else re.I)),'Geschichte/Klassiker')))
+            if t>=D.datetime(2026,11,28) and t<D.datetime(2026,12,24,22) and v>0: V.append(dict(l=l,p=pl,t=t,v=v,x=r[i],f=next((n for n,q in fmt.F if re.search(q,r[i],0 if n=='Split Brain' else re.I)),'Geschichte/Klassiker')))
 B=collections.defaultdict(list);w=lambda t:(t-D.datetime(2026,11,28)).days//9
 for o in V: B[(o['l'],o['p'],w(o['t']))].append(o['v'])
 for o in V: o['i']=o['v']/S.median(B[(o['l'],o['p'],w(o['t']))])
