@@ -1,0 +1,204 @@
+{
+ "a_stroh": {
+  "de": [
+   "Wie viele Löcher hat ein Strohhalm?",
+   "Null, eins oder zwei? Schreib deine Zahl!",
+   "Nur eins! Drück ihn flach, es bleibt ein Ring, wie ein Donut."
+  ],
+  "en": [
+   "How many holes does a straw have?",
+   "Zero, one or two? Comment your number!",
+   "Just one! Squash it flat and it's a ring, like a donut."
+  ],
+  "es": [
+   "¿Cuántos agujeros tiene una pajita?",
+   "¿Cero, uno o dos? ¡Comenta tu número!",
+   "¡Solo uno! Aplástala y queda un anillo, como una dona."
+  ],
+  "pt": [
+   "Quantos buracos tem uma palhinha?",
+   "Zero, um ou dois? Comenta o teu número!",
+   "Só um! Espalma-a e fica um anel, como um donut."
+  ],
+  "fr": [
+   "Combien de trous a une paille ?",
+   "Zéro, un ou deux ? Commente ton chiffre !",
+   "Un seul ! Écrase-la, il reste un anneau, comme un donut."
+  ]
+ },
+ "a_spiegel": {
+  "de": [
+   "Diese Uhr siehst du im Spiegel. Wie spät ist es wirklich in einer Stunde?",
+   "Zehn, vier oder acht? Schreib es in die Kommentare!",
+   "Vier Uhr! Im Spiegel ist neun Uhr in echt drei Uhr."
+  ],
+  "en": [
+   "You see this clock in a mirror. What time is it really in one hour?",
+   "Ten, four or eight? Comment your answer!",
+   "Four o'clock! In the mirror, nine is really three."
+  ],
+  "es": [
+   "Ves este reloj en un espejo. ¿Qué hora es de verdad dentro de una hora?",
+   "¿Diez, cuatro u ocho? ¡Escríbelo en los comentarios!",
+   "¡Las cuatro! En el espejo, las nueve son en realidad las tres."
+  ],
+  "pt": [
+   "Vês este relógio num espelho. Que horas são de verdade daqui a uma hora?",
+   "Dez, quatro ou oito? Escreve nos comentários!",
+   "Quatro horas! No espelho, as nove são na verdade as três."
+  ],
+  "fr": [
+   "Tu vois cette horloge dans un miroir. Quelle heure est-il vraiment dans une heure ?",
+   "Dix, quatre ou huit ? Écris-le en commentaire !",
+   "Quatre heures ! Dans le miroir, neuf heures, c'est en vrai trois heures."
+  ]
+ },
+ "a_matrix": {
+  "de": [
+   "Siehst du das Muster? Was gehört ins leere Feld?",
+   "A, B, C oder D? Schreib deinen Buchstaben!",
+   "B! Jede Reihe hat alle drei Formen, und in Spalte drei sind es immer drei Stück."
+  ],
+  "en": [
+   "Can you see the pattern? What goes in the empty box?",
+   "A, B, C or D? Comment your letter!",
+   "B! Every row has all three shapes, and column three always has three pieces."
+  ],
+  "es": [
+   "¿Ves el patrón? ¿Qué va en la casilla vacía?",
+   "¿A, B, C o D? ¡Comenta tu letra!",
+   "¡La B! Cada fila tiene las tres formas y la columna tres siempre tiene tres piezas."
+  ],
+  "pt": [
+   "Consegues ver o padrão? O que vai no quadrado vazio?",
+   "A, B, C ou D? Comenta a tua letra!",
+   "A B! Cada linha tem as três formas e a coluna três tem sempre três peças."
+  ],
+  "fr": [
+   "Tu vois la logique ? Que mettre dans la case vide ?",
+   "A, B, C ou D ? Commente ta lettre !",
+   "La B ! Chaque ligne a les trois formes, et la colonne trois a toujours trois pièces."
+  ]
+ },
+ "a_orange": {
+  "de": [
+   "In welche Box passen die meisten Orangen?",
+   "A: Einfach reinkippen.",
+   "Vierhundertsechs.",
+   "B: Schön gerade stapeln.",
+   "Dreihundertsechsundneunzig!",
+   "C: Versetzt stapeln.",
+   "Vierhundertdreiundsechzig! C gewinnt!",
+   "Jede Orange rutscht in die Lücke. Kepler hat das schon sechzehnhundertelf vermutet.",
+   "Bewiesen wurde es erst neunzehnhundertachtundneunzig.",
+   "Gleiche Box, nur anders gestapelt.",
+   "Hattest du C?"
+  ],
+  "en": [
+   "Which box fits the most oranges?",
+   "A: Just pour them in.",
+   "Four hundred and six.",
+   "B: Nice straight rows.",
+   "Three hundred ninety-six!",
+   "C: Staggered.",
+   "Four hundred sixty-three! C wins!",
+   "Every orange drops into a gap. Kepler guessed it back in sixteen eleven.",
+   "It was only proven in nineteen ninety-eight.",
+   "Same box, just stacked differently.",
+   "Did you pick C?"
+  ],
+  "es": [
+   "¿En qué caja caben más naranjas?",
+   "A: Echarlas sin más.",
+   "Cuatrocientas seis.",
+   "B: En filas rectas.",
+   "¡Trescientas noventa y seis!",
+   "C: Escalonadas.",
+   "¡Cuatrocientas sesenta y tres! ¡Gana la C!",
+   "Cada naranja cae en un hueco. Kepler ya lo sospechaba en mil seiscientos once.",
+   "No se demostró hasta mil novecientos noventa y ocho.",
+   "La misma caja, apilada de otra forma.",
+   "¿Elegiste la C?"
+  ],
+  "pt": [
+   "Em que caixa cabem mais laranjas?",
+   "A: Despejar e pronto.",
+   "Quatrocentas e seis.",
+   "B: Em filas direitas.",
+   "Trezentas e noventa e seis!",
+   "C: Desencontradas.",
+   "Quatrocentas e sessenta e três! Ganha a C!",
+   "Cada laranja cai num buraco. Kepler já o suspeitava em mil seiscentos e onze.",
+   "Só foi provado em mil novecentos e noventa e oito.",
+   "A mesma caixa, só que empilhada de outra maneira.",
+   "Escolheste a C?"
+  ],
+  "fr": [
+   "Dans quelle boîte mettre le plus d'oranges ?",
+   "A : en vrac.",
+   "Quatre cent six.",
+   "B : en rangées bien droites.",
+   "Trois cent quatre-vingt-seize !",
+   "C : en quinconce.",
+   "Quatre cent soixante-trois ! C gagne !",
+   "Chaque orange tombe dans un creux. Kepler l'avait deviné dès seize cent onze.",
+   "Prouvé seulement en mille neuf cent quatre-vingt-dix-huit.",
+   "Même boîte, autre empilement.",
+   "Tu avais dit C ?"
+  ]
+ },
+ "a_gear": {
+  "de": [
+   "Geht der Eimer hoch oder runter?",
+   "Schreib deine Antwort!",
+   "Die Lösung: Nachbarräder drehen sich immer andersrum.",
+   "Er geht hoch!",
+   "Er geht runter!"
+  ],
+  "en": [
+   "Does the bucket go up or down?",
+   "Comment your answer!",
+   "The answer: neighbours always turn the opposite way.",
+   "It goes up!",
+   "It goes down!"
+  ],
+  "es": [
+   "¿El cubo sube o baja?",
+   "¡Escribe tu respuesta!",
+   "La solución: las ruedas vecinas siempre giran al revés.",
+   "¡Sube!",
+   "¡Baja!"
+  ],
+  "pt": [
+   "O balde sobe ou desce?",
+   "Escreve a tua resposta!",
+   "A solução: rodas vizinhas giram sempre ao contrário.",
+   "Sobe!",
+   "Desce!"
+  ],
+  "fr": [
+   "Le seau monte ou descend ?",
+   "Écris ta réponse !",
+   "La solution : deux roues voisines tournent toujours en sens inverse.",
+   "Il monte !",
+   "Il descend !"
+  ]
+ },
+ "a_pr2": {
+  "fr": [
+   "Cinq tests !",
+   "Tu les réussis tous ?",
+   "Test un.",
+   "Appuie longtemps sur le bouton commentaire",
+   "et choisis ton emoji !",
+   "Test deux.",
+   "Regarde bien.",
+   "Test trois.",
+   "Test quatre.",
+   "Dernier test.",
+   "Et si tu as été assez malin,",
+   "envoie ça à un ami !",
+   "Combien de tests as-tu réussis ?"
+  ]
+ }
+}

@@ -3,7 +3,7 @@
 import {g,U,layer,go,rr,el,tx,cl,eo,eio,bk,rnd,star,shade,N,Y} from '/nachbau/nb.js';import {l} from '/nachbau/t.js';import {suche,pos,X0,Y0,BW,BH,RA} from '/nachbau/plus_plan.js';
 const P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)];const LI='#10162e',GR='#2fd677',RO='#ff4256';
 const D1=17.6,R1=suche(17,D1,205888,.42,3,4,200),D2=6.2,R2=suche(6,D2,900001,.5,3,4,230);
-const T={run:6.2,stop:6.2+D1,zahl:26.2,plus:28.6,zeit:31.4,r2:39.4,wort:47.2,ct:51.4,handy:56.2,end:62.4};
+const T={run:6.2,stop:6.2+D1,zahl:26.2,plus:28.6,zeit:31.4,r2:39.4,wort:47.2,ct:51.4,handy:56.2,end:62.4};for(const k in T)T[k]=+(T[k]-1.2).toFixed(3); // 25.12.: kuerzerer Vorlauf, Kugeln rollen ab Bild 1 (Skip-Daten)
 const PA=6.4,PB=13.4,px=t=>X0+BW+70-(BW+140)*cl((t-PA)/(PB-PA)),py=t=>Y0+BH*.47+Math.sin((t-PA)*.9)*46;
 window.LOES={weiss:R1.H.length,abstand:+Math.min(...R1.H.slice(1).map((h,i)=>h.t-R1.H[i].t)).toFixed(2),zeiten:R1.H.map(h=>+h.t.toFixed(2)),saat:R1.s,r2:R2.H.length};window.KLANG={r1:[...R1.H,...R1.S].map(h=>+(T.run+h.t).toFixed(3)),r2:[...R2.H,...R2.S].map(h=>+(T.r2+.9+h.t).toFixed(3))};
 const BG=layer(x=>{const q=x.createLinearGradient(0,0,0,1920);q.addColorStop(0,'#1f6f8f');q.addColorStop(1,'#123a5c');x.fillStyle=q;x.fillRect(0,0,1080,1920);});
@@ -14,10 +14,10 @@ const feld=(R,t,pl,a=1)=>{g.drawImage(FELD,0,0);if(pl){g.save();g.beginPath();g.
 const karte=(y,h,A,f='#fff',c=LI,p=1,z=92)=>{if(p<=0)return;g.save();g.translate(540,y);g.scale(p,p);rr(g,-470,-h/2,940,h,46,f,LI,11);A.forEach((s,i)=>tx(g,s,0,(i-(A.length-1)/2)*z*1.15+4,U.fit(s,z,860),c));g.restore();};
 const gorilla=(x,X,Q,s,f)=>{x.save();x.translate(X,Q);x.scale(s,s);x.fillStyle=f;for(const [a,b,c,d] of[[0,-46,24,26],[0,8,44,42]]){x.beginPath();x.ellipse(a,b,c,d,0,0,7);x.fill();}for(const q of[-1,1]){x.beginPath();x.ellipse(q*48,14,15,46,q*.22,0,7);x.fill();x.beginPath();x.ellipse(q*20,50,15,20,0,0,7);x.fill();el(x,q*23,-50,8,9,f,null,0);}x.restore();};
 go(T.end,'pl_x',[.05,2.8,5,9,14.5,17,22,24.6,27,29.6,33.5,37,41.5,44,49,53.5,57.5,61],t=>{g.drawImage(BG,0,0);
- if(t<T.stop+.0){const a=t-T.run;const sim=t<T.run?0:a;feld(R1,sim,()=>{if(a>PA&&a<PB)plus(px(a),py(a),1,'#1d2133');});
+ if(t<T.stop+.0){const a=t-T.run;const sim=a;feld(R1,sim,()=>{if(a>PA&&a<PB)plus(px(a),py(a),1,'#1d2133');});
   if(t<T.run){U.title(P(['ZÄHL DIE WEISSEN'],['COUNT THE WHITE'],['CUENTA LAS BLANCAS'],['CONTA AS BRANCAS'],['COMPTE LES BLANCHES']),1,150,108,1010);U.pill(P('Wie oft berühren sie den Rand?','How often do they hit the edge?','¿Cuántas veces tocan el borde?','Quantas vezes tocam na borda?','Combien de fois touchent-elles le bord ?'),540,310,54,1);
-   const b=R1.B.find(q=>q.w),k=bk((t-1.6)/.3);if(k>0){karte(960,250,P(['Schwarze Kugeln','ignorieren!'],['Ignore the','black balls!'],['¡Ignora las','bolas negras!'],['Ignora as','bolas pretas!'],['Ignore les','boules noires !']),'#fff',LI,k*(t>4.4?1-cl((t-4.4)/.2):1),96);}
-   if(t>4.6)karte(960,230,[P('Los!','Go!','¡Ya!','Já!','Go !')],Y,LI,bk((t-4.6)/.25)*(t>5.9?1-cl((t-5.9)/.2):1),150);}
+   const b=R1.B.find(q=>q.w),k=bk((t-1.6)/.3);if(k>0){karte(960,250,P(['Schwarze Kugeln','ignorieren!'],['Ignore the','black balls!'],['¡Ignora las','bolas negras!'],['Ignora as','bolas pretas!'],['Ignore les','boules noires !']),'#fff',LI,k*(t>3.7?1-cl((t-3.7)/.2):1),96);}
+   if(t>3.9)karte(960,230,[P('Los!','Go!','¡Ya!','Já!','Go !')],Y,LI,bk((t-3.9)/.25)*(t>4.8?1-cl((t-4.8)/.2):1),150);}
   else U.title(P(['NUR DIE WEISSEN','ZÄHLEN!'],['COUNT ONLY','THE WHITE ONES!'],['¡CUENTA SOLO','LAS BLANCAS!'],['CONTA SÓ','AS BRANCAS!'],['COMPTE SEULEMENT','LES BLANCHES !']),1,205,100,1000);}
  else if(t<T.zeit){feld(R1,D1,null);g.fillStyle='rgba(8,16,40,.45)';g.fillRect(0,0,1080,1920);U.title(P(['STOPP!'],['STOP!'],['¡ALTO!'],['PARA!'],['STOP !']),bk((t-T.stop)/.25),205,140,1000);
   if(t<T.plus){karte(760,230,[P('Wie viele?','How many?','¿Cuántas?','Quantas?','Combien ?')],'#fff',LI,bk((t-T.stop-.3)/.3),130);const k=bk((t-T.zahl)/.3);if(k>0){g.save();g.translate(540,1120);g.scale(k,k);el(g,0,0,190,190,GR,LI,14);tx(g,'17',0,10,230,'#fff',20);g.restore();}else{const n=Math.ceil((T.zahl-t)/.8);if(n<=2){g.save();g.translate(540,1120);el(g,0,0,130,130,Y,LI,12);tx(g,n,0,8,170,LI);g.restore();}}}

@@ -1,0 +1,356 @@
+{
+ "r_ball": {
+  "de": [
+   "Verlier die orange Kugel nicht!",
+   "Gleich sehen alle gleich aus!",
+   "Wo ist sie jetzt?"
+  ],
+  "en": [
+   "Don't lose the orange ball!",
+   "In a second they all look the same!",
+   "Where is it now?"
+  ],
+  "es": [
+   "¡No pierdas la bola naranja!",
+   "¡Ahora todas se ven iguales!",
+   "¿Dónde está ahora?"
+  ],
+  "pt": [
+   "Não percas a bola laranja!",
+   "Agora ficam todas iguais!",
+   "Onde está agora?"
+  ],
+  "fr": [
+   "Ne perds pas la bille orange !",
+   "Maintenant, elles se ressemblent toutes !",
+   "Où est-elle maintenant ?"
+  ]
+ },
+ "r_geb": {
+  "de": [
+   "Dreihundertsechsundsechzig Geburtstage, nur einer gewinnt!",
+   "Ist deiner noch dabei?",
+   "Hattest du Glück?"
+  ],
+  "en": [
+   "Three hundred sixty-six birthdays, only one wins!",
+   "Is yours still in?",
+   "Were you lucky?"
+  ],
+  "es": [
+   "¡Trescientos sesenta y seis cumpleaños, solo uno gana!",
+   "¿El tuyo sigue en juego?",
+   "¿Tuviste suerte?"
+  ],
+  "pt": [
+   "Trezentos e sessenta e seis aniversários, só um ganha!",
+   "O teu ainda está em jogo?",
+   "Tiveste sorte?"
+  ],
+  "fr": [
+   "Trois cent soixante-six anniversaires, un seul gagne !",
+   "Le tien est encore là ?",
+   "Tu as eu de la chance ?"
+  ]
+ },
+ "r_rennen": {
+  "de": [
+   "Schnell, setz auf eine Farbe!",
+   "Das wird richtig knapp!",
+   "Hattest du recht?"
+  ],
+  "en": [
+   "Quick, bet on a color!",
+   "This is getting really close!",
+   "Were you right?"
+  ],
+  "es": [
+   "¡Rápido, apuesta por un color!",
+   "¡Esto está muy reñido!",
+   "¿Tenías razón?"
+  ],
+  "pt": [
+   "Rápido, aposta numa cor!",
+   "Isto está muito renhido!",
+   "Tinhas razão?"
+  ],
+  "fr": [
+   "Vite, parie sur une couleur !",
+   "Ça va être très serré !",
+   "Tu avais raison ?"
+  ]
+ },
+ "r_stopp": {
+  "de": [
+   "Stopp das Video, wenn es genau passt!",
+   "Nochmal! Diesmal schaffst du es!"
+  ],
+  "en": [
+   "Pause the video when it fits perfectly!",
+   "Again! You'll get it this time!"
+  ],
+  "es": [
+   "¡Pausa el video cuando encaje justo!",
+   "¡Otra vez! ¡Ahora sí lo logras!"
+  ],
+  "pt": [
+   "Pausa o vídeo quando encaixar mesmo!",
+   "Outra vez! Agora consegues!"
+  ],
+  "fr": [
+   "Mets pause quand ça s'emboîte pile !",
+   "Encore ! Cette fois, tu vas y arriver !"
+  ]
+ },
+ "r_stoppvier": {
+  "de": [
+   "Stopp, wenn alle vier passen!"
+  ],
+  "en": [
+   "Pause when all four match!"
+  ],
+  "es": [
+   "¡Pausa cuando encajen los cuatro!"
+  ],
+  "pt": [
+   "Pausa quando os quatro encaixarem!"
+  ],
+  "fr": [
+   "Mets pause quand les quatre s'alignent !"
+  ]
+ },
+ "r_krone": {
+  "de": [
+   "Stopp das Video, wenn die Krone sitzt!"
+  ],
+  "en": [
+   "Pause the video when the crown fits!"
+  ],
+  "es": [
+   "¡Pausa el video cuando la corona encaje!"
+  ],
+  "pt": [
+   "Pausa o vídeo quando a coroa encaixar!"
+  ],
+  "fr": [
+   "Mets pause quand la couronne est en place !"
+  ]
+ },
+ "r_dieb": {
+  "de": [
+   "Die Kamera hat den Dieb erwischt. Siehst du ihn?"
+  ],
+  "en": [
+   "The camera caught the thief. Can you see him?"
+  ],
+  "es": [
+   "La cámara grabó al ladrón. ¿Lo ves?"
+  ],
+  "pt": [
+   "A câmara apanhou o ladrão. Consegues vê-lo?"
+  ],
+  "fr": [
+   "La caméra a filmé le voleur. Tu le vois ?"
+  ]
+ },
+ "r_hoer": {
+  "de": [
+   "Ohren auf! Von wem kommt das Geräusch?"
+  ],
+  "en": [
+   "Listen closely! Which one makes the sound?"
+  ],
+  "es": [
+   "¡Escucha bien! ¿Cuál hace el sonido?"
+  ],
+  "pt": [
+   "Ouve bem! Qual é que faz o som?"
+  ],
+  "fr": [
+   "Écoute bien ! Lequel fait ce bruit ?"
+  ]
+ },
+ "r_monat": {
+  "de": [
+   "Such deinen Geburtsmonat und halt ihm die Daumen!",
+   "Ist deiner noch im Rennen?"
+  ],
+  "en": [
+   "Find your birth month and cheer for it!",
+   "Is yours still in the race?"
+  ],
+  "es": [
+   "¡Busca tu mes de nacimiento y anímalo!",
+   "¿El tuyo sigue en carrera?"
+  ],
+  "pt": [
+   "Procura o teu mês de nascimento e torce por ele!",
+   "O teu ainda está na corrida?"
+  ],
+  "fr": [
+   "Trouve ton mois de naissance et encourage-le !",
+   "Le tien est encore en course ?"
+  ]
+ },
+ "r_wahl": {
+  "de": [
+   "Such dir einen aus und lass ihn nicht aus den Augen!",
+   "Wo ist deiner jetzt?",
+   "Hattest du ihn?"
+  ],
+  "en": [
+   "Pick one and don't take your eyes off it!",
+   "Where is yours now?",
+   "Did you get it?"
+  ],
+  "es": [
+   "¡Elige uno y no le quites los ojos de encima!",
+   "¿Dónde está el tuyo ahora?",
+   "¿Lo encontraste?"
+  ],
+  "pt": [
+   "Escolhe um e não o percas de vista!",
+   "Onde está o teu agora?",
+   "Encontraste-o?"
+  ],
+  "fr": [
+   "Choisis-en un et ne le quitte pas des yeux !",
+   "Où est le tien maintenant ?",
+   "Tu l'avais trouvé ?"
+  ]
+ },
+ "r_glas": {
+  "de": [
+   "Welches Glas ist zuerst voll?",
+   "Schreib deine Zahl!"
+  ],
+  "en": [
+   "Which glass fills up first?",
+   "Comment your number!"
+  ],
+  "es": [
+   "¿Qué vaso se llena primero?",
+   "¡Escribe tu número!"
+  ],
+  "pt": [
+   "Que copo enche primeiro?",
+   "Escreve o teu número!"
+  ],
+  "fr": [
+   "Quel verre se remplit en premier ?",
+   "Écris ton chiffre !"
+  ]
+ },
+ "r_split": {
+  "de": [
+   "Zwei Kugeln gleichzeitig. Schaffst du das?",
+   "Hattest du beide?"
+  ],
+  "en": [
+   "Two balls at once. Can you do it?",
+   "Did you get both?"
+  ],
+  "es": [
+   "Dos bolas a la vez. ¿Puedes?",
+   "¿Acertaste las dos?"
+  ],
+  "pt": [
+   "Duas bolas ao mesmo tempo. Consegues?",
+   "Acertaste as duas?"
+  ],
+  "fr": [
+   "Deux billes à la fois. Tu y arrives ?",
+   "Tu avais les deux ?"
+  ]
+ },
+ "r_becher": {
+  "de": [
+   "In welchem Becher landet die Kugel?"
+  ],
+  "en": [
+   "Which cup will the ball land in?"
+  ],
+  "es": [
+   "¿En qué vaso cae la bola?"
+  ],
+  "pt": [
+   "Em que copo cai a bola?"
+  ],
+  "fr": [
+   "Dans quel gobelet tombe la bille ?"
+  ]
+ },
+ "r_land": {
+  "de": [
+   "Such dir ein Land aus. Nur eins überlebt!"
+  ],
+  "en": [
+   "Pick a country. Only one survives!"
+  ],
+  "es": [
+   "Elige un país. ¡Solo uno sobrevive!"
+  ],
+  "pt": [
+   "Escolhe um país. Só um sobrevive!"
+  ],
+  "fr": [
+   "Choisis un pays. Un seul survit !"
+  ]
+ },
+ "r_lava": {
+  "de": [
+   "Welche Farbe entkommt? Setz jetzt!"
+  ],
+  "en": [
+   "Which color escapes? Place your bet!"
+  ],
+  "es": [
+   "¿Qué color escapa? ¡Apuesta ya!"
+  ],
+  "pt": [
+   "Que cor escapa? Aposta já!"
+  ],
+  "fr": [
+   "Quelle couleur s'échappe ? Parie maintenant !"
+  ]
+ },
+ "r_latte": {
+  "de": [
+   "Latte gegen Espresso: Auf wen setzt du?"
+  ],
+  "en": [
+   "Latte versus espresso: who's your bet?"
+  ],
+  "es": [
+   "Latte contra espresso: ¿por quién apuestas?"
+  ],
+  "pt": [
+   "Latte contra espresso: em quem apostas?"
+  ],
+  "fr": [
+   "Latte contre espresso : tu paries sur qui ?"
+  ]
+ },
+ "r_stau": {
+  "de": [
+   "Früh einfädeln oder erst am Ende? Was ist schneller?",
+   "Hättest du das gedacht?"
+  ],
+  "en": [
+   "Merge early or at the very end? Which is faster?",
+   "Did you expect that?"
+  ],
+  "es": [
+   "¿Cambiar de carril pronto o al final? ¿Qué es más rápido?",
+   "¿Te lo esperabas?"
+  ],
+  "pt": [
+   "Mudar de faixa cedo ou só no fim? O que é mais rápido?",
+   "Estavas à espera disto?"
+  ],
+  "fr": [
+   "Se rabattre tôt ou tout au bout ? Qu'est-ce qui va plus vite ?",
+   "Tu t'y attendais ?"
+  ]
+ }
+}

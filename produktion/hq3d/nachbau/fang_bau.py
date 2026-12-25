@@ -6,9 +6,9 @@ def lev(x):
     n=len(x)//441;e=np.sqrt((x[:n*441].reshape(n,441)**2).mean(1)+1e-12);v=e[e>e.max()*.2];return x*(.17/np.sqrt((v**2).mean()))
 for v in AA:
     for l in ['de','en','es','pt','fr']:
-        c=lambda k:lev(rd(f'{H}/../stimmen_bib/{l}/serie/{k}.flac'));h0=c('f_rahmen_0');h1=c('f_rahmen_1');t=.12+len(h0)/SR+.12;V=[(.12,h0)];Z=dict(q=[]);T=[]
+        c=lambda k:lev(rd(f'{H}/../stimmen_bib/{l}/serie/{k}.flac'));h1=c('f_rahmen_1');t=0.;V=[];Z=dict(q=[]);T=[]
         for k in DA['SET'][v]:
-            q=c(f'f_{k}_0');a=c(f'f_{k}_1');s=t;cd=s+.15+len(q)/SR-.05;an=cd+2.55;e=an+.12+len(a)/SR+.35;Z['q'].append(dict(s=round(s,3),cd=round(cd,3),a=round(an,3),e=round(e,3)));V+=[(s+.15,q),(an+.12,a)];t=e
+            q=c(f'f_{k}_0');a=c(f'f_{k}_1');s=t;cd=s+.15+len(q)/SR-.05;an=cd+2.55;e=an+.12+len(a)/SR+.35;Z['q'].append(dict(s=round(s,3),cd=round(cd,3),a=round(an,3),e=round(e,3)));V+=[(s+(.15 if s else .05),q),(an+.12,a)];t=e
         Z['out']=round(t,3);V.append((t+.15,h1));Z['end']=round(t+.15+len(h1)/SR+1.0,3);json.dump(Z,open(f'{W}fang_{v}_{l}.json','w'));D=Z['end'];vo=buf(D);m=buf(D);fx=buf(D)
         for s,x in V: i=int(s*SR);vo[i:i+len(x)]+=x[:len(vo)-i]
         add(fx,whoosh(.35,1200),0,.25)

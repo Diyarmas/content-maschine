@@ -123,3 +123,16 @@ FOLGEN: (1) ES-Postingzeiten passen nicht: 08/14/20 Uhr Berlin = 01/07/13 Uhr Me
 ## Diyar 20.12. 02:03 – Strategie: bewährte Viral-Vorlagen vor Eigenideen
 - Fast alle Hits sind Nachbauten von Diyars viralen Vorlagen (Bildveränderung Wohnzimmer, Fisch/Küken-Tracking, 68-Zahl, Lampe, Weihnachtsmann-Lieferung); von meinen Eigenideen nur Sevilla-Alibi.
 - Ab jetzt: Produktion zuerst aus BEWIESEN viralen Formaten (fremde Videos mit ≥1 Mio. Views als Mechanik-Vorlage, eigene Grafik/Story) und eigenen Hits (Reposts + neue Varianten). Eigene Rätselideen nur noch als kleiner Anteil (max. ~1 von 5).
+
+## 25.12.2026 – RETENTION-ANALYSE (Diyar 13:49: „Retention-Daten für die Produktion anschauen“) – PFLICHT vor jedem neuen Format
+Basis: 528 Instagram-Reels aller 5 Marken ab 1.11. (Skip-Rate 3 s, Ø-Watchtime), davon 399 ab 28.11. mit ≥100 Views; Länge über TikTok-Zwilling, FB-Watchtime DE/EN/ES. Skripte: skripte/retention (j.py, fmt.py). TikTok liefert KEINE Watchtime über Metricool, YouTube nur Ø-Dauer. Skip je Sprache normal unterschiedlich (Median DE 47, FR 42, EN 40, PT 36, ES 35) → immer gegen den Sprach-Median vergleichen.
+- **Skip-Rate entscheidet:** <30 % → 51 % der Reels über 1.000 Views · 30–40 % → 42 % · 40–50 % → 31 % · >50 % → nur 9 %.
+- **Watchtime entscheidet:** <8 s → 4 % über 1.000 Views · 8–13 s → 15 % · 13–18 s → 38 % · >18 s → 52 %.
+- **Länge:** bis 20 s nur ~8 s Watchtime, 30–45 s ~16 s (43 % gesehen), über 45 s sinkt der Anteil auf 32–35 %. Ziel für Reichweiten-Videos: 30–45 s. Unter 15 s nur Pause-/Suchclips mit Wiederholung.
+- **Bester Einstieg (Skip unter Median):** Mensch + konkretes Problem in Satz 1 (Kloster-Wette, Limo, Papagei, Brücke nachts), Frosch, Krimi/Lügner, 5 Prüfungen, Kinder-5-Sek.
+- **Schlechtester Einstieg:** Zahl fehlt (+21), Goldenes Geschenk (+20), Murmelrennen 23.12. (+18), T-/Kreis-Puzzle (+12), Ein-Strich (+12), Buchstabe (+7), Sehtests (+7), Split Brain (+6), Fangfragen (+5). Gemeinsam: abstrakte Fläche, keine Figur, Countdown vor dem Start, viele davon STUMM. (Zusammenhang, kein Beweis: Stimme/Format/Datum sind vermischt → A/B-Test.)
+- **Meiste Views:** „Such dir einen aus“ (Median 6.940) und „Veränderung“ (1.871) – beide durch lange Watchtime (16–18 s), nicht durch niedrige Skip-Rate.
+- „Nur 5 %“-Texte bringen nichts (Skip +3,7) → weglassen.
+REGELN: (1) Stimme ab 0,1 s. (2) Ab Bild 1 bewegt sich die Hauptsache, kein Standbild, kein 3-2-1 vor dem Start. (3) Erster Satz = Aufgabe oder Figur + Problem, keine Titelkarte. (4) Nach der Lösung max. 2–3 s. (5) Pro Tag und Sprache mind. 1 „Such dir einen aus“/„Veränderung“/Verfolgen + 1 Figuren-Geschichte; abstrakte Formate max. 1 pro Tag und nur mit Stimme.
+UMGESETZT 25.12.: Plus + Zählen (Kugeln rollen ab Bild 1, Vorlauf −1,2 s), Tür (klappert ab Bild 1, −1 s), Flaschen (Kamerafahrt aus der roten Flasche), Fangfragen (ohne Titelkarte), Wer war es (Verdächtige ab Bild 1).
+TON-PRÜFUNG: skripte/retention/laden.py + pruef.py erkennt stumme geplante Videos (Sprach-Erkennung auf dem Metricool-Medium). Stand: 26.12.–16.01. ~20 stumme Titel, Sprechzeilen in stimmen_retro.json, Zeiten dez_* in stimmen_zeiten.json; stumme Pausen-/Hörclips (Musik ist die Lösung) bleiben ohne Stimme.
