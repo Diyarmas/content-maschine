@@ -1,0 +1,1 @@
+import {start,open} from '/home/claude/content-maschine/produktion/hq3d/srv.mjs';const [s,p]=await start();const [b,g]=await open(`http://localhost:${p}/${process.argv[2]}`);console.log(JSON.stringify(await g.evaluate(()=>LOES)));await b.close();s.close();
