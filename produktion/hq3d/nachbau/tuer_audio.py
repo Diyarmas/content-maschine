@@ -7,7 +7,9 @@ for q,a in zip(Q,A):
     t=q+.9;d=(a-q-.9)/3
     for j in range(3): add(o,pluck(880,.07),t+j*d,.45);add(o,pluck(660,.07),t+(j+.5)*d,.25)
 for a in A[:4]: [add(o,bell(h,.9),a+i*.08,.36) for i,h in enumerate((659,784,1047))]
-add(o,pluck(196,.5),36.6,.6);add(o,pluck(185,.5),36.8,.6);add(o,pluck(147,.8),37,.6);add(o,thud(55,.6),36.6,.8);add(o,whoosh(.8,900),38.7,.4)
+if L[0]=='b': [add(o,bell(h,1.1),36.6+i*.08,.4) for i,h in enumerate((523,659,784,1047))]
+else:
+    add(o,pluck(196,.5),36.6,.6);add(o,pluck(185,.5),36.8,.6);add(o,pluck(147,.8),37,.6);add(o,thud(55,.6),36.6,.8);add(o,whoosh(.8,900),38.7,.4)
 add(o,whoosh(.4,1300),42.15,.4);[add(o,bell(523*2**(i*4/12),.8),42.45+i*.22,.4) for i in range(3)]
 t=.05;q=0
 while t<D-.3:

@@ -12,9 +12,9 @@ def clip(l,k,i=0):
     if TEST: p=f'{H}/stimmen_bib/{l}/neutral/countdown_3_2_1.flac'
     else: p=f'{H}/stimmen_bib/{l}/serie/{k}.flac'
     return lev(rd(p)[:,0])
-ZT=json.load(open(H+'/stimmen_zeiten.json'));KEY=lambda f,v: v if f=='brett' else f
+ZT=json.load(open(H+'/stimmen_zeiten.json'));KEY=lambda f,v: v if f=='brett' else f'{f}_{v}' if f'{f}_{v}' in ZT else f
 def plan(f,v,D):
-    if KEY(f,v) in ZT: return [(f'b_{KEY(f,v)}_{i}',t) for i,t in enumerate(ZT[KEY(f,v)])]
+    if KEY(f,v) in ZT: return [tuple(t) if isinstance(t,list) else (f'b_{KEY(f,v)}_{i}',t) for i,t in enumerate(ZT[KEY(f,v)])]
     n=sum(map(ord,v));hk=lambda c:([f+'_0']+[f'{f}_h_{i}' for i in range(c)])[n%(c+1)]
     if f=='schnitt': return [(hk(2),.1),('schnitt_1',20.5),('schnitt_2',31.7)]
     if f=='murmel': return [(hk(1),.15),('murmel_1',D*.44)]

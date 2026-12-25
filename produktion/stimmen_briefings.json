@@ -666,5 +666,180 @@
    "Il s'échappe à chaque fois !",
    "Attrapé ! Les tours gagnent."
   ]
+ },
+ "b_tuer_b": {
+  "de": [
+   "Welches Tier saß da?",
+   "Der Hund!",
+   "Wie viele Ballons waren es?",
+   "Vier!",
+   "War die Lampe an oder aus?",
+   "Aus!",
+   "Welche Zahl lag auf dem Teppich?",
+   "Die Sieben!",
+   "Und jetzt: Welche Farbe hatte die Tür?",
+   "Grün! Die hast du am längsten gesehen."
+  ],
+  "en": [
+   "Which animal was there?",
+   "The dog!",
+   "How many balloons were there?",
+   "Four!",
+   "Was the lamp on or off?",
+   "Off!",
+   "Which number was on the rug?",
+   "The seven!",
+   "And now: what color was the door?",
+   "Green! You looked at it the longest."
+  ],
+  "es": [
+   "¿Qué animal había?",
+   "¡El perro!",
+   "¿Cuántos globos había?",
+   "¡Cuatro!",
+   "¿La lámpara, encendida o apagada?",
+   "¡Apagada!",
+   "¿Qué número había en la alfombra?",
+   "¡El siete!",
+   "Y ahora: ¿de qué color era la puerta?",
+   "¡Verde! Es lo que más tiempo viste."
+  ],
+  "pt": [
+   "Que animal estava lá?",
+   "O cão!",
+   "Quantos balões eram?",
+   "Quatro!",
+   "A lâmpada, acesa ou apagada?",
+   "Apagada!",
+   "Que número estava no tapete?",
+   "O sete!",
+   "E agora: de que cor era a porta?",
+   "Verde! Foi o que viste mais tempo."
+  ],
+  "fr": [
+   "Quel animal était là ?",
+   "Le chien !",
+   "Combien de ballons ?",
+   "Quatre !",
+   "La lampe, allumée ou éteinte ?",
+   "Éteinte !",
+   "Quel chiffre sur le tapis ?",
+   "Le sept !",
+   "Et maintenant : de quelle couleur était la porte ?",
+   "Verte ! C'est ce que tu as vu le plus longtemps."
+  ]
+ },
+ "b_tuer_c": {
+  "de": [
+   "Welche Farbe hatte der Kühlschrank?",
+   "Rosa!",
+   "Wie viele Äpfel lagen da?",
+   "Fünf!",
+   "Lief der Wasserhahn?",
+   "Ja!",
+   "Was stand auf dem Herd?",
+   "Der Kessel!",
+   "Und jetzt: Wo saß der Hund?",
+   "Nirgends! Da war gar kein Hund."
+  ],
+  "en": [
+   "What color was the fridge?",
+   "Pink!",
+   "How many apples were there?",
+   "Five!",
+   "Was the tap running?",
+   "Yes!",
+   "What was on the stove?",
+   "The kettle!",
+   "And now: where was the dog?",
+   "Nowhere! There was no dog at all."
+  ],
+  "es": [
+   "¿De qué color era la nevera?",
+   "¡Rosa!",
+   "¿Cuántas manzanas había?",
+   "¡Cinco!",
+   "¿El grifo estaba abierto?",
+   "¡Sí!",
+   "¿Qué había sobre la cocina?",
+   "¡La tetera!",
+   "Y ahora: ¿dónde estaba el perro?",
+   "¡En ningún lado! No había ningún perro."
+  ],
+  "pt": [
+   "De que cor era o frigorífico?",
+   "Rosa!",
+   "Quantas maçãs havia?",
+   "Cinco!",
+   "A torneira estava aberta?",
+   "Sim!",
+   "O que estava no fogão?",
+   "A chaleira!",
+   "E agora: onde estava o cão?",
+   "Em lado nenhum! Não havia cão nenhum."
+  ],
+  "fr": [
+   "De quelle couleur était le frigo ?",
+   "Rose !",
+   "Combien de pommes ?",
+   "Cinq !",
+   "Le robinet coulait ?",
+   "Oui !",
+   "Qu'y avait-il sur la cuisinière ?",
+   "La bouilloire !",
+   "Et maintenant : où était le chien ?",
+   "Nulle part ! Il n'y avait pas de chien."
+  ]
+ },
+ "b_pingu_tier": {
+  "de": [
+   "Bei dreien fehlt etwas, und ein Tier gehört nicht dazu. Siehst du sie?"
+  ],
+  "en": [
+   "Three are missing something, and one animal doesn't belong. See them?"
+  ],
+  "es": [
+   "A tres les falta algo y hay un animal intruso. ¿Los ves?"
+  ],
+  "pt": [
+   "A três falta alguma coisa e há um animal intruso. Consegues vê-los?"
+  ],
+  "fr": [
+   "Il en manque à trois, et un animal est intrus. Tu les vois ?"
+  ]
+ },
+ "b_kaffee_ballon": {
+  "de": [
+   "Geplatzt! Welche Zahl hattest du?"
+  ],
+  "en": [
+   "It popped! What number did you get?"
+  ],
+  "es": [
+   "¡Explotó! ¿Qué número sacaste?"
+  ],
+  "pt": [
+   "Rebentou! Que número tiveste?"
+  ],
+  "fr": [
+   "Éclaté ! Tu as eu combien ?"
+  ]
+ },
+ "b_kaffee_mond": {
+  "de": [
+   "Vorbei! Welche Zahl hattest du?"
+  ],
+  "en": [
+   "It's over! What number did you get?"
+  ],
+  "es": [
+   "¡Se acabó! ¿Qué número sacaste?"
+  ],
+  "pt": [
+   "Acabou! Que número tiveste?"
+  ],
+  "fr": [
+   "C'est fini ! Tu as eu combien ?"
+  ]
  }
 }
