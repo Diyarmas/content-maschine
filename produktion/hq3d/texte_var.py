@@ -61,7 +61,7 @@ for i,(k,e) in enumerate(_EM.items()): XV['springt_'+k]={l:(_SP['s_'+k][l][0]+' 
 _GE=dict(lkw='🚛',friseur='💈',chirurg='🏥',einbahn='🚍',pferd='🤠',mitternacht='🌧️',schwestern='👭',sieb='👑')
 _G=json.load(open(_H+'geschichte.json'))
 _GX=dict(de=("{a} {e} {q} Schreib deine Idee VOR der Lösung 👇","Hattest du es ohne Hilfe? {e}"),en=("{a} {e} {q} Comment your idea before the answer 👇","Did you get it on your own? {e}"),es=("{a} {e} {q} Escribe tu idea antes de la solución 👇","¿Lo sacaste sin ayuda? {e}"),pt=("{a} {e} {q} Escreve a tua ideia antes da solução 👇","Descobriste sem ajuda? {e}"),fr=("{a} {e} {q} Écris ton idée avant la réponse 👇","Tu as trouvé tout seul ? {e}"))
-for k,e in _GE.items(): XV['gesch_'+k]={l:((_G[k][1][i]+' '+e) if len(_G[k][1][i])>24 else (_G[k][0][i].split('. ')[0].rstrip('.')+' '+e)[:88],_GX[l][0].format(a=_G[k][0][i],q=_G[k][1][i],e=e),_GX[l][1].format(e=e),[["rätsel","logikrätsel"],["riddle","brainteaser"],["acertijo","logica"],["charada","logica"],["enigme","logique"]][i]) for i,l in enumerate(LL)}
+for k,e in _GE.items(): XV['gesch_'+k]={l:((_G[k][1][i]+' '+e) if len(_G[k][1][i])>24 else (_G[k][0][i].split('. ')[0].rstrip('.')+' '+e)[:88],(lambda z:z if len(z)<172 else _GX[l][0].format(a=_G[k][0][i],q='',e=e).replace('  ',' '))(_GX[l][0].format(a=_G[k][0][i],q=_G[k][1][i],e=e)),_GX[l][1].format(e=e),[["rätsel","logikrätsel"],["riddle","brainteaser"],["acertijo","logica"],["charada","logica"],["enigme","logique"]][i]) for i,l in enumerate(LL)}
 if __name__=='__main__':
     seen={}
     for k,v in XV.items():
