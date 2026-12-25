@@ -50,12 +50,24 @@ for v,r in _LZ.items():
     XV['lueg_'+v]={}
     for j,l in enumerate(LL):
         a,b,c=_LU[l];t=_LT['l_t_'+r['th']][l][0];g=_LT['l_regel'][l][0 if r['k']==1 else 1];g=g[0].lower()+g[1:];XV['lueg_'+v][l]=(a.format(t=t),b.format(t=t,n=_Z[l][r['n']],r=g),c,_TL[j])
+
+_SP=json.load(open(_H+'../../stimmen_retro.json'));_EM=dict(frosch='🐸',hase='🐰',ente='🦆',katze='🐱',baer='🐻',panda='🐼',hund='🐶',fuchs='🦊',huhn='🐔')
+_SX=dict(de=[("Alle springen, nur einer bleibt die ganze Zeit stehen {e} Runde 1 ist leicht, Runde 2 richtig schwer. Schreib die Koordinate, bevor die Zeit um ist 👇","Runde 2 geschafft? Schreib Buchstabe + Zahl {e}"),("{q} {e} Zwei Runden, und die zweite hat es in sich. Findest du beide? Schreib zum Beispiel „B2“ 👇","Welche Runde war schwerer für dich? {e}")],
+en=[("They all jump, only one stands still the whole time {e} Round 1 is easy, round 2 is really hard. Comment the spot before time runs out 👇","Did you beat round 2? Letter + number {e}"),("{q} {e} Two rounds, and the second one is tough. Can you find both? Comment it like “B2” 👇","Which round was harder for you? {e}")],
+es=[("Todos saltan, solo uno se queda quieto todo el tiempo {e} La ronda 1 es fácil, la 2 muy difícil. Escribe la coordenada a tiempo 👇","¿Superaste la ronda 2? Letra + número {e}"),("{q} {e} Dos rondas, y la segunda es muy difícil. ¿Encuentras los dos? Escríbelo así: “B2” 👇","¿Qué ronda fue más difícil para ti? {e}")],
+pt=[("Todos saltam, só um fica parado o tempo todo {e} A ronda 1 é fácil, a 2 é mesmo difícil. Escreve a coordenada a tempo 👇","Passaste a ronda 2? Letra + número {e}"),("{q} {e} Duas rondas, e a segunda é difícil. Encontras os dois? Escreve assim: “B2” 👇","Que ronda foi mais difícil para ti? {e}")],
+fr=[("Tous sautent, un seul reste immobile tout le temps {e} Manche 1 facile, manche 2 vraiment dure. Écris la case à temps 👇","Tu as réussi la manche 2 ? Lettre + chiffre {e}"),("{q} {e} Deux manches, et la deuxième est corsée. Tu trouves les deux ? Écris-le comme « B2 » 👇","Quelle manche était la plus dure ? {e}")])
+for i,(k,e) in enumerate(_EM.items()): XV['springt_'+k]={l:(_SP['s_'+k][l][0]+' '+e,_SX[l][i%2][0].format(e=e,q=_SP['s_'+k][l][0]),_SX[l][i%2][1].format(e=e),[["suchbild","konzentration"],["puzzle","attentiontest"],["retovisual","concentracion"],["desafiovisual","charada"],["testvisuel","enigme"]][LL.index(l)]) for l in LL}
+_GE=dict(lkw='🚛',friseur='💈',chirurg='🏥',einbahn='🚍',pferd='🤠',mitternacht='🌧️',schwestern='👭',sieb='👑')
+_G=json.load(open(_H+'geschichte.json'))
+_GX=dict(de=("{a} {e} {q} Schreib deine Idee VOR der Lösung 👇","Hattest du es ohne Hilfe? {e}"),en=("{a} {e} {q} Comment your idea before the answer 👇","Did you get it on your own? {e}"),es=("{a} {e} {q} Escribe tu idea antes de la solución 👇","¿Lo sacaste sin ayuda? {e}"),pt=("{a} {e} {q} Escreve a tua ideia antes da solução 👇","Descobriste sem ajuda? {e}"),fr=("{a} {e} {q} Écris ton idée avant la réponse 👇","Tu as trouvé tout seul ? {e}"))
+for k,e in _GE.items(): XV['gesch_'+k]={l:((_G[k][1][i]+' '+e) if len(_G[k][1][i])>24 else (_G[k][0][i].split('. ')[0].rstrip('.')+' '+e)[:88],_GX[l][0].format(a=_G[k][0][i],q=_G[k][1][i],e=e),_GX[l][1].format(e=e),[["rätsel","logikrätsel"],["riddle","brainteaser"],["acertijo","logica"],["charada","logica"],["enigme","logique"]][i]) for i,l in enumerate(LL)}
 if __name__=='__main__':
     seen={}
     for k,v in XV.items():
         for l,(a,b,c,t) in v.items():
             n=len(b+' '+' '.join('#'+x for x in t+[B[l]]))
-            if not 100<=n<=203 or len(a)>90: print(k,l,n,len(a))
+            if not 100<=n<=215 or len(a)>90: print(k,l,n,len(a))
             if (l,b) in seen: print('DOPPELT',k,l)
             seen[(l,b)]=1
     print(len(XV),'Varianten')

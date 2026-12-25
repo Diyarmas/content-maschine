@@ -1,0 +1,218 @@
+{
+ "g_lkw": {
+  "de": [
+   "Ein Lkw steckt unter einer Brücke fest. Er ist nur einen Zentimeter zu hoch!",
+   "Wie kommt er wieder raus, ohne etwas kaputt zu machen?",
+   "Einfach etwas Luft aus den Reifen lassen!"
+  ],
+  "en": [
+   "A truck is stuck under a bridge. It's just one centimeter too tall!",
+   "How does it get out without breaking anything?",
+   "Just let some air out of the tires!"
+  ],
+  "es": [
+   "Un camión está atascado bajo un puente. ¡Le sobra solo un centímetro!",
+   "¿Cómo sale sin romper nada?",
+   "¡Solo hay que sacar un poco de aire de las llantas!"
+  ],
+  "pt": [
+   "Um camião está preso debaixo de uma ponte. É só um centímetro alto demais!",
+   "Como é que sai sem partir nada?",
+   "Basta tirar um pouco de ar dos pneus!"
+  ],
+  "fr": [
+   "Un camion est coincé sous un pont. Il est trop haut d'un seul centimètre !",
+   "Comment ressort-il sans rien casser ?",
+   "Il suffit de dégonfler un peu les pneus !"
+  ]
+ },
+ "g_friseur": {
+  "de": [
+   "In einem Dorf gibt es nur zwei Friseure. Der eine hat eine perfekte Frisur, der andere eine schreckliche.",
+   "Zu wem gehst du?",
+   "Zum schrecklichen! Er hat dem anderen die perfekte Frisur geschnitten."
+  ],
+  "en": [
+   "A village has only two barbers. One has a perfect haircut, the other a terrible one.",
+   "Which one do you go to?",
+   "The terrible one! He's the one who cut the other's perfect hair."
+  ],
+  "es": [
+   "En un pueblo solo hay dos peluqueros. Uno tiene un corte perfecto y el otro, uno horrible.",
+   "¿A cuál vas?",
+   "¡Al del corte horrible! Él le hizo el corte perfecto al otro."
+  ],
+  "pt": [
+   "Numa aldeia só há dois barbeiros. Um tem um corte perfeito, o outro um corte horrível.",
+   "A qual vais?",
+   "Ao do corte horrível! Foi ele que fez o corte perfeito ao outro."
+  ],
+  "fr": [
+   "Dans un village, il n'y a que deux coiffeurs. L'un a une coupe parfaite, l'autre une coupe affreuse.",
+   "Tu vas chez lequel ?",
+   "Chez celui à la coupe affreuse ! C'est lui qui a coiffé l'autre."
+  ]
+ },
+ "g_chirurg": {
+  "de": [
+   "Ein Junge muss sofort operiert werden. Der Chirurg ruft: Ich kann nicht, das ist mein Sohn!",
+   "Aber sein Vater sitzt draußen im Wartezimmer. Wie geht das?",
+   "Es ist seine Mutter!"
+  ],
+  "en": [
+   "A boy needs surgery right away. The surgeon cries: I can't, that's my son!",
+   "But his father is outside in the waiting room. How is that possible?",
+   "The surgeon is his mother!"
+  ],
+  "es": [
+   "Hay que operar a un niño de urgencia. En el quirófano gritan: ¡No puedo, es mi hijo!",
+   "Pero su padre está afuera, en la sala de espera. ¿Cómo es posible?",
+   "¡Es su madre, la cirujana!"
+  ],
+  "pt": [
+   "Um menino tem de ser operado já. Na sala alguém grita: Não posso, é meu filho!",
+   "Mas o pai está lá fora, na sala de espera. Como é possível?",
+   "É a mãe dele, a cirurgiã!"
+  ],
+  "fr": [
+   "Un garçon doit être opéré d'urgence. Au bloc, on crie : Je ne peux pas, c'est mon fils !",
+   "Mais son père est dehors, dans la salle d'attente. Comment est-ce possible ?",
+   "C'est sa mère, la chirurgienne !"
+  ]
+ },
+ "g_einbahn": {
+  "de": [
+   "Ein Busfahrer geht falsch herum durch eine Einbahnstraße. Ein Polizist sieht zu und sagt nichts.",
+   "Warum bekommt er keine Strafe?",
+   "Er ist zu Fuß unterwegs!"
+  ],
+  "en": [
+   "A bus driver goes the wrong way down a one-way street. A policeman watches and says nothing.",
+   "Why doesn't he get a ticket?",
+   "He's walking!"
+  ],
+  "es": [
+   "Un chofer de autobús va en sentido contrario por una calle. Un policía lo mira y no dice nada.",
+   "¿Por qué no le pone una multa?",
+   "¡Va caminando!"
+  ],
+  "pt": [
+   "Um motorista de autocarro vai em sentido contrário numa rua. Um polícia vê e não diz nada.",
+   "Porque é que não leva multa?",
+   "Ele vai a pé!"
+  ],
+  "fr": [
+   "Un chauffeur de bus prend une rue à contresens. Un policier le regarde et ne dit rien.",
+   "Pourquoi n'a-t-il pas d'amende ?",
+   "Il est à pied !"
+  ]
+ },
+ "g_pferd": {
+  "de": [
+   "Ein Cowboy reitet am Freitag in die Stadt. Er bleibt genau drei Tage und reitet am Freitag wieder weg.",
+   "Wie kann das sein?",
+   "Sein Pferd heißt Freitag!"
+  ],
+  "en": [
+   "A cowboy rides into town on Friday. He stays exactly three days and leaves on Friday.",
+   "How is that possible?",
+   "His horse is called Friday!"
+  ],
+  "es": [
+   "Un vaquero llega al pueblo en Viernes. Se queda exactamente tres días y se va en Viernes.",
+   "¿Cómo puede ser?",
+   "¡Su caballo se llama Viernes!"
+  ],
+  "pt": [
+   "Um cowboy chega à cidade em Sexta. Fica exatamente três dias e vai embora em Sexta.",
+   "Como é possível?",
+   "O cavalo chama-se Sexta!"
+  ],
+  "fr": [
+   "Un cow-boy arrive en ville avec Vendredi. Il reste exactement trois jours et repart avec Vendredi.",
+   "Comment est-ce possible ?",
+   "Son cheval s'appelle Vendredi !"
+  ]
+ },
+ "g_mitternacht": {
+  "de": [
+   "Es ist Mitternacht und es regnet in Strömen. Mia fragt: Scheint in zweiundsiebzig Stunden die Sonne?",
+   "Opa kennt die Antwort sofort. Du auch?",
+   "Nein! In zweiundsiebzig Stunden ist es wieder Mitternacht."
+  ],
+  "en": [
+   "It's midnight and it's pouring. Mia asks: Will the sun shine in seventy-two hours?",
+   "Grandpa knows the answer right away. Do you?",
+   "No! In seventy-two hours it's midnight again."
+  ],
+  "es": [
+   "Es medianoche y llueve a cántaros. Mia pregunta: ¿Brillará el sol dentro de setenta y dos horas?",
+   "El abuelo lo sabe enseguida. ¿Y tú?",
+   "¡No! En setenta y dos horas será medianoche otra vez."
+  ],
+  "pt": [
+   "É meia-noite e chove a potes. A Mia pergunta: Vai haver sol daqui a setenta e duas horas?",
+   "O avô sabe logo a resposta. E tu?",
+   "Não! Daqui a setenta e duas horas é outra vez meia-noite."
+  ],
+  "fr": [
+   "Il est minuit et il pleut à verse. Mia demande : y aura-t-il du soleil dans soixante-douze heures ?",
+   "Papi connaît tout de suite la réponse. Et toi ?",
+   "Non ! Dans soixante-douze heures, il sera de nouveau minuit."
+  ]
+ },
+ "g_schwestern": {
+  "de": [
+   "Vier Schwestern sind allein zu Hause. Anna liest, Bea kocht und Clara spielt Schach.",
+   "Was macht Dora?",
+   "Sie spielt auch Schach. Clara braucht ja eine Gegnerin!"
+  ],
+  "en": [
+   "Four sisters are home alone. Anna is reading, Bea is cooking and Clara is playing chess.",
+   "What is Dora doing?",
+   "She's playing chess too. Clara needs an opponent!"
+  ],
+  "es": [
+   "Cuatro hermanas están solas en casa. Ana lee, Bea cocina y Clara juega al ajedrez.",
+   "¿Qué hace Dora?",
+   "También juega al ajedrez. ¡Clara necesita una rival!"
+  ],
+  "pt": [
+   "Quatro irmãs estão sozinhas em casa. A Ana lê, a Bea cozinha e a Clara joga xadrez.",
+   "O que faz a Dora?",
+   "Também joga xadrez. A Clara precisa de uma adversária!"
+  ],
+  "fr": [
+   "Quatre sœurs sont seules à la maison. Anna lit, Béa cuisine et Clara joue aux échecs.",
+   "Que fait Dora ?",
+   "Elle joue aussi aux échecs. Il faut bien une adversaire à Clara !"
+  ]
+ },
+ "g_sieb": {
+  "de": [
+   "Der König verspricht dir seinen ganzen Schatz. Du musst nur Wasser in einem Sieb durchs Schloss tragen!",
+   "Wie schaffst du das?",
+   "Du lässt das Wasser vorher gefrieren!"
+  ],
+  "en": [
+   "The king promises you his whole treasure. Just carry water through the castle in a sieve!",
+   "How do you do it?",
+   "You freeze the water first!"
+  ],
+  "es": [
+   "El rey te promete todo su tesoro. ¡Solo tienes que llevar agua en un colador por el castillo!",
+   "¿Cómo lo logras?",
+   "¡Congelas el agua antes!"
+  ],
+  "pt": [
+   "O rei promete-te o tesouro todo. Só tens de levar água num coador pelo castelo!",
+   "Como consegues?",
+   "Congelas a água antes!"
+  ],
+  "fr": [
+   "Le roi te promet tout son trésor. Il suffit de porter de l'eau dans une passoire à travers le château !",
+   "Comment fais-tu ?",
+   "Tu fais d'abord geler l'eau !"
+  ]
+ }
+}

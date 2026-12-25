@@ -352,5 +352,175 @@
    "Se rabattre tôt ou tout au bout ? Qu'est-ce qui va plus vite ?",
    "Tu t'y attendais ?"
   ]
+ },
+ "s_frosch": {
+  "de": [
+   "Welcher Frosch springt nicht?"
+  ],
+  "en": [
+   "Which frog isn't jumping?"
+  ],
+  "es": [
+   "¿Qué rana no salta?"
+  ],
+  "pt": [
+   "Que sapo não salta?"
+  ],
+  "fr": [
+   "Quelle grenouille ne saute pas ?"
+  ]
+ },
+ "s_hase": {
+  "de": [
+   "Welcher Hase springt nicht?"
+  ],
+  "en": [
+   "Which bunny isn't jumping?"
+  ],
+  "es": [
+   "¿Qué conejo no salta?"
+  ],
+  "pt": [
+   "Que coelho não salta?"
+  ],
+  "fr": [
+   "Quel lapin ne saute pas ?"
+  ]
+ },
+ "s_ente": {
+  "de": [
+   "Welche Ente springt nicht?"
+  ],
+  "en": [
+   "Which duck isn't jumping?"
+  ],
+  "es": [
+   "¿Qué pato no salta?"
+  ],
+  "pt": [
+   "Que pato não salta?"
+  ],
+  "fr": [
+   "Quel canard ne saute pas ?"
+  ]
+ },
+ "s_katze": {
+  "de": [
+   "Welche Katze springt nicht?"
+  ],
+  "en": [
+   "Which cat isn't jumping?"
+  ],
+  "es": [
+   "¿Qué gato no salta?"
+  ],
+  "pt": [
+   "Que gato não salta?"
+  ],
+  "fr": [
+   "Quel chat ne saute pas ?"
+  ]
+ },
+ "s_baer": {
+  "de": [
+   "Welcher Bär springt nicht?"
+  ],
+  "en": [
+   "Which bear isn't jumping?"
+  ],
+  "es": [
+   "¿Qué oso no salta?"
+  ],
+  "pt": [
+   "Que urso não salta?"
+  ],
+  "fr": [
+   "Quel ours ne saute pas ?"
+  ]
+ },
+ "s_panda": {
+  "de": [
+   "Welcher Panda springt nicht?"
+  ],
+  "en": [
+   "Which panda isn't jumping?"
+  ],
+  "es": [
+   "¿Qué panda no salta?"
+  ],
+  "pt": [
+   "Que panda não salta?"
+  ],
+  "fr": [
+   "Quel panda ne saute pas ?"
+  ]
+ },
+ "s_hund": {
+  "de": [
+   "Welcher Hund springt nicht?"
+  ],
+  "en": [
+   "Which dog isn't jumping?"
+  ],
+  "es": [
+   "¿Qué perro no salta?"
+  ],
+  "pt": [
+   "Que cão não salta?"
+  ],
+  "fr": [
+   "Quel chien ne saute pas ?"
+  ]
+ },
+ "s_fuchs": {
+  "de": [
+   "Welcher Fuchs springt nicht?"
+  ],
+  "en": [
+   "Which fox isn't jumping?"
+  ],
+  "es": [
+   "¿Qué zorro no salta?"
+  ],
+  "pt": [
+   "Que raposa não salta?"
+  ],
+  "fr": [
+   "Quel renard ne saute pas ?"
+  ]
+ },
+ "s_huhn": {
+  "de": [
+   "Welches Huhn springt nicht?"
+  ],
+  "en": [
+   "Which chicken isn't jumping?"
+  ],
+  "es": [
+   "¿Qué gallina no salta?"
+  ],
+  "pt": [
+   "Que galinha não salta?"
+  ],
+  "fr": [
+   "Quelle poule ne saute pas ?"
+  ]
+ },
+ "s_schwer": {
+  "de": [
+   "Das war leicht. Jetzt wird es richtig schwer!"
+  ],
+  "en": [
+   "That was easy. Now it gets really hard!"
+  ],
+  "es": [
+   "Eso fue fácil. ¡Ahora se pone muy difícil!"
+  ],
+  "pt": [
+   "Foi fácil. Agora fica mesmo difícil!"
+  ],
+  "fr": [
+   "C'était facile. Là, ça devient vraiment dur !"
+  ]
  }
 }
