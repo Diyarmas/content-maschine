@@ -1412,3 +1412,18 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - Ablauf: frage_bau.py <k> -> frage3_audio.py <k> -> Szene nachbau/<k>3.html -> probe3.mjs (Standbilder) -> b16/liste3.txt „<k>3 <cache> <NA> <NB>“ -> kette3.sh.
 - Zwischenspeicher-Fehler behoben (await go): Sprachfassung jetzt ~30 s statt 11 min.
 - CSV-Import von Metricool hat keine Spalte für TikTok-/YouTube-KI-Kennzeichnung -> nicht nutzbar, weiter per API.
+
+## 25.12. 19:50 – DIYAR: Abstimmung
+- Produktion läuft weiter bis So 03.01.2027. Lieber sauber fertigstellen als auf Tempo Fehler machen.
+- Zweiter Lauf: eigene Januar-Videos später nach eigenen Ergebnissen bewerten, gute mit Abstand evtl. nochmal (Juni nur Beispiel). NICHTS allein deshalb jetzt umplanen oder reposten.
+- ElevenLabs: Puffer ~30.000 Zeichen für neue Ideen im Januar (vorher 5.000). Kein Kaufauftrag.
+- „Fünf Prüfungen“ im Mix halten, besonders Emoji-Prüfung (Kommentar-Button gedrückt halten); Bilder in neuer Optik; bestehende Formate als einzelne Prüfungen kombinieren. Kein fester Slot.
+- INSTAGRAM_CHECK_2512.txt = Orientierung, KEIN Bau-/Testauftrag. Stärkste Mechaniken der Originale: Motiv wird stufenweise erkennbar (29,5/20,2/13,3/5,2 Mio.), Zahlen unter Zeitdruck, Timing/Pause, Detektiv mit kurzer Ratezeit. Fremde Views nicht auf eigene Clips übertragen.
+- jelly3 ersetzt jelly am 08.01. (alle 5), fibo ersetzt fang_a am 15.01. (alle 5), mitter3 am 18.01., Sushi/Riff mit Stimme getauscht. Belegungsplan 16.–31.01.: hq/jahr/plan1.json.
+
+## 25.12. 20:22 – Januar fast voll
+- Live geprüft (live.py): 4/Tag lückenlos DE/EN/PT bis 25.01., ES bis 25.01., FR bis 10.01. (danach meist 3). Offen: schwamm3 26.01. (5 Spr.), tuch3 30.01. (5 Spr.), ES 29.01. 12:00 (saug ES muss gerendert werden).
+- FR-Zusatzplätze: 11. 16:30 schach · 12. 16:30 kaffee · 13. 16:30 mall · 15. 15:30 pingu_frosch · 16. 16:30 apfel3 · 17. 16:30 saug · 21. 16:30 zaehl_panda · 24. 15:30 damen · 25. 16:30 versteck · 27. 16:30 springer · 29. 16:30 blick · 30. 15:30 springt_huhn · 31. 16:30 pingu_baer.
+- 5 Prüfungen 20.01.: Texte enthalten noch „nur 5 %“ (DE 482144505, EN 482144542, ES 482144570, PT 482144601) → beim Neubau in 3D-Optik ersetzen.
+- Kommentare 20:00: KZ 23, RT 1, ES 1; PT/FR nichts Neues.
+- Werkzeuge: laden/auf.sh (hochladen+prüfen+eintragen), druck.py <clip> (Texte kompakt), live.py (Metricool gegen Ledger).
