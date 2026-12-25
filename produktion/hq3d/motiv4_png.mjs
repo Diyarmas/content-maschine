@@ -1,0 +1,1 @@
+import fs from 'fs';import {start,open,W} from './srv.mjs';const {M4}=await import('./motiv4.js');const [s,p]=await start();for(const v of Object.keys(M4)){const [b,g]=await open(`http://localhost:${p}/motiv4.html?v=${v}`);fs.writeFileSync(`${W}/tier_${v}.png`,Buffer.from((await g.evaluate(()=>fertig)).split(',')[1],'base64'));await b.close();}s.close();
