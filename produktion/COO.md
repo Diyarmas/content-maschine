@@ -1330,3 +1330,5 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 25.12. 01:40 pixel 24.04. ritter + 13.05. kaktus getauscht (alle 5). Offen: 29.05., 12.06., 24.06., 06.07.
 - 25.12. 01:55 Hauptreihe bis 07.08.2027; Stempel st2 fertig.
 - 25.12. 02:32 Hauptreihe bis 10.08.2027 (weiter 11.08. sort tiger). Fertig neu: flaeche kuerbisgeist, murmel o_pilz/o_wikinger/o_cowboy, seil s11/s16, duell k200x4h1, tank bzh/skb; QC e27+e28 ok. Rest rendert als Hintergrundlauf (spender braucht >9 min am Stück). Mac von Diyar offline (Built-in-Browser + Chrome) → Kommentarrunde 02:30 nicht möglich, nachholen. 24.12.-Zahlen in Metricool erst teilweise (FB), Rest nach Aktualisierung am Morgen.
+- 25.12. 02:45 pixel 29.05., 12.06., 24.06., 06.07. getauscht → ALLE Pause-Videos jetzt ohne „1 %“ und mit Markenzeichen.
+- 25.12. 02:50 Hauptreihe bis 13.08.2027 (weiter 14.08.). QC e30 (spender 56, duell fib, turm m3n8f22) ok. Ringe-Videos ~98 s: Facebook-Test 01.01. abwarten.
