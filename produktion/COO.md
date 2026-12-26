@@ -1478,3 +1478,7 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
 - KDP-Technik: Unterkategorien laden erst nach „Als Entwurf speichern“ + Neuladen; hängende Vorschau (>5 Min.) → Seite neu laden und erneut starten.
 - Kommentarrunde: RT 32 (Kristell Mondido „9 and 6“ ohne Bestätigung → prüfen), FR 3, KZ 27, ES 0 neu, PT 0 neu.
 - Eingeplant: pick3w kaktus 20.07. · lebt3 haus6 28.07. · runde si3 31.05. · pick3w donut 03.08. · lebt3 kaefer4 08.08. · haus4 13.08. · tasse0 19.08. · dino0 24.08. OFFEN (hochgeladen + geprüft, sha.json): robo3 29.08. · kaktus5 04.09. · kuerbis0 25.10.
+
+### 26.12.2026, 12:20 – Weiter in der Jahresproduktion (alle 5 Sprachen, mit Stimme, Stills + Ton geprüft)
+- 27.08. runde be1 · 29.08. lebt3 robo3 · 01.09. wandel4 kaefer · 04.09. lebt3 kaktus5 · 07.09. runde do1 (1+5/2+5/1+8) · 10.09. lebt3 donut4 · 15.09. lebt3 dino6 · 18.09. runde wu1 (10/16/24) · 20.09. lebt3 robo0 · 25.10. lebt3 kuerbis0 · 27.10. lebt3 kuerbis2 · 31.10. lebt3 kuerbis5
+- Kommentare RT 12:12: 5 neue beantwortet.
