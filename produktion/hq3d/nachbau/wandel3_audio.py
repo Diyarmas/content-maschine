@@ -24,6 +24,8 @@ Z={'r':[]};cd=r(.08+d(*AF)+.05);b=r(cd+15);s=b;V=[(.08,AF),(s+.05,['l','w'])];e=
 if EIN: fin=r(e+.05);V.append((fin,['h','t']));end=r(fin+d('h','t')+.7);Z['r'][0]['e']=end+1
 else:
     V.append((e+.05,['r']));cd2=r(e+.05+d('r')+.05);s2=r(cd2+15);V.append((s2+.05,['l']));fin=r(s2+.05+d('l')+1.1);V.append((fin,['h','t']));end=r(fin+d('h','t')+.7);Z['r'].append(dict(a=r(e+.6),b=s2-.1,cd=cd2,s=s2,e=end+1))
+if EIN and HV=='3': # Einstieg 3 sagt „Zwei Runden“ -> falsch bei nur einer Runde: Satz 1 auf derselben Zeitleiste
+    for l in LX: C[l]['a']=trim(rd(f'{B}{l}/serie/h_wa1.flac'))
 Z['fin']=fin;Z['end']=end;json.dump(Z,open(W+f'wandel3{SU}.json','w'));print(Z)
 rng=np.random.default_rng(5);n=int(end*SR);f=lambda s,a,b:sosfilt(butter(2,[a,b],'band',fs=SR,output='sos'),s);u=lambda x:np.arange(int(x*SR))/SR;fx=np.zeros(n);mu=np.zeros(n)
 def put(a,s,x):
