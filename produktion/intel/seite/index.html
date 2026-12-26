@@ -1,0 +1,80 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.ri{display:grid;gap:var(--cds-gap-xl);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.ri h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.ri h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 4px}
+.ri p{margin:0;line-height:1.5}.ri .leise{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.ri-kopf{display:grid;gap:var(--cds-gap-sm)}
+.ri-karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md)}
+.ri-karte,.ri-block{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.ri-zahl{font-family:var(--font-anthropic-serif);font-size:30px;font-variant-numeric:tabular-nums;display:block;min-height:38px}
+.ri-block{display:grid;gap:var(--cds-gap-md)}
+.ri-rahmen{overflow-x:auto}.ri table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
+.ri th{text-align:right;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);padding:6px 8px;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.ri td{text-align:right;padding:7px 8px;border-bottom:1px solid var(--color-border-line)}.ri th.l,.ri td.l{text-align:left}.ri td.t{min-width:200px}
+.ri-dia{position:relative;min-height:430px}.ri-dia svg{display:block;width:100%}
+.ri-dia text{font-size:var(--cds-font-size-caption);fill:var(--cds-text-secondary)}
+.ri-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:8px 10px;font-size:var(--cds-font-size-caption);max-width:230px;z-index:3}
+.ri-leg{display:flex;gap:16px;flex-wrap:wrap;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}.ri-leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.ri-ja{color:var(--color-ok)}.ri-nein{color:var(--color-bad)}.ri-offen{color:var(--color-fg-muted)}
+</style>
+<div class="ri">
+<header class="ri-kopf"><h1 id="titel">Rätsel-Intelligence</h1>
+<p><b data-draw="top2" data-source="top2" data-field="namen">—</b> sind <b data-draw="top2p" data-source="top2" data-field="posts" data-row="0">—</b> % der Posts, bringen aber <b data-draw="top2v" data-source="top2" data-field="views" data-row="0">—</b> % aller Aufrufe.</p>
+<p class="leise">Stand <span data-draw="stand" data-source="kopf" data-field="stand" data-row="0">—</span>. Treffer heißt: mindestens fünfmal so viele Aufrufe wie ein normales Video derselben Sprache und Plattform. Gewertet werden Videos ab 48 Stunden Alter seit dem 28. November.</p></header>
+<section class="ri-karten" aria-label="Überblick">
+<div class="ri-karte" id="k-views" data-embeddable><span class="leise">Aufrufe gesamt</span><span class="ri-zahl" data-draw="k1" data-source="kopf" data-field="views" data-row="0">—</span></div>
+<div class="ri-karte" id="k-videos" data-embeddable><span class="leise">Videos in der Datenbank</span><span class="ri-zahl" data-draw="k2" data-source="kopf" data-field="videos" data-row="0">—</span></div>
+<div class="ri-karte" id="k-mess" data-embeddable><span class="leise">Messwerte seit 17. Dezember</span><span class="ri-zahl" data-draw="k3" data-source="kopf" data-field="messpunkte" data-row="0">—</span></div>
+<div class="ri-karte" id="k-treffer" data-embeddable><span class="leise">Trefferquote normal (%)</span><span class="ri-zahl" data-draw="k4" data-source="kopf" data-field="quote" data-row="0">—</span></div>
+</section>
+<section class="ri-block" id="formate" data-embeddable><div><h2>Welche Formate die Aufrufe bringen</h2><p class="leise">Anteil an allen Posts gegen Anteil an allen Aufrufen, in Prozent</p></div>
+<div class="ri-dia" data-draw="dia" data-source="formate"></div></section>
+<section class="ri-block" id="formattabelle"><div><h2>Alle Formate im Vergleich</h2><p class="leise">Weggewischt = Anteil der Instagram-Zuschauer, die in den ersten Sekunden weiterwischen</p></div>
+<div class="ri-rahmen"><table data-source="formate" data-row-key="format"><thead><tr><th class="l" data-field="format">Format</th><th data-field="treffer">Treffer %</th><th data-field="n">Posts</th><th data-field="weg">Weggewischt %</th><th data-field="sehzeit">Sehdauer s</th><th data-field="shares">Shares je 1.000</th></tr></thead><tbody data-draw="tf"></tbody></table></div></section>
+<section class="ri-block" id="reagieren"><div><h2>Junge Videos, die gerade ausbrechen</h2><p class="leise">Unter 48 Stunden alt, verglichen mit gleich alten Videos derselben Sprache und Plattform</p></div>
+<div class="ri-rahmen"><table data-source="jung" data-row-key="nr"><thead><tr><th data-field="nr">#</th><th class="l" data-field="kanal">Kanal</th><th class="l" data-field="video">Video</th><th data-field="alter">Alter h</th><th data-field="aufrufe">Aufrufe</th><th data-field="faktor">× normal</th></tr></thead><tbody data-draw="tj"></tbody></table></div></section>
+<section class="ri-block" id="kanaele"><div><h2>Sprachen und Plattformen</h2><p class="leise">Normal = mittleres Video ab 48 Stunden</p></div>
+<div class="ri-rahmen"><table data-source="kanaele" data-row-key="kanal"><thead><tr><th class="l" data-field="kanal">Kanal</th><th data-field="aufrufe">Aufrufe</th><th data-field="videos">Videos</th><th data-field="normal">Normal</th><th data-field="follower">Follower</th><th data-field="plus7">in 7 Tagen</th></tr></thead><tbody data-draw="tk"></tbody></table></div></section>
+<section class="ri-block" id="hypothesen"><div><h2>Was wir glauben und was die Daten sagen</h2><p class="leise">Wird bei jedem Lauf neu geprüft. Zusammenhang, kein Beweis für die Ursache.</p></div>
+<div class="ri-rahmen"><table data-source="hyp" data-row-key="nr"><thead><tr><th data-field="nr">Nr.</th><th class="l" data-field="annahme">Annahme</th><th class="l" data-field="status">Ergebnis</th><th class="l" data-field="beleg">Zahlen</th></tr></thead><tbody data-draw="th"></tbody></table></div></section>
+<section class="ri-block" id="empfehlungen"><div><h2>Empfehlungen</h2><p class="leise">Prognosen sind Schätzungen und werden später mit dem echten Ergebnis abgeglichen</p></div>
+<div class="ri-rahmen"><table data-source="empf" data-row-key="nr"><thead><tr><th data-field="nr">Nr.</th><th class="l" data-field="text">Empfehlung</th><th class="l" data-field="grund">Grund</th><th class="l" data-field="prognose">Prognose</th><th class="l" data-field="status">Stand</th></tr></thead><tbody data-draw="te"></tbody></table></div></section>
+<section class="ri-block" id="trends"><div><h2>Trends von außen</h2><p class="leise">„Belegt“ heißt: die Quelle beschreibt es konkret. „Vermutung“ heißt: Behauptung ohne prüfbare Grundlage.</p></div>
+<div class="ri-rahmen"><table data-source="tre" data-row-key="nr"><thead><tr><th data-field="nr">Nr.</th><th class="l" data-field="thema">Trend</th><th class="l" data-field="netz">Plattform</th><th class="l" data-field="belegt">Sicherheit</th><th class="l" data-field="relevanz">Für uns</th><th class="l" data-field="quelle">Quelle</th></tr></thead><tbody data-draw="tt"></tbody></table></div></section>
+<section class="ri-block" id="luecken"><h2>Was Metricool nicht liefert</h2>
+<p>TikTok: Reichweite, Sehdauer, Abschlussquote, Saves und Traffic-Quellen kommen leer an. YouTube-Daten hinken etwa zwei Tage hinterher. Facebook-Reels gibt es erst ab dem 29. November. Genaue Haltekurven Sekunde für Sekunde liefert Metricool für keine Plattform.</p></section>
+</div>
+<script>
+const NZ={IG:'Instagram',TK:'TikTok',YT:'YouTube',FB:'Facebook'},SP={de:'Deutsch',en:'Englisch',es:'Spanisch',pt:'Portugiesisch',fr:'Französisch'};
+dash.calc('kopf',{title:'Überblick',description:'Summen aus dem Tagesabzug',inputs:['intel'],fn:(intel)=>[{stand:intel.stand,views:Object.values(intel.kopf).reduce((a,x)=>a+x.views,0),videos:intel.videos,messpunkte:intel.messpunkte,quote:intel.basis_hitquote}]});
+dash.calc('formate',{title:'Formate',description:'Anteile, Trefferquote und Zuschauerbindung je Format',inputs:['intel'],fn:(intel)=>intel.formate.map(d=>({format:d.k,posts:d.anteil_posts,views:d.anteil_views,treffer:d.hitquote,n:d.n,weg:d.skip,sehzeit:d.watch,shares:d.shares1000}))});
+dash.calc('top2',{title:'Die zwei stärksten Formate',description:'Nach Anteil an allen Aufrufen',inputs:['intel'],fn:(intel)=>{const s=[...intel.formate].sort((a,b)=>b.anteil_views-a.anteil_views).slice(0,2);return[{namen:s.map(d=>'„'+d.k+'“').join(' und '),posts:Math.round(s.reduce((a,d)=>a+d.anteil_posts,0)),views:Math.round(s.reduce((a,d)=>a+d.anteil_views,0))}];}});
+dash.calc('jung',{title:'Junge Ausbrecher',description:'Videos unter 48 Stunden gegen gleich alte',inputs:['intel'],fn:(intel)=>{const sp={de:'Deutsch',en:'Englisch',es:'Spanisch',pt:'Portugiesisch',fr:'Französisch'};return intel.jung_stark.filter(d=>d.x_normal>=2).map((d,i)=>({nr:i+1,kanal:sp[d.s]+' · '+d.n,video:d.x,alter:d.alter,aufrufe:d.v,faktor:d.x_normal}));}});
+dash.calc('kanaele',{title:'Kanäle',description:'Aufrufe, Normalwert und Follower je Kanal',inputs:['intel'],fn:(intel)=>{const nz={IG:'Instagram',TK:'TikTok',YT:'YouTube',FB:'Facebook'},sp={de:'Deutsch',en:'Englisch',es:'Spanisch',pt:'Portugiesisch',fr:'Französisch'};return Object.entries(intel.kopf).map(([k,x])=>{const[l,n]=k.split('/'),f=intel.follower[k];return{kanal:sp[l]+' · '+nz[n],aufrufe:x.views,videos:x.n,normal:x.median==null?null:Math.round(x.median),follower:f?f.jetzt:null,plus7:f&&f.vor7!=null?f.jetzt-f.vor7:null};}).sort((a,b)=>b.aufrufe-a.aufrufe);}});
+dash.calc('hyp',{title:'Hypothesen',description:'Annahmen mit aktuellem Prüfergebnis',inputs:['intel'],fn:(intel)=>intel.hypothesen.map(h=>({nr:h.nr,annahme:h.annahme,status:h.status,beleg:h.beleg}))});
+dash.calc('empf',{title:'Empfehlungen',description:'Empfehlungen mit Prognose und Ergebnis',inputs:['intel'],fn:(intel)=>intel.empfehlungen.map(h=>({nr:h.nr,text:h.text,grund:h.grund,prognose:h.prognose,status:h.ergebnis?h.status+' ('+h.ergebnis+')':h.status}))});
+dash.calc('tre',{title:'Trends',description:'Fundstücke mit Quelle',inputs:['intel'],fn:(intel)=>intel.trends.map(h=>({nr:h.nr,thema:h.thema,netz:h.netz,belegt:h.belegt,relevanz:h.relevanz,quelle:h.quelle}))});
+const zf=d3.formatLocale({decimal:',',thousands:'.',grouping:[3],currency:['','']}),kurz=v=>v>=1e6?zf.format(',.2f')(v/1e6)+' Mio.':zf.format(',.0f')(v),z=v=>v==null?'—':Number.isInteger(+v)?zf.format(',.0f')(v):zf.format(',.1f')(v);
+const eins=(n,q,f,fm)=>dash.draw(n,el=>{const g=dash.data(q);el.textContent=g.status==='ok'&&g.data[0]?fm(g.data[0][f]):'—';});
+eins('top2','top2','namen',String);eins('top2p','top2','posts',z);eins('top2v','top2','views',z);
+eins('stand','kopf','stand',s=>{const m=/(\d+)-(\d+)-(\d+) (\d+:\d+)/.exec(s);return m?`${+m[3]}.${+m[2]}.${m[1]}, ${m[4]} Uhr`:s;});
+eins('k1','kopf','views',kurz);eins('k2','kopf','videos',z);eins('k3','kopf','messpunkte',z);eins('k4','kopf','quote',z);
+const tab=(n,q,sp)=>dash.draw(n,el=>{const g=dash.data(q);if(g.status!=='ok'){const t=document.createElement('tr'),c=document.createElement('td');c.className='l';c.colSpan=sp.length;c.textContent=g.status==='error'?'Daten konnten nicht geladen werden.':'—';t.append(c);el.replaceChildren(t);return;}
+ el.replaceChildren(...g.data.map(r=>{const t=document.createElement('tr');sp.forEach(([f,k,fm])=>{const c=document.createElement('td');c.className=k||'';const v=r[f];if(fm==='link'&&/^https:\/\//.test(v)){const a=document.createElement('a');a.href=v;a.target='_blank';a.rel='noopener';a.textContent=new URL(v).hostname.replace('www.','');c.append(a);}else c.textContent=k&&k[0]==='l'?(v??'—'):f==='plus7'&&v>0?'+'+z(v):z(v);if(f==='status')c.classList.add(/^best/.test(v)?'ri-ja':/^wider/.test(v)?'ri-nein':'ri-offen');t.append(c);});return t;}));});
+tab('tf','formate',[['format','l'],['treffer'],['n'],['weg'],['sehzeit'],['shares']]);tab('tj','jung',[['nr'],['kanal','l'],['video','l t'],['alter'],['aufrufe'],['faktor']]);
+tab('tk','kanaele',[['kanal','l'],['aufrufe'],['videos'],['normal'],['follower'],['plus7']]);tab('th','hyp',[['nr'],['annahme','l t'],['status','l'],['beleg','l t']]);
+tab('te','empf',[['nr'],['text','l t'],['grund','l t'],['prognose','l t'],['status','l']]);tab('tt','tre',[['nr'],['thema','l t'],['netz','l'],['belegt','l'],['relevanz','l t'],['quelle','l','link']]);
+dash.draw('dia',el=>{const g=dash.data('formate');el.replaceChildren();if(g.status!=='ok'){el.textContent=g.status==='error'?'Daten konnten nicht geladen werden.':'—';return;}
+ const D=[...g.data].sort((a,b)=>b.views-a.views).slice(0,10),W=el.clientWidth||340,sch=W<520,ML=sch?8:170,ZH=sch?44:36,H=D.length*ZH+34,MR=46;
+ const leg=document.createElement('div');leg.className='ri-leg';[['Anteil Aufrufe',dash.colors[0]],['Anteil Posts','var(--cds-chart-muted)']].forEach(([t,c])=>{const s=document.createElement('span'),i=document.createElement('i');i.style.background=c;s.append(i,t);leg.append(s);});
+ const tip=document.createElement('div');tip.className='ri-tip';tip.style.display='none';const s=d3.create('svg').attr('viewBox',`0 0 ${W} ${H}`).attr('height',H).attr('role','img').attr('aria-label','Balken je Format: Anteil an Aufrufen gegen Anteil an Posts. Stärkstes Format: '+D[0].format+' mit '+z(D[0].views)+' Prozent der Aufrufe.');
+ const x=d3.scaleLinear([0,d3.max(D,d=>Math.max(d.views,d.posts))],[ML,W-MR]);const r=s.selectAll('g').data(D).join('g').attr('transform',(d,i)=>`translate(0,${i*ZH+14})`);
+ r.append('text').attr('x',sch?ML:ML-10).attr('y',sch?8:15).attr('text-anchor',sch?'start':'end').text(d=>d.format);const o=sch?13:3;
+ r.append('rect').attr('x',ML).attr('y',o).attr('height',11).attr('rx',3).attr('width',d=>Math.max(2,x(d.views)-ML)).style('fill',dash.colors[0]);
+ r.append('rect').attr('x',ML).attr('y',o+13).attr('height',6).attr('rx',3).attr('width',d=>Math.max(2,x(d.posts)-ML)).style('fill','var(--cds-chart-muted)');
+ r.append('text').attr('x',d=>x(Math.max(d.views,0))+6).attr('y',o+10).text(d=>z(d.views)+' %');
+ r.append('rect').attr('x',0).attr('y',-6).attr('width',W).attr('height',ZH).style('fill','transparent').on('pointerenter pointermove',(e,d)=>{const b=el.getBoundingClientRect();tip.textContent=`${d.format}: ${z(d.views)} % der Aufrufe aus ${z(d.posts)} % der Posts, ${z(d.treffer)} % Treffer (${d.n} Posts)`;tip.style.display='block';tip.style.left=Math.max(0,Math.min(e.clientX-b.left+12,W-235))+'px';tip.style.top=(e.clientY-b.top+14)+'px';}).on('pointerleave',()=>tip.style.display='none');
+ el.append(leg,s.node(),tip);});
+</script>
