@@ -1460,3 +1460,5 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 - 26.12. 06:45 Kommentarrunde ES 1; danach war der Browser wieder weg (Desktop-App getrennt).
 - 26.12. 06:55–07:20 EINGEPLANT (geprüft): 07.02. runde mx3 (statt Schlüssel ohne Ton; Lösung 4 / 12 / 29) · 10.02. zwei k5 EN/ES/PT (DE/FR 12.03.) · 16.02. zwei k4 DE/EN/ES/PT (FR 21.02.) · 29.03. wandel4 ei · 10.04. lebt3 kater4 · 18.04. lebt3 falter1. Februar damit bis auf einzelne FR-Plätze voll.
 - MERKE logc.py: mehrere Sprachen EINES Clips hintereinander OHNE „/“; „/“ trennt nur Clips. Fehler von 06:51–07:16 nachgetragen.
+- 26.12. 07:35 lebt3 STAFFEL 3 im Rendern (11 Figuren, Schatten der Katzen näher am Kopf). LÖSUNGEN: monster2 B3 · monster5 C2 · monster7 A4 · monster9 D4 · kater5 D5 · kater8 B1 · pilz1 A5 · pilz5 B4 · falter6 A2 · planet0 D2 · planet8 C4. Eingeplant außerdem: zwei k6 18.03. · lebt3 monster6 04.05.
+- 26.12. 07:25–07:50 EINGEPLANT (geprüft, 5 Sprachen): zwei k7 24.03. · pruef4 o 27.03. · wandel4 herz 09.05. (Muttertag) · lebt3 monster2 14.05. Kommentarrunde: ES 1, KZ nichts Neues; RT/PT/FR offen, Browserverbindung bricht immer wieder ab.
