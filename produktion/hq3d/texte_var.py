@@ -174,3 +174,8 @@ es=('5 pruebas para tu cerebro 🧠 ¿Las superas todas?','Cinco pruebas sin pau
 pt=('5 testes para o teu cérebro 🧠 Passas em todos?','Cinco testes sem pausa 🧠 Teste 1: segura o botão de comentários e escolhe um emoji! Em quantos passas? De 0 a 5 👇','Que emoji escolheste? E o teu resultado: de 0 a 5? 🧠',['treinomental','charada']),
 fr=('5 tests pour ton cerveau 🧠 Tu les réussis tous ?','Cinq tests sans pause 🧠 Test 1 : appuie longtemps sur le bouton commentaire et choisis un emoji ! Tu en réussis combien ? De 0 à 5 👇','Quel emoji as-tu choisi ? Et ton score : de 0 à 5 ? 🧠',['testdattention','énigme']))
 XV['pruef3']=_P
+
+from texte_wandel3 import W3 as _W
+for _k,_v in _W.items(): XV['wandel3_'+_k]=_v
+from texte_pick3w import P3 as _P3
+for _k,_v in _P3.items(): XV['pick3w_'+_k]=_v
