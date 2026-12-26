@@ -1,0 +1,1 @@
+import {start,open} from '../srv.mjs';const [s,p]=await start();const [b,g]=await open(`http://localhost:${p}/show/test.html?kl=${process.argv[2]}`);for(let i=0;i<4;i++){const t=Date.now();await g.evaluate(i=>jpg(i),1+i);console.log(Date.now()-t);}console.log(await g.evaluate(()=>{let n=0;const a=performance.now();return a|0;}));await b.close();s.close();

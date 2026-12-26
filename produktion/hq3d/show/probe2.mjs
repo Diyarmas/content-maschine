@@ -1,0 +1,1 @@
+import fs from 'fs';import {start,open} from '../srv.mjs';const [s,p]=await start();const [b,g]=await open(`http://localhost:${p}/show/probe2.html`);for(let i=0;i<3;i++)fs.writeFileSync(`/tmp/st_${i}.jpg`,Buffer.from(await g.evaluate(i=>still(i),i),'base64'));await b.close();s.close();

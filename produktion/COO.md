@@ -1527,3 +1527,9 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
 - al_audio.py + pick_audio.py: gemeinsamer Takt aller Sprachen (laengste Sprache zaehlt), damit ein Bild fuer alle passt. Stimmen unveraendert, nur Pausen.
 - r2.mjs schreibt erst .halb.mp4 und benennt nach vollstaendigem Lauf um (abgebrochene Rubik-Dateien wurden so entdeckt und geloescht, nichts davon war hochgeladen).
 - Eingeplant: 10.03. wandel5 ballr (A/B Reigen) · 14.09. pick3w mtier · 17.10. wandel4 spuk. Stimme getauscht: robo_feld 06.04., schnitt_igel 07.04. (ohne Stimme noch 768).
+
+## 26.12.2026 abends – Brandts Rätselshow (lange Videos, 16:9, nur Knobelzeit, 1x pro Woche) + schnellere Renderwege
+- **Show-Baukasten** `hq3d/show/`: brandt.js (3D-Figur), studio.js, ente.js, atlas.html/mjs (einmal alle Kopf-/Körperbilder als Sprites, ~150 s), show.js (Bühne, Kamera, Lippen, HUD), folge1.html + f1_audio.py (Zeitplan+Ton), rend.mjs/f1render.sh (Teile à 1000 Bilder, NUR 1 Prozess wegen Speicher). Neue Folge = neue Texte, neue Runden-Funktionen, Rest bleibt.
+- Folge 1 Lösungen: schlafender Kater · 7 rote · gelber Donut→orange · 1 Geburtstag · Kater Reihe 2/Platz 6 lebt · Monster · Eimer runter · Tür 2 · Kugeln 3/1 · Uhus gelb→orange, blau→lila · gelbe Ente · 9 / rote Schnecke / lila Katze.
+- **Shorts**: r3.mjs rendert das Bild einmal, Texte je Sprache als Ebene. laenge.py prüft vor jedem Upload Bild- gegen Tonlänge.
+- YouTube-Test EN: ab 27.12. 14 Tage nur 1 Short/Tag auf YouTube (27.–30.12. eingestellt, danach weiter umstellen!), ES/PT unverändert als Vergleich.

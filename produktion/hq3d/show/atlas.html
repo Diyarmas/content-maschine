@@ -1,0 +1,29 @@
+<!doctype html><meta charset=utf-8><script type=importmap>{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script>
+<script type=module>
+// Atlas: Studio-Platte + Herr Brandt als 3D-Einzelbilder (Kopf- und Koerper-Sprites), danach reine 2D-Montage
+import * as T from 'three';import {makeBrandt} from '/show/brandt.js';import {makeStudio} from '/show/studio.js';import {makeEnte} from '/show/ente.js';
+const S=makeStudio({alpha:1,front:1}),B=makeBrandt();B.root.position.set(-3.55,.42,.1);B.root.rotation.y=.2;B.root.scale.setScalar(.92);S.s.add(B.root);const VW=2880,VH=1620;
+S.cam.position.set(-.12,.42,13.2);S.cam.rotation.set(0,0,0);S.cam.aspect=16/9;S.cam.updateProjectionMatrix();S.cam.updateMatrixWorld(true);S.lw.position.y=1.0;S.pult.traverse(o=>o.renderOrder=-5);S.deko[1].position.set(6.75,3.3,-1.6);S.deko[1].scale.setScalar(.85);S.deko[2].position.set(-1.05,3.45,-4.6);S.s.updateMatrixWorld(true);
+const eG=makeEnte('#ffc91f'),eB=makeEnte('#2f8dff');for(const e of[eG,eB]){e.position.set(-5.02,-.575,1.5);e.scale.setScalar(.52);e.rotation.y=.45;S.s.add(e);}eB.visible=false;
+const leer=new T.MeshBasicMaterial({colorWrite:false,depthWrite:false}),deck=new T.MeshBasicMaterial({colorWrite:false,depthWrite:true});
+const tausch=(o,m)=>{const l=[];o.traverse(q=>{if(q.isMesh){l.push([q,q.material]);q.material=m;}});return ()=>l.forEach(([q,a])=>q.material=a);};
+const px=v=>{const p=v.clone().project(S.cam);return [(p.x+1)/2*VW,(1-p.y)/2*VH];};
+const shot=(R,typ)=>{S.r.setSize(R[2],R[3],false);S.cam.setViewOffset(VW,VH,R[0],R[1],R[2],R[3]);S.r.render(S.s,S.cam);return S.r.domElement.toDataURL(typ||'image/png',.95).split(',')[1];};
+S.lw.updateWorldMatrix(true,true);const a=px(new T.Vector3(-S.LB/2,S.LH/2,.03).applyMatrix4(S.lw.matrixWorld)),b=px(new T.Vector3(S.LB/2,-S.LH/2,.03).applyMatrix4(S.lw.matrixWorld));
+const RK=[440,250,640,560],RB=[150,560,1160,560],RE=[130,860,240,290];const kopfPos=px(new T.Vector3(0,.75,0).applyMatrix4(B.root.matrixWorld));B.root.updateWorldMatrix(true,true);
+const mix=(a,b,u)=>a.map((x,i)=>x+(b[i]-x)*u),ss=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);};
+const RU={r:{z:[1.0,-1.0,1.25],d:0,k:.5},l:{z:[-.75,-1.0,1.25],d:0,k:.5}};
+const GE={ruhe:{r:RU.r,l:RU.l,gr:'ruhe',gl:'ruhe'},
+ zeig:{r:{z:[2.0,.42,1.15],d:0,k:0},l:{z:[-.75,-1.0,1.25],d:0,k:.5},gr:'zeig',gl:'ruhe'},
+ wand:{r:{z:[2.05,.1,1.0],d:.6,k:-.2},l:RU.l,gr:'offen',gl:'ruhe'},
+ arme:{r:{z:[1.95,-.25,1.1],d:.5,k:-.25},l:{z:[-1.95,-.25,1.1],d:-.5,k:-.25},gr:'offen',gl:'offen'}};
+const koerper=(g,u,sw)=>{const Z=GE[g],w=ss(u);const m=(a,b)=>({z:mix(a.z,b.z,w),d:a.d+(b.d-a.d)*w,k:a.k+(b.k-a.k)*w});const r=m(RU.r,Z.r),l=m(RU.l,Z.l);if(g!=='ruhe'){r.z[1]+=.07*sw;r.z[0]+=.03*sw;if(Z.gl!=='ruhe')l.z[1]+=.07*sw;}else{r.z[0]+=.02*sw;}
+ B.pose({talk:0,r:{...r,g:w>.45?Z.gr:'ruhe'},l:{...l,g:w>.45?Z.gl:'ruhe'}});B.kopf.rotation.set(0,0,0);};
+const zeigeNur=()=>{S.s.background=null;S.s.children.forEach(o=>{if(!(o===B.root||o===S.pult||o.isLight||o.type==='Object3D'))o.visible=false;});};
+window.A={wand:[a[0],a[1],b[0]-a[0],b[1]-a[1]],RK,RB,RE,VW,VH,kopfPos};
+window.platte=()=>{koerper('ruhe',0,0);const z=tausch(B.root,leer);const i=shot([0,0,VW,VH],'image/jpeg');eG.visible=false;eB.visible=true;const e=shot(RE);eB.visible=false;const o=shot(RE);z();return [i,e,o];};
+let dz=null;window.los=()=>{zeigeNur();dz=tausch(S.pult,deck);};
+window.koerper=(g,u,sw)=>{koerper(g,u,sw);const z=tausch(B.kopf,leer);const i=shot(RB);z();return i;};
+window.kopf=(turn,talk,blink,br)=>{B.pose({talk,blink,freude:.8,braue:br,k:[0,turn,0],blick:[turn*.9,.02]});const l=[];B.root.children.forEach(c=>{if(c!==B.kopf){l.push([c,c.visible]);c.visible=false;}});S.pult.visible=false;const i=shot(RK);l.forEach(([c,v])=>c.visible=v);S.pult.visible=true;return i;};
+window.ready=1;
+</script>

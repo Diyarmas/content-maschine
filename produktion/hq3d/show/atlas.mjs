@@ -1,0 +1,9 @@
+// node show/atlas.mjs [probe]  -> /home/claude/hq/w/show/*.png + atlas.json
+import fs from 'fs';import {start,open} from '../srv.mjs';const D='/home/claude/hq/w/show/';fs.mkdirSync(D,{recursive:true});const pr=process.argv[2]==='probe';const [s,p]=await start();const [b,g]=await open(`http://localhost:${p}/show/atlas.html`);
+const w=(n,x)=>fs.writeFileSync(D+n,Buffer.from(x,'base64'));const A=await g.evaluate(()=>A);const [i,e,o]=await g.evaluate(()=>platte());w('platte.jpg',i);w('ente_b.png',e);w('ente_0.png',o);await g.evaluate(()=>los());
+const TU=[-.36,-.24,-.12,0,.12,.24,.36],TA=[0,.35,.65,1];const GE=['zeig','wand','arme'];
+if(pr){w('p_k1.png',await g.evaluate(()=>koerper('ruhe',0,0)));w('p_k2.png',await g.evaluate(()=>koerper('wand',1,0)));w('p_k3.png',await g.evaluate(()=>koerper('zeig',1,0)));w('p_k4.png',await g.evaluate(()=>koerper('arme',1,0)));w('p_k5.png',await g.evaluate(()=>koerper('arme',.55,0)));w('p_h1.png',await g.evaluate(()=>kopf(-.12,0,0,.35)));w('p_h2.png',await g.evaluate(()=>kopf(.36,.65,0,1)));w('p_h3.png',await g.evaluate(()=>kopf(-.36,1,.5,.35)));}
+else{let n=0;const T0=Date.now();const J=[];for(let k=0;k<5;k++)J.push([`k_ruhe_s${k}`,'koerper',['ruhe',0,k/2-1]]);for(const G of GE){for(let k=1;k<=8;k++)J.push([`k_${G}_t${k}`,'koerper',[G,k/9,0]]);for(let k=0;k<5;k++)J.push([`k_${G}_s${k}`,'koerper',[G,1,k/2-1]]);}
+ TU.forEach((t,a)=>TA.forEach((m,c)=>{J.push([`h_${a}_${c}_0`,'kopf',[t,m,0,.35]],[`h_${a}_${c}_1`,'kopf',[t,m,.5,.35]],[`h_${a}_${c}_2`,'kopf',[t,m,1,.35]],[`h_${a}_${c}_3`,'kopf',[t,m,0,1.15]]);}));
+ for(const [f,fn,a] of J){if(fs.existsSync(D+f+'.png'))continue;w(f+'.png',await g.evaluate(([fn,a])=>window[fn](...a),[fn,a]));if(++n%20===0)console.log(n,J.length,((Date.now()-T0)/1000)|0);}}
+fs.writeFileSync(D+'atlas.json',JSON.stringify(A));console.log(JSON.stringify(A));await b.close();s.close();

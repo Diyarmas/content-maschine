@@ -1,0 +1,10 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0;background:#000}</style><script type=importmap>{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script>
+<script type=module>
+import * as T from 'three';import {makeBrandt} from '/show/brandt.js';import {makeStudio,kamera} from '/show/studio.js';
+await document.fonts.load('700 80px Fredoka');const S=makeStudio(),B=makeBrandt();B.root.position.set(-3.55,.42,.1);B.root.rotation.y=.2;B.root.scale.setScalar(.92);S.s.add(B.root);document.body.append(S.r.domElement);
+const im=async n=>{const i=new Image();i.src=n;await i.decode();return i;};const q=S.cv.getContext('2d');const G=q.createLinearGradient(0,0,0,1080);G.addColorStop(0,'#5b3fd6');G.addColorStop(1,'#2a1c86');q.fillStyle=G;q.fillRect(0,0,1920,1080);
+const IT=await Promise.all([...Array(10).keys()].map(i=>im(`/nachbau/p3/donut/i${i}.png`)));for(let r=0;r<3;r++)for(let c=0;c<7;c++){const z=225,i=IT[(r*7+c*3+r)%10];q.shadowColor='rgba(0,0,0,.4)';q.shadowBlur=24;q.shadowOffsetY=14;const h=z*i.height/i.width;q.drawImage(i,150+c*243-10,300+r*240-20,z,h);}q.shadowColor='transparent';
+q.font='700 120px Fredoka';q.textAlign='center';q.lineJoin='round';q.strokeStyle='#151a3d';q.lineWidth=28;q.strokeText('WAS VERÄNDERT SICH?',960,185);q.fillStyle='#ffd23f';q.fillText('WAS VERÄNDERT SICH?',960,185);S.tex.needsUpdate=true;
+const PS=[[0,{talk:.55,braue:.6,k:[-.03,.28,.05],blick:[.35,.05],r:{z:[2.0,.1,1.1],g:'offen',d:.6,k:-.2},l:{z:[-.75,-1.0,1.25],g:'ruhe',k:.5}}],[1,{talk:.2,skep:1,k:[.04,-.1,-.07],blick:[.1,0],r:{z:[.95,.3,1.3],g:'zeig'},l:{z:[-.75,-1.0,1.25],g:'ruhe',k:.5}}],[2,{}]];
+window.still=i=>{const [k,p]=PS[i];B.pose(p);kamera(S.cam,k,k,0);S.r.render(S.s,S.cam);return S.r.domElement.toDataURL('image/jpeg',.92).split(',')[1];};window.ready=1;
+</script>

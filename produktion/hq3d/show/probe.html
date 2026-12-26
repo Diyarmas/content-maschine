@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0;background:#000}</style><script type=importmap>{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script>
+<script type=module>
+import * as T from 'three';import {makeBrandt} from '/show/brandt.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const W=1600,H=900,r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(W,H);r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.05;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;document.body.append(r.domElement);
+const s=new T.Scene();s.background=new T.Color('#1b2350');s.environment=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;s.environmentIntensity=.38;
+const k=new T.SpotLight('#fff0dc',105,30,.6,.7,1.7);k.position.set(-4,6,8);k.castShadow=true;k.shadow.mapSize.set(2048,2048);k.shadow.bias=-.0005;k.shadow.radius=6;s.add(k,k.target);const m=new T.SpotLight('#7fb0ff',140,30,.8,.8,1.6);m.position.set(5,5,-5);s.add(m,m.target);const f=new T.PointLight('#ffcf9a',14,20);f.position.set(4,1,6);s.add(f);
+const c=new T.PerspectiveCamera(30,W/H,.1,60);
+const B=makeBrandt();s.add(B.root);
+const PS=[{k:[0,0,0]},{talk:.8,braue:.8,k:[-.05,.35,.08],blick:[.5,.1],r:{z:[2.1,.2,1.2],g:'offen',d:.6,k:-.2}},{talk:.35,skep:1,k:[.05,-.25,-.1],blick:[-.2,0],r:{z:[.95,.35,1.3],g:'zeig',d:0,k:0}},{freude:1,braue:.5,talk:1,k:[-.08,0,0],l:{z:[-1.6,.6,.9],g:'daumen',d:0,k:0},r:{z:[1.6,.6,.9],g:'daumen',d:0,k:0}}];
+window.still=i=>{B.pose(PS[i]);if(i===4){}c.position.set(0,.8,9.6);c.lookAt(0,.45,0);r.render(s,c);return r.domElement.toDataURL('image/jpeg',.9).split(',')[1];};window.nah=()=>{B.pose(PS[0]);c.position.set(1.6,1.9,5);c.lookAt(0,1.5,0);r.render(s,c);return r.domElement.toDataURL('image/jpeg',.9).split(',')[1];};
+window.ready=1;
+</script>
