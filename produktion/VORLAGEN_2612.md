@@ -47,3 +47,7 @@ Original: https://www.instagram.com/henrique.viral/reel/DhYGGAFMTix/
 38 | Welcher Ladebalken wird nie voll? | @note.adhd
 Original: https://www.instagram.com/note.adhd/reel/DfyIJaRgZrT/
 15,1 s, 40 weiße Balken im 4×10-Raster, versetzte Ladebewegungen und dauerhaft lesbare Koordinaten. Keine Sprache erkannt. Die Caption verrät B7; die Originalframes bestätigen es: Alle 39 anderen erreichen volle Breite, B7 erreicht nur knapp 80 % und läuft wieder auf null zurück. Original bei 5,56 s vor und 7,00 s nach dem Rücklauf geprüft. Eigene flache Grafik, hoher Kontrast, kein medizinischer Test-Titel. QA: die anderen 39 stehen alle mindestens einmal gut sichtbar auf 100 %, exakt ein Balken kehrt vorher um. Als Aufmerksamkeitsrätsel formulieren, nicht als Diagnose.
+
+## 26.12. 23:31 Vorlage „Pausiere bei 7.80“ (Bausteinbecher, @littlebrickthings DfHn4GnjlKG) – von Diyar über Instinct
+Eigenes Modell: Bausteinrakete mit Startturm (Blender/Cycles, produktion/blender/rakete.py + rakete_ton.py + rakete_bau.py, Kette b16/rakete.sh). 8,40 s, 252 Bilder, ohne Sprache.
+Zähler 0,00–4,97 sichtbar, ab 5,00 ?,??, 7,80 erscheint in Bild 234, danach 7,83 … 8,37. Kein Freeze, keine Auflösungstafel. NICHT einplanen: erst Vorschau an Diyar.
