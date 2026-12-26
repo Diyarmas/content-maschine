@@ -52,7 +52,10 @@ for i in range(7): pop(r['sol']+.25+i*.16,440*1.0595**(i*2),.16)
 r=runde(3,15);tick(r['go'],r['end']);t=r['end'];loesung(3,'s3',p=.6)
 r=runde(4,6,.5);tick(r['go'],r['end']);t=r['end'];loesung(4,'s4')
 r=runde(5,15);tick(r['go'],r['end']);t=r['end'];loesung(5,'s5',p=.8)
-R['z6']=t;wh(t,.3);t=v('z6',t+.15,.3)
+R['z6']=t;wh(t,.3)
+x=lev(trim(load('sh1_z6')));c=int(1.55*SR);S.append(['z6',round(t+1.7,3),round(t+.15+len(x)/SR,3)]);add(vo,x[c:],t+1.7)  # "Halbzeit!" weggeschnitten: nach Runde 5 von 12 stimmt das nicht
+for i in range(5): pop(t+.5+i*.14,523*1.0595**(i*2),.18)
+TX['z6']="Wenn du jetzt noch alle Punkte hast, bist du richtig gut.";t=t+.15+len(x)/SR+.3
 # 6 Hutspiel: Ansage, Huete drauf, tauschen
 r=runde(6,0,.35);r['hut']=r['ansage']+.35
 for i in range(8): add(fx,thud(150,.14),r['hut']+.28+i*.09,.35)

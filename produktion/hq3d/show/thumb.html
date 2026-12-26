@@ -1,0 +1,10 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0;background:#000}</style><script type=module>
+import * as H from '/show/show.js';const {g,N,Y,R,G,tx,rr,spr,schatten,lad,stern}=H;await H.stage();await document.fonts.load('700 80px Fredoka');
+const P=async(w,k)=>lad(`/nachbau/p3/${w}/${k}.png`);const [m,k,d,e,s]=await Promise.all([P('monster','i0'),P('kater','b0'),P('donut','i3'),P('eule','i1'),P('schnecke','i1')]);
+const REG=[[-1,9,'zeig',.12,1]];window.bild=v=>{g.setTransform(1,0,0,1,0,0);const q=g.createRadialGradient(1300,480,60,1100,520,1250);q.addColorStop(0,'#7a4bff');q.addColorStop(.55,'#3b22b0');q.addColorStop(1,'#140a52');g.fillStyle=q;g.fillRect(0,0,1920,1080);g.save();g.translate(1300,470);for(let i=0;i<18;i++){g.rotate(Math.PI/9);g.fillStyle='rgba(255,255,255,.05)';g.beginPath();g.moveTo(0,0);g.lineTo(1700,-130);g.lineTo(1700,130);g.closePath();g.fill();}g.restore();
+ g.save();g.translate(-265,1330);g.scale(1.32,1.32);g.translate(-130,-1046);g.shadowColor='rgba(255,210,63,.55)';g.shadowBlur=60;H.brandt(.62,Array(60).fill(.6),REG);g.restore();
+ g.save();g.translate(1335,265);g.rotate(-.035);tx('12 RÄTSEL',0,0,218,Y,58);g.restore();
+ g.save();g.translate(1345,468);g.rotate(-.035);rr(-470,-84,940,168,40,R,'#fff',12);tx(v?'NUR MIT ADLERAUGEN':'WIE WEIT KOMMST DU?',0,5,v?76:80,'#fff',18);g.restore();
+ [[k,1130,'1'],[d,1420,'2'],[m,1710,'3']].forEach(([im,x,n],i)=>{const y=770+(i%2)*24;g.save();g.translate(x,y);g.rotate((i-1)*.07);rr(-128,-128,256,256,44,['#ff9f3f','#33a6ff','#2fc46b'][i],'#fff',11);spr(im,0,2,238);g.restore();});
+ return document.querySelector('canvas').toDataURL('image/jpeg',.93).split(',')[1];};window.ready=1;
+</script>
