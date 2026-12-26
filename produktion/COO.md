@@ -1520,4 +1520,10 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
 - A/B-TEST „Was verändert sich“ (nachbau/wandel5.html): A = wandel4 (30 Figuren, 2 Runden, ~49 s) · k = KURZ (12 große, 1 Runde, ~30 s) · r = REIGEN (2 gegenläufige Drehteller, 20 Figuren, Uhr in der Mitte, 2 Runden). 8 k + 8 r angelegt, Texte texte_wandel5.py, kette13.sh.
 - MISCHWELTEN (nachbau/mix_welten.py): mtier, mlecker, mschatz, mspiel, mgarten für pick3w + wandel4. pruef4 aa–az angelegt (pruef4_gen2.py), kette6 rendert r–az. „3 Runden“ pausiert.
 - Eingeplant: wandel4 schnecke 15.08. · lebt3 eule9 25.11. · schnecke8 30.11. · spuk3 29.10. abends · summe 03.01. (extra). springer_1 (29.12.) in 5 Sprachen auf neues Holzbrett getauscht.
-- Kommentare 16:45–17:00: KZ 15, RT 3.
+- Eingeplant: saege 04.01. (extra).
+- Kommentare 16:45–17:05: KZ 15, RT 3, FR 2 (1. FR-Buchhinweis), ES 1, PT 0 neu = 21. Neue IDs springer_1 im ledger.
+### 26.12. 17:05–18:10 – Render-Beschleunigung
+- NEU `hq3d/r3.mjs`: ein Clip wird nur noch EINMAL gerendert, Texte + Marke kommen je Sprache als durchsichtige Ebene dazu (nb.js `?ebene=basis|text`). Vorher ~25–30 min je Clip (5 Sprachen), jetzt ~6 min. Bild verglichen: gleich. Aufruf ueber b16/alle5.sh (wandel4, wandel5, pick3w, lebt3) und vor28.sh (springer, blase, balken, gemaelde, spirale). Immer nur EIN r3 gleichzeitig (flock /tmp/r3.lock, sonst Speicher voll).
+- al_audio.py + pick_audio.py: gemeinsamer Takt aller Sprachen (laengste Sprache zaehlt), damit ein Bild fuer alle passt. Stimmen unveraendert, nur Pausen.
+- r2.mjs schreibt erst .halb.mp4 und benennt nach vollstaendigem Lauf um (abgebrochene Rubik-Dateien wurden so entdeckt und geloescht, nichts davon war hochgeladen).
+- Eingeplant: 10.03. wandel5 ballr (A/B Reigen) · 14.09. pick3w mtier · 17.10. wandel4 spuk. Stimme getauscht: robo_feld 06.04., schnitt_igel 07.04. (ohne Stimme noch 768).

@@ -43,6 +43,37 @@ def springer(l):
             for k in range(8):
                 x=tt(.035);wadd(fx,np.sin(6.283*(700+37*(z['o']%9))*x)*np.exp(-120*x),((k*30+z['o']+13)%240)/30,.06,D)
         finish(f'springer_{v}_{l}',vo,fx,D)
+def rubik(l):
+    R=json.load(open(H0+'/rubik_zuege.json'));vs=[st(l,f'w28_{i}') for i in range(11)];t=.1;S=[]
+    for x in vs: S.append(round(t,3));t+=len(x)/SR+.28
+    D=t+1.3;E=S[1:]+[D];zu=[]
+    def reihe(ms,a,b):
+        for k,m in enumerate(ms): zu.append([*m,round(a+(b-a)*k/len(ms),4),round((b-a)/len(ms)*.94,4)])
+    d=lambda i:E[i]-S[i];q=R['ph']
+    m1=S[1]+.40*d(1);reihe(R['anlauf'],S[0]+.5,m1-.35);reihe(R['kaputt'],m1+.25,E[1]-.5)
+    reihe(q[0],S[5]+.3,E[5]-.35);reihe(q[1],S[6]+.15,E[6]-.35);fl=E[7]-1.15;reihe(q[2],S[7]+.1,fl-.15)
+    k5=S[8]+.42*d(8);reihe(q[3],S[8]+.2,k5-.1);reihe(q[4]+q[5],k5+.15,E[8]-.25);reihe(q[6],S[9]+.15,E[9]-.45)
+    v=np.zeros(int(D*SR));fx=v.copy()
+    for x,a in zip(vs,S): add(v,x,a)
+    for z in zu:
+        n=int(min(.05,max(.02,z[4]))*SR);x=np.arange(n)/SR;c=(rg.standard_normal(n)*np.exp(-150*x)*.7+np.sin(6.283*(900+rg.random()*500)*x)*np.exp(-110*x));add(fx,c,z[3]+z[4]*.75,.16 if z[4]>.12 else .09)
+    B=.5;ch=[(196,247,294),(165,196,247),(131,165,196),(147,185,220)]
+    for i in range(int(D/B)): c=ch[(i//8)%4];add(fx,pluck(c[0]/2,.5),i*B,.22);add(fx,pluck(c[i%3]*2,.3),i*B+B/2,.07)
+    for k,a in enumerate((m1-.3,E[5]-.3,E[6]-.3,fl-.1,k5-.05,E[8]-.2)): add(fx,bell(784+k*98,.7),a,.13)
+    add(fx,whoosh(.6,600),S[3]-.1,.2);add(fx,whoosh(.7,500),fl,.25)
+    for j,f0 in enumerate((784,988,1175,1568)): add(fx,bell(f0,1.),E[9]-.4+j*.07,.16)
+    json.dump(dict(S=S,E=E,D=D,zu=zu,m1=m1,fl=fl,k5=k5,ab=E[9]-.45),open(W+f'rubik_{l}.json','w'));finish('rubik_'+l,v,fx,D);print(l,round(D,1),len(zu))
+def winkel(l):
+    vs=[st(l,f'w29_{i}') for i in range(9)];t=.1;S=[]
+    for x in vs: S.append(round(t,3));t+=len(x)/SR+.22
+    D=t+1.0;E=S[1:]+[D];v=np.zeros(int(D*SR));fx=v.copy()
+    for x,a in zip(vs,S): add(v,x,a)
+    B=.5;ch=[(174.6,220,261.6),(130.8,196,261.6),(146.8,220,293.7),(116.5,174.6,233)]
+    for i in range(int(D/B)): c=ch[(i//8)%4];add(fx,pluck(c[0]/2,.55),i*B,.2);add(fx,pluck(c[(i*2)%3]*2,.3),i*B+B/2,.07)
+    for a in S[1:]: add(fx,whoosh(.45,650),a-.22,.13)
+    d=lambda i:E[i]-S[i];auf=S[3]+.45*d(3);p1=S[7]+.12*d(7);p2=S[7]+.60*d(7)
+    for a,q in ((S[1]+.6*d(1),988),(auf+.75,784),(S[4]+.62*d(4),1175),(p1,784),(p2,1175),(p2+.1,1568)): add(fx,bell(q,.7),a,.15)
+    json.dump(dict(S=S,E=E,D=D,auf=auf,p1=p1,p2=p2),open(W+f'winkel_{l}.json','w'));finish('winkel_'+l,v,fx,D);print(l,round(D,1))
 def mat(m,k=0):
     if m=='H': x=tt(.22);return 1.1*(np.sin(6.283*430*x)*np.exp(-38*x)+.8*np.sin(6.283*1010*x)*np.exp(-60*x)+.5*np.sin(6.283*1730*x)*np.exp(-90*x)+.35*rg.standard_normal(len(x))*np.exp(-220*x))
     if m=='M': x=tt(1.0);return .55*sum(a*np.sin(6.283*f*x)*np.exp(-d*x) for f,a,d in((1480,1,4.2),(2390,.8,5),(3870,.6,7),(5300,.35,10)))+.2*np.exp(-300*x)*rg.standard_normal(len(x))
