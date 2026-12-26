@@ -1492,3 +1492,8 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
   Lösungen wandel4: eule R3/4 gelb→orange, R5/3 türkis Brille→blau · schnecke R4/2 gelb→orange, R2/4 türkis→blau · schnee R4/4 orange→rötlich, R2/3 türkis→blau · spuk R3/3 orange→rötlich, R5/4 türkis→blau.
   lebt3: eule0 C3, eule2 A4, eule9 D1, schnecke1 B2, schnecke3 D5, schnecke8 A1, schnee0 B4, schnee1 D3, schnee7 C5, spuk3 A2, spuk1 C4, spuk8 B1.
 - KOMMENTARE 13:10–13:57: KZ 20, RT 14, PT 1, FR 1 beantwortet; ES keine neuen.
+
+## 26.12. 14:00–14:45
+- EINGEPLANT (5 Sprachen, Mittagsreihe, Stimme, Standbilder + Ton geprüft): 10.07. runde an3 (2/7/9), 14.07. wandel4 robo, 16.07. runde go3 (7/10/12), 21.07. wandel4 kaktus, 22.07. runde st2 (4/3/6), 27.07. runde mx6 (13 / 1 Geschenk / Becher 2), 29.07. wandel4 donut.
+- KOMMENTARE 14:00–14:10: KZ 11 beantwortet (u. a. @DiNiceoak nachgeholt).
+- Nächste freie Mittagsplätze: 24.07., 26.07., 30.07., 31.07., 01.08., 04.–07.08., 09.08., 11./12.08., 14.–17.08., 20.–23.08., danach jeden Tag mehrere.
