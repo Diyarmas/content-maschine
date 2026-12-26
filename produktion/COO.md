@@ -1497,3 +1497,12 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
 - EINGEPLANT (5 Sprachen, Mittagsreihe, Stimme, Standbilder + Ton geprüft): 10.07. runde an3 (2/7/9), 14.07. wandel4 robo, 16.07. runde go3 (7/10/12), 21.07. wandel4 kaktus, 22.07. runde st2 (4/3/6), 27.07. runde mx6 (13 / 1 Geschenk / Becher 2), 29.07. wandel4 donut.
 - KOMMENTARE 14:00–14:10: KZ 11 beantwortet (u. a. @DiNiceoak nachgeholt).
 - Nächste freie Mittagsplätze: 24.07., 26.07., 30.07., 31.07., 01.08., 04.–07.08., 09.08., 11./12.08., 14.–17.08., 20.–23.08., danach jeden Tag mehrere.
+
+## 26.12.2026, 14:45–16:00
+- Nachgetragen: 01.08. runde be5, 25.08. pick3w eule, 05.11. lebt3 eule0, 10.11. lebt3 schnecke1, 03.04. pruef4 p, 31.08. pick3w schnecke, 06.08. runde mx7. Neu: 12.08. runde do4 (3+4 / 2+4 / 3+9), 17.08. runde wu4 (8/19/22), 07.08. wandel4 eule, 15.11. lebt3 eule2 (A4), 20.11. lebt3 schnecke3 (D5).
+- Diyars 11 neue Vorlagen (Nr. 28–38, `VORLAGEN_2612.md`) laufen als ZUSATZ-Posts, bestehende Termine unveraendert. Seiten `hq3d/nachbau/{jahr27,blase,balken,springer,bahn,gemaelde}.html`, Zustandslisten `n28_plan.py`, Ton `n28_audio.py`, Stimmen `v3x_0` (ca. 1.400 Zeichen).
+- Termine: 28.12. blase_1 (B5) · 29.12. springer_1 (c4, falsch bei 2,8 s und 6,8 s) · 30.12. bahn_1 (Bahn 5: Metall-Wasser-Holz) · 31.12. jahr27 (keine Loesung, 8 Farbkarten) · 01.01. balken_1 (C7) · 02.01. gemaelde_1 (B3, Gestalt mit Laterne kommt naeher).
+- Weitere fertige Varianten der Listen: blase 2 D3, 3 E6, 4 C2 · balken 2 B3, 3 D5, 4 A9 · springer 2 b2, 3 d5 · bahn 2 = Bahn 2 (H-M-W), 3 = Bahn 4 (W-M-H) · gemaelde 2 C4. Offene Clips = Auswertung nach 24 h, dann Varianten.
+- Eindeutigkeit von blase_1 und balken_1 zusaetzlich am fertigen Video nachgemessen (nur B5 bzw. nur C7).
+- Kommentare 14:45–15:25: Knobelzeit 14, Riddle Time 5, Portugiesisch 2, Spanisch 1.
+- Offen: 31, 34, 33, 28, 29.

@@ -1,0 +1,24 @@
+<!DOCTYPE html><html><body><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script><script type="module">
+// Nr. 32: 30 Springer auf eigenen 3x3-Feldern, einer macht zwei falsche Zuege (gerade/diagonal). Offen wie das Original.
+import * as T from 'three';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';import {g,U,js,layer,go,tx,rr,cl,N} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';const P=(...a)=>a['de en es pt fr'.split(' ').indexOf(l)];await document.fonts.load('700 80px Fredoka');
+const J=await js('springer_'+v),F=240,CE=190,X0=100,Y0=430,SP=56;
+const H={1:['#0d1340','#28378f','#4d5fd0','#c9d2ff',['#ffc62e','#ff4d6a']],2:['#0a2b2c','#14605a','#2f8f84','#d4f5ea',['#ff8a3c','#7a4dff']],3:['#2a0f35','#6a2a72','#96489a','#ffe0f2',['#35d6c0','#ffc62e']]}[v];
+const T1=P(['30 SPRINGER,','1 ZIEHT FALSCH!'],['30 KNIGHTS,','1 MOVES WRONG!'],['30 CABALLOS,','¡1 SE MUEVE MAL!'],['30 CAVALOS,','1 MOVE-SE MAL!'],['30 CAVALIERS,','1 SE TROMPE !']);
+// 3D-Springer als Sprite
+const r=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r.setSize(300,360);r.toneMapping=T.NeutralToneMapping;r.setClearColor(0,0);const s=new T.Scene();s.environment=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;s.environmentIntensity=.75;const sun=new T.DirectionalLight('#fff3dc',2.4);sun.position.set(-3,6,5);s.add(sun);
+const cam=new T.PerspectiveCamera(24,300/360,.1,50);cam.position.set(.3,2.5,6.1);cam.lookAt(0,.86,0);
+const sh=new T.Shape();sh.moveTo(-.40,0);sh.bezierCurveTo(-.44,.35,-.42,.62,-.20,.86);sh.bezierCurveTo(-.34,.78,-.52,.66,-.60,.62);sh.bezierCurveTo(-.74,.60,-.80,.72,-.74,.84);sh.bezierCurveTo(-.66,1.04,-.50,1.20,-.36,1.36);sh.lineTo(-.30,1.62);sh.lineTo(-.12,1.44);sh.bezierCurveTo(.26,1.38,.50,1.02,.52,.60);sh.bezierCurveTo(.53,.36,.48,.16,.42,0);sh.closePath();
+const geo=new T.ExtrudeGeometry(sh,{depth:.26,bevelEnabled:true,bevelThickness:.12,bevelSize:.09,bevelSegments:6,curveSegments:24});geo.translate(0,.3,-.13);
+const lathe=new T.LatheGeometry([[0,0],[.66,0],[.68,.08],[.62,.17],[.52,.22],[.5,.3],[.42,.34],[0,.34]].map(p=>new T.Vector2(...p)),48);
+const spr=H[4].map(c=>{const m=new T.MeshPhysicalMaterial({color:c,roughness:.3,clearcoat:.5}),d=new T.MeshStandardMaterial({color:'#1a1d40',roughness:.3});const q=new T.Group();q.add(new T.Mesh(geo,m),new T.Mesh(lathe,m));for(const z of[.27,-.27]){const a=new T.Mesh(new T.SphereGeometry(.06,16,12),d);a.position.set(-.36,1.4,z);q.add(a);}
+ for(let i=0;i<5;i++){const a=new T.Mesh(new T.SphereGeometry(.13-i*.006,16,12),m);const w=[[-.02,1.68],[.2,1.56],[.38,1.38],[.5,1.15],[.56,.9]][i];a.scale.set(1,1,1.5);a.position.set(w[0],w[1],0);q.add(a);}q.rotation.y=.42;s.add(q);r.render(s,cam);const o=layer(x=>x.drawImage(r.domElement,0,0),300,360);s.remove(q);return o;});
+const cx=c=>X0+(c%5+.5)*CE,cy=c=>Y0+((c/5|0)+.5)*CE;
+const bg=layer(x=>{const q=x.createRadialGradient(540,980,100,540,980,1150);q.addColorStop(0,H[1]);q.addColorStop(1,H[0]);x.fillStyle=q;x.fillRect(0,0,1080,1920);x.save();x.shadowColor='rgba(0,0,0,.55)';x.shadowBlur=50;x.shadowOffsetY=22;rr(x,X0-16,Y0-16,CE*5+32,CE*6+32,26,'#e9b23a','#0a0c28',5);x.restore();
+ for(let c=0;c<30;c++){const a=X0+(c%5)*CE,b=Y0+(c/5|0)*CE,d=(c%5+(c/5|0))%2;x.fillStyle=d?H[2]:H[3];x.fillRect(a,b,CE,CE);const k=x.createLinearGradient(a,b,a+CE,b+CE);k.addColorStop(0,'rgba(255,255,255,.18)');k.addColorStop(1,'rgba(0,0,30,.12)');x.fillStyle=k;x.fillRect(a,b,CE,CE);
+  for(let i=-1;i<2;i++)for(let j=-1;j<2;j++){x.fillStyle=d?'rgba(255,255,255,.75)':'rgba(30,38,110,.62)';x.beginPath();x.arc(cx(c)+i*SP,cy(c)+j*SP+8,6.5,0,7);x.fill();}}
+ for(let i=0;i<5;i++)tx(x,'abcde'[i],X0+(i+.5)*CE,Y0-50,58,'#ffd23f',10);for(let j=0;j<6;j++)tx(x,String(j+1),50,Y0+(j+.5)*CE,58,'#ffd23f',10);});
+const HOP=13,draw=t=>{const f=Math.round(t*30)%F;g.drawImage(bg,0,0);for(let c=0;c<30;c++){const z=J.z[c],a=(f-z.o+F)%F,k=a/30|0,u=cl((a-k*30)/HOP),e=u*u*(3-2*u),p=z.p[k],q=z.p[(k+1)%8],X=cx(c)+(p[0]+(q[0]-p[0])*e-1)*SP,y=cy(c)+(p[1]+(q[1]-p[1])*e-1)*SP+8,h=Math.sin(Math.PI*u)*22,sq=u>=1?1-.10*Math.exp(-(a-k*30-HOP)/2.2):1;
+  g.fillStyle=`rgba(8,8,40,${.38-.16*h/22})`;g.beginPath();g.ellipse(X,y+2,23-h*.25,9-h*.1,0,0,7);g.fill();const w=74,hh=w*1.2*sq;g.drawImage(spr[(c%5+(c/5|0))%2?0:1],X-w/2,y-h+13-hh,w,hh);}
+ U.title(T1,1,196,104,980);U.pill(P('Erlaubt: 2 Felder vor, 1 zur Seite','Allowed: 2 squares, then 1 sideways','Permitido: 2 casillas y 1 al lado','Permitido: 2 casas e 1 ao lado','Permis : 2 cases, puis 1 de côté'),540,1640,44,1,'#fff');};
+go(F/30,`springer_${v}_${l}`,[0,.3,2,4],draw);
+</script></body></html>

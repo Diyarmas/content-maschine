@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><body><script type="module">
+import {g,U,js,layer,go,tx,rnd,cl,N} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';const P=(...a)=>a['de en es pt fr'.split(' ').indexOf(l)];await document.fonts.load('700 80px Fredoka');
+// Nr. 35: 5x7 Blasen, genau eine schrumpft nur und platzt nie. Offen wie das Original.
+const J=await js('blase_'+v),F=453,X=i=>232+i*182,Yy=i=>500+i*156,R=70;
+const T=P(['WELCHE BLASE','PLATZT NIE?'],['WHICH BUBBLE','NEVER POPS?'],['¿QUÉ BURBUJA','NUNCA EXPLOTA?'],['QUE BOLHA','NUNCA REBENTA?'],['QUELLE BULLE','N’ÉCLATE JAMAIS ?']);
+const H={1:['#0b1238','#1c2f86','#ffd23f'],2:['#0a2433','#0f5a63','#ffd23f'],3:['#240b3a','#5a1d74','#ffd23f'],4:['#2b0d1e','#7a1f48','#ffd23f']}[v];
+const bg=layer(x=>{const s=x.createRadialGradient(540,960,80,540,960,1150);s.addColorStop(0,H[1]);s.addColorStop(1,H[0]);x.fillStyle=s;x.fillRect(0,0,1080,1920);const r=rnd(9);for(let i=0;i<46;i++){const a=r()*1080,b=r()*1920,q=6+r()*34;x.strokeStyle=`rgba(255,255,255,${.03+r()*.05})`;x.lineWidth=3;x.beginPath();x.arc(a,b,q,0,7);x.stroke();}
+ for(let i=0;i<5;i++)tx(x,'ABCDE'[i],X(i),396,64,H[2],10);for(let j=0;j<7;j++){tx(x,String(j+1),86,Yy(j),64,H[2],10);}
+ for(let i=0;i<5;i++)for(let j=0;j<7;j++){x.fillStyle='rgba(255,255,255,.10)';x.beginPath();x.arc(X(i),Yy(j),5,0,7);x.fill();}});
+const bub=layer(x=>{const c=100;const q=x.createRadialGradient(c-26,c-30,6,c,c,90);q.addColorStop(0,'#fff');q.addColorStop(.62,'#f3f6ff');q.addColorStop(1,'#c3cdf2');x.fillStyle=q;x.beginPath();x.arc(c,c,90,0,7);x.fill();x.lineWidth=7;x.strokeStyle='rgba(255,255,255,.95)';x.beginPath();x.arc(c,c,86,0,7);x.stroke();x.strokeStyle='rgba(120,140,220,.55)';x.lineWidth=9;x.lineCap='round';x.beginPath();x.arc(c,c,68,.35,1.35);x.stroke();x.fillStyle='rgba(255,255,255,1)';x.beginPath();x.ellipse(c-34,c-38,20,12,-.7,0,7);x.fill();},200,200);
+const draw=t=>{const f=Math.round(t*30)%F;g.drawImage(bg,0,0);for(let c=0;c<35;c++){const w=J.w[c][f];if(w<=.001)continue;const r=R*w*100/90;g.save();g.shadowColor='rgba(0,0,20,.35)';g.shadowBlur=14;g.shadowOffsetY=6;g.drawImage(bub,X(c%5)-r,Yy(c/5|0)-r,2*r,2*r);g.restore();}
+ for(const [p,c] of J.pops){const a=(f-p+F)%F;if(a<9){const q=R*(1+.16*a/9),x=X(c%5),y=Yy(c/5|0);g.save();g.globalAlpha=1-a/10;g.strokeStyle='#fff';g.lineWidth=8*(1-a/14);g.setLineDash([q*.28,q*.2436]);g.beginPath();g.arc(x,y,q,0,7);g.stroke();g.restore();}}
+ U.title(T,1,200,104,980);};
+const z0=J.pops.find(p=>p[0]>40)[0];go(F/30,`blase_${v}_${l}`,[0,(z0+2)/30,5,8,11,14.8],draw);
+</script></body></html>

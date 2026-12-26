@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><body><script type="module">
+import {g,U,js,layer,go,tx,rnd,cl,N} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';const P=(...a)=>a['de en es pt fr'.split(' ').indexOf(l)];await document.fonts.load('700 80px Fredoka');
+// Nr. 38: 40 Ladebalken 4x10, genau einer kehrt bei rund 80 % um. Offen wie das Original.
+const J=await js('balken_'+v),F=453,BW=212,BH=54,X=i=>118+i*236,Yy=i=>446+i*112;
+const T=P(['WELCHER BALKEN','WIRD NIE VOLL?'],['WHICH BAR','NEVER FILLS UP?'],['¿QUÉ BARRA','NUNCA SE LLENA?'],['QUE BARRA','NUNCA ENCHE?'],['QUELLE BARRE NE','SE REMPLIT JAMAIS ?']);
+const H={1:['#14082e','#43207e'],2:['#04221f','#0c5b4e'],3:['#0b1238','#23409c'],4:['#2a0b14','#7c2237']}[v];
+const bg=layer(x=>{const s=x.createLinearGradient(0,0,1080,1920);s.addColorStop(0,H[1]);s.addColorStop(.5,H[0]);s.addColorStop(1,H[1]);x.fillStyle=s;x.fillRect(0,0,1080,1920);x.strokeStyle='rgba(255,255,255,.035)';x.lineWidth=2;for(let i=0;i<1080;i+=60){x.beginPath();x.moveTo(i,0);x.lineTo(i,1920);x.stroke();}for(let i=0;i<1920;i+=60){x.beginPath();x.moveTo(0,i);x.lineTo(1080,i);x.stroke();}
+ for(let i=0;i<4;i++)tx(x,'ABCD'[i],X(i)+BW/2,376,58,'#ffd23f',10);for(let j=0;j<10;j++)tx(x,String(j+1),62,Yy(j)+BH/2+2,54,'#ffd23f',10);
+ for(let c=0;c<40;c++){const a=X(c%4),b=Yy(c/4|0);x.save();x.shadowColor='rgba(0,0,0,.45)';x.shadowBlur=12;x.shadowOffsetY=5;x.beginPath();x.roundRect(a,b,BW,BH,15);x.fillStyle='#0a0720';x.fill();x.restore();x.lineWidth=5;x.strokeStyle='#fff';x.stroke();}});
+const draw=t=>{const f=Math.round(t*30)%F;g.drawImage(bg,0,0);for(let c=0;c<40;c++){const w=J.w[c][f],a=X(c%4)+8,b=Yy(c/4|0)+8,W=BW-16,h=BH-16;if(w<.004)continue;g.save();g.beginPath();g.roundRect(a,b,W,h,9);g.clip();const q=g.createLinearGradient(0,b,0,b+h);q.addColorStop(0,'#fff');q.addColorStop(1,'#ccd6f7');g.fillStyle=q;g.fillRect(a,b,W*w,h);g.restore();}
+ U.title(T,1,196,104,980);};
+go(F/30,`balken_${v}_${l}`,[0,2,5,8,11,14.8],draw);
+</script></body></html>

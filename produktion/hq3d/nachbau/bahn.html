@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><body><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script><script type="module">
+// Nr. 30: sechs Murmelbahnen, jede Materialfolge genau einmal, eine Folge ist zu hoeren. Offen wie das Original. 2 gleiche Runden.
+import * as T from 'three';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';import {g,U,layer,go,tx,rr,cl,N,rnd} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';const P=(...a)=>a['de en es pt fr'.split(' ').indexOf(l)];await document.fonts.load('700 80px Fredoka');
+const F=352,RF=176,HT=[101,130,159];   // Trefferbilder je Runde (3,37 / 4,33 / 5,3 s)
+const O={1:['HWM','MHW','WMH','HMW','MWH','WHM'],2:['WHM','HMW','MWH','MHW','HWM','WMH'],3:['MHW','WHM','HMW','WMH','MWH','HWM']}[v];
+const TH={1:['#111a4d','#26348f','#ff5d8f'],2:['#0b2f38','#17616a','#ffb02e'],3:['#2c1145','#5c2a86','#2fd6b8']}[v];
+const LB={H:P('HOLZ','WOOD','MADERA','MADEIRA','BOIS'),W:P('WASSER','WATER','AGUA','ÁGUA','EAU'),M:P('METALL','METAL','METAL','METAL','MÉTAL')};
+const T1=P(['TON AN! WELCHE','BAHN HÖRST DU?'],['SOUND ON! WHICH','TRACK DO YOU HEAR?'],['¡CON SONIDO! ¿QUÉ','PISTA ESCUCHAS?'],['LIGA O SOM! QUE','PISTA OUVES?'],['METS LE SON ! QUELLE','PISTE ENTENDS-TU ?']);
+const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(1);r.setSize(1080,1920);r.toneMapping=T.NeutralToneMapping;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;const s=new T.Scene();s.background=new T.Color(TH[0]);s.environment=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;s.environmentIntensity=.62;
+const cam=new T.PerspectiveCamera(30,1080/1920,1,100);cam.position.set(0,2.2,35.8);cam.lookAt(0,-.4,0);cam.updateMatrixWorld();cam.updateProjectionMatrix();
+const sun=new T.DirectionalLight('#fff1da',2.5);sun.position.set(-7,14,13);sun.castShadow=true;sun.shadow.mapSize.set(4096,4096);Object.assign(sun.shadow.camera,{left:-9,right:9,top:12,bottom:-12,far:50});sun.shadow.radius=5;sun.shadow.bias=-.0006;s.add(sun);
+const M=(c,o={})=>new T.MeshPhysicalMaterial({color:c,roughness:.4,...o});const ad=(ge,m,x,y,z,p=s)=>{const q=new T.Mesh(ge,m);q.position.set(x,y,z);q.castShadow=q.receiveShadow=true;p.add(q);return q;};
+const cvt=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'));const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t;};const rn=rnd(77);
+const holz=cvt(512,256,x=>{x.fillStyle='#b8763a';x.fillRect(0,0,512,256);for(let i=0;i<90;i++){x.strokeStyle=`rgba(${rn()<.5?'80,40,12':'225,165,95'},${.12+rn()*.3})`;x.lineWidth=1+rn()*4;const y=rn()*256;x.beginPath();x.moveTo(0,y);x.bezierCurveTo(170,y+rn()*30-15,340,y+rn()*30-15,512,y+rn()*16-8);x.stroke();}for(let k=0;k<2;k++){const a=120+rn()*280,b=60+rn()*130;for(let q=22;q>3;q-=4){x.strokeStyle='rgba(84,42,14,.5)';x.lineWidth=2;x.beginPath();x.ellipse(a,b,q*1.7,q,0,0,7);x.stroke();}}});
+const stahl=cvt(512,128,x=>{x.fillStyle='#d5dbe4';x.fillRect(0,0,512,128);for(let i=0;i<500;i++){x.fillStyle=`rgba(${rn()<.5?'255,255,255':'110,120,140'},${rn()*.28})`;x.fillRect(0,rn()*128,512,1);}});
+ad(new T.PlaneGeometry(60,60),M(TH[1],{roughness:.9}),0,0,-1.6);
+const CW=5.05,CH=4.72,cx=i=>(i%2?1:-1)*2.62,cy=i=>3.62-(i/2|0)*4.95;
+const RA=[[[-2.05,1.80],[1.02,1.40]],[[1.02,.48],[-1.02,.16]],[[-1.02,-.64],[1.02,-1.0]]],PD=[[1.70,.80],[-1.70,-.36],[1.70,-1.52]];
+const plank=M('#eef1ff',{roughness:.28,clearcoat:.5}),rail=M(TH[2],{roughness:.3,clearcoat:.6});
+for(let i=0;i<6;i++){const X=cx(i),Y=cy(i);ad(new RoundedBoxGeometry(CW,CH,.5,5,.2),M(i%2^(i>>1)%2?TH[1]:TH[0],{roughness:.75}),X,Y,-1.25);
+ for(const [[a,b],[c,d]] of RA){const L=Math.hypot(c-a,d-b),w=Math.atan2(d-b,c-a),q=new T.Group();q.position.set(X+(a+c)/2,Y+(b+d)/2-.1,0);q.rotation.z=w;s.add(q);ad(new RoundedBoxGeometry(L,.15,1.05,4,.06),plank,0,0,0,q);ad(new RoundedBoxGeometry(L,.26,.1,3,.045),rail,0,.1,-.5,q);ad(new T.CylinderGeometry(.09,.09,1.1,20).rotateX(Math.PI/2),rail,-L*.36,-.12,-.45,q);ad(new T.CylinderGeometry(.09,.09,1.1,20).rotateX(Math.PI/2),rail,L*.36,-.12,-.45,q);}
+ [...O[i]].forEach((m,k)=>{const [a,b]=PD[k],x=X+a,y=Y+b;if(m==='H'){ad(new RoundedBoxGeometry(1.34,.44,1.2,4,.07),new T.MeshPhysicalMaterial({map:holz,roughness:.62}),x,y-.22,0);}
+  else if(m==='M'){ad(new RoundedBoxGeometry(1.34,.2,1.2,4,.05),new T.MeshPhysicalMaterial({map:stahl,metalness:.95,roughness:.24}),x,y-.1,0);for(const e of[-.5,.5])ad(new T.CylinderGeometry(.07,.07,.26,20),M('#8a93a3',{metalness:.9,roughness:.3}),x+e,y-.32,.1);for(const e of[-.54,.54])for(const z of[-.42,.42])ad(new T.SphereGeometry(.055,14,10),M('#f7f9ff',{metalness:1,roughness:.15}),x+e,y+.01,z);}
+  else{const ge=new T.LatheGeometry([[0,-.46],[.42,-.46],[.6,-.36],[.7,-.12],[.71,.05],[.66,.05],[.64,-.1],[.55,-.3],[.4,-.4],[0,-.4]].map(p=>new T.Vector2(...p)),48);ad(ge,M('#cfeaff',{transparent:true,opacity:.42,roughness:.08,clearcoat:1}),x,y,0);ad(new T.CylinderGeometry(.65,.5,.36,48),M('#1f9bff',{roughness:.06,clearcoat:1,emissive:'#0a4fae',emissiveIntensity:.45}),x,y-.2,0);}});}
+r.render(s,cam);const plate=layer(x=>x.drawImage(r.domElement,0,0));
+// Kugel als Sprite
+const s2=new T.Scene();s2.environment=s.environment;s2.environmentIntensity=.9;const c2=new T.OrthographicCamera(-1.1,1.1,1.1,-1.1,.1,10);c2.position.z=5;s2.add(new T.Mesh(new T.SphereGeometry(1,64,48),new T.MeshPhysicalMaterial({color:'#ffc21f',metalness:.85,roughness:.16,clearcoat:.6})));const s3=new T.DirectionalLight('#fff',3);s3.position.set(-3,5,5);s2.add(s3);const r2=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r2.setSize(200,200);r2.setClearColor(0,0);r2.toneMapping=T.NeutralToneMapping;s2.environment=new T.PMREMGenerator(r2).fromScene(new RoomEnvironment(),.04).texture;r2.render(s2,c2);const ball=layer(x=>x.drawImage(r2.domElement,0,0),200,200);
+const px=(x,y,z=0)=>{const q=new T.Vector3(x,y,z).project(cam);return[(q.x+1)*540,(1-q.y)*960];};
+const RB=.27,on=(R,u)=>[R[0][0]+(R[1][0]-R[0][0])*u,R[0][1]+(R[1][1]-R[0][1])*u+RB-.02];
+// Weg: Rollen -> Fall -> Treffer (Kugelunterseite auf Auflage) -> kleiner Sprung auf naechste Rampe
+const ST=34;const weg=f=>{ // f = Bild in der Runde
+ const top=k=>[PD[k][0]-(k===1?-.12:.12),PD[k][1]+RB];if(f<ST)return on(RA[0],.06+.0*f);
+ let a=ST;for(let k=0;k<3;k++){const h=HT[k],fall=9,s0=k?.10:.06,rs=k?HT[k-1]+10:ST;if(k&&f<rs){const u=(f-HT[k-1])/10,A=top(k-1),B=on(RA[k],s0);return[A[0]+(B[0]-A[0])*u,A[1]+(B[1]-A[1])*u+Math.sin(Math.PI*u)*.34];}
+  if(f<h-fall){const u=(f-rs)/(h-fall-rs);return on(RA[k],s0+(1-s0)*(k?.62*u+.38*u*u:u*u*.75+.25*u));}if(f<h){const u=(f-h+fall)/fall,A=on(RA[k],1),B=top(k);return[A[0]+(B[0]-A[0])*u,A[1]+(B[1]-A[1])*u*u+.10*Math.sin(Math.PI*u)];}}
+ const u=(f-HT[2])/20,A=top(2);return[A[0]+u*.95,A[1]+Math.sin(Math.min(1,u)*Math.PI)*.5-u*u*1.5];};
+window.weg=weg;const over=layer(x=>{const q=x.createLinearGradient(0,0,0,400);q.addColorStop(0,'rgba(6,8,34,.75)');q.addColorStop(1,'rgba(6,8,34,0)');x.fillStyle=q;x.fillRect(0,0,1080,400);
+ for(let i=0;i<6;i++){[...O[i]].forEach((m,k)=>{const [a,b]=px(cx(i)+PD[k][0],cy(i)+PD[k][1]-.70,.6);x.font='700 30px Fredoka';const w=x.measureText(LB[m]).width+26;rr(x,a-w/2,b-20,w,40,20,{H:'#e9a659',W:'#59b8ff',M:'#e6ebf5'}[m],N,4);tx(x,LB[m],a,b+2,30,N);});const [a,b]=px(cx(i)-2.0,cy(i)-1.86,.3);x.save();x.shadowColor='rgba(0,0,0,.4)';x.shadowBlur=10;x.beginPath();x.arc(a,b,42,0,7);x.fillStyle='#ffd23f';x.fill();x.restore();x.lineWidth=6;x.strokeStyle=N;x.stroke();tx(x,String(i+1),a,b+3,60,N);}});
+const draw=t=>{const f=Math.round(t*30)%RF;g.drawImage(plate,0,0);const [bx,by]=weg(f),[qx]=px(0,0),R=Math.abs(px(RB,0)[0]-qx);const al=f>RF-10?cl((RF-3-f)/7):1;
+ g.drawImage(over,0,0);
+ for(let i=0;i<6;i++){const [a,b]=px(cx(i)+bx,cy(i)+by);HT.forEach((h,k)=>{const d=f-h;if(d<0||d>13)return;const m=O[i][k],[u,w]=px(cx(i)+PD[k][0]-(k===1?-.12:.12),cy(i)+PD[k][1]+.02);g.save();g.globalAlpha=1-d/14;if(m==='W'){const z=rnd(5+i*7+k);g.fillStyle='#bfe6ff';for(let q=0;q<10;q++){const e=-Math.PI*(.15+.7*z()),n=(5+z()*7)*d;g.beginPath();g.arc(u+Math.cos(e)*n*.8,w+Math.sin(e)*n+d*d*.42,6-d*.3,0,7);g.fill();}g.strokeStyle='#e8f7ff';g.lineWidth=4;g.beginPath();g.ellipse(u,w,14+d*3,4+d*.7,0,0,7);g.stroke();}
+   else if(m==='M'){g.strokeStyle='#fff';g.lineWidth=5;g.lineCap='round';for(let q=0;q<7;q++){const e=-Math.PI*(q+.5)/7;g.beginPath();g.moveTo(u+Math.cos(e)*(26+d*3),w-R+Math.sin(e)*(26+d*3));g.lineTo(u+Math.cos(e)*(36+d*5),w-R+Math.sin(e)*(36+d*5));g.stroke();}}
+   else{g.fillStyle='#e8c79a';for(const e of[-1,1])for(let q=0;q<3;q++){g.beginPath();g.arc(u+e*(18+d*(2+q)),w-3-q*4-d*.7,9-d*.5-q,0,7);g.fill();}}g.restore();});
+  g.save();g.globalAlpha=al;g.fillStyle='rgba(4,6,30,.28)';g.beginPath();g.ellipse(a+9,b+R*.95,R*.95,R*.3,0,0,7);g.fill();g.drawImage(ball,a-R*1.1,b-R*1.1,R*2.2,R*2.2);g.restore();}
+ U.title(T1,1,166,96,1000);};
+go(F/30,`bahn_${v}_${l}`,[0,85/30,HT[0]/30+.1,HT[1]/30+.1,HT[2]/30+.1,165/30],draw);
+</script></body></html>
