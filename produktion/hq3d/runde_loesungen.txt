@@ -20,3 +20,8 @@ ba2 [["band",3,"tasse"],["band",4,"ente"],["band",2,"pokal"]]
 si2 [["simon","GELB"],["simon","GELB"],["simon","ROT"]]
 go2 [["rot",8],["rot",11],["rot",14]]
 be3 [["becher",2],["becher",4],["becher",4]]
+kater [150,349,6,140,540,1457,0] | 1 braun Schal · 2 orange getigert · 3 grau Sonnenbrille · 4 rosa Krone · 5 blau Augenklappe · 6 dreifarbig · 7 gelb Partyhut · 8 schwarz · 9 weiß Fliege · 10 lila Hexenhut
+ball [123,349,3,139,436,1224,0] | 1 Basketball · 2 Wasserball · 3 Golfball · 4 Billard 8 · 5 Volleyball · 6 Smiley · 7 Discokugel · 8 Tennisball · 9 Fußball · 10 Bowlingkugel
+eis [161,366,5,141,501,1130,0] | 1 Zitrone · 2 blau Gesicht · 3 orange Waffelröllchen · 4 weiß Schirmchen · 5 Vanille Kirsche · 6 drei Kugeln · 7 Minze · 8 Schoko Streusel · 9 lila Stern · 10 Erdbeer Herz
+boot [120,341,3,137,455,1254,0] | 1 schwarz Pirat · 2 rot · 3 grün Kisten · 4 orange Ruder · 5 blau Segel · 6 gelb · 7 lila Landeplatz · 8 rosa Schwan · 9 weiß Kreuz · 10 türkis Dach
+rakete [151,357,5,141,433,1190,0] | 1 braun Holz · 2 grün Streifen · 3 blau gelb · 4 schwarz Flammen · 5 rosa Herzen · 6 weiß rot · 7 gelb Karo · 8 orange Gesicht · 9 lila Sterne · 10 türkis Punkte
