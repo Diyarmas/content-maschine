@@ -15,13 +15,13 @@ WS['55']=()=>{const N={k:[170,150,'Kiosk'],m:[830,150,'Market'],b:[420,360,'Bake
   Object.values(N).forEach(([x,y,t])=>{s+=`<g transform="translate(${x} ${y})"><circle r="54" fill="${YEL}" stroke="${INK}" stroke-width="4"/>`+T(0,10,{Kiosk:'K',Market:'M',Bakery:'B',Station:'S'}[t],{s:30,w:700,font:'Poppins'})+`</g>`+T(x,y+88,t,{s:26,w:700,font:'Poppins'})});
   let tl='';const x0=260,x1=950,rows=['Camille','Luigi','Karim','Manon'];
   for(let m=0;m<=30;m++){const x=x0+(x1-x0)*m/30;tl+=L(`M${x} 66 v${m%5?10:22}`,m%5?1.8:3)+(m%5===0?T(x,50,'9:45 9:50 9:55 10:00 10:05 10:10 10:15'.split(' ')[m/5],{s:17,w:700,font:'Poppins'}):'')}
-  rows.forEach((r,i)=>{const y=110+i*66;tl+=T(x0-20,y+22,r,{s:24,w:700,font:'Poppins',a:'end'})+`<rect x="${x0}" y="${y}" width="${x1-x0}" height="44" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`});
+  rows.forEach((r,i)=>{const y=110+i*66;tl+=T(x0-20,y+22,r,{s:21,w:700,font:'Poppins',a:'end'})+`<rect x="${x0}" y="${y}" width="${x1-x0}" height="44" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`});
   const xk=x0+(x1-x0)*15/30;tl+=L(`M${xk} 70 V378`,4,INK)+`<rect x="${xk-78}" y="382" width="156" height="34" rx="8" fill="${INK}"/>`+T(xk,406,'10 h kiosque',{s:20,w:700,font:'Poppins',c:'#fff'});
   return `<div class="h2 sm">Plan de la ville et frise</div><div style="width:78%;margin:0 auto">${wsv(1000,640,s)}</div><div class="sub">Note qui peut être où, et quand.</div><div style="width:80%;margin:0 auto">${wsv(1000,430,tl)}</div>`};
 WS['58']=()=>{let s='';for(let i=0;i<3;i++){const y=30+i*210;s+=`<rect x="10" y="${y}" width="980" height="190" rx="14" fill="#fff" stroke="${INK}" stroke-width="3.4"/>`+T(60,y+52,'Pesée '+(i+1),{s:30,w:700,font:'Poppins',a:'start'})+scaleP(210,y+170,.36,{tilt:0})
-   +T(420,y+66,'Gauche :',{s:24,font:'Poppins',w:700,a:'start'})+L(`M520 ${y+66} h240`,2.6,G3)+T(790,y+66,'balls',{s:20,c:G5,a:'start'})
-   +T(420,y+112,'Droite :',{s:24,font:'Poppins',w:700,a:'start'})+L(`M540 ${y+112} h220`,2.6,G3)+T(790,y+112,'balls',{s:20,c:G5,a:'start'})
-   +['gauche plus lourd','droite plus lourd','équilibre'].map((t,j)=>`<rect x="${420+j*185}" y="${y+138}" width="22" height="22" fill="#fff" stroke="${INK}" stroke-width="3"/>`+T(448+j*185,y+156,t,{s:19,a:'start'})).join('')}
+   +T(420,y+66,'Gauche :',{s:24,font:'Poppins',w:700,a:'start'})+L(`M545 ${y+66} h215`,2.6,G3)+T(790,y+66,'billes',{s:20,c:G5,a:'start'})
+   +T(420,y+112,'Droite :',{s:24,font:'Poppins',w:700,a:'start'})+L(`M540 ${y+112} h220`,2.6,G3)+T(790,y+112,'billes',{s:20,c:G5,a:'start'})
+   +['gauche plus lourd','droite plus lourd','équilibre'].map((t,j)=>`<rect x="${400+j*205}" y="${y+138}" width="22" height="22" fill="#fff" stroke="${INK}" stroke-width="3"/>`+T(428+j*205,y+156,t,{s:18,a:'start'})).join('')}
   let balls='';for(let i=0;i<12;i++)balls+=C(80+i*76,60,28,G2,3.6)+T(80+i*76,70,String(i+1),{s:24,w:700,font:'Poppins'});
   return `<div class="h2 sm">Ton carnet de pesées</div><div class="sub">Trois pesées, et tu dois savoir.</div>`+wsv(1000,120,balls)+wsv(1000,650,s)+notesBox(48,'ET DONC ?')};
 WS['59']=()=>{const names=['M. Lefèvre','Mamie Simone','Camille','Victor'],stands=['Stand 1','Stand 2','Stand 3','Stand 4'],waren=['Coucou','Lampe','Ours','Disques'],preise=['5 €','10 €','15 €','20 €'];

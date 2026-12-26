@@ -8,7 +8,7 @@ const H_PAGE=250.4, BOT=20;
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 const STAR='<svg class="ist" viewBox="0 0 24 24"><path d="M12 1.6l3.1 6.8 7.4.8-5.5 5 1.6 7.3L12 17.7l-6.6 3.8 1.6-7.3-5.5-5 7.4-.8Z" fill="currentColor"/></svg>';
 const ARR='<svg class="ist" viewBox="0 0 24 24"><path d="M3 12h15M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-function typo(s){return esc(s).replace(/&quot;/g,'"').replace(/(^|[\s(\[\u2013\u2014\/>])"/g,'$1\u201C').replace(/"/g,'\u201D').replace(/'/g,'\u2019').replace(/ - /g,' \u2013 ').replace(/★/g,STAR).replace(/→/g,ARR)}
+function typo(s){return esc(s).replace(/&quot;/g,'"').replace(/(^|[\s(\[\u2013\u2014\/>])"/g,'$1\u201C').replace(/"/g,'\u201D').replace(/'/g,'\u2019').replace(/ - /g,' \u2013 ').replace(/(\d) h (\d\d)/g,'$1\u00A0h\u00A0$2').replace(/(\d) h\b/g,'$1\u00A0h').replace(/ ([:;?!»])/g,'\u00A0$1').replace(/« /g,'«\u00A0').replace(/(★+) ([A-ZÉ][a-zéèêâ-]+)/g,'<nobr>$1 $2</nobr>').replace(/★/g,STAR).replace(/→/g,ARR)}
 function newPage(cls,html){const pn=PAGES.length+1;const el=document.createElement('div');el.className='page '+(pn%2?'odd':'even')+(cls?' '+cls:'');el.dataset.pn=pn;el.innerHTML=html||'';document.getElementById('book').appendChild(el);PAGES.push({el,pn});return el}
 function side(pn){return pn%2?'odd':'even'}
 function pnoHtml(){return `<div class="pno"></div>`}

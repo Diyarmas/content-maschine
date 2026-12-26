@@ -11,6 +11,8 @@ needEven();chap(1,1,22);needEven();chap(2,23,47);needEven();chap(3,48,67);needEv
 if(window.finalCase)window.finalCase(C['68']);
 if(window.backMatter)window.backMatter();
 if(PAGES.length%2===1)notePage('De la place pour tout ce que le commissaire Bernard a oublié.');
+// Typografie FR: Apostroph + geschuetzte Leerzeichen in allen restlichen Texten
+{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))continue;const t=n.data.replace(/'/g,'\u2019').replace(/ ([:;?!»])/g,'\u00A0$1').replace(/« /g,'«\u00A0');if(t!==n.data)n.data=t}}
 // Seitennummern, Verweise
 PAGES.forEach(p=>setPno(p.el));
 document.querySelectorAll('.ref[data-k]').forEach(e=>{e.textContent=REFS[e.dataset.k]||'?'});
