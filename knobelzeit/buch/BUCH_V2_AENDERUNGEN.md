@@ -44,3 +44,13 @@ Gelesen: alle 68 Fälle, Lösungen, Tipps; pyspellchecker fr (nur Eigennamen/Fac
 - Fall 34: „… en 15 ? “ → „… en 15 ! “
 - Lösung 56: Leerzeichen in « E NE … » ergänzt
 Quellen korrigiert (Arbeitskopie /home/claude/bk_fr + Repo src_lang/bk_fr). **PDF/EPUB NOCH NICHT NEU GEBAUT** (Speicher knapp) → am 26.12. nach Runde 2 einmal bauen. KDP v3 und Kindle v4 NICHT hochladen. Upload ohnehin nur mit Diyars OK.
+
+## FR Grammatikrunde 2 (26.12.2026) – L'Heure des Énigmes – ABGESCHLOSSEN, NEU GEBAUT
+Zweite Lesung: alle 68 Fälle, Lösungen, 136 Tipps, Vorspann/Arbeitsseiten/Nachspann; Logik und Beweisbuchstaben nachgerechnet.
+- **QR/Handle TikTok war falsch** → @lheure.des.nigmes (per Metricool geprüft), YouTube-QR neu; Instagram ok.
+- Fall 03: Preis 9,30 € (passend zu Fall 18) · Fall 16: „depuis 18 h“ eindeutig · Fall 18, 22, 46, 59, 60, 65, 68: Formulierungen · Fall 39: Sonnenuntergang Puy de Dôme stimmte nicht → Semnoz/Annecy (16:52, passt zu Lösung und Bild) · Urkunde: enquêteur ou enquêtrice.
+- Layout: S. 24 Antwortlinie fehlte (Ticket verkleinert) · S. 73 „Camille“ abgeschnitten · S. 74 „MA RÉPONSE“ fehlte · S. 77 englisch „balls“ → „billes“ · S. 84 Überlappung · S. 5 Umbruch · Titelseite Leerzeichen vor „:“ · typografische Apostrophe überall.
+- Bildschilder französisch (localize_fr_schilder.py): S. 34, 41, 72.
+- Cover v3: Text in KDP-Sicherheitszone (Untertitel 34), Apostrophe.
+Neu: kdp/fr/HeureDesEnigmes_Manuskript_KDP_v4.pdf (118 S.), kdp/fr/HeureDesEnigmes_Cover_KDP_v3.pdf, kindle_neu/HeureDesEnigmes_Kindle_v5.epub. **Nur diese drei hochladen – und erst nach Diyars OK.**
+OFFEN ES/PT (live): S. 77 „balls“ auf der Arbeitsseite, S. 24 ohne Antwortlinie → korrigierte Fassung bauen, KDP-Update nur mit Diyars OK. Antwortlinie S. 24 fehlt auch EN.

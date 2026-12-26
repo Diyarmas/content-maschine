@@ -32,7 +32,7 @@ html,body{margin:0;padding:0}
 .foot{position:absolute;bottom:0;font:italic 700 4.2mm LoraT;color:#555;text-align:center}
 </style></head><body><div class="pg"><div class="in">
 <svg class="logo" viewBox="0 0 840 300" xmlns="http://www.w3.org/2000/svg"><g transform="rotate(-4 420 150)"><rect x="38" y="34" width="780" height="240" rx="14" fill="#B8860B" opacity=".55"/><rect x="22" y="20" width="780" height="240" rx="14" fill="#1E1E1E"/><rect x="34" y="32" width="756" height="216" rx="8" fill="none" stroke="#F6C431" stroke-width="3"/><text x="412" y="132" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="${fz(720,C.L1.length,124)}" fill="#fff" letter-spacing="6">${C.L1}</text><text x="412" y="238" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="${fz(720,C.L2.length,124)}" fill="#F6C431" letter-spacing="${C.L2.length>6?6:24}">${C.L2}</text></g></svg>
-<div class="badge"><div class="h">${G[0]}</div><div class="line"></div><div class="lab">${G[1]}:</div><div class="line2"></div></div>
+<div class="badge"><div class="h">${G[0]}</div><div class="line"></div><div class="lab">${G[1]}${LG==='fr'?'\u00a0':''}:</div><div class="line2"></div></div>
 <div class="fig"><img src="${fig}"></div>
 <div class="foot">${C.sub}</div>
 </div></div></body></html>`;
