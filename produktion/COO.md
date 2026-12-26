@@ -1471,3 +1471,5 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 
 ### 26.12. 11:10 – FR-Buch Grammatikrunde 2 fertig
 KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BUCH_V2_AENDERUNGEN.md. Upload wartet auf Diyars OK.
+### 26.12. 11:20 – 7 Motive × 5 Sprachen eingeplant (Mittagsreihe)
+23.05. runde mx4 · 20.06. pick3w dino · 28.06. wandel3 strand · 05.07. pick3w robo · 12.07. lebt3 haus1 · 18.07. lebt3 kaefer0 · 23.07. lebt3 tasse6. Alle mit Stimme, Standbilder + ASR geprüft, KI-Label gesetzt. Zurückgehalten: wandel3 leine (Wäsche wirkt flach).
