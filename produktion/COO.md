@@ -1506,3 +1506,10 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
 - Eindeutigkeit von blase_1 und balken_1 zusaetzlich am fertigen Video nachgemessen (nur B5 bzw. nur C7).
 - Kommentare 14:45–15:25: Knobelzeit 14, Riddle Time 5, Portugiesisch 2, Spanisch 1.
 - Offen: 31, 34, 33, 28, 29.
+
+## 26.12.2026, 16:00–16:25
+- DIYAR 16:19–16:21: Springer-Brett soll professioneller nach Schach aussehen (neu: Holz-Turnierbrett, Figuren Elfenbein/Ebenholz; 29.12. nur Medium tauschen). Mehr Versionen mit gleicher Stimme, auch von den Videos der letzten Tage. 2027 voll machen. Schwache Videos NICHT loeschen, trotzdem posten, aber keine neuen mehr davon bauen; Fokus auf erfolgreiche Formate.
+- Eingeplant: 22.08. runde mx8, 24.10. pick3w spuk, 05.12. pick3w schnee, 08.04. pruef4 q, 24.07. flaeche_suesssalzig, 26.07. tank_btz.
+- 23.02. haus_katze: in allen 5 Sprachen auf Stimmversion getauscht. Ohne Stimme laut Ledger noch rund 800 Posts (Maerz bis Anfang September); voice/april.sh laeuft wieder.
+- 95 fertige Vorratsclips ohne Termin gefunden (9 davon mit Stimme): voice/vorrat.sh legt Stimme auf 84, Verteilung in hq/jahr/plan_2027-07-24.json (24.07.–31.10.).
+- Gebaut: summe (Nr. 31, Antwort 7), saege (34, 95), spirale_1 (33, Loop), spirale_2 (Platte 13; 3 = 7, 4 = 18). In Arbeit: Rubik (28), Laptop-Winkel (29).

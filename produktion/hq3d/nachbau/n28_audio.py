@@ -69,5 +69,74 @@ def gemaelde(l):
         for t in np.arange(.5,11.5,1.55): add(fx,whoosh(1.3,420),t,.10)
         for k,f in enumerate((R0*4,R0*4.757,R0*5.993)): add(fx,bell(f,1.2),9.75+k*.09,.14)
         finish(f'gemaelde_{v}_{l}',vo,fx,D)
+def cnt(l):
+    setlang(l);c=load('countdown_3_2_1');e=env(c);on=np.where(e>e.max()*.07)[0];seg=[s for s in np.split(on,np.where(np.diff(on)>14)[0]+1) if len(s)>7][:3];assert len(seg)==3
+    return [lev(c[max(0,s[0]*441-600):s[-1]*441+1800].copy()) for s in seg]
+def summe(l):
+    vo=np.zeros(60*SR);fx=vo.copy();t=add(vo,st(l,'v31_0'),.12)+.35;cd=t;k=[]
+    for y in cnt(l): k.append(round(t,3));add(fx,pluck(520,.2),t,.3);t=max(add(vo,y,t)+.05,t+.8)
+    cde=round(t,3);TL=round(cde+6.6,3);e=add(vo,st(l,'v31_1'),TL+.12);TE=round(max(e+1.7,TL+7.4)*30)/30
+    NS=max(3,int((cde-.46)/.72));S0=-.12+(NS-1)*.72+.56
+    def klack(t,g):
+        for d,a in((0,1),(.055,.5),(.12,.75),(.2,.35),(.27,.2)): x=tt(.05);add(fx,(np.sin(6.283*(900+rg.random()*500)*x)*np.exp(-110*x)+.7*rg.standard_normal(len(x))*np.exp(-190*x)),max(0,t+d),g*a)
+    for i in range(NS): klack(-.12+i*.72+.3,.42);add(fx,bell(1047+60*(i%4),.3),-.12+i*.72+.46+.28,.10)
+    t=S0
+    while t<TL-.4: u=(t-S0)/(TL-.35-S0);x=tt(.04);add(fx,(np.sin(6.283*(800+rg.random()*900)*x)*np.exp(-130*x)+.6*rg.standard_normal(len(x))*np.exp(-200*x)),t,.16+.10*u);t+=max(.022,.16*(1-u)**1.6)
+    n=int((TL-.35-S0)*SR);x=np.arange(n)/SR;add(fx,np.sin(6.283*np.cumsum(160+520*(x/x[-1])**2)/SR)*np.minimum(1,x*3)*np.minimum(1,(x[-1]-x)*12),S0,.07)
+    for i,f in enumerate((523,659,784,1047,1319)): add(fx,bell(f,1.1),TL-.02+i*.06,.24)
+    for i in range(6): add(fx,pluck(523*2**([0,2,4,7,9,12][i]/12),.3),TL+1.5+i*.22,.24)
+    B=.46;R0=146.8;i=0;tb=.05
+    while tb<TE-.4: c=R0*[1,1,.8909,.75][(i//4)%4];add(fx,pluck(c/2,.5),tb,.24);add(fx,pluck(c*[1,1.5,2,1.5][i%4],.3),tb+B/2,.08);add(fx,thud(58,.15),tb,.2);i+=1;tb+=B
+    finish('summe_'+l,vo,fx,TE);json.dump(dict(cd=round(cd,3),k=k,cde=cde,loes=TL,end=TE),open(W+f'summe_{l}.json','w'));print(l,cd,TL,TE)
+def saege(l):
+    vo=np.zeros(60*SR);fx=vo.copy();t=add(vo,st(l,'v34_0'),.12)+.3;k=[]
+    for y in cnt(l): k.append(round(t,3));add(fx,pluck(520,.2),t,.3);t=max(add(vo,y,t)+.05,t+.8)
+    cde=t;th=[0.]
+    for j in range(1,95): th.append(th[-1]+2*np.pi/(5+j))
+    # Drehwinkel(t): gleichmaessig bis Ende Countdown (rund 8,2 rad), dann beschleunigt
+    t0=.42;A=8.2;w0=A/(cde-t0);D2=2.7;C=(th[-1]-A-w0*D2)/D2**2.2;T=[]
+    for a in th:
+        if a<=A: T.append(t0+a/w0)
+        else:
+            lo,hi=0,D2
+            for _ in range(40):
+                m=(lo+hi)/2
+                if A+w0*m+C*m**2.2<a: lo=m
+                else: hi=m
+            T.append(cde+lo)
+    TL=T[94];e=add(vo,st(l,'v34_1'),TL+.1);TE=round(max(e+.9,TL+5.2)*30)/30
+    for i,h in enumerate(T):
+        g=.75 if i<14 else max(.18,.6*(1-(i-14)/80));x=tt(.12);add(fx,np.sin(6.283*(210+i*3)*x)*np.exp(-42*x)+.4*rg.standard_normal(len(x))*np.exp(-160*x),h,g)
+        f=523*2**(min(i,94)/94*2);add(fx,bell(f,.4),h,.20 if i<14 else .10)
+    for i,f in enumerate((523,659,784,1047,1319)): add(fx,bell(f,1.1),TL+i*.06,.24)
+    a=TL+.55+.5;n=int((TE-.5-a)*SR);x=np.arange(n)/SR;E=np.minimum(1,x*2.2)*np.minimum(1,(x[-1]-x)*4);q=rg.standard_normal(n);hp=q-np.convolve(q,np.ones(12)/12,'same');sa=np.sin(6.283*np.cumsum(620+260*np.minimum(1,x/.8))/SR)
+    add(fx,E*(.5*hp*(.7+.3*np.sin(6.283*46*x))+.22*sa+.15*np.sin(3*6.283*np.cumsum(620+260*np.minimum(1,x/.8))/SR)),a,.17)
+    B=.5;tb=.0;i=0
+    while tb<TE-.4: c=130.8*[1,1.189,.8909,.75][(i//4)%4];add(fx,pluck(c,.6),tb,.2);add(fx,pluck(c*[2,3,2.378,3][i%4],.3),tb+B/2,.07);i+=1;tb+=B
+    finish('saege_'+l,vo,fx,TE);json.dump(dict(T=[round(x,4) for x in T],k=k,cde=round(cde,3),end=TE),open(W+f'saege_{l}.json','w'));assert len(T)==95;print(l,round(cde,2),round(TL,2),TE)
+def spirale(l):
+    D=8.;fx=np.zeros(int(D*SR));B=.5;sk=[220,247,277.2,329.6,370];mel=[0,2,4,3,1,3,4,2,0,2,3,4,2,1,3,0];ba=[110,110,110,110,92.5,92.5,92.5,92.5,73.4,73.4,73.4,73.4,82.4,82.4,82.4,82.4]
+    for i in range(16):
+        h=i*B
+        wadd(fx,thud(66,.2),h,.6,D);wadd(fx,pluck(ba[i],.6),h,.34,D);x=tt(.5);f=sk[mel[i]]*2;wadd(fx,(np.sin(6.283*f*x)+.35*np.sin(6.283*3.93*f*x)*np.exp(-22*x))*np.exp(-9*x),h,.34,D)
+        wadd(fx,(np.sin(6.283*f*1.5*x)+.3*np.sin(6.283*5.9*f*x)*np.exp(-30*x))*np.exp(-12*x),h+B/2,.13,D);wadd(fx,rg.standard_normal(900)*np.exp(-np.arange(900)/150),h+B/2,.09,D);wadd(fx,whoosh(.36,900),h+.08,.07,D)
+    for v in '1': finish(f'spirale_{v}_{l}',np.zeros(int(D*SR)),fx,D)
+    for v,(sd,zi) in {'2':(331,13),'3':(337,7),'4':(341,18)}.items():
+        r=np.random.default_rng(sd)
+        while 1:
+            f=[int(x)+1 for x in r.permutation(20)];i=f.index(zi)
+            if not 3<=i<=8: continue
+            f.insert(i+int(r.integers(9,12)),zi)
+            if len(f)==21 and f[-1]!=zi and all(a!=b for a,b in zip(f,f[1:])): break
+        assert sum(f.count(q)==2 for q in range(1,21))==1 and f.count(zi)==2 and len(set(f))==20
+        vo=np.zeros(40*SR);fx=vo.copy();add(vo,st(l,f'v33_0'),.12);IV=.56;T=[round(.62+k*IV,3) for k in range(21)];sc=[261.6,293.7,329.6,392,440]
+        for k,h in enumerate(T): add(fx,thud(90,.14),h,.45);add(fx,bell(sc[(f[k]*3)%5]*2,.5),h,.22);add(fx,whoosh(.3,1000),h+.24,.06)
+        t=T[-1]+.75;fr=round(t,3);k_=[];t+=.25
+        for y in cnt(l): k_.append(round(t,3));add(fx,pluck(520,.2),t,.3);t=max(add(vo,y,t)+.05,t+.8)
+        L=round(t,3);setlang(l);add(vo,lev(trim(load(dict(de='die_losung',en='the_answer',es='la_solucion',pt='a_solucao',fr='la_solution')[l]))),L+.02)
+        for i,q in enumerate((523,659,784,1047,1319)): add(fx,bell(q,1.1),L+i*.06,.24)
+        E=round((L+3.)*30)/30;tb=.06;i=0
+        while tb<E-.4: c=110*[1,1.189,.8909,1.335][(i//4)%4];add(fx,pluck(c,.55),tb,.2);i+=1;tb+=IV
+        finish(f'spirale_{v}_{l}',vo,fx,E);json.dump(dict(folge=f,T=T,an=.42,frage=fr,k=k_,loes=L,end=E,ziel=zi),open(W+f'spirale_{v}_{l}.json','w'));print(l,v,zi,E)
 if __name__=='__main__':
     for l in sys.argv[2:] or 'de en es pt fr'.split(): globals()[sys.argv[1]](l);print(sys.argv[1],l)
