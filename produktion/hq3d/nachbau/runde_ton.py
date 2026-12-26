@@ -20,7 +20,7 @@ for v in [a for a in sys.argv[1:] if not a.startswith('-')]:
     N=len(F['st'])
     for i,(ty,p) in enumerate(F['st']):
         SCH={'becher','gold','rot'};ein=[['r1',{'tausch':'fehlt','neu':'neu'}.get(ty,ty)],['r2' if ty in SCH else 'r2s'],['r3']][i];wahl=ty in('doppelt','anders','wuerfel','stroop')
-        if i and (F['st'][i-1][0]!=ty): ein=ein+[ty]
+        if i and (F['st'][i-1][0]!=ty): ein=ein+[{'tausch':'fehlt'}.get(ty,ty)]
         q={'s':r(t)};a0=.05 if i==0 else q['s']+.1;T=du(*ein);V.append((a0,ein));e0=a0+T
         def frage(k): V.append((q['q'],[k]));q['c']=r(q['q']+du(k)+.02);q['r']=r(q['c']+1.5)
         if ty=='becher': q['z']=r(q['s']+(1.2 if i==0 else .9));q['a']=r(max(q['z']+.5,e0-.7 if i==0 else e0-1.0));q['b']=r(q['a']+p.get('d',3.0));q['q']=q['b'];frage('wo');q['e']=r(q['r']+1.2)
