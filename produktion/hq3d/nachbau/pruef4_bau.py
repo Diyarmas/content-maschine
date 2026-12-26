@@ -1,5 +1,5 @@
 import json;p=json.load(open('pruef4_teile.json'));OB=p['OB']
-OB=OB.replace("o=lack('#ff8a1f')","o=lack(alt?'#e8304a':'#ff8a1f')").replace("lack('#4a2410'),0,0,0,q);q.rotation.y=-.5","lack(alt?'#8fd06a':'#5a2c12',{side:2,roughness:.3}),0,0,0,q);q.rotation.y=-.5")
+OB=OB.replace("o=lack('#ff8a1f')","o=lack(alt?'#e8304a':'#ff8a1f')").replace("lack('#4a2410'),0,0,0,q);q.rotation.y=-.5","lack(alt?'#6e3e20':'#5a2c12',{side:2,roughness:.3}),0,0,0,q);q.rotation.y=-.5")
 H=r'''<!DOCTYPE html><html><body><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script><script type="module">
 // 5 Pruefungen, Baukasten: ?v=<Folge> aus pruef4_folgen.json, Zeiten /w/pruef4_<v>.json (pruef4_ton.py), erzeugt von pruef4_bau.py
 import {T,g,U,cl,eo,eio,bk,l,LX,W,H,M,PH} from '/nachbau/drei.js';import {go,rr,el,tx} from '/nachbau/nb.js';import {buehne,chrom} from '/nachbau/studio.js';

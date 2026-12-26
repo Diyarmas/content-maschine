@@ -9,14 +9,14 @@ CA={}
 ALT={'wo':'p3_3','was':'p3_5','viele':'p3_8','intro':'p3_0','ende1':'p3_9'}
 def clip(l,k):
     if (l,k) not in CA:
-        p=f"{B}{l}/serie/{ALT.get(k,'p5_'+k)}.flac";c=trim(rd(p)) if os.path.exists(p) else (None if not NUR else np.zeros(int(2.4*SR)))
+        p=f"{B}{l}/serie/{(k if k.startswith('h_') else ALT.get(k,'p5_'+k))}.flac";c=trim(rd(p)) if os.path.exists(p) else (None if not NUR else np.zeros(int(2.4*SR)))
         assert c is not None,p;CA[l,k]=c
     return CA[l,k]
 du=lambda *ks:max(sum(len(clip(l,k))/SR for k in ks)+.10*(len(ks)-1) for l in LX);r=lambda x:round(x*30)/30
 f=lambda s,a,b:sosfilt(butter(2,[a,b],'band',fs=SR,output='sos'),s);u=lambda d:np.arange(int(d*SR))/SR
 for v in [a for a in sys.argv[1:] if len(a)<4 and not a.startswith('-')]:
     F=FO[v];Z={'st':[]};V=[];t=0.;Z['intro']=0
-    if F.get('intro'): V.append((.05,['intro']));Z['intro']=r(.05+du('intro')+.03)
+    if F.get('intro'): ik=F['intro'] if isinstance(F['intro'],str) else 'intro';V.append((.05,[ik]));Z['intro']=r(.05+du(ik)+.03)
     N=len(F['st'])
     for i,(ty,p) in enumerate(F['st']):
         n=f'n{i+1}' if i<4 else 'n5';q={'s':r(t)};a0=(Z['intro'] or .05) if i==0 else q['s']+.1;T=du(n,ty);V.append((a0,[n,ty]));e0=a0+T

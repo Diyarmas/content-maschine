@@ -1,0 +1,2 @@
+// node p3blink.mjs <welt:n,n…> … : Bilder mit geschlossenen Augen (nachbau/p3/<welt>/b<n>.png) fuer lebt3.html
+import fs from 'fs';import {start,open} from './srv.mjs';const [s,p]=await start();for(const a of process.argv.slice(2)){const [v,n]=a.split(':');const [b,g]=await open(`http://localhost:${p}/nachbau/pick3w_sprites.html?v=${v}&bl=1`);for(const k of n.split(',')){const u=await g.evaluate(k=>OUT['i'+k],k);fs.writeFileSync(`nachbau/p3/${v}/b${k}.png`,Buffer.from(u.split(',')[1],'base64'));}await b.close();console.log(a,'ok');}s.close();

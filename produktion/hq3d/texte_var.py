@@ -181,3 +181,5 @@ from texte_pick3w import P3 as _P3
 for _k,_v in _P3.items(): XV['pick3w_'+_k]=_v
 from texte_wandel4 import W4 as _W4
 for _k,_v in _W4.items(): XV['wandel4_'+_k]=_v
+from texte_lebt3 import LB as _LB
+for _k,_q in _LB.items(): XV['lebt3_'+_k]=_q

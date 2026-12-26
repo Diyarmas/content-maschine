@@ -1,0 +1,14 @@
+m: Becher 1 · Wort 5 · anders 2 (ente)
+n: weg geschenk · Wuerfel 19 · Gruen
+o: gold 10 · Blau · Wuerfel 19
+p: Wuerfel 15 · rot 12 · Wort 6
+q: Wort 3 · rot 8 · Becher 1
+r: gold 8 · anders 6 (ente) · weg kaktus
+s: anders 7 (ente) · rot 8 · Becher 3
+t: Rot · gold 7 · weg geschenk
+u: anders 3 (tasse) · Rot
+v: Becher 2 · rot 9 · weg kerze
+w: Wort 4 · gold 11 · Wuerfel 17
+x: weg apfel · anders 6 (donut) · Becher 2
+y: Wuerfel 13 · rot 8 · Wort 5
+z: Wort 2 · Gelb · gold 10

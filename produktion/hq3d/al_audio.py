@@ -11,6 +11,8 @@ V=[]
 for n in C:
     if n and not os.path.exists(lib.B+n+'.flac'): print('FEHLT',l,n);n=None
     V.append(lev(trim(load(n))) if n else None)
+LH={'monster3':1,'pilz0':2,'monster1':2,'kater2':1,'falter4':2,'kater7':1}.get(v) # anderer Einstiegssatz (serie/h_le<n>)
+if LH: V[0]=lev(trim(load(f'../serie/h_le{LH}')))
 cd=load('countdown_3_2_1');e=env(cd);on=e>e.max()*.07;seg=[];i=0
 while i<len(on):
     if on[i]:
