@@ -11,7 +11,7 @@ V=[]
 for n in C:
     if n and not os.path.exists(lib.B+n+'.flac'): print('FEHLT',l,n);n=None
     V.append(lev(trim(load(n))) if n else None)
-LH={'monster3':1,'pilz0':2,'monster1':2,'kater2':1,'falter4':2,'kater7':1,'eis4':1,'rakete6':2,'monster4':1,'planet6':2,'pilz3':1,'falter1':2,'monster2':1,'monster5':2,'kater8':1,'pilz5':2,'planet0':1,'planet8':2,'falter6':1,'kaefer0':2,'kaefer4':1,'tasse3':2,'tasse6':1,'haus1':2,'haus6':1,'kuerbis2':1,'kuerbis5':2,'dino0':1,'dino4':2,'robo3':1,'robo8':2,'kaktus0':2,'kaktus5':1,'donut4':1,'donut6':2}.get(v) # anderer Einstiegssatz (serie/h_le<n>)
+LH={'monster3':1,'pilz0':2,'monster1':2,'kater2':1,'falter4':2,'kater7':1,'eis4':1,'rakete6':2,'monster4':1,'planet6':2,'pilz3':1,'falter1':2,'monster2':1,'monster5':2,'kater8':1,'pilz5':2,'planet0':1,'planet8':2,'falter6':1,'kaefer0':2,'kaefer4':1,'tasse3':2,'tasse6':1,'haus1':2,'haus6':1,'kuerbis2':1,'kuerbis5':2,'dino0':1,'dino4':2,'robo3':1,'robo8':2,'kaktus0':2,'kaktus5':1,'donut4':1,'donut6':2,'eule0':1,'eule9':2,'schnecke1':1,'schnecke3':2,'schnee0':2,'schnee7':1,'spuk3':1,'spuk8':2}.get(v) # anderer Einstiegssatz (serie/h_le<n>)
 if LH: V[0]=lev(trim(load(f'../serie/h_le{LH}')))
 cd=load('countdown_3_2_1');e=env(cd);on=e>e.max()*.07;seg=[];i=0
 while i<len(on):

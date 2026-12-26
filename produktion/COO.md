@@ -1482,3 +1482,13 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
 ### 26.12.2026, 12:20 – Weiter in der Jahresproduktion (alle 5 Sprachen, mit Stimme, Stills + Ton geprüft)
 - 27.08. runde be1 · 29.08. lebt3 robo3 · 01.09. wandel4 kaefer · 04.09. lebt3 kaktus5 · 07.09. runde do1 (1+5/2+5/1+8) · 10.09. lebt3 donut4 · 15.09. lebt3 dino6 · 18.09. runde wu1 (10/16/24) · 20.09. lebt3 robo0 · 25.10. lebt3 kuerbis0 · 27.10. lebt3 kuerbis2 · 31.10. lebt3 kuerbis5
 - Kommentare RT 12:12: 5 neue beantwortet.
+
+## 26.12. 13:00–14:00
+- BÜCHER: Diyar 13:37 „Ja“ → KI-Angaben des ES-Taschenbuchs an EN/PT/FR angeglichen (Texte gesamtes Werk/umfangreich, viele KI-Bilder/minimal inkl. „ElevenLabs Seedream“ fürs gleiche Cover-Bild, Übersetzung gesamtes Werk/minimal), Häkchen in allen dreien, Preise unverändert, ES/PT/EN neu eingereicht. Bücherregal: „Live – Aktualisierungen werden geprüft“ (bis 72 h). Alte Fassung bleibt solange im Verkauf.
+- EINGEPLANT (je 5 Sprachen, Mittagsreihe, mit Stimme): 02.06. wandel4 tasse, 05.06. runde ba3, 10.06. ta1, 14.06. haus, 16.06. an1, 21.06. go1, 29.06. st1, 04.07. runde mx5, 06.07. wandel4 dino, 25.09. lebt3 kaktus7, 30.09. donut0, 05.10. dino4, 10.10. robo8, 15.10. kaktus0, 19.10. donut6, 22.10. wandel4 kuerbis.
+- RENDER-FEHLER: zwei Ketten bauten runde ba3 gleichzeitig → DE-Datei kaputt, vor dem Hochladen gefunden. Sperre je Clip in runde2.sh, qc.sh dekodiert jetzt jede Datei ganz. Alle 150 schon hochgeladenen runde-/pruef4-Dateien nachgeprüft: 0 kaputt.
+- NEUE WELTEN: eule, schnecke, schnee, spuk (Modelle, pick3w, wandel4, 12 lebt3-Folgen, Texte) – Kette 12 rendert.
+  Lösungen pick3w: eule 1 rosa Herzen 2 gelb 3 lila 4 braun 5 blau Sterne 6 weiß Krone 7 schwarz Zylinder 8 grün 9 Regenbogenbauch 10 türkis Brille · schnecke 1 Melone 2 Regenbogen 3 rot 4 türkis gestreift 5 braun 6 lila 7 rosa Krone 8 blau Sterne 9 gelb 10 Schachbrett · schnee 1 blaue Mütze 2 lila Zauberhut 3 Krone 4 Ohrenschützer 5 grüne Mütze 6 brauner Hut 7 Regenbogenmütze 8 rosa Schleife 9 Strohhut 10 schwarzer Zylinder · spuk 1 lila 2 orange 3 türkis Zylinder 4 Regenbogen 5 rot Krone 6 Schachbrett 7 gelb 8 mint Zauberhut 9 blau Sterne 10 rosa Herzen.
+  Lösungen wandel4: eule R3/4 gelb→orange, R5/3 türkis Brille→blau · schnecke R4/2 gelb→orange, R2/4 türkis→blau · schnee R4/4 orange→rötlich, R2/3 türkis→blau · spuk R3/3 orange→rötlich, R5/4 türkis→blau.
+  lebt3: eule0 C3, eule2 A4, eule9 D1, schnecke1 B2, schnecke3 D5, schnecke8 A1, schnee0 B4, schnee1 D3, schnee7 C5, spuk3 A2, spuk1 C4, spuk8 B1.
+- KOMMENTARE 13:10–13:57: KZ 20, RT 14, PT 1, FR 1 beantwortet; ES keine neuen.
