@@ -19,9 +19,9 @@ WS['55']=()=>{const N={k:[170,150,'Kiosk'],m:[830,150,'Market'],b:[420,360,'Bake
   const xk=x0+(x1-x0)*15/30;tl+=L(`M${xk} 70 V378`,4,INK)+`<rect x="${xk-78}" y="382" width="156" height="34" rx="8" fill="${INK}"/>`+T(xk,406,'10:00 kiosk',{s:20,w:700,font:'Poppins',c:'#fff'});
   return `<div class="h2 sm">Town Map and Timeline</div><div style="width:78%;margin:0 auto">${wsv(1000,640,s)}</div><div class="sub">Mark who can be where, and when.</div><div style="width:80%;margin:0 auto">${wsv(1000,430,tl)}</div>`};
 WS['58']=()=>{let s='';for(let i=0;i<3;i++){const y=30+i*210;s+=`<rect x="10" y="${y}" width="980" height="190" rx="14" fill="#fff" stroke="${INK}" stroke-width="3.4"/>`+T(60,y+52,'Weighing '+(i+1),{s:30,w:700,font:'Poppins',a:'start'})+scaleP(210,y+170,.36,{tilt:0})
-   +T(420,y+66,'Left:',{s:24,font:'Poppins',w:700,a:'start'})+L(`M520 ${y+66} h240`,2.6,G3)+T(790,y+66,'balls',{s:20,c:G5,a:'start'})
-   +T(420,y+112,'Right:',{s:24,font:'Poppins',w:700,a:'start'})+L(`M540 ${y+112} h220`,2.6,G3)+T(790,y+112,'balls',{s:20,c:G5,a:'start'})
-   +['left heavier','right heavier','level'].map((t,j)=>`<rect x="${420+j*185}" y="${y+138}" width="22" height="22" fill="#fff" stroke="${INK}" stroke-width="3"/>`+T(448+j*185,y+156,t,{s:19,a:'start'})).join('')}
+   +T(420,y+66,'Left:',{s:24,font:'Poppins',w:700,a:'start'})+L(`M560 ${y+66} h210`,2.6,G3)+T(785,y+66,'balls',{s:20,c:G5,a:'start'})
+   +T(420,y+112,'Right:',{s:24,font:'Poppins',w:700,a:'start'})+L(`M560 ${y+112} h210`,2.6,G3)+T(785,y+112,'balls',{s:20,c:G5,a:'start'})
+   +['left heavier','right heavier','level'].map((t,j)=>`<rect x="${400+j*205}" y="${y+138}" width="22" height="22" fill="#fff" stroke="${INK}" stroke-width="3"/>`+T(428+j*205,y+156,t,{s:18,a:'start'})).join('')}
   let balls='';for(let i=0;i<12;i++)balls+=C(80+i*76,60,28,G2,3.6)+T(80+i*76,70,String(i+1),{s:24,w:700,font:'Poppins'});
   return `<div class="h2 sm">Your Weighing Log</div><div class="sub">Three weighings, then you must know.</div>`+wsv(1000,120,balls)+wsv(1000,650,s)+notesBox(48,'WHAT FOLLOWS?')};
 WS['59']=()=>{const names=['Mr Summers','Grandma Maggie','Holly','Victor'],stands=['Stall 1','Stall 2','Stall 3','Stall 4'],waren=['Clock','Lamp','Teddy','Records'],preise=['€5','€10','€15','€20'];

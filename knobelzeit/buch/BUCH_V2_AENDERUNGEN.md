@@ -54,3 +54,10 @@ Zweite Lesung: alle 68 Fälle, Lösungen, 136 Tipps, Vorspann/Arbeitsseiten/Nach
 - Cover v3: Text in KDP-Sicherheitszone (Untertitel 34), Apostrophe.
 Neu: kdp/fr/HeureDesEnigmes_Manuskript_KDP_v4.pdf (118 S.), kdp/fr/HeureDesEnigmes_Cover_KDP_v3.pdf, kindle_neu/HeureDesEnigmes_Kindle_v5.epub. **Nur diese drei hochladen – und erst nach Diyars OK.**
 OFFEN ES/PT (live): S. 77 „balls“ auf der Arbeitsseite, S. 24 ohne Antwortlinie → korrigierte Fassung bauen, KDP-Update nur mit Diyars OK. Antwortlinie S. 24 fehlt auch EN.
+
+## Korrekturfassung ES/PT/EN (26.12.2026) – Diyars OK „Ja kannst machen“
+ES + EN: alle 68 Fälle, Hinweise und Lösungen komplett gelesen, Logik/Beweisbuchstaben nachgerechnet; PT (16.+19.12. zweimal gelesen): alle 118 Seiten im Bild geprüft.
+- S. 77 ES/PT: „balls“ → „bolas“, Linien/Kästchen neu gesetzt · S. 24 + S. 74 alle: fehlende Antwortzeile wieder da · S. 84: „Abuela Carmen“/„Grandma Maggie“ lag auf dem Zitat
+- Bildschilder: S. 34/72 QUIOSCO/QUIOSQUE, Haltestelle „BUS“, S. 41 „AB 16“ → +16 / M/16 / 16+ (localize_schilder.py)
+- Fall 03: 8 € → 9,30 € (passt zu Fall 18) alle · ES: „en lo de …“ → „La pizza de Luigi“, „Arqueo de caja en el puesto de Diego“; Urkunde geschlechtsneutral · EN: typografische Apostrophe, Zahlencode Fall 56 bricht nicht mehr mitten im Wort · S. 5 Sterne nicht mehr getrennt · S. 95 Überschrift Gästebuch
+Neu: kdp/es/HoraDeAcertijos_Manuskript_KDP_v4.pdf · kdp/pt/HoraDaCharada_Manuskript_KDP_v6.pdf · kdp/en/RiddleTime_Manuskript_KDP_v4.pdf (Cover unverändert).

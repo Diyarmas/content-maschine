@@ -52,7 +52,7 @@ await p.evaluate(([map,X,A,T])=>{const U=f=>'file://'+X+f,UA=f=>'file://'+A+f;co
  ov(P(94).querySelector('.img'),'seite094_bild.jpg',2047,1062,[]);
  // S.95 Gästebuch
  {const nm=T.GB;
-  ov(P(95).querySelector('.img'),'seite095_gaestebuch.jpg',2047,1369,[[320,183,T.K13,{fs:58}],[560,320,T.K19,{fs:64}],[1480,320,T.K06,{fs:50,css:"font-family:Lora,serif;font-style:italic;font-weight:500"}],
+  ov(P(95).querySelector('.img'),'seite095_gaestebuch.jpg',2047,1369,[[320,183,T.K13,{fs:58}],[590,309,T.K19,{fs:56}],[1480,303,T.K06,{fs:50,css:"font-family:Lora,serif;font-style:italic;font-weight:500"}],
    ...nm.map(([n,l],i)=>{const col=i%2,row=Math.floor(i/2);return [col?1180:250,400+row*178,n,{fs:68,css:`font-family:Lora,serif;font-style:italic;font-weight:500;transform:translate(0,-60%) skewX(${l?18:-12}deg)`}]})])}
  // S.74 Zahlengitter sauber
  {const e=P(74).querySelector('.inl');if(e){e.style.height='auto';e.style.background='transparent';e.style.display='flex';e.style.justifyContent='center';e.style.margin='3mm 0';

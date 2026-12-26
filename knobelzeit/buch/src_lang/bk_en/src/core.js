@@ -8,7 +8,7 @@ const H_PAGE=250.4, BOT=20;
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 const STAR='<svg class="ist" viewBox="0 0 24 24"><path d="M12 1.6l3.1 6.8 7.4.8-5.5 5 1.6 7.3L12 17.7l-6.6 3.8 1.6-7.3-5.5-5 7.4-.8Z" fill="currentColor"/></svg>';
 const ARR='<svg class="ist" viewBox="0 0 24 24"><path d="M3 12h15M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-function typo(s){return esc(s).replace(/&quot;/g,'"').replace(/(^|[\s(\[\u2013\u2014\/>])"/g,'$1\u201C').replace(/"/g,'\u201D').replace(/'/g,'\u2019').replace(/ - /g,' \u2013 ').replace(/★/g,STAR).replace(/→/g,ARR)}
+function typo(s){return esc(s).replace(/&quot;/g,'"').replace(/(^|[\s(\[\u2013\u2014\/>])"/g,'$1\u201C').replace(/"/g,'\u201D').replace(/'/g,'\u2019').replace(/ - /g,' \u2013 ').replace(/(★+) ([A-Z][A-Za-z-]+)/g,'<nobr>$1 $2</nobr>').replace(/★/g,STAR).replace(/→/g,ARR)}
 function newPage(cls,html){const pn=PAGES.length+1;const el=document.createElement('div');el.className='page '+(pn%2?'odd':'even')+(cls?' '+cls:'');el.dataset.pn=pn;el.innerHTML=html||'';document.getElementById('book').appendChild(el);PAGES.push({el,pn});return el}
 function side(pn){return pn%2?'odd':'even'}
 function pnoHtml(){return `<div class="pno"></div>`}
@@ -23,7 +23,7 @@ function starsHtml(n){return '<span class="stars">'+[1,2,3].map(i=>`<i class="${
 const CASE_BY={};
 function renderBlocks(c,blocks){let h='';blocks.forEach(b=>{
   if(b.t==='p'){const t=b.text;
-    if(/^[A-ZÄÖÜ0-9 ·]{8,}$/.test(t)&&/[A-ZÄÖÜ]{2,}|\d\d/.test(t)&&t===t.toUpperCase())h+=`<div class="cipher">${esc(t)}</div>`;
+    if(/^[A-ZÄÖÜ0-9 \u00A0·]{8,}$/.test(t)&&/[A-ZÄÖÜ]{2,}|\d\d/.test(t)&&t===t.toUpperCase())h+=`<div class="cipher">${esc(t)}</div>`;
     else h+=`<p>${typo(t)}</p>`}
   else if(b.t==='stmts'){b.rows.forEach(r=>{const k=nameKey(r[0]),nm=dispName(r[0]),nt=stNote(r[0]);
     if(/^\d+$/.test(r[0]))h+=`<div class="st plain"><b class="code">${esc(r[0])}</b><span>${typo(r[1])}</span></div>`;
