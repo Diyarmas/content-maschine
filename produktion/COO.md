@@ -1513,3 +1513,11 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
 - 23.02. haus_katze: in allen 5 Sprachen auf Stimmversion getauscht. Ohne Stimme laut Ledger noch rund 800 Posts (Maerz bis Anfang September); voice/april.sh laeuft wieder.
 - 95 fertige Vorratsclips ohne Termin gefunden (9 davon mit Stimme): voice/vorrat.sh legt Stimme auf 84, Verteilung in hq/jahr/plan_2027-07-24.json (24.07.–31.10.).
 - Gebaut: summe (Nr. 31, Antwort 7), saege (34, 95), spirale_1 (33, Loop), spirale_2 (Platte 13; 3 = 7, 4 = 18). In Arbeit: Rubik (28), Laptop-Winkel (29).
+### 26.12. 16:30–17:05 – Bio-Links FR, neue Prioritäten, A/B-Aufbauten
+- DIYAR 16:32: 2027 vorproduzieren auf Basis der starken Formate + neue Vorlagen; schwache Formate trotzdem posten, aber keine neuen mehr; A/B-Tests am wichtigsten, „Was verändert sich“ jeweils ANDERS AUFGEBAUT. 16:44: in Kommentar-Antworten ab und zu aufs Buch, jetzt in ALLEN 5 Sprachen.
+- FR-BUCH LIVE: ASIN B0HXVZ9F2S → https://www.amazon.fr/dp/B0HXVZ9F2S (Diyar hat ihn getestet: „geht“). Facebook L'Heure des Énigmes: Bio mit Direktlink (gespeichert, neu geladen, Großschreibung ok). Suchlink wieder entfernt (Suche kennt das neue Buch noch nicht). Facebook Hora da Charada: Direktlink amazon.es/dp/B0HXCYJHM6 ebenfalls in die Bio; YouTube PT hat ihn schon. IG/TikTok FR setzt Diyar selbst (Texte geschickt). YouTube FR ist in keinem Browser angemeldet.
+- FB-Technik: Bio-Text behält Großschreibung und ist klickbar → Direktlink dort. In textarea per JS select(), dann tippen (cmd+a greift nicht).
+- A/B-TEST „Was verändert sich“ (nachbau/wandel5.html): A = wandel4 (30 Figuren, 2 Runden, ~49 s) · k = KURZ (12 große, 1 Runde, ~30 s) · r = REIGEN (2 gegenläufige Drehteller, 20 Figuren, Uhr in der Mitte, 2 Runden). 8 k + 8 r angelegt, Texte texte_wandel5.py, kette13.sh.
+- MISCHWELTEN (nachbau/mix_welten.py): mtier, mlecker, mschatz, mspiel, mgarten für pick3w + wandel4. pruef4 aa–az angelegt (pruef4_gen2.py), kette6 rendert r–az. „3 Runden“ pausiert.
+- Eingeplant: wandel4 schnecke 15.08. · lebt3 eule9 25.11. · schnecke8 30.11. · spuk3 29.10. abends · summe 03.01. (extra). springer_1 (29.12.) in 5 Sprachen auf neues Holzbrett getauscht.
+- Kommentare 16:45–17:00: KZ 15, RT 3.

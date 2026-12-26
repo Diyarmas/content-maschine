@@ -2,6 +2,8 @@
 import json,os,sys,subprocess,numpy as np
 HV=sys.argv[1] if len(sys.argv)>1 else '' # 1|2|3 = anderer Einstiegssatz (serie/h_wa<n>)
 SU='h'+HV if HV else ''
+EIN=len(sys.argv)>2 # zweites Argument k = nur EINE Runde (wandel5) -> wandel3h<n>k
+if EIN: SU+='k'
 from scipy.signal import butter,sosfilt
 from scipy.io import wavfile
 SR=44100;W='/home/claude/hq/w/';B=os.path.dirname(os.path.abspath(__file__))+'/../../stimmen_bib/';LX=['de','en','es','pt','fr']
@@ -18,7 +20,11 @@ C={l:{k:trim(rd(pf(l,k))) for k in N}|{'r':trim(rd(f'{B}{l}/serie/p5_r2s.flac'))
 AF=['a'] if HV=='2' else ['a','f']
 d=lambda *k:max(sum(len(C[l][q])/SR for q in k)+.12*(len(k)-1) for l in LX);r=lambda x:round(x*30)/30
 Z={'r':[]};cd=r(.08+d(*AF)+.05);b=r(cd+15);s=b;V=[(.08,AF),(s+.05,['l','w'])];e=r(s+.05+d('l','w')+.25);Z['r'].append(dict(a=2.,b=b-.1,cd=cd,s=s,e=e))
-V.append((e+.05,['r']));cd2=r(e+.05+d('r')+.05);s2=r(cd2+15);V.append((s2+.05,['l']));fin=r(s2+.05+d('l')+1.1);V.append((fin,['h','t']));end=r(fin+d('h','t')+.7);Z['r'].append(dict(a=r(e+.6),b=s2-.1,cd=cd2,s=s2,e=end+1));Z['fin']=fin;Z['end']=end;json.dump(Z,open(W+f'wandel3{SU}.json','w'));print(Z)
+
+if EIN: fin=r(e+.05);V.append((fin,['h','t']));end=r(fin+d('h','t')+.7);Z['r'][0]['e']=end+1
+else:
+    V.append((e+.05,['r']));cd2=r(e+.05+d('r')+.05);s2=r(cd2+15);V.append((s2+.05,['l']));fin=r(s2+.05+d('l')+1.1);V.append((fin,['h','t']));end=r(fin+d('h','t')+.7);Z['r'].append(dict(a=r(e+.6),b=s2-.1,cd=cd2,s=s2,e=end+1))
+Z['fin']=fin;Z['end']=end;json.dump(Z,open(W+f'wandel3{SU}.json','w'));print(Z)
 rng=np.random.default_rng(5);n=int(end*SR);f=lambda s,a,b:sosfilt(butter(2,[a,b],'band',fs=SR,output='sos'),s);u=lambda x:np.arange(int(x*SR))/SR;fx=np.zeros(n);mu=np.zeros(n)
 def put(a,s,x):
     i=int(a*SR);m=min(len(s),n-i);x[i:i+m]+=s[:m] if m>0 else 0

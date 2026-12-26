@@ -1,0 +1,15 @@
+# Texte fuer wandel5 (A/B-Aufbauten: k = kurz, 12 grosse Figuren, 1 Runde; r = Reigen, zwei Kreise)
+from texte_wandel4 import PL,TG
+L=('de','en','es','pt','fr')
+PK=dict(PL)
+K=[('Nur 12 {p}, und trotzdem leicht zu übersehen {e}','Only 12 {p}, and it’s still easy to miss {e}','Solo 12 {p}, y es fácil no verlo {e}','Só 12 {p}, e é fácil não reparar {e}','Seulement 12 {p}, et ça passe inaperçu {e}'),('12 {p}, eine Veränderung {e} Siehst du sie?','12 {p}, one change {e} Do you see it?','12 {p}, un cambio {e} ¿Lo ves?','12 {p}, uma mudança {e} Vês?','12 {p}, un changement {e} Tu le vois ?')]
+KT=('Du hast 15 Sekunden und nur 12 {p} {e} Etwas davon verändert sich, und zwar direkt vor deinen Augen. Wann hast du es gemerkt? 👇','You have 15 seconds and only 12 {p} {e} Something is changing right in front of you. When did you notice it? 👇','Tienes 15 segundos y solo 12 {p} {e} Algo cambia justo delante de tus ojos. ¿Cuándo lo notaste? 👇','Tens 15 segundos e só 12 {p} {e} Algo muda mesmo à frente dos teus olhos. Quando reparaste? 👇','Tu as 15 secondes et seulement 12 {p} {e} Quelque chose change juste sous tes yeux. Tu l’as vu quand ? 👇')
+KK=('Sofort gesehen oder erst bei der Lösung? 👀','Spotted it right away or only at the end? 👀','¿Lo viste enseguida o hasta la solución? 👀','Viste logo ou só na solução? 👀','Vu tout de suite ou seulement à la solution ? 👀')
+R=[('Alles dreht sich, zwei verändern sich {e}👀','Everything spins, two of them change {e}👀','Todo gira y algo cambia dos veces {e}👀','Tudo roda e algo muda duas vezes {e}👀','Tout tourne, et deux choses changent {e}👀'),('20 {p} im Kreis {e} Was verändert sich?','20 {p} going round {e} What is changing?','20 {p} dando vueltas {e} ¿Qué cambia?','20 {p} à roda {e} O que muda?','20 {p} qui tournent {e} Qu’est-ce qui change ?')]
+RT=('20 {p} drehen sich im Kreis, und zwei davon werden dabei heimlich anders {e} Bleibst du dran, ohne den Faden zu verlieren? 👇','20 {p} go round and round, and two of them secretly change on the way {e} Can you keep track of them all? 👇','20 {p} dan vueltas y por el camino hay dos cambios secretos {e} ¿Puedes seguirlo todo con la mirada? 👇','20 {p} andam à roda e há duas mudanças secretas pelo caminho {e} Consegues seguir tudo com os olhos? 👇','20 {p} tournent en rond, et deux changements se font en secret {e} Tu arrives à tout suivre des yeux ? 👇')
+RK=('Innerer oder äußerer Kreis: Wo hast du zuerst geschaut? 👀','Inner or outer circle: where did you look first? 👀','¿Círculo interior o exterior? ¿Dónde miraste primero? 👀','Círculo de dentro ou de fora: para onde olhaste primeiro? 👀','Cercle intérieur ou extérieur : tu as regardé où d’abord ? 👀')
+W5={}
+def _b(v,n):
+    a=PK[{'spuk':'spuk'}.get(v[:-1],v[:-1])];z=v[-1]=='k'
+    return {l:((K if z else R)[n%2][i].format(p=a[i],e=a[5]),(KT if z else RT)[i].format(p=a[i],e=a[5]),(KK if z else RK)[i],TG[i]) for i,l in enumerate(L)}
+for _n,_v in enumerate('katerk donutk dinok robok eisk monsterk pilzk tassek ballr euler spukr planetr herzr hutr tasser kuerbisr'.split()): W5[_v]=_b(_v,_n)

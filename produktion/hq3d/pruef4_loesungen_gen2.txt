@@ -1,0 +1,26 @@
+aa: Wort 2 · anders 3 (ente) · Gruen
+ab: weg donut · Becher 1 · gold 9
+ac: rot 9 · Wuerfel 14 · anders 8 (tasse)
+ad: Becher 2 · Wuerfel 16 · gold 11
+ae: Wort 4 · rot 8 · Gruen
+af: Wuerfel 15 · weg ente · Gruen
+ag: anders 5 (pilz) · gold 9 · weg tasse
+ah: Rot · rot 7 · Becher 1
+ai: Wort 6 · weg pokal · rot 12
+aj: weg pokal · Wort 2 · Wuerfel 16
+ak: Becher 1 · anders 8 (pilz) · gold 7
+al: Becher 3 · anders 9 (donut) · Wuerfel 18
+am: gold 10 · Wort 4 · Gelb
+an: Wuerfel 17 · rot 9 · weg kerze
+ao: anders 6 (pilz) · gold 10 · Becher 2
+ap: Blau · Wort 6 · rot 8
+aq: Becher 2 · weg pokal · rot 11
+ar: weg ente · anders 4 (donut) · gold 13
+as: rot 12 · Gelb · Wort 5
+at: Becher 2 · Wuerfel 13 · anders 7 (pilz)
+au: gold 12 · Wuerfel 15 · Wort 6
+av: Wuerfel 13 · Gelb · Becher 1
+aw: Wort 5 · Blau · weg apfel
+ax: Gruen · rot 12 · anders 2 (donut)
+ay: Wort 2 · gold 12 · Wuerfel 16
+az: weg pokal · Becher 1 · rot 7
