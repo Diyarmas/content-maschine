@@ -1473,3 +1473,8 @@ Kommentare Runde 3 (22:29–00:16): ES 65+65, KZ 71+6, RT 51, FR 7, PT 0 (brayan
 KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BUCH_V2_AENDERUNGEN.md. Upload wartet auf Diyars OK.
 ### 26.12. 11:20 – 7 Motive × 5 Sprachen eingeplant (Mittagsreihe)
 23.05. runde mx4 · 20.06. pick3w dino · 28.06. wandel3 strand · 05.07. pick3w robo · 12.07. lebt3 haus1 · 18.07. lebt3 kaefer0 · 23.07. lebt3 tasse6. Alle mit Stimme, Standbilder + ASR geprüft, KI-Label gesetzt. Zurückgehalten: wandel3 leine (Wäsche wirkt flach).
+### 26.12. 11:18–11:58 – FR-Taschenbuch EINGEREICHT, Kommentarrunde, 8 Motive
+- KDP FR-Taschenbuch (2M2NT57RSEG) mit Diyars OK (11:17 „lad das Buch hoch und gib es frei“, „Mach es einfach“) eingereicht: ISBN 9798156823802, Markt Amazon.fr, Kategorien Livres pour enfants › Livres puzzle / Questions-réponses / Mystères et detectives, Standardfarbe weiß, 6,69×9,61, Beschnitt, matt, Manuskript v4 + Cover v3 (Untertitel 32 pt, vorher auf Sicherheitslinie), KI-Angaben 1:1 wie EN/PT, Druckvorschau ohne Problem freigegeben, 12,99 € / 13,99 $, weltweit. Prüfung bis 72 h. eBook NICHT angelegt (EN-eBook gesperrt, PT-eBook laut Diyar Entwurf). Sobald live: ASIN notieren, Bio-Link FR nur mit OK.
+- KDP-Technik: Unterkategorien laden erst nach „Als Entwurf speichern“ + Neuladen; hängende Vorschau (>5 Min.) → Seite neu laden und erneut starten.
+- Kommentarrunde: RT 32 (Kristell Mondido „9 and 6“ ohne Bestätigung → prüfen), FR 3, KZ 27, ES 0 neu, PT 0 neu.
+- Eingeplant: pick3w kaktus 20.07. · lebt3 haus6 28.07. · runde si3 31.05. · pick3w donut 03.08. · lebt3 kaefer4 08.08. · haus4 13.08. · tasse0 19.08. · dino0 24.08. OFFEN (hochgeladen + geprüft, sha.json): robo3 29.08. · kaktus5 04.09. · kuerbis0 25.10.
