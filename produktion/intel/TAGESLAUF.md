@@ -2,7 +2,7 @@
 Auftrag Diyar 26.12.2026: täglich Metricool auslesen, Historie ergänzen (nie überschreiben), auswerten, Hypothesen prüfen, Empfehlungen anpassen. Geplante Videos bleiben stehen; schnell reagieren heißt: neue Variante bauen und vorziehen, geplante nach hinten schieben.
 **Repo ist öffentlich: hier liegt nur Code. Zahlen, intel.db, analyse.json und Sicherungen NIE committen.** Daten liegen privat im Dashboard „Rätsel-Intelligence“ (Artefakt b30f660b-84ab-45c5-97d8-6adce46e0a55, https://claude.ai/artifact/P7Sn3v6QkLrXY5LmenzVY8).
 
-1. **Datenbank holen**, falls `/home/claude/intel/intel.db` fehlt: db_get `sync/letzter` → `zip_id`; read_asset (byte_offset 0, max_bytes 4194304), base64 aus der gespeicherten Ergebnisdatei dekodieren → sicherung.zip → entpacken → `python3 intel.py import sicherung.json`. Danach Videozahl mit `sync/letzter.videos` vergleichen. Stimmt sie nicht: abbrechen und melden, nichts hochladen.
+1. **Datenbank holen**, falls `/home/claude/intel/intel.db` fehlt: db_get `sync/letzter` → `b64_id`; read_asset (id = b64_id, max_bytes 4194304). Die Antwort ist Text und wird wegen der Größe automatisch als Datei gespeichert → `python3 intel.py holen <diese Datei>` (dekodiert und importiert). ZIP-Dateien gibt read_asset nicht heraus, `zip_id` nicht mehr benutzen. Danach Videozahl mit `sync/letzter.videos` vergleichen. Stimmt sie nicht: abbrechen und melden, nichts hochladen.
 2. **Startzeit merken** (`date +%s`), dann 20 Abrufe mit getAnalyticsDataByMetrics, `_save_result_to_file: true`, from = heute − 9 Tage, to = heute (montags zusätzlich ganze Historie ab 2026-11-01, bei „exceeds maximum“ Zeitraum halbieren). Marken: 7925556 de · 8100147 en · 8382915 es · 8441257 pt · 8586907 fr. Je Marke:
  - IG: IGRE02,03,04,06,07,10,11,12,21,23,24,25,27,28,29,30 + IGEV01,05,06,22,23,37,42,43,44
  - TK: TKPO02,03,05,06,07,08,09,10,11,13,14,16,17,18,19,20,21,23 + TKEV01,07,08,09,11,12,16,17
@@ -12,7 +12,7 @@ Auftrag Diyar 26.12.2026: täglich Metricool auslesen, Historie ergänzen (nie �
 3. `python3 intel.py laden <Ergebnisordner> --seit <Startzeit>` → `python3 intel.py pruefen`. Jede fehlende Marke/Plattform und jeder Fehler gehört in den Bericht. Nichts schönreden.
 4. **Trends**: 2–3 Websuchen, höchstens 2 neue Funde mit `notiz.py trend` (belegt/vermutung, Quelle). Keine Wiederholungen (`notiz.py liste`).
 5. `python3 analyse.py`. Offene Empfehlungen, deren Ergebnis messbar ist, mit `notiz.py ergebnis` abschließen; neue nur bei klarer Datenlage. Danach analyse.py nochmal.
-6. **Sichern und Dashboard**: `python3 intel.py export /home/claude/intel/sicherung.json` → zippen (sicherung.zip). upload_asset analyse.json + sicherung.zip. db_get/db_write: `datasets/intel` (update: source.url, updated.at/by) und `sync/letzter` (set: zip_id, videos, messpunkte, stand, fehler).
+6. **Sichern und Dashboard**: `python3 intel.py packen /home/claude/intel/sicherung_b64.json`. upload_asset analyse.json + sicherung_b64.json. db_get/db_write: `datasets/intel` (update: source.url, updated.at/by) und `sync/letzter` (set: b64_id, videos, messpunkte, stand, fehler). Zur Probe die neue Sicherung einmal mit read_asset lesen und mit INTEL_DIR=<leerer Ordner> `holen` testen.
 7. **Bericht** (kurz, Deutsch): Stand, Konten 5, Plattformen 4, neue Videos, aktualisierte Werte, Lücken/Fehler; größte Veränderungen; beste/schwächste neue Videos (Beiträge ab 24 h, über alle Plattformen); geänderte Hypothesen; junge Ausbrecher; 1–3 konkrete Handlungen.
 
 Regeln für die Auswertung

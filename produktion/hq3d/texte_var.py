@@ -183,3 +183,5 @@ from texte_wandel4 import W4 as _W4
 for _k,_v in _W4.items(): XV['wandel4_'+_k]=_v
 from texte_lebt3 import LB as _LB
 for _k,_q in _LB.items(): XV['lebt3_'+_k]=_q
+from texte_zwei import LB as _ZB
+XV.update(_ZB)

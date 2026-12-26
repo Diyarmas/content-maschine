@@ -131,3 +131,7 @@ if __name__=='__main__':
         for t,R in o.items():
             for r in R: c.execute(f"INSERT OR IGNORE INTO {t}({','.join(r)}) VALUES({','.join('?'*len(r))})",list(r.values()))
         c.commit();pruefen()
+    elif a[0]=='packen': # Sicherung als Text-JSON (read_asset liefert keine ZIPs): packen <ziel.json>
+        import zlib,base64,subprocess;t=DIR+'/sicherung.json';subprocess.run([sys.executable,__file__,'export',t],check=True);d=open(t,'rb').read();json.dump({'format':'zlib+base64 von sicherung.json','laenge':len(d),'z':base64.b64encode(zlib.compress(d,9)).decode()},open(a[1],'w'));print(a[1],os.path.getsize(a[1])//1000,'kB')
+    elif a[0]=='holen': # gespeicherte read_asset-Antwort (Datei) -> Datenbank
+        import zlib,base64,subprocess;x=open(a[1]).read();m=re.search(r'\\*"z\\*"\s*:\s*\\*"([A-Za-z0-9+/=]+)',x);assert m,'kein z-Feld gefunden';d=zlib.decompress(base64.b64decode(m[1]));json.loads(d);t=DIR+'/sicherung.json';open(t,'wb').write(d);print('Sicherung gelesen',len(d),'Bytes');subprocess.run([sys.executable,__file__,'import',t],check=True)

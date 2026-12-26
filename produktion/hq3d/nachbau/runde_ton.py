@@ -21,11 +21,11 @@ for v in [a for a in sys.argv[1:] if not a.startswith('-')]:
     for i,(ty,p) in enumerate(F['st']):
         SCH={'becher','gold','rot'};ein=[['r1',{'tausch':'fehlt','neu':'neu'}.get(ty,ty)],['r2' if ty in SCH else 'r2s'],['r3']][i];wahl=ty in('doppelt','anders','wuerfel','stroop')
         if i and (F['st'][i-1][0]!=ty): ein=ein+[{'tausch':'fehlt'}.get(ty,ty)]
-        q={'s':r(t)};a0=.05 if i==0 else q['s']+.1;T=du(*ein);V.append((a0,ein));e0=a0+T
+        q={'s':r(t)};a0=(Z['intro'] or .05) if i==0 else q['s']+.1;T=du(*ein);V.append((a0,ein));e0=a0+T
         def frage(k): V.append((q['q'],[k]));q['c']=r(q['q']+du(k)+.02);q['r']=r(q['c']+1.5)
         if ty=='becher': q['z']=r(q['s']+(1.2 if i==0 else .9));q['a']=r(max(q['z']+.5,e0-.7 if i==0 else e0-1.0));q['b']=r(q['a']+p.get('d',3.0));q['q']=q['b'];frage('wo');q['e']=r(q['r']+1.2)
         elif ty in('fehlt','neu','tausch'): q['a']=r(max(e0+.5,q['s']+2.6+.28*max(0,len(p['o'])-6)));q['b']=r(q['a']+.55);q['q']=r(q['b']+.05);frage({'fehlt':'was','neu':'q_neu','tausch':'q_tausch'}[ty]);q['e']=r(q['r']+(1.35 if ty!='tausch' else 1.6))
-        elif ty=='band': q['a']=r(max(q['s']+.5,e0-1.3)) if i else -.4;q['b']=r(q['a']+1.9+p.get('d',.80)*(len(p['o'])-1)+.1);q['q']=q['b'];frage('q_band');q['e']=r(q['r']+1.25)
+        elif ty=='band': q['a']=r(max(q['s']+.5,e0-1.3)) if i or Z['intro'] else -.4;q['b']=r(q['a']+1.9+p.get('d',.80)*(len(p['o'])-1)+.1);q['q']=q['b'];frage('q_band');q['e']=r(q['r']+1.25)
         elif ty in('gold','rot'): q['a']=r(a0+T*.78);q['b']=r(q['a']+p.get('d',4.6));q['q']=q['b'];frage('viele');q['e']=r(q['r']+1.15)
         elif ty=='simon': q['a']=r(e0+.05);q['b']=r(q['a']+p.get('d',.62)*len(p['seq']));q['q']=q['b'];frage('q_letzte' if p['frage']==len(p['seq']) else 'q_dritte' if p['frage']==3 else 'q_zweite');q['e']=r(q['r']+1.15)
         else: q['c']=r(max(e0+.6,q['s']+2.3+.35*i));q['r']=r(q['c']+1.5);q['e']=r(q['r']+(1.9 if ty=='wuerfel' else 1.25))
