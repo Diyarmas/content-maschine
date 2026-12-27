@@ -220,3 +220,11 @@ XV['gedanke']=dict(
  es=('¡Tu carta desapareció! ¿Cómo se hace? 🃏','Memoriza una carta, pero no me digas cuál 🃏 Haré desaparecer justo la tuya. Al final ves cómo funciona el truco. ¿Caíste? 👇','¿Qué carta memorizaste? 🃏',['trucodecartas','retomental']),
  pt=('A tua carta desapareceu! Como se faz? 🃏','Memoriza uma carta, mas não me digas qual 🃏 Vou fazer desaparecer mesmo a tua. No fim vês como funciona o truque. Caíste? 👇','Que carta memorizaste? 🃏',['truquedecartas','desafiomental']),
  fr=("Ta carte a disparu ! Comment ça marche ? 🃏","Retiens une carte, mais ne me dis pas laquelle 🃏 Je fais disparaître exactement la tienne. À la fin, tu vois le secret du tour. Tu t'es fait avoir ? 👇","Tu avais retenu quelle carte ? 🃏",['tourdecartes','defimental']))
+
+# 27.12.: neue Folge zum Treffer Grabrennen
+XV['gipfel']=dict(
+ de=("Wer kommt zuerst nach oben? 🏔️","Motivation, Abkürzung, Disziplin oder Kontakte: Wer steht am Ende ganz oben? 🏆 Leg dich fest, bevor der Erste aufgibt! Auf wen setzt du? 👇","Und wer hat dich im Leben am weitesten gebracht? 🏔️",["simulation","werwinnt"]),
+ en=("Who gets to the top first? 🏔️","Motivation, shortcut, discipline or connections: who ends up on top? 🏆 Lock in your pick before the first one gives up! Who is your money on? 👇","And which one got you the furthest in real life? 🏔️",["simulation","whowins"]),
+ es=("¿Quién llega primero a la cima? 🏔️","Motivación, atajo, disciplina o contactos: ¿quién termina arriba? 🏆 ¡Decide antes de que el primero se rinda! ¿Por quién apuestas? 👇","¿Y cuál te ha llevado más lejos en la vida? 🏔️",["simulacion","quiengana"]),
+ pt=("Quem chega primeiro ao topo? 🏔️","Motivação, atalho, disciplina ou contactos: quem acaba lá em cima? 🏆 Decide antes de o primeiro desistir! Em quem apostas? 👇","E qual deles te levou mais longe na vida? 🏔️",["simulação","quemganha"]),
+ fr=("Qui arrive en haut en premier ? 🏔️","Motivation, raccourci, discipline ou relations : qui finit tout en haut ? 🏆 Décide avant que le premier abandonne ! Tu paries sur qui ? 👇","Et lequel t’a mené le plus loin dans la vie ? 🏔️",["simulation","quigagne"]))
