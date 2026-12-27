@@ -13,20 +13,24 @@ for v in L.values():
 def fam(n,x=''):
     s=(n+' '+x).lower()
     if 'flagge' in n: return 'flagge'
+    if n.startswith('raus'): return 'raus'
     if n.startswith('wandel') or n.startswith('lebt3') or 'eränd' in s or 'changing' in s: return 'wl'
     if n.startswith('pick3w') or any(k in s for k in('wähle einen','pick one','elige uno','escolhe um','choisis-en','aber wo ist dein','but where is your','dónde está','onde está o t','où est le t')): return 'pick'
+    if n.startswith('zahn') or '⚙' in s: return 'zahn'
     return n.split('_')[0]
-MIN=dict(wl=2,pick=3,bahn=10,balken=9,pruef4=5,flagge=8,seil=8)
+MIN=dict(wl=2,pick=3,bahn=12,balken=10,blase=10,springer=10,handy=10,leser=10,spirale=10,gemaelde=12,taucht=9,starr=9,kinder=20,zahn=11,raus=8,pruef4=5,flagge=8,seil=8)
 V0,V1=map(D.date.fromisoformat,sys.argv[1:3]);C=sys.argv[3:]
-W=lambda n:''.join(c for c in n.split('_')[-1] if c.isalpha()).rstrip('kr') if fam(n)=='wl' else None
+W=lambda n:''.join(c for c in n.split('_')[-1] if c.isalpha()).rstrip('kr') if fam(n) in('wl','taucht','starr') else None
 def ok(l,c,t):
     if min(abs((t-x).total_seconds()) for x in P[l])<150*60: return False
     if fam(c)=='flagge' and any(fam(n,x)=='wl' for n,x in N[l][t.date().isoformat()]): return False
     f=fam(c);m=MIN.get(f,5)
-    for k in range(-10,11):
+    for k in range(-max(10,m-1),max(10,m-1)+1):
         d=(t.date()+D.timedelta(k)).isoformat()
         for n,x in N[l][d]:
             if abs(k)<m and fam(n,x)==f: return False
+            if {fam(n,x),f}=={'taucht','starr'} and abs(k)<3: return False
+            if {fam(n,x),f}=={'raus','pick'} and k==0: return False
             if c.startswith('pruef4') and k==0 and n.startswith('runde'): return False
             if W(c) and len(W(c))>3 and abs(k)<6 and W(c)[:5] in n: return False
     return True

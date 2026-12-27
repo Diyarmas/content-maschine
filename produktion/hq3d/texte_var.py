@@ -631,3 +631,22 @@ _V5('kinder_e',[("71 = 5, 90 = 12. Und 88? 🤔","Plus, minus, mal: Damit kommst
 ("71 = 5, 90 = 12. ¿Y 88? 🤔","Sumar, restar, multiplicar: aquí no te sirve de nada 🤔 Solo mira bien los números. ¿Cuánto da 88? 👇","¿En qué fila lo entendiste? 💡"),
 ("71 = 5, 90 = 12. E 88? 🤔","Somar, subtrair, multiplicar: aqui não ajuda nada 🤔 Olha só com atenção para os números. Quanto dá 88? 👇","Em que linha percebeste? 💡"),
 ("71 = 5, 90 = 12. Et 88 ? 🤔","Plus, moins, fois : rien de tout ça ne t’aide ici 🤔 Regarde juste bien les nombres. 88 donne combien ? 👇","À quelle ligne as-tu compris ? 💡")],_KI)
+# 27.12. 21:30: „Rausflug“ (raus.html): zehn starten, dreimal fliegen drei raus. Gewinner nie im Text.
+_RE=dict(monster='👾',kater='🐱',robo='🤖',donut='🍩',dino='🦖',eule='🦉',schnecke='🐌',pilz='🍄',mtier='🐾',mwg='🏠',mgarten='🌷',planet='🪐',tasse='☕',kaefer='🐞',ball='⚽',eis='🍦')
+_RT=[[("Wer bleibt als Letzter übrig? {e}","Zehn starten, dreimal fliegen drei raus {e} Such dir am Anfang einen aus und lass ihn nicht aus den Augen. Hat deiner gewonnen? Ja oder Nein 👇","In welcher Runde ist deiner rausgeflogen? 😅"),
+("Which one is the last left? {e}","Ten start, and three times three get kicked out {e} Pick one at the start and keep your eyes on it. Did yours win? Yes or no 👇","Which round was yours kicked out in? 😅"),
+("¿Cuál queda al final? {e}","Empiezan diez y tres veces salen tres {e} Elige uno al principio y no lo pierdas de vista. ¿Ganó el tuyo? Sí o no 👇","¿En qué ronda quedó fuera el tuyo? 😅"),
+("Qual é o último a sobrar? {e}","Começam dez e três vezes saem três {e} Escolhe um no início e não o percas de vista. O teu ganhou? Sim ou não 👇","Em que ronda saiu o teu? 😅"),
+("Lequel restera le dernier ? {e}","Dix au départ, et trois fois trois éliminés {e} Choisis-en un au début et ne le quitte pas des yeux. Le tien a gagné ? Oui ou non 👇","À quelle manche le tien a-t-il été éliminé ? 😅")],
+[("Schafft deiner alle 3 Runden? {e}","Merk dir schnell einen, denn gleich sehen alle gleich aus {e} Nach jeder Runde fliegen drei raus. Wie weit kommt deiner? 👇","Runde 1, 2, 3 oder gewonnen? 👇"),
+("Can yours survive all 3 rounds? {e}","Quickly remember one, because soon they all look the same {e} Three are out after every round. How far does yours get? 👇","Round 1, 2, 3 or the win? 👇"),
+("¿El tuyo aguanta las 3 rondas? {e}","Memoriza uno rápido, porque pronto todos serán iguales {e} Tras cada ronda salen tres. ¿Hasta dónde llega el tuyo? 👇","¿Ronda 1, 2, 3 o ganó? 👇"),
+("O teu aguenta as 3 rondas? {e}","Memoriza um depressa, porque já ficam todos iguais {e} Depois de cada ronda saem três. Até onde chega o teu? 👇","Ronda 1, 2, 3 ou ganhou? 👇"),
+("Le tien tiendra-t-il 3 manches ? {e}","Retiens-en vite un, car bientôt ils seront tous pareils {e} Trois sont éliminés après chaque manche. Jusqu’où ira le tien ? 👇","Manche 1, 2, 3 ou victoire ? 👇")],
+[("Zehn gehen rein, einer gewinnt {e}","Zehn gehen rein, neun fliegen raus {e} Welchen nimmst du? Schau bis zum Schluss und schreib, ob du richtig lagst 👇","Hast du den Gewinner beim ersten Mal getippt? 🏆"),
+("Ten go in, only one wins {e}","Ten go in, nine get kicked out {e} Which one do you take? Watch to the end and comment whether you were right 👇","Did you pick the winner on your first try? 🏆"),
+("Entran diez y solo gana uno {e}","Entran diez y nueve quedan fuera {e} ¿Con cuál te quedas? Mira hasta el final y escribe si acertaste 👇","¿Elegiste al ganador a la primera? 🏆"),
+("Entram dez e só ganha um {e}","Entram dez e nove ficam de fora {e} Com qual ficas? Vê até ao fim e escreve se acertaste 👇","Escolheste o vencedor à primeira? 🏆"),
+("Dix entrent, un seul gagne {e}","Dix entrent, neuf sont éliminés {e} Tu prends lequel ? Regarde jusqu’au bout et écris si tu avais raison 👇","As-tu choisi le gagnant du premier coup ? 🏆")]]
+_RG=dict(de=['suchspiel','konzentration'],en=['focustest','attentiontest'],es=['retovisual','concentracion'],pt=['desafiovisual','concentracao'],fr=['testdattention','concentration'])
+for _i,(_w,_e) in enumerate(_RE.items()): XV['raus_'+_w]={l:(*[x.replace('{e}',_e) for x in _RT[_i%3][i]],_RG[l]) for i,l in enumerate(('de','en','es','pt','fr'))}
