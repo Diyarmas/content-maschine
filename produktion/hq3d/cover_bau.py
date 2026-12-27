@@ -7,7 +7,7 @@ R=[('pruef4|pruef3|dez_pruef','pruef',('5 Prüfungen','5 tests','5 pruebas','5 t
 ('graben|gipfel|reich|duell|turm|seil|flaeche|month|nt_|stau|fibo|xm','wer',('Wer gewinnt?','Who wins?','¿Quién gana?','Quem ganha?','Qui gagne ?')),('pick|kz_pick|kugel','pick',('Such dir einen aus','Pick one','Elige uno','Escolhe um','Choisis-en un')),
 ('finger|gedanke|versteck','trick',('Zaubertrick','Magic trick','Truco de magia','Truque de magia','Tour de magie')),('lebt3|blase|balken|springer|springt|jacke|pingu|zaehl|blick|schatten|dieb|haus|goldfisch|bahn|spirale|runde|tank|streu','finde',('Findest du es?','Can you find it?','¿Lo encuentras?','Consegues encontrar?','Tu trouves ?'))]
 DK=('denk',('Kommst du drauf?','Can you solve it?','¿Lo resuelves?','Consegues resolver?','Tu trouves ?'))
-ZT={'pruef4':.33,'zwei':.2,'lebt3':.35,'wandel':.22,'pick3w':.10,'spirale':.01,'schnitt':.30,'runde':.12,'reich':.44,'gipfel':.2}
+ZT={'pruef4':.33,'zwei':.2,'lebt3':.09,'wandel':.22,'pick3w':.10,'spirale':.01,'schnitt':.30,'runde':.12,'reich':.44,'gipfel':.2}
 EM=re.compile('[\U0001F000-\U0001FAFF\u2190-\u2BFF\uFE0F\u200d\u2600-\u27BF]')
 def titel(s):
     s=re.sub('(?<=[\\w\\d%»”“])\\s*(?:'+EM.pattern+')+\\s*(?=[A-ZÀ-Ý¿¡])','. ',s);s=EM.sub('',s).strip(' –-:·');s=re.sub(r'\s+',' ',s)
