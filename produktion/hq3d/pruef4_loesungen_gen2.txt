@@ -24,3 +24,4 @@ aw: Wort 5 · Blau · weg apfel
 ax: Gruen · rot 12 · anders 2 (donut)
 ay: Wort 2 · gold 12 · Wuerfel 16
 az: weg pokal · Becher 1 · rot 7
+da Hammer (naheliegende Antwort)·Wort 5·Würfel 14 | db Karotte (naheliegend)·gold 9·Becher 3

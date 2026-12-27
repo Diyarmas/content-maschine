@@ -208,3 +208,10 @@ XV['finger_a']=dict(
  es=('Yo sé dónde termina tu dedo 👆','Pon el dedo en cualquier dinosaurio y sigue los tres pasos 👆 Al final te muestro dónde está. ¿Te funcionó? Escribe sí o no 👇','¿Sí o no? ¿Te funcionó? 👆',['trucodemagia','retomental']),
  pt=('Eu sei onde o teu dedo vai parar 👆','Põe o dedo num dinossauro qualquer e segue os três passos 👆 No fim mostro-te onde ele está. Funcionou contigo? Escreve sim ou não 👇','Sim ou não: funcionou? 👆',['truquedemagia','desafiomental']),
  fr=('Je sais où ton doigt va atterrir 👆',"Pose ton doigt sur n'importe quel dinosaure et suis les trois étapes 👆 À la fin, je te montre où il est. Ça a marché ? Écris oui ou non 👇",'Oui ou non : ça a marché ? 👆',['tourdemagie','defimental']))
+XV['finger_b']=dict(
+ de=('Ich weiß, auf welcher Karte du landest 🃏','Leg deinen Finger auf irgendein Herz und folge den drei Schritten 🃏 Am Ende zeige ich dir deine Karte. Hat es bei dir geklappt? Schreib Ja oder Nein 👇','Ja oder nein: Lag dein Finger richtig? 🃏',['kartentrick','gedankenlesen']),
+ en=('I know which card you will land on 🃏','Put your finger on any heart and follow the three steps 🃏 At the end I show you your card. Did it work for you? Comment yes or no 👇','Yes or no: was it your card? 🃏',['cardtrick','mindreading']),
+ es=('Yo sé en qué carta terminas 🃏','Pon el dedo en cualquier corazón y sigue los tres pasos 🃏 Al final te muestro tu carta. ¿Te funcionó? Escribe sí o no 👇','¿Sí o no? ¿Era tu carta? 🃏',['trucodecartas','retomental']),
+ pt=('Eu sei em que carta vais parar 🃏','Põe o dedo em qualquer carta de copas e segue os três passos 🃏 No fim mostro-te a tua carta. Funcionou contigo? Escreve sim ou não 👇','Sim ou não: era a tua carta? 🃏',['truquedecartas','desafiomental']),
+ fr=('Je sais sur quelle carte tu vas finir 🃏',"Pose ton doigt sur n'importe quel cœur et suis les trois étapes 🃏 À la fin, je te montre ta carte. Ça a marché ? Écris oui ou non 👇","Oui ou non : c'était ta carte ? 🃏",['tourdecartes','defimental']))
+

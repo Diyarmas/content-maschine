@@ -26,6 +26,7 @@ TX2=[
 FK2=[['Wer schafft hier wirklich alle fünf? 👀','Bei welcher Prüfung hast du geraten? 😄','Beim zweiten Mal besser gewesen? Sei ehrlich 😏'],['Who really gets all five? 👀','Which test did you guess on? 😄','Better on your second try? Be honest 😏'],['¿Quién acierta de verdad las cinco? 👀','¿En qué prueba adivinaste? 😄','¿Te fue mejor la segunda vez? Sé sincero 😏'],['Quem acerta mesmo nos cinco? 👀','Em que teste adivinhaste? 😄','Correu melhor à segunda? Sê sincero 😏'],['Qui réussit vraiment les cinq ? 👀','À quel test tu as deviné ? 😄','Mieux la deuxième fois ? Sois honnête 😏']]
 F=json.load(open(H+'pruef4_folgen.json'))
 HK['rot']=['Wie viele rote Kugeln?','How many red balls?','¿Cuántas bolas rojas?','Quantas bolas vermelhas?','Combien de billes rouges ?']
+HK['denk']=['Woran denkst du zuerst?','What do you think of first?','¿En qué piensas primero?','Em que pensas primeiro?','Tu penses à quoi en premier ?']
 for n,v in enumerate(F):
     o=F[v]['st'][0][0];A=(TI,TX,FK) if n<12 else (TI2,TX2,FK2)
     XR['pruef4_'+v]={l:(A[0][n%2 if o!='emoji' or n>=12 else 0][i].replace('@',HK[o][i]+('.' if n>=12 and n%2==0 and HK[o][i][-1] not in '?!.' else ''))+' 🧠',A[1][2 if o=='pause' and n<12 else n%3][i],A[2][i][n%3],TG[i]) for i,l in enumerate(L)}

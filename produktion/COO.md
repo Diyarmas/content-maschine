@@ -1541,3 +1541,8 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
 - **Fortschrittsbalken: NICHT einbauen.** Anweisung am 27.12. 02:46 zurückgenommen; `balken.py`/`abschnitte.py` liegen ungenutzt da, `qk.sh` ruft sie nicht auf. Kein Video und kein Post hat ihn bekommen.
 - **Eigene Schnitt-Effekte (Diyar 27.12.):** `klang/effekte.py` (17 selbst erzeugte Klänge, keine Fremdspur), `klang/klang.py` setzt sie je Format an sichtbare Momente, läuft in `qk.sh` vor dem Rand. Stimme hat Vorrang, kein Effekt verrät die Lösung vorab. Nur neue Videos; neue Formate in `plan()` eintragen.
 - **Ideenliste 27.12. (nicht eingeplant):** (1) 5 Prüfungen: schnelle Kategorie-Falle, naheliegende Antwort = raus, je Sprache eine eigene eindeutige Falle, Extraleben ohne Like/Abo, Schlüssel-3D-Aufgabe statt Teilen-Menü möglich. (2) Eigenes Rätsel „Ich weiß, wo dein Finger landet“: freie Startwahl, drei Wegregeln, Symbole zusätzlich zur Farbe, alle Startwege vorher auf eindeutiges Ziel und Gleichstände prüfen.
+
+## Look-Test (Diyar 27.12. 04:39: „hoffe das 3D-Design kommt gut an … sieht verspielt aus“)
+- Bis zur ersten Auswertung neue Clips eher erwachsen bauen: Karten, Metall, Glas, Stein, echte Gegenstaende statt Figuren mit Gesicht. Fertige Figuren-Clips bleiben im Plan.
+- Direkter Vergleich: `finger_a` (bunte Figuren) gegen `finger_b` (Spielkarten auf Filz), gleicher Trick, gleiche Regeln. Erst nach Diyars OK einplanen.
+- Bewertung nur ueber mehrere Sprachen/Netze zusammen, nicht aus einem Post.

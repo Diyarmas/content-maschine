@@ -19,7 +19,7 @@ for v in [a for a in sys.argv[1:] if len(a)<4 and not a.startswith('-')]:
     if F.get('intro'): ik=F['intro'] if isinstance(F['intro'],str) else 'intro';V.append((.05,[ik]));Z['intro']=r(.05+du(ik)+.03)
     N=len(F['st'])
     for i,(ty,p) in enumerate(F['st']):
-        n=f'n{i+1}' if i<4 else 'n5';q={'s':r(t)};a0=(Z['intro'] or .05) if i==0 else q['s']+.1;T=du(n,ty);V.append((a0,[n,ty]));e0=a0+T
+        n=f'n{i+1}' if i<4 else 'n5';ks=[n,'denk_'+p['art']] if ty=='denk' else [n,ty];q={'s':r(t)};a0=(Z['intro'] or .05) if i==0 else q['s']+.1;T=du(*ks);V.append((a0,ks));e0=a0+T
         def frage(k): V.append((q['q'],[k]));q['c']=r(q['q']+du(k)+.02);q['r']=r(q['c']+1.5)
         if ty=='emoji': q['p']=r(a0+T*.45);q['e']=r(e0+.12)
         elif ty=='teilen': q['e']=r(e0+.3)
@@ -30,6 +30,7 @@ for v in [a for a in sys.argv[1:] if len(a)<4 and not a.startswith('-')]:
         elif ty=='simon': q['a']=r(e0+.05);q['b']=r(q['a']+.62*len(p['seq']));q['q']=q['b'];frage('q_dritte' if p['frage']==3 else 'q_zweite');q['e']=r(q['r']+1.15)
         elif ty=='wuerfel': q['c']=r(e0+1.0);q['r']=r(q['c']+1.5);q['e']=r(q['r']+1.9)
         elif ty=='stroop': q['c']=r(e0+.5);q['r']=r(q['c']+1.5);q['e']=r(q['r']+1.15)
+        elif ty=='denk': q['c']=r(e0+.12);q['r']=r(q['c']+1.5);V.append((q['r']+.35,['denk_r_'+p['art']]));q['l']=r(q['r']+.35+du('denk_r_'+p['art'])+.18);V.append((q['l'],['leben']));q['e']=r(q['l']+du('leben')+.75)
         elif ty=='anders': q['c']=r(e0+.9);q['r']=r(q['c']+1.5);q['e']=r(q['r']+1.15)
         Z['st'].append(q);t=q['e']
     Z['se']=r(t);V.append((Z['se']+.1,[F['ende']]));Z['end']=r(Z['se']+.1+du(F['ende'])+.6)
