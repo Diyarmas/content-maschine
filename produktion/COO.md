@@ -1655,3 +1655,13 @@ Regel (Diyar 27.12. 14:48): "5 Pruefungen" beginnt nie mit Bechern/Kugel verfolg
 - 22:41–23:30 eingeplant: raus pilz/mgarten/tasse/kaefer/ball, wandel5 mallk/mwgk/falterk, lebt3 kaefer7/kuerbis3/spuk2/spuk9/spuk5, pick3w x26/x27, pruef4 az, kinder f/g.
 - Fertig und geprueft, noch hochladen+einplanen: raus_eis 23.08. M · wandel5_mgruselr 16.09. M · wandel5_mwinterr 16.11. M. Fertig, Blatt noch ansehen: lebt3_kaktus9 06.05. E · wandel5_hutk 13.05. N · pick3w_x28 11.11. M · runde_ne4, si4.
 - Neustart nach Pause: kette_m.sh; vor28.sh kinder_h kinder_i zahn_13…20 huepf_<welt>… (Liste in /tmp/kz.sh, fertige in vor28_ok.txt); runde3.sh an4 go4 st3 … (nohup, nice 5). huepf_kater als ersten Test im Januar gegen stm_dez_stoppvier2 (14.01.) tauschen.
+
+## 28.12.–31.01.: 5 Posts am Tag (Diyar 27.12. 23:28)
+- ALLE fuenf Sprachen 5 Posts am Tag, Facebook bleibt bei 4 (der fuenfte Post geht ohne Facebook raus; EN bis 09.01. weiter ohne YouTube). Loest „genau 4 am Tag“ bis 31.01. ab, ab Februar wieder rund 4.
+- Der fuenfte Platz gehoert neuen Formaten/neuem 3D-Look. Plan: hq/jahr/fuenf.txt (Datum, Clip, Zeiten DE EN ES PT FR), Mindestabstand 150 min.
+- Kein Format nach einem Flop streichen: Urteil erst ab mind. 3 Videos UND mind. 3 Sprachen UND mehreren Netzwerken, IG/TK nach 24 h, FB nach 72 h; Skip-Rate, Wiedergabezeit, Saves/Shares mit ansehen, nicht nur Views. Zwischenstand 14.01., Endurteil 31.01. Bis dahin nur Tendenzen nennen.
+- Vergleich 5 gegen 4 am Tag: Views pro Video gegen den Median der 28 Tage davor (alle Sprachen, ohne Facebook).
+- Durcharbeiten bis 03.01., weiter vorproduzieren (gut laufende und neue Formate), Credits nutzen.
+- Stand 27.12. 23:58: fuenfte Posts stehen 28.12.–06.01., 08.–15.01., 20.01., 22.01. Offen: 07., 16.–19., 21., 23.–31.01. (Plan hq/jahr/fuenf_wunsch.txt, Zeiten mit fuenf_plan.py, Umzug mit mj.sh, JSON mit fj.py). Vorgezogen aus dem Maerz: handy_a, springer_2, blase_2, bahn_2, memo_a, balken_2 -> Maerz-Luecken 03., 04., 12. (EN), 13., 19., 21., 23., 29. (PT/FR) wieder fuellen.
+- Look-Test „Such dir einen aus“: alten Kraken (07.01., ES 09.01.) gegen pick3w_x29 und alten Drachen (21.01., ES 22.01.) gegen pick3w_x28 tauschen, alte auf Oktober.
+- Neues Format „Alle huepfen, nur einer nicht“ (huepf): 30.12., 05., 10., 15., 20.01., geplant 25. und 30.01.

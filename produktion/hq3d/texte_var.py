@@ -676,6 +676,7 @@ _V5('kinder_i',[("DODO = 4, KILO = 1. Und ADORA? 🧸","Buchstaben zählen? Silb
 
 # 27.12. 23:05: „Alle huepfen, nur einer nicht“ (huepf.html). Koordinate nie im Text.
 _HE=dict(kater='🐱',monster='👾',robo='🤖',dino='🦖',eule='🦉',schnecke='🐌',pilz='🍄',kaefer='🐞',donut='🍩',kaktus='🌵',tasse='☕',eis='🍦',ei='🥚',mwg='🏠',mtier='🐾',mgarten='🌷',mbunt='🎨',mparty='🎉',mall='🚀',ball='⚽',mkoenig='👑',mlecker='🍭',kuerbis='🎃',spuk='👻',schnee='⛄')
+_HE={k:_HE[k] for k in ['kater','dino','monster','eule','schnecke','donut','pilz','kaefer','kaktus']+[k for k in _HE if k not in('kater','dino','monster','eule','schnecke','donut','pilz','kaefer','kaktus','robo')]} # Reihenfolge = Reihenfolge der Posts, damit sich Texte nicht wiederholen
 _HT=[
 [("Alle hüpfen, nur einer nicht {e}","19 hüpfen ständig, einer tut nur so {e} Schau genau hin und schreib Buchstabe und Zahl, bevor die Zeit abläuft 👇","Bei welchem warst du dir erst sicher? 😅"),
 ("Everyone jumps except one {e}","19 keep jumping, one is just pretending {e} Look closely and comment letter and number before time runs out 👇","Which one were you sure about at first? 😅"),
@@ -693,3 +694,4 @@ _HT=[
 ("Encontras o preguiçoso? {e}","Quanto mais olhas, mais tudo salta {e} Só um não tem vontade. Em que casa está? 👇","Mostra a alguém com bons olhos 👀"),
 ("Tu trouves le paresseux ? {e}","Plus tu regardes, plus tout saute partout {e} Un seul n’a pas envie. Dans quelle case est-il ? 👇","Montre-le à quelqu’un qui a de bons yeux 👀")]]
 for _i,(_w,_e) in enumerate(_HE.items()): XV['huepf_'+_w]={l:(*[x.replace('{e}',_e) for x in _HT[_i%3][i]],dict(de=['suchspiel','sehtest'],en=['attentiontest','focustest'],es=['retovisual','acertijos'],pt=['desafiovisual','charada'],fr=['testvisuel','énigme'])[l]) for i,l in enumerate(('de','en','es','pt','fr'))}
+for _i,(_w,_e) in [(2,('robo','🤖'))]: XV['huepf_'+_w]={l:(*[x.replace('{e}',_e) for x in _HT[_i%3][i]],dict(de=['suchspiel','sehtest'],en=['attentiontest','focustest'],es=['retovisual','acertijos'],pt=['desafiovisual','charada'],fr=['testvisuel','énigme'])[l]) for i,l in enumerate(('de','en','es','pt','fr'))}
