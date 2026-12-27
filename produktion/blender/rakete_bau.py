@@ -26,5 +26,5 @@ for f in range(N):
     q=f'{D}/{f:04d}.jpg'
     if not os.path.exists(q):N=f;break
     i=Image.open(q).convert('RGB');i=i if i.size==(W,H) else i.resize((W,H),Image.LANCZOS);i=ImageEnhance.Contrast(ImageEnhance.Brightness(i).enhance(.965)).enhance(1.07);i=ImageEnhance.Color(i).enhance(1.14)
-    s='?'+K+'??' if 150<=f<234 else f'{round(f*100/30)/100:.2f}'.replace('.',K);z=zahl(s);i.paste(z,(0,0),z);i.paste(MK,(40,H-MK.height-60),MK);p.stdin.write(i.tobytes())
+    s='?'+K+'??' if 150<=f<234 else f'{round(f*100/30)/100:.2f}'.replace('.',K);z=zahl(s);i.paste(z,(0,0),z);i.paste(MK,(84,H-MK.height-90),MK);p.stdin.write(i.tobytes())
 p.stdin.close();p.wait();print(AUS,'Bilder',N)

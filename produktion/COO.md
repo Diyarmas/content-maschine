@@ -1533,3 +1533,9 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
 - Folge 1 Lösungen: schlafender Kater · 7 rote · gelber Donut→orange · 1 Geburtstag · Kater Reihe 2/Platz 6 lebt · Monster · Eimer runter · Tür 2 · Kugeln 3/1 · Uhus gelb→orange, blau→lila · gelbe Ente · 9 / rote Schnecke / lila Katze.
 - **Shorts**: r3.mjs rendert das Bild einmal, Texte je Sprache als Ebene. laenge.py prüft vor jedem Upload Bild- gegen Tonlänge.
 - YouTube-Test EN: ab 27.12. 14 Tage nur 1 Short/Tag auf YouTube (27.–30.12. eingestellt, danach weiter umstellen!), ES/PT unverändert als Vergleich.
+
+## Regeln ab 27.12. (Diyar-Feedback nachts, gelten für ALLE neuen Videos)
+- **Rand:** Nichts Wichtiges in den äußeren 60 px links/rechts und nicht unter Uhr/Suchleiste oben (lange Handys schneiden ab). Automatik: `skripte/rand/rand.sh`, läuft in `qk.sh` mit. Kontrolle: `skripte/rand/handy_sim.py`.
+- **Countdown höchstens 3 Sekunden** (3-2-1 direkt nach der Frage), kein „Du hast 10 Sekunden“. Alte Videos kürzen: `skripte/rand/kuerz.py`.
+- **Such-dir-einen-aus-Einstieg:** „Merk dir schnell einen und lass ihn nicht aus den Augen!“ (h_merk_0, 5 Sprachen; bei neuen Welten auch so auf dem Bild). Alte Videos: `skripte/rand/hooktausch.py`.
+- **Fortschrittsbalken unten in jedem neuen Video:** dünn, waagerecht, warmgelb mit Punkt vorn, runde Abschnitte mit kleiner Lücke an echten Abschnittswechseln, füllt durchgehend, kein Countdown, kein Neustart. Automatik `skripte/rand/balken.py` + `abschnitte.py` (Zeiten je Format; neue Formate dort eintragen). Bestehende Posts werden dafür NICHT ausgetauscht.
