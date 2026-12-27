@@ -192,17 +192,32 @@ taucht=lambda l:figur(l,'taucht');starr=lambda l:figur(l,'starr')
 def kinder(l):  # „Kinder loesen das in 5 Sekunden“ – Loecher zaehlen (kinder.html)
     CD=[4.95,5.75,6.55];SOL=7.35;D=12.4
     for v,(R0,n) in KI.items():
-        if v not in os.environ.get('V','abc'): continue
-        vo=np.zeros(int(D*SR));fx=vo.copy();e=add(vo,st(l,'v41_0'),.1);assert e<CD[0]-.05,(l,e);add(vo,st(l,'v41_1'),SOL+.25)
+        if v not in os.environ.get('V','abcde'): continue
+        vo=np.zeros(int(D*SR));fx=vo.copy();e=add(vo,st(l,'v41_0'),.1);assert e<CD[0]-.05,(l,e);add(vo,st(l,'v42_1' if v in 'de' else 'v41_1'),SOL+.25);Z0,ZD=(1.6,.21) if v in 'de' else (1.75,.34)
         for x,t in zip(cnt(l),CD): add(vo,x,t);add(fx,pluck(520,.2),t,.26)
         for i in range(5): t=.02+i*.2;add(fx,thud(70+8*i,.2),t+.22,.42);x=tt(.06);add(fx,np.sin(6.283*(620+90*i)*x)*np.exp(-70*x),t+.22,.16)
         i=0;t=0.;ml=[0,4,7,4,9,7,4,2]
         while t<D-.5: c=R0*[1,.75,.8409,.667][(i//8)%4];add(fx,pluck(c/2,.5),t,.22*(i%2==0));add(fx,pluck(c*2**(ml[i%8]/12),.28),t,.10);add(fx,rg.standard_normal(600)*np.exp(-np.arange(600)/110),t,.035*(i%4==2));i+=1;t+=.24
         add(fx,whoosh(.45,700),SOL-.05,.2)
         for k in range(4): add(fx,bell(660*2**([0,2,4,7][k]/12),.35),SOL+.45+k*.28,.12)
-        for k in range(n): x=tt(.09);h=SOL+1.75+k*.34;f=440*2**([0,2,4,5,7,9,11,12][k]/12);add(fx,np.sin(6.283*np.cumsum(f*(1+.5*x/.09))/SR)*np.exp(-22*x),h,.3);add(fx,bell(f*2,.5),h,.12)
-        for i,q in enumerate((523,659,784,1047)): add(fx,bell(q,1.1),SOL+1.75+n*.34+.1+i*.06,.18)
+        for k in range(n): x=tt(.09);h=SOL+Z0+k*ZD;f=440*2**(([0,2,4,5,7,9,11][k%7]+12*(k//7))/12);add(fx,np.sin(6.283*np.cumsum(f*(1+.5*x/.09))/SR)*np.exp(-22*x),h,.3);add(fx,bell(f*2,.5),h,.12)
+        for i,q in enumerate((523,659,784,1047)): add(fx,bell(q,1.1),SOL+Z0+n*ZD+.1+i*.06,.18)
         finish(f'kinder_{v}_{l}',vo,fx,D)
-KI=dict(a=(196,6),b=(174.6,5),c=(207.7,7))
+KI=dict(a=(196,6),b=(174.6,5),c=(207.7,7),d=(185,13),e=(220,14))
+def zahn(l):  # Zahnraeder (zahn.html, zahn_plan.py), nur vorhandene Stimmen a_gear_0/1/3/4
+    setlang(l);dl=lev(trim(load(dict(de='die_losung',en='the_answer',es='la_solucion',pt='a_solucao',fr='la_solution')[l])))
+    for v in os.environ.get('V','1,2,3,4,5,6,7,8,9,10,11,12').split(','):
+        J=json.load(open(W+f'zahn_{v}.json'));D=J['end'];vo=np.zeros(int(D*SR));fx=vo.copy();k=int(v);R0=[196,174.6,220,164.8,207.7,185][k%6];B=[.42,.45,.40][k%3]
+        a=add(vo,st(l,'a_gear_0'),.12);b=add(vo,st(l,'a_gear_1'),max(3.7,a+.3));assert b<J['cd'][0]-.03,(l,b)
+        for x,t in zip(cnt(l),J['cd']): add(vo,x,t);add(fx,pluck(520,.2),t,.26)
+        add(vo,dl,J['sol']+.03);add(vo,st(l,'a_gear_3' if J['up'] else 'a_gear_4'),J['turn']+.4)
+        ml=[0,3,7,10,7,3,5,2];i=0;t=0.
+        while t<D-.4: c=R0*[1,.75,.8409,.667][(i//8)%4];add(fx,pluck(c/2,.5),t,.24*(i%2==0));add(fx,pluck(c*2**(ml[(i+k)%8]/12),.28),t,.10);add(fx,rg.standard_normal(600)*np.exp(-np.arange(600)/110),t,.035*(i%4==2));i+=1;t+=B/2*1.1
+        add(fx,whoosh(.5,800),J['sol']-.1,.2)
+        for i,t in enumerate(J['g']): x=tt(.06);add(fx,np.sin(6.283*(900+80*i)*x)*np.exp(-70*x),t,.12);add(fx,bell(440*2**([0,2,4,5,7,9,11,12][i]/12),.4),t,.13)
+        t=J['turn']
+        while t<D-.6: x=tt(.03);add(fx,rg.standard_normal(len(x))*np.exp(-170*x)+np.sin(6.283*1200*x)*np.exp(-150*x),t,.10);t+=.085
+        for i,q in enumerate((523,659,784,1047)): add(fx,bell(q,1.1),J['turn']+.45+i*.06,.18)
+        finish(f'zahn_{v}_{l}',vo,fx,D)
 if __name__=='__main__':
     for l in sys.argv[2:] or 'de en es pt fr'.split(): globals()[sys.argv[1]](l);print(sys.argv[1],l)

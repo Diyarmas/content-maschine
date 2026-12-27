@@ -598,3 +598,36 @@ _V5('kinder_c',[("Welche Zahl fehlt? Kinder sehen es sofort 🔢","Je länger du
 ("¿Qué número falta? Los niños lo ven 🔢","Cuanto más calculas, más difícil se vuelve 🔢 Los niños solo necesitan 5 segundos. ¿Qué número falta? 👇","¿A quién se lo mandas? 😏"),
 ("Que número falta? As crianças veem 🔢","Quanto mais contas fazes, mais difícil fica 🔢 As crianças só precisam de 5 segundos. Que número falta? 👇","A quem vais enviar isto? 😏"),
 ("Quel nombre manque ? Les enfants le voient 🔢","Plus tu calcules, plus c’est difficile 🔢 Les enfants n’ont besoin que de 5 secondes. Quel nombre manque ? 👇","Tu envoies ça à qui ? 😏")],_KI)
+
+# 27.12. 20:40: 12 Zahnrad-Raetsel (zahn.html). Loesung nie im Text; {w} = Figur im Eimer.
+_ZF={'1':('Der Kater','The cat','El gato','O gato','Le chat','🐱'),'2':('Der Roboter','The robot','El robot','O robô','Le robot','🤖'),'3':('Die Eule','The owl','El búho','A coruja','Le hibou','🦉'),'4':('Das Monster','The monster','El monstruo','O monstro','Le monstre','👾'),'5':('Der Dino','The dino','El dino','O dino','Le dino','🦖'),'6':('Der Kater','The cat','El gato','O gato','Le chat','😼'),'7':('Der Roboter','The robot','El robot','O robô','Le robot','🤖'),'8':('Das Monster','The monster','El monstruo','O monstro','Le monstre','👾'),'9':('Die Schnecke','The snail','El caracol','O caracol','L’escargot','🐌'),'10':('Der Dino','The dino','El dino','O dino','Le dino','🦕'),'11':('Die Eule','The owl','El búho','A coruja','Le hibou','🦉'),'12':('Der Kater','The cat','El gato','O gato','Le chat','😺')}
+_ZN={'1':5,'2':6,'3':4,'4':7,'5':4,'6':6,'7':8,'8':5,'9':6,'10':6,'11':4,'12':7}
+_ZT=[ # Titel, Text, Kommentar
+[("Hoch oder runter? {n} Zahnräder ⚙️","{w} sitzt im Eimer und wartet {e} Rad 1 dreht sich schon. Geht es hoch oder runter? Schreib es vor der Lösung 👇","Bei welchem Rad warst du unsicher? ⚙️"),
+("Up or down? {n} gears ⚙️","{w} is sitting in the bucket, waiting {e} Gear 1 is already turning. Up or down? Comment before the answer 👇","Which gear confused you? ⚙️"),
+("¿Sube o baja? {n} engranajes ⚙️","{w} espera sentado en el cubo {e} El engranaje 1 ya gira. ¿Sube o baja? Escríbelo antes de la solución 👇","¿En qué engranaje dudaste? ⚙️"),
+("Sobe ou desce? {n} rodas dentadas ⚙️","{w} está à espera dentro do balde {e} A roda 1 já gira. Sobe ou desce? Escreve antes da solução 👇","Em que roda tiveste dúvidas? ⚙️"),
+("Ça monte ou ça descend ? {n} engrenages ⚙️","{w} attend dans le seau {e} La roue 1 tourne déjà. Ça monte ou ça descend ? Écris-le avant la solution 👇","Quelle roue t’a fait douter ? ⚙️")],
+[("Wohin fährt der Eimer? ⚙️","Raten ist leicht, aber kannst du es auch begründen? {e} Geh Rad für Rad durch. Hoch oder runter? 👇","Geraten oder gewusst? 😏"),
+("Which way does the bucket go? ⚙️","Guessing is easy, but can you explain it? {e} Go gear by gear. Up or down? 👇","Guessed or knew it? 😏"),
+("¿Hacia dónde va el cubo? ⚙️","Adivinar es fácil, pero ¿puedes explicarlo? {e} Ve engranaje por engranaje. ¿Sube o baja? 👇","¿Adivinaste o lo sabías? 😏"),
+("Para onde vai o balde? ⚙️","Adivinhar é fácil, mas consegues explicar? {e} Vai roda a roda. Sobe ou desce? 👇","Adivinhaste ou sabias? 😏"),
+("Le seau va dans quel sens ? ⚙️","Deviner, c’est facile, mais tu peux l’expliquer ? {e} Va roue par roue. Ça monte ou ça descend ? 👇","Deviné ou compris ? 😏")],
+[("Rettest du die Figur im Eimer? ⚙️","{w} will nach oben {e} Schau dir die {n} Räder genau an: Klappt das, oder geht es abwärts? 👇","Wie viele Sekunden hast du gebraucht? ⏱️"),
+("Will the bucket ride go well? ⚙️","{w} wants to go up {e} Look closely at all {n} gears: will it work, or is it going down? 👇","How many seconds did you need? ⏱️"),
+("¿Saldrá bien el viaje en cubo? ⚙️","{w} quiere subir {e} Mira bien los {n} engranajes: ¿lo logra o va hacia abajo? 👇","¿Cuántos segundos necesitaste? ⏱️"),
+("Vai correr bem a viagem no balde? ⚙️","{w} quer subir {e} Olha bem para as {n} rodas: consegue ou vai para baixo? 👇","De quantos segundos precisaste? ⏱️"),
+("Le voyage en seau va bien finir ? ⚙️","{w} veut monter {e} Regarde bien les {n} roues : ça marche ou ça descend ? 👇","Tu as mis combien de secondes ? ⏱️")]]
+for _z in _ZF: _f=lambda s,i:s.replace('{w}',_ZF[_z][i]).replace('{e}',_ZF[_z][5]).replace('{n}',str(_ZN[_z]));XV['zahn_'+_z]={l:(*[_f(x,i) for x in _ZT[(int(_z)-1)%3][i]],dict(de=['rätsel','logik'],en=['riddle','logic'],es=['acertijo','logica'],pt=['charada','logica'],fr=['énigme','logique'])[l]) for i,l in enumerate(('de','en','es','pt','fr'))}
+
+# 27.12. 21:30: „Kinder loesen das“ mit Staebchenzahlen (kinder.html d/e). „Staebchen“ nie im Text.
+_V5('kinder_d',[("11 = 4, 17 = 5. Und 86? 🧠","11 ist 4 und 17 ist 5? In Mathe nicht, hier schon 🧠 Kinder haben das in 5 Sekunden. Welche Zahl gehört zur 86? 👇","Wer hat zuerst gerechnet? 🙋"),
+("11 = 4, 17 = 5. What about 86? 🧠","11 is 4 and 17 is 5? Not in math class, but here it is 🧠 Kids get it in 5 seconds. Which number goes with 86? 👇","Who tried to calculate first? 🙋"),
+("11 = 4, 17 = 5. ¿Y 86? 🧠","¿11 es 4 y 17 es 5? En matemáticas no, aquí sí 🧠 Los niños lo ven en 5 segundos. ¿Qué número va con el 86? 👇","¿Quién empezó calculando? 🙋"),
+("11 = 4, 17 = 5. E 86? 🧠","11 é 4 e 17 é 5? Na matemática não, aqui sim 🧠 As crianças veem isto em 5 segundos. Que número vai com o 86? 👇","Quem começou por fazer contas? 🙋"),
+("11 = 4, 17 = 5. Et 86 ? 🧠","11 donne 4 et 17 donne 5 ? En maths non, ici oui 🧠 Les enfants le voient en 5 secondes. Quel nombre va avec 86 ? 👇","Qui a commencé par calculer ? 🙋")],_KI)
+_V5('kinder_e',[("71 = 5, 90 = 12. Und 88? 🤔","Plus, minus, mal: Damit kommst du hier nicht weiter 🤔 Schau dir die Zahlen einfach genau an. Was ergibt 88? 👇","Nach wie vielen Zeilen hat es klick gemacht? 💡"),
+("71 = 5, 90 = 12. What about 88? 🤔","Plus, minus, times: none of that helps you here 🤔 Just take a close look at the numbers. What does 88 give? 👇","After how many rows did it click? 💡"),
+("71 = 5, 90 = 12. ¿Y 88? 🤔","Sumar, restar, multiplicar: aquí no te sirve de nada 🤔 Solo mira bien los números. ¿Cuánto da 88? 👇","¿En qué fila lo entendiste? 💡"),
+("71 = 5, 90 = 12. E 88? 🤔","Somar, subtrair, multiplicar: aqui não ajuda nada 🤔 Olha só com atenção para os números. Quanto dá 88? 👇","Em que linha percebeste? 💡"),
+("71 = 5, 90 = 12. Et 88 ? 🤔","Plus, moins, fois : rien de tout ça ne t’aide ici 🤔 Regarde juste bien les nombres. 88 donne combien ? 👇","À quelle ligne as-tu compris ? 💡")],_KI)

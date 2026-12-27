@@ -1630,3 +1630,11 @@ Regel (Diyar 27.12. 14:48): "5 Pruefungen" beginnt nie mit Bechern/Kugel verfolg
 - 27.12. 20:00: 3 „Kinder lösen das in 5 Sekunden“ gebaut (hq3d/nachbau/kinder.html, Löcher zählen, 3D-Würfel im Regal, Taktplan fest 12,4 s, Ton `n28_audio.py kinder`, rendern über vor28.sh): a = 6 (14.01. morgens, dafür lkw3/zaehl_ente/sieb3 auf 13.05. morgens), b = 5 (25.04. abends), c = 7 (20.05. morgens). Fredoka: B hat nur EIN Loch, 4 ist offen, beide nie in Loch-Rätseln verwenden.
 - Eingeplant: taucht dino/schnecke/kaefer/kaktus/donut/falter/pilz, starr monster/tasse/dino/kaktus/donut/kaefer/haus, bahn_6/7, handy_d/e, leser_d/e. Von taucht/starr keine weiteren bauen, bis 20.01./28.01. ausgewertet ist.
 - Nächster Gewinner-Neubau: „Such dir einen aus“ mit neuer Verdeck-Szene (statt Becher).
+
+### 27.12. 20:15-20:40 (Diyar: „arbeite weiter, prüf, Kommentarrunde, Priorität Spanisch Facebook, jeden Kommentar“)
+- NEU zahn.html (3D-Zahnräder, Figur im Eimer, zahn_plan.py, 12 Fassungen): 4 am 11./12.04., 1 27.04. N, 2 08.05. M, 3 20.05. E, 5 29.05. M, 6 09.06. E, 7 20.06. M, 8 03.07. N, 9 14.07. M. Vorgesehen: 10 27.07. M, 11 07.08. M, 12 18.08. M. Mindestabstand 11 Tage. Lösung: 1 2 3 6 8 10 11 12 HOCH, 4 5 7 9 RUNTER.
+- NEU kinder d/e (Stäbchenzahlen): d 86 = 13, e 88 = 14. Vorgesehen d 04.04., e 10.06. M.
+- stroh_x (flach, 5er-Countdown) NICHT eingeplant: passt nicht zum neuen Look.
+- Kommentare: Inbox-Filter NUR Facebook (Icons oben) zeigt ES-FB gesondert, aber nur ~100 Threads. Direkt auf Facebook hat das Perlen-Video ein Vielfaches davon; Frage an Diyar offen, ob ich dort direkt antworten darf (bisher Regel: nur Metricool). Browser-Facebook war als Hora da Charada aktiv, vor Antworten Profil auf Hora de Acertijos wechseln!
+- Runner: vor __runF immer erst „All“ klicken, sonst „SKIP open“.
+- Offen: gleiche-Tag-Doppel „Such dir einen aus“ 05.04. koffer -> 03.09. M, 30.04. x07 -> 11.09. M, 10.05. x04 -> 27.09. N, 20.07. kaktus noch ohne Platz.
