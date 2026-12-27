@@ -1,0 +1,5 @@
+// sprachgleich.mjs <seite.html?v=…> : prueft, ob das Grundbild (ebene=basis) in DE und FR/EN gleich ist. Ungleich = Seite zeichnet Text ausserhalb der Ebene -> r3 wuerde alle Sprachen deutsch rendern.
+import {start,open} from './srv.mjs';
+export const gleich=async(u,p,LS=['de','fr'])=>{const B=[];for(const l of LS){const [b,g]=await open(`http://localhost:${p}/${u}&l=${l}&ebene=basis`);const R=await g.evaluate(()=>{const D=window.meta.dur,o=[],c=new OffscreenCanvas(270,480),q=c.getContext('2d',{willReadFrequently:true});for(let i=0;i<14;i++){jpg(D*(i+.5)/14,.3);q.drawImage(document.querySelector('canvas'),0,0,270,480);const d=q.getImageData(0,0,270,480).data,a=[];for(let k=0;k<d.length;k+=4)a.push((d[k]+d[k+1]+d[k+2])/3|0);o.push(a);}return o;});B.push(R);await b.close();}
+ return B[0].map((a,i)=>a.reduce((n,w,k)=>n+(Math.abs(w-B[1][i][k])>40),0));};
+if(process.argv[1].endsWith('sprachgleich.mjs')){const [s,p]=await start();for(const u of process.argv.slice(2)){try{const r=await gleich(u,p);console.log(Math.max(...r)>25?'UNGLEICH':'ok',u,r.join(' '));}catch(e){console.log('FEHLER',u,String(e).slice(0,120));}}s.close();process.exit(0);}

@@ -26,7 +26,7 @@ def jahr27(l):
 def gitter(l,art):
     for v in os.environ.get('V','1234'):
         J=json.load(open(W+f'{art}_{v}.json'));D=453/30;vo=np.zeros(int(D*SR));fx=vo.copy();add(vo,st(l,'v35_0' if art=='blase' else 'v38_0'),.12)
-        R0=[196,220,174.6,233,207.7,185][int(v)-1];sc=[1,9/8,5/4,3/2,5/3,2,9/4,5/2,3];B=D/32
+        R0=[196,220,174.6,233,207.7,185,246.9,164.8][int(v)-1];sc=[1,9/8,5/4,3/2,5/3,2,9/4,5/2,3];B=D/32
         for i in range(32): c=R0*[1,.75,.8409,.667][(i//4)%4];wadd(fx,pluck(c/2,.6),i*B,.26,D);wadd(fx,pluck(c*[1,1.5,2,1.5][i%4],.3),i*B+B/2,.09,D);wadd(fx,thud(60,.14),i*B,.22,D)
         for p,c in J['pops']:
             f=R0*2*sc[c%9]
@@ -37,7 +37,7 @@ blase=lambda l:gitter(l,'blase');balken=lambda l:gitter(l,'balken')
 def springer(l):
     for v in os.environ.get('V','123'):
         J=json.load(open(W+f'springer_{v}.json'));D=8.;vo=np.zeros(int(D*SR));fx=vo.copy();add(vo,st(l,'v32_0'),.12)
-        R0=[146.8,164.8,130.8,155.6,138.6][int(v)-1];B=.5
+        R0=[146.8,164.8,130.8,155.6,138.6,174.6,123.5][int(v)-1];B=.5
         for i in range(16): c=R0*[1,1.189,.8909,.75][i//4];wadd(fx,pluck(c,.6),i*B,.3,D);wadd(fx,pluck(c*[2,3,2.378,3][i%4],.3),i*B+B/2,.12,D);wadd(fx,thud(62,.16),i*B,.32,D)
         for z in J['z']:
             for k in range(8):
@@ -81,7 +81,7 @@ def mat(m,k=0):
     for t0,f in((.16,760),(.25,1050),(.33,880)): q=tt(.07);i=int(t0*SR);y[i:i+len(q)]+=.42*np.sin(6.283*np.cumsum(f*(1+.9*q/.07))/SR)*np.exp(-45*q)
     return y
 def bahn(l):
-    for v,folge in {'1':'MWH','2':'HMW','3':'WMH','4':'WHM','5':'MHW'}.items():
+    for v,folge in {'1':'MWH','2':'HMW','3':'WMH','4':'WHM','5':'MHW','6':'HWM','7':'HMW'}.items():
         D=352/30;R=D/2;vo=np.zeros(int(D*SR));fx=vo.copy();e=add(vo,st(l,'v30_0'),.08);assert e<3.3,e
         for r in range(2):
             for k,h in enumerate((101,130,159)): add(fx,mat(folge[k]),r*R+h/30,.62)
@@ -169,5 +169,25 @@ def spirale(l):
         E=round((L+3.)*30)/30;tb=.06;i=0
         while tb<E-.4: c=110*[1,1.189,.8909,1.335][(i//4)%4];add(fx,pluck(c,.55),tb,.2);i+=1;tb+=IV
         finish(f'spirale_{v}_{l}',vo,fx,E);json.dump(dict(folge=f,T=T,an=.42,frage=fr,k=k_,loes=L,end=E,ziel=zi),open(W+f'spirale_{v}_{l}.json','w'));print(l,v,zi,E)
+def figur(l,art):  # taucht / starr (figur_plan.py)
+    setlang(l)
+    for v in os.environ.get('V','kater1').split(','):
+        J=json.load(open(W+f'{art}_{v}.json'));D=J['end'];vo=np.zeros(int(D*SR));fx=vo.copy();s=sum(map(ord,v));R0=[196,174.6,220,164.8,207.7,185,233][s%7];B=[.42,.45,.40,.47][s%4]
+        add(vo,st(l,'v39_0' if art=='starr' else 'v40_0'),.12)
+        for x,t in zip(cnt(l),J['cd']): add(vo,x,t);add(fx,pluck(520,.2),t,.26)
+        add(vo,lev(trim(load(dict(de='die_losung',en='the_answer',es='la_solucion',pt='a_solucao',fr='la_solution')[l]))),J['sol']+.03)
+        sc=[1,9/8,5/4,3/2,5/3,2];mu=[0,2,4,3,1,4,2,5];i=0;t=0.
+        while t<J['sol']-.1: c=R0*[1,.75,.8409,.667][(i//8)%4];add(fx,pluck(c/2,.5),t,.24*(i%2==0));add(fx,pluck(c*2*sc[mu[(i+s)%8]]/2,.3),t,.10);add(fx,rg.standard_normal(700)*np.exp(-np.arange(700)/120),t,.035*(i%4==2));i+=1;t+=B/2*1.1
+        for k,e in enumerate(J['ev']):
+            if art=='taucht':
+                for a,b,d in e:
+                    if a<J['sol']-.2: x=tt(.10);add(fx,np.sin(6.283*np.cumsum(R0*3*(1.6-.9*x/.1))/SR)*np.exp(-22*x),a+.06,.07)
+                    if b<J['sol']-.2: x=tt(.08);add(fx,np.sin(6.283*np.cumsum(R0*2.4*sc[k%6]*(1+.9*x/.08))/SR)*np.exp(-26*x),b,.13)
+            else:
+                for a in e: x=tt(.03);add(fx,np.sin(6.283*(1500+60*k)*x)*np.exp(-150*x),a,.05)
+        add(fx,whoosh(.5,700),J['sol']-.05,.18)
+        for i,q in enumerate((523,659,784,1047)): add(fx,bell(q,1.1),J['sol']+.45+i*.06,.2)
+        finish(f'{art}_{v}_{l}',vo,fx,D)
+taucht=lambda l:figur(l,'taucht');starr=lambda l:figur(l,'starr')
 if __name__=='__main__':
     for l in sys.argv[2:] or 'de en es pt fr'.split(): globals()[sys.argv[1]](l);print(sys.argv[1],l)

@@ -1,7 +1,7 @@
 <!DOCTYPE html><html><body><script type="module">
 // „Finde den, der NICHT am Handy ist“ – Nachbau der Vorlage vom 27.12. 11:38: heller Grund, 9x11 bunte Kugeln, Koordinaten, alles ab Bild 1. Eigene gezeichnete Kugeln, eigene Verteilung, eigener Ton. 10 s Suche, dann kurze Aufloesung. ?v=a&l=
 import {g,U,layer,go,rr,el,tx,cl,eo,eio,bk,rnd,shade,N,Y} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';const P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)];
-const V={a:{ziel:[5,7],sd:97,bg:['#fff6e6','#f6e6cc']},b:{ziel:[1,8],sd:211,bg:['#eaf7ff','#c3def2']},c:{ziel:[7,2],sd:305,bg:['#fff6cf','#f7dc8c']}}[v],NX=9,NY=11,CX=107,CY=113,X0=96,Y0=448,S=10,D=13.4;window.LOES='ABCDEFGHI'[V.ziel[0]]+(V.ziel[1]+1);
+const V={a:{ziel:[5,7],sd:97,bg:['#fff6e6','#f6e6cc']},b:{ziel:[1,8],sd:211,bg:['#eaf7ff','#c3def2']},c:{ziel:[7,2],sd:305,bg:['#fff6cf','#f7dc8c']},d:{ziel:[3,9],sd:419,bg:['#ffe9f1','#f7bcd2']},e:{ziel:[6,4],sd:523,bg:['#e8fbf0','#b4e6cb']}}[v],NX=9,NY=11,CX=107,CY=113,X0=96,Y0=448,S=10,D=13.4;window.LOES='ABCDEFGHI'[V.ziel[0]]+(V.ziel[1]+1);
 const TX={t:P(['FINDE DEN, DER','NICHT AM HANDY IST'],['FIND THE ONE','NOT ON THEIR PHONE'],['ENCUENTRA AL QUE','NO MIRA EL TELÉFONO'],['ENCONTRA QUEM','NÃO ESTÁ NO TELEMÓVEL'],['TROUVE CELUI QUI','N’EST PAS AU TÉLÉPHONE']),q:P('Wo ist er? Schreib es!','Comment where it is!','¡Escribe dónde está!','Escreve onde está!','Écris où il est !'),l:P('LÖSUNG','ANSWER','SOLUCIÓN','SOLUÇÃO','SOLUTION')};
 const MK=await (async()=>{const i=new Image();i.src=`/marke/${l}_96.png`;await i.decode();return i;})();
 const FA=['#ff7f8e','#5aa9f2','#ffc93c','#a98bf0','#5fcf95','#ff9f5a','#5fd0d4'],Z=4,W=100;

@@ -5,9 +5,9 @@ from texte_brief import X;from texte_var import XV;from texte_reihe import XR
 L=('de','en','es','pt','fr');O='/home/claude/voice/out/';W='/home/claude/hq/w/';S=json.load(open('/home/claude/voice/shas.json'))
 R=[('pruef4|pruef3|dez_pruef','pruef',('5 Prüfungen','5 tests','5 pruebas','5 testes','5 tests')),('wandel|gemaelde|memo|flaggen','wandel',('Was ändert sich?','What changes?','¿Qué cambia?','O que muda?','Qu’est-ce qui change ?')),
 ('doppel|revier|graben|gipfel|reich|duell|turm|seil|flaeche|month|nt_|stau|fibo|xm','wer',('Wer gewinnt?','Who wins?','¿Quién gana?','Quem ganha?','Qui gagne ?')),('pick|kz_pick|kugel','pick',('Such dir einen aus','Pick one','Elige uno','Escolhe um','Choisis-en un')),
-('finger|gedanke|versteck','trick',('Zaubertrick','Magic trick','Truco de magia','Truque de magia','Tour de magie')),('leser|handy|lebt3|blase|balken|springer|springt|jacke|pingu|zaehl|blick|schatten|dieb|haus|goldfisch|bahn|spirale|runde|tank|streu','finde',('Findest du es?','Can you find it?','¿Lo encuentras?','Consegues encontrar?','Tu trouves ?'))]
+('finger|gedanke|versteck','trick',('Zaubertrick','Magic trick','Truco de magia','Truque de magia','Tour de magie')),('taucht|starr|leser|handy|lebt3|blase|balken|springer|springt|jacke|pingu|zaehl|blick|schatten|dieb|haus|goldfisch|bahn|spirale|runde|tank|streu','finde',('Findest du es?','Can you find it?','¿Lo encuentras?','Consegues encontrar?','Tu trouves ?'))]
 DK=('denk',('Kommst du drauf?','Can you solve it?','¿Lo resuelves?','Consegues resolver?','Tu trouves ?'))
-ZT={'wandelflagge':.03,'memoflagge':.03,'doppel':.56,'revier':.05,'memo_d':.64,'memo':.03,'flaggen':.03,'leser':.02,'handy':.02,'pruef4':.33,'zwei':.2,'lebt3':.09,'wandel':.22,'pick3w':.10,'spirale':.01,'schnitt':.30,'runde':.12,'reich':.44,'gipfel':.2}
+ZT={'taucht':.21,'starr':.02,'wandelflagge':.03,'memoflagge':.03,'doppel':.56,'revier':.05,'memo_d':.64,'memo':.03,'flaggen':.03,'leser':.02,'handy':.02,'pruef4':.33,'zwei':.2,'lebt3':.09,'wandel':.22,'pick3w':.10,'spirale':.01,'schnitt':.30,'runde':.12,'reich':.44,'gipfel':.2}
 EM=re.compile('[\U0001F000-\U0001FAFF\u2190-\u2BFF\uFE0F\u200d\u2600-\u27BF]')
 def titel(s):
     s=re.sub('(?<=[\\w\\d%»”“])\\s*(?:'+EM.pattern+')+\\s*(?=[A-ZÀ-Ý¿¡])','. ',s);s=EM.sub('',s).strip(' –-:·');s=re.sub(r'\s+',' ',s)
@@ -25,7 +25,7 @@ def titel(s):
 def quelle(c,l):
     f=f'stm_{c}_{l}.mp4'
     return O+f if os.path.exists(O+f) else f'https://raw.githubusercontent.com/Diyarmas/content-maschine/{S.get(f,0)}/{f}'
-CR={('pruef4',True):[90,575,900],('pruef4',False):[45,520,990],('finger',True):[80,560,920],('reich',True):[66,560,948],('gipfel',True):[66,560,948],('lebt3',True):[66,500,948]}
+CR={('balken',True):[66,428,948],('pruef4',True):[90,575,900],('pruef4',False):[45,520,990],('finger',True):[80,560,920],('reich',True):[66,560,948],('gipfel',True):[66,560,948],('lebt3',True):[66,500,948]}
 J=[]
 for a in sys.argv[1:]:
     m=re.match(r'(\w+)(?:@([\d.]+))?(?::([\d,]+))?$',a);c=m[1];q=XV.get(c) or XR.get(c) or X.get(c)

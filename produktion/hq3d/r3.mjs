@@ -1,7 +1,8 @@
 // r3.mjs <seite.html?v=…> <ausgabe mit {l}> <de,en,…> : EIN Bild-Rendern fuer alle Sprachen (nur Seiten mit gleichem Takt in allen Sprachen!). Texte + Marke kommen als durchsichtige Ebene (nb.js ?ebene=) je Sprache dazu.
-import fs from 'fs';import {spawn} from 'child_process';import {start,open,W} from './srv.mjs';import {marke} from './marke.mjs';
+import fs from 'fs';import {spawn} from 'child_process';import {start,open,W} from './srv.mjs';import {marke} from './marke.mjs';import {gleich} from './sprachgleich.mjs';
 const [u,aus,ls='de,en,es,pt,fr']=process.argv.slice(2),LS=ls.split(','),K=u.match(/(\w+)\.html\?v=(\w+)/).slice(1,3).join('_'),TD=`${W}/r3_${K}`;fs.rmSync(TD,{recursive:true,force:true});fs.mkdirSync(TD,{recursive:true});
-const t0=Date.now(),[s,p]=await start();const url=(l,e)=>`http://localhost:${p}/${u}&l=${l}&ebene=${e}`;let ME=null;const TR=[];
+const t0=Date.now(),[s,p]=await start();if(LS.length>1){const r=await gleich(u,p,[LS[0],LS.at(-1)]);if(Math.max(...r)>25){console.error('SPRACHE: Seite zeichnet Text ausserhalb der Ebene, nicht ueber r3 rendern: '+u+' '+r);process.exit(3);}}
+const url=(l,e)=>`http://localhost:${p}/${u}&l=${l}&ebene=${e}`;let ME=null;const TR=[];
 for(const l of LS){const [b,g]=await open(url(l,'text'));const J=await g.evaluate(()=>window.meta);if(!ME)ME=J;if(Math.abs(J.dur-ME.dur)>.02)throw new Error('ungleicher Takt '+l+' '+J.dur+' '+ME.dur);const N=Math.round(J.dur*30);const Z=[];
  for(let i=0;i<N;i+=60){const R=await g.evaluate(([a,b])=>{const o=[];for(let i=a;i<b;i++)o.push(png(i/30));return o;},[i,Math.min(N,i+60)]);R.forEach((d,k)=>{if(d){const f=`${TD}/${l}_${i+k}.png`;fs.writeFileSync(f,Buffer.from(d,'base64'));Z.push([f,i+k]);}});}
  fs.writeFileSync(`${TD}/${l}.txt`,'ffconcat version 1.0\n'+Z.map(([f,a],k)=>`file '${f}'\noption framerate 30\nduration ${(((Z[k+1]?.[1]??N)-a)/30).toFixed(5)}\n`).join('')+`file '${Z.at(-1)[0]}'\noption framerate 30\n`);TR.push([l,J.wav,Z.length]);await b.close();}

@@ -1,0 +1,26 @@
+// Gemeinsame Buehne fuer taucht.html („Wer taucht nie ganz ab?“) und starr.html („Wer blinzelt nie?“): 20 3D-Figuren, eine faellt aus der Reihe, Aufloesung im Video. Ereignisse figur_plan.py, Ton n28_audio.py
+import {g,U,js,go,el,tx,cl,eio,eo,bk,N,Y,R} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';
+export const lauf=async art=>{const J=await js(`${art}_${v}`),WE=v.replace(/\d+$/,''),P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)],TA=art==='taucht',PI=Math.PI;
+const im=async n=>{const i=new Image();i.src=n;await i.decode();return i;};const BG=await im(`/nachbau/p3/${WE}/bg.jpg`),MK=await im(`/marke/${l}_96.png`),A=[],B=[];for(let i=0;i<10;i++){A.push(await im(`/nachbau/p3/${WE}/i${i}.png`));B.push(TA||!J.fig.includes(i)?null:await im(`/nachbau/p3/${WE}/b${i}.png`));}
+const TX={t:TA?P(['WER TAUCHT','NIE GANZ AB?'],['WHO NEVER','HIDES COMPLETELY?'],['¿QUIÉN NUNCA SE','ESCONDE DEL TODO?'],['QUEM NUNCA SE','ESCONDE POR COMPLETO?'],['QUI NE SE CACHE','JAMAIS ENTIÈREMENT ?']):P(['WER','BLINZELT NIE?'],['WHO','NEVER BLINKS?'],['¿QUIÉN','NUNCA PARPADEA?'],['QUEM NUNCA','PESTANEJA?'],['QUI NE CLIGNE','JAMAIS DES YEUX ?']),k:P('Schreib Buchstabe + Zahl!','Comment letter + number!','¡Escribe letra + número!','Escreve letra + número!','Écris lettre + chiffre !'),s:P(['LÖSUNG'],['ANSWER'],['SOLUCIÓN'],['SOLUÇÃO'],['SOLUTION'])};
+const X=c=>192+c*232,YY=r=>(TA?640:600)+r*205,W=TA?236:252,H=W*.9333,Z=J.ziel,ZF='ABCD'[Z%4]+((Z/4|0)+1);window.LOES=ZF;
+const stand=(k,t)=>{let w=1;for(const [a,b,d] of J.ev[k]){if(t<a||t>b+.26)continue;w=t<a+.2?1-d*eio((t-a)/.2):t<b?1-d:1-d+d*bk((t-b)/.26);}return w;};
+const zu=(k,t)=>J.ev[k].some(b=>t>=b&&t<b+.2)||(t>J.sol+.75&&k!==Z&&((t-J.sol-.75)%.62)<.2);
+const figur=(k,t)=>{const x=X(k%4),y=YY(k/4|0),f=J.fig[k],p=J.ph[k];g.save();g.translate(x,y);
+ if(TA){const hy=78,rx=100,ry=30;let w=stand(k,t);if(t>J.sol)w=k===Z?.45+.55*bk((t-J.sol-1.1)/.4):Math.min(w,1-eio((t-J.sol)/.35));
+  let q=g.createRadialGradient(0,hy+6,rx*.6,0,hy+6,rx*1.45);q.addColorStop(0,'rgba(6,6,30,.45)');q.addColorStop(1,'rgba(6,6,30,0)');g.fillStyle=q;g.save();g.translate(0,hy+8);g.scale(1,.36);g.translate(0,-hy-8);g.beginPath();g.arc(0,hy+8,rx*1.45,0,7);g.fill();g.restore();
+  q=g.createLinearGradient(0,hy-ry-10,0,hy+ry+14);q.addColorStop(0,'#c8d0f2');q.addColorStop(.5,'#8f9ad6');q.addColorStop(1,'#5a64a8');el(g,0,hy,rx+13,ry+10,q,null,0);q=g.createLinearGradient(0,hy-ry,0,hy+ry);q.addColorStop(0,'#04051a');q.addColorStop(1,'#1d2252');el(g,0,hy,rx,ry,q,null,0);
+  if(w>.02){g.save();g.beginPath();g.rect(-160,-260,320,260+hy);g.ellipse(0,hy,rx,ry,0,0,PI);g.clip();const wo=Math.sin(t*2.3+p)*.02*w;g.translate(0,hy+16+(1-w)*(H*1.02));g.rotate(Math.sin(t*1.7+p)*.035*w);g.scale(1-wo,1+wo);g.drawImage(A[f],-W/2,-H+12,W,H);g.restore();
+   g.save();g.beginPath();g.ellipse(0,hy,rx,ry,0,0,PI);g.strokeStyle='rgba(6,6,30,.55)';g.lineWidth=5;g.stroke();g.restore();}
+  g.beginPath();g.ellipse(0,hy+1,rx+7,ry+5,0,.12*PI,.88*PI);g.strokeStyle='rgba(255,255,255,.5)';g.lineWidth=4;g.lineCap='round';g.stroke();}
+ else{const a=Math.sin(t*2.1+p)*.016,q=g.createRadialGradient(0,96,4,0,96,86);q.addColorStop(0,'rgba(8,8,34,.46)');q.addColorStop(1,'rgba(8,8,34,0)');g.fillStyle=q;g.beginPath();g.ellipse(0,96,86,23,0,0,7);g.fill();g.translate(0,98);g.rotate(Math.sin(t*1.3+p*2)*.02);g.scale(1-a*.45,1+a);g.drawImage(zu(k,t)?B[f]:A[f],-W/2,-98-H/2,W,H);}
+ g.restore();};
+const szene=t=>{g.drawImage(BG,-324,-576,1728,3072);g.drawImage(BG,0,0,1080,1920);const x=540+620*Math.sin(t*.55-1.2),q=g.createRadialGradient(x,1000,60,x,1000,620);q.addColorStop(0,'rgba(255,250,225,.18)');q.addColorStop(1,'rgba(255,250,225,0)');g.fillStyle=q;g.fillRect(0,0,1080,1920);for(let k=0;k<20;k++)figur(k,t);
+ for(let c=0;c<4;c++){el(g,X(c),TA?488:474,33,33,'#fff',N,7);tx(g,'ABCD'[c],X(c),TA?492:478,42,N);}for(let r=0;r<5;r++){el(g,50,YY(r)+(TA?10:0),31,31,Y,N,7);tx(g,r+1,50,YY(r)+(TA?14:4),40,N);}
+ const h=g.createLinearGradient(0,0,0,440);h.addColorStop(0,'rgba(10,8,40,.62)');h.addColorStop(.7,'rgba(10,8,40,.26)');h.addColorStop(1,'rgba(10,8,40,0)');g.fillStyle=h;g.fillRect(0,0,1080,440);};
+await go(J.end,`${art}_${v}_${l}`,[0,.9,3,5,7,J.cd[1]+.2,J.sol+.5,J.sol+1.7],t=>{const k=eio(cl((t-J.sol)/.7)),s=1+(TA?1.35:1.15)*k,zx=X(Z%4),zy=YY(Z/4|0),RY=TA?960+30*s:960-14*s;g.save();g.translate(540,960);g.scale(s,s);g.translate(-(540+(zx-540)*k),-(960+(zy-930)*k));szene(t);g.restore();
+ if(k>.02){g.save();g.globalAlpha=k*.62;g.fillStyle='rgba(8,6,34,1)';g.beginPath();g.rect(0,0,1080,1920);g.arc(540,RY,330,0,2*PI,true);g.fill('evenodd');g.restore();g.save();g.globalAlpha=k;g.lineWidth=16;g.strokeStyle='#2fd677';g.beginPath();g.arc(540,RY,330,0,7);g.stroke();g.restore();const b=bk((t-J.sol-.35)/.35);if(b>0){g.save();g.translate(540,RY+420);g.scale(b,b);el(g,0,0,118,92,'#2fd677','#fff',12);tx(g,ZF,0,8,116,'#fff');g.restore();}}
+ if(t<J.sol)U.title(TX.t,1,186,108,980);else U.title(TX.s,cl((t-J.sol)/.3),215,130,960);
+ if(t>1.2&&t<J.cd[0]-.15)U.pill(TX.k,540,TA?1700:1650,56,bk((t-1.2)/.3),Y);
+ J.cd.forEach((c,i)=>{const e=J.cd[i+1]??J.sol;if(t>=c&&t<e){const q=1+.35*(1-eo(cl((t-c)/.25)));g.save();g.translate(540,TA?1700:1650);g.scale(q,q);el(g,0,0,80,80,'#ff4d5e','#fff',11);tx(g,3-i,0,6,100,'#fff');g.restore();}});
+ g.drawImage(MK,40,1796);});};
