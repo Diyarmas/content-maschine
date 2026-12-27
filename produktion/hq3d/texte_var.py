@@ -253,3 +253,41 @@ XV['schnitt_hund']=_v(("Ab welchem Schnitt erkennst du es? 🔪","Erst ein Klotz
 
 import json as _j,os as _o
 for _k,_v in _j.load(open(_o.path.dirname(_o.path.abspath(__file__))+'/texte_pick_x.json')).items(): XV['pick3w_'+_k]={l:tuple(q) for l,q in _v.items()}
+
+# 27.12.: Vorlagen von Diyar – je einmal „Original“ (nah nachgebaut) und einmal unsere Version (Freigabe beider 12:21)
+XV['revier_ball']=dict(
+ de=("1 Gelbe gegen 500 Lila: Wer gewinnt? 🟡🟣","Eine einzige gelbe Kugel gegen 500 lila Kugeln 🟡 Wer am Ende mehr Felder hat, gewinnt. Leg dich in den ersten drei Sekunden fest: Gelb oder Lila? 👇","Hast du bei 4 % noch an Gelb geglaubt? 😅",["simulation","werwinnt"]),
+ en=("1 yellow vs. 500 purple: who wins? 🟡🟣","One single yellow ball against 500 purple ones 🟡 Whoever owns more tiles at the end wins. Decide in the first three seconds: yellow or purple? 👇","Did you still believe in yellow at 4%? 😅",["simulation","whowins"]),
+ es=("1 amarilla contra 500 moradas: ¿quién gana? 🟡🟣","Una sola bola amarilla contra 500 moradas 🟡 Gana quien tenga más casillas al final. Decide en los primeros tres segundos: ¿amarilla o moradas? 👇","¿Seguías creyendo en la amarilla con el 4 %? 😅",["simulacion","quiengana"]),
+ pt=("1 amarela contra 500 roxas: quem ganha? 🟡🟣","Uma única bola amarela contra 500 roxas 🟡 Ganha quem tiver mais casas no fim. Decide nos primeiros três segundos: amarela ou roxas? 👇","Ainda acreditavas na amarela com 4 %? 😅",["simulação","quemganha"]),
+ fr=("1 jaune contre 500 violettes : qui gagne ? 🟡🟣","Une seule bille jaune contre 500 violettes 🟡 Celle qui a le plus de cases à la fin gagne. Décide dans les trois premières secondes : jaune ou violet ? 👇","Tu croyais encore à la jaune à 4 % ? 😅",["simulation","quigagne"]))
+XV['revier_dino']=dict(
+ de=("1 Dino gegen 500 Käfer: Wer gewinnt? 🦖🪲","Ein Dino, 500 Käfer und nur 26 Sekunden Zeit 🦖 Jeder Käfer, den er erwischt, macht ihn größer. Reicht das am Ende? Schreib deinen Tipp 👇","Wann hast du gemerkt, dass sich das Blatt wendet? 🦖",["simulation","werwinnt"]),
+ en=("1 dino vs. 500 beetles: who wins? 🦖🪲","One dino, 500 beetles and only 26 seconds 🦖 Every beetle it catches makes it bigger. Will that be enough in the end? Drop your guess 👇","When did you notice the tide turning? 🦖",["simulation","whowins"]),
+ es=("1 dino contra 500 escarabajos: ¿quién gana? 🦖🪲","Un dino, 500 escarabajos y solo 26 segundos 🦖 Cada escarabajo que atrapa lo hace más grande. ¿Le alcanzará al final? Escribe tu apuesta 👇","¿Cuándo notaste que todo cambiaba? 🦖",["simulacion","quiengana"]),
+ pt=("1 dino contra 500 escaravelhos: quem ganha? 🦖🪲","Um dino, 500 escaravelhos e só 26 segundos 🦖 Cada escaravelho que apanha torna-o maior. Será que chega no fim? Escreve o teu palpite 👇","Quando é que percebeste a reviravolta? 🦖",["simulação","quemganha"]),
+ fr=("1 dino contre 500 scarabées : qui gagne ? 🦖🪲","Un dino, 500 scarabées et seulement 26 secondes 🦖 Chaque scarabée attrapé le rend plus grand. Est-ce que ça suffira ? Écris ton pronostic 👇","À quel moment tu as senti le retournement ? 🦖",["simulation","quigagne"]))
+XV['flaggen_a']=dict(
+ de=("Welche Flagge ist anders? 🌍","Erst merken, dann finden 🌍 In jeder Runde wird genau eine Flagge ausgetauscht: erst 4, dann 6, dann 9. Wie viele von 3 Runden schaffst du? 👇","0, 1, 2 oder 3? Sei ehrlich 😄",["flaggen","gedächtnistest"]),
+ en=("Which flag changed? 🌍","Memorize first, then spot it 🌍 One flag gets swapped every round: first 4 flags, then 6, then 9. How many of the 3 rounds can you get? 👇","0, 1, 2 or 3? Be honest 😄",["flags","memorytest"]),
+ es=("¿Qué bandera cambió? 🌍","Primero memoriza, luego encuéntrala 🌍 En cada ronda cambia una sola bandera: primero 4, luego 6 y al final 9. ¿Cuántas de las 3 rondas aciertas? 👇","¿0, 1, 2 o 3? Sé sincero 😄",["banderas","memoria"]),
+ pt=("Que bandeira mudou? 🌍","Primeiro memoriza, depois encontra 🌍 Em cada ronda muda uma só bandeira: primeiro 4, depois 6 e no fim 9. Quantas das 3 rondas acertas? 👇","0, 1, 2 ou 3? Sê sincero 😄",["bandeiras","memória"]),
+ fr=("Quel drapeau a changé ? 🌍","D’abord mémoriser, puis trouver 🌍 À chaque manche, un seul drapeau est remplacé : 4, puis 6, puis 9. Combien de manches sur 3 tu réussis ? 👇","0, 1, 2 ou 3 ? Sois honnête 😄",["drapeaux","mémoire"]))
+XV['memo_a']=dict(
+ de=("Merk dir alle! Was ist danach anders? 🧠","Alle Karten drehen sich um, und danach ist eine Figur nicht mehr dieselbe 🧠 4 Pilze, 6 Tassen, 9 Koffer. Wie viele von 3 schaffst du? 👇","Welche Runde war die schwerste? 🧳",["gedächtnistest","konzentration"]),
+ en=("Remember them all! What is different? 🧠","All cards flip, and then one character is no longer the same 🧠 4 mushrooms, 6 mugs, 9 suitcases. How many out of 3 can you get? 👇","Which round was the hardest? 🧳",["memorytest","focustest"]),
+ es=("¡Memorízalos todos! ¿Qué cambió? 🧠","Todas las cartas se giran y después un personaje ya no es el mismo 🧠 4 hongos, 6 tazas y 9 maletas. ¿Cuántas de 3 aciertas? 👇","¿Qué ronda fue la más difícil? 🧳",["memoria","concentracion"]),
+ pt=("Memoriza todos! O que mudou? 🧠","Todas as cartas viram e depois uma figura já não é a mesma 🧠 4 cogumelos, 6 chávenas e 9 malas. Quantas de 3 acertas? 👇","Que ronda foi a mais difícil? 🧳",["memória","concentração"]),
+ fr=("Mémorise-les tous ! Qu’est-ce qui a changé ? 🧠","Toutes les cartes se retournent, puis un personnage n’est plus le même 🧠 4 champignons, 6 tasses, 9 valises. Tu en réussis combien sur 3 ? 👇","Quelle manche était la plus dure ? 🧳",["mémoire","concentration"]))
+XV['handy_a']=dict(
+ de=("Finde den, der NICHT am Handy ist 📱","99 Kugeln, und fast alle starren auf ihr Handy 📱 Nur eine macht etwas anderes. Findest du sie in 10 Sekunden? Schreib die Koordinate 👇","Links oben oder rechts unten: Wo hast du angefangen? 👀",["suchbild","konzentration"]),
+ en=("Find the one NOT on their phone 📱","99 little guys, and almost all of them are staring at a phone 📱 Only one is doing something else. Can you find it in 10 seconds? Comment where 👇","Top left or bottom right: where did you start? 👀",["findit","focustest"]),
+ es=("Encuentra al que NO mira el teléfono 📱","99 bolitas y casi todas miran el teléfono 📱 Solo una hace otra cosa. ¿La encuentras en 10 segundos? Escribe la coordenada 👇","¿Arriba a la izquierda o abajo a la derecha? ¿Dónde empezaste? 👀",["encuentralo","concentracion"]),
+ pt=("Encontra quem NÃO está no telemóvel 📱","99 bolinhas e quase todas olham para o telemóvel 📱 Só uma faz outra coisa. Encontras em 10 segundos? Escreve a coordenada 👇","Em cima à esquerda ou em baixo à direita: onde começaste? 👀",["encontra","concentração"]),
+ fr=("Trouve celui qui n’est PAS au téléphone 📱","99 petites billes, et presque toutes fixent leur téléphone 📱 Une seule fait autre chose. Tu la trouves en 10 secondes ? Écris la coordonnée 👇","En haut à gauche ou en bas à droite : tu as commencé où ? 👀",["trouve","concentration"]))
+XV['leser_a']=dict(
+ de=("Wer liest hier, statt zu scrollen? 🦉","Lauter Uhus hängen am Handy, nur einer hat ein Buch dabei 🦉 Findest du ihn, bevor die 10 Sekunden um sind? Schreib die Koordinate 👇","Handy oder Buch: Was hattest du heute länger in der Hand? 📖",["suchbild","konzentration"]),
+ en=("Who is reading instead of scrolling? 🦉","An army of owls glued to their phones, and just one brought a book 🦉 Can you find it before the 10 seconds are up? Comment the coordinate 👇","Phone or book: which did you hold longer today? 📖",["findit","focustest"]),
+ es=("¿Quién lee en vez de deslizar? 🦉","Un montón de búhos pegados al teléfono y solo uno trajo un libro 🦉 ¿Lo encuentras antes de que pasen 10 segundos? Escribe la coordenada 👇","¿Teléfono o libro? ¿Qué tuviste más tiempo en la mano hoy? 📖",["encuentralo","concentracion"]),
+ pt=("Quem lê em vez de fazer scroll? 🦉","Um monte de mochos colados ao telemóvel e só um trouxe um livro 🦉 Encontras antes de passarem 10 segundos? Escreve a coordenada 👇","Telemóvel ou livro: o que tiveste mais tempo na mão hoje? 📖",["encontra","concentração"]),
+ fr=("Qui lit au lieu de scroller ? 🦉","Une armée de hiboux collés à leur téléphone, et un seul a pris un livre 🦉 Tu le trouves avant la fin des 10 secondes ? Écris la coordonnée 👇","Téléphone ou livre : tu as tenu quoi le plus longtemps aujourd’hui ? 📖",["trouve","concentration"]))
