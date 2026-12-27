@@ -493,3 +493,8 @@ _M('f',("Runde 1 leicht, Runde 3 unmöglich? 🔵","Neun blau-weiße Flaggen und
 ("¿Ronda 1 fácil, ronda 3 imposible? 🔵","Nueve banderas azules y blancas y solo unos segundos 🔵 Al voltearse, una ya es de otro país. ¿La descubres? 👇","¿Qué ronda te venció? 🫣",['banderas','concentracion']),
 ("Ronda 1 fácil, ronda 3 impossível? 🔵","Nove bandeiras azuis e brancas e só alguns segundos 🔵 Depois de virarem, uma já é de outro país. Consegues apanhá-la? 👇","Que ronda te venceu? 🫣",['bandeiras','concentracao']),
 ("Manche 1 facile, manche 3 impossible ? 🔵","Neuf drapeaux bleu et blanc et seulement quelques secondes 🔵 Après le retournement, l’un d’eux est un autre pays. Tu le repères ? 👇","Quelle manche t’a eu ? 🫣",['drapeaux','concentration']))
+
+# 27.12. Versoehnungs-Duelle (nur DE): niemand fliegt raus, nichts vom Ende verraten
+def _nd(t,x,k,g): return {l:(t,x,k,g) for l in('de','en','es','pt','fr')}
+XV['seil_t6']=_nd('Türkei, Kurdistan oder Kosovo? 🔥','Drei Flaggen hängen an ihren Seilen, und es wird bis zur letzten Sekunde knapp 🔥 Leg dich jetzt fest: Welche gewinnt? Das Ende überrascht dich 👇','Woher kommst du? Schreib dein Land 👇 Und bleibt lieb zueinander 🙏',['türkei','kurdistan','kosovo'])
+XV['seil_t5']=_nd('Türkei, Palästina oder Israel? Schau bis zum Ende 🔥','Drei Flaggen, drei Kugeln, und eine führt weit 🔥 Leg dich jetzt fest: Welche gewinnt? Mit diesem Ende rechnet kaum jemand 👇','Hättest du mit diesem Ende gerechnet? Und bleibt lieb zueinander 🙏',['türkei','flaggen'])
