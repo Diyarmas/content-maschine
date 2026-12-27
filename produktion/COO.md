@@ -1623,3 +1623,10 @@ Regel (Diyar 27.12. 14:48): "5 Pruefungen" beginnt nie mit Bechern/Kugel verfolg
 - Flaggen vorgezogen: memoflagge_b 13.02. (↔ streu_ente_n 03.05.), wandelflagge_c 27.02. (↔ springt_hund 05.06.).
 - Neu geplant: springer_6 01.05. (b5), blase_7 09.05. (C6), springer_7 11.05. (e3), balken_7 07.05. (B8), balken_8 17.05. (A5), blase_8 19.05. (A2).
 - Lösungen in Arbeit: handy_d D10, handy_e G5, leser_d F6, leser_e D3, bahn_6 = Bahn 3 (HWM), bahn_7 = Bahn 5 (HMW).
+
+### Wochenreview 27.12. (ohne Zahlen, die liegen privat)
+- Läuft in mehreren Sprachen: „Such dir einen aus“ (Verdeck-Szene mit Tier), „Veränderung“, „Nur einer lebt“. Median knapp darunter/normal: Klassiker, Wahrheit/Lügner, Split Brain, Puzzle, Santa-Haus. „Kinder lösen“ stark, bisher nur in zwei Sprachen getestet.
+- Gewinner-Neubauten: (1) „Kinder lösen das in 5 Sekunden“ mit neuem Rätsel im 3D-Look, alle 5 Sprachen; (2) neue „Such dir einen aus“-Folge mit neuer Verdeck-Szene statt Becher; (3) taucht/starr als Weiterentwicklung von „Nur einer lebt“ (Test 20.01./28.01.). Split Brain, Lügner, Santa-Haus: keine neuen bauen.
+- 27.12. 20:00: 3 „Kinder lösen das in 5 Sekunden“ gebaut (hq3d/nachbau/kinder.html, Löcher zählen, 3D-Würfel im Regal, Taktplan fest 12,4 s, Ton `n28_audio.py kinder`, rendern über vor28.sh): a = 6 (14.01. morgens, dafür lkw3/zaehl_ente/sieb3 auf 13.05. morgens), b = 5 (25.04. abends), c = 7 (20.05. morgens). Fredoka: B hat nur EIN Loch, 4 ist offen, beide nie in Loch-Rätseln verwenden.
+- Eingeplant: taucht dino/schnecke/kaefer/kaktus/donut/falter/pilz, starr monster/tasse/dino/kaktus/donut/kaefer/haus, bahn_6/7, handy_d/e, leser_d/e. Von taucht/starr keine weiteren bauen, bis 20.01./28.01. ausgewertet ist.
+- Nächster Gewinner-Neubau: „Such dir einen aus“ mit neuer Verdeck-Szene (statt Becher).

@@ -580,3 +580,21 @@ for _a in _FT:
     for _i,_w in enumerate(_FR[_a]):
         _f=lambda s,k:s.replace('{N}',_FN[_w][k][0].upper()+_FN[_w][k][1:]).replace('{n}',_FN[_w][k]).replace('{e}',_FN[_w][5])
         XV[f'{_a}_{_w}1']={l:(*[_f(x,k) for x in _FT[_a][_i%3][k]],(_SB if _i%2 else _S)[l]) for k,l in enumerate(('de','en','es','pt','fr'))}
+
+# 27.12. 19:55: „Kinder loesen das in 5 Sekunden“ (kinder.html, Loecher zaehlen). Loesung nie im Text.
+_KI=dict(de=['rätsel','kopfnuss'],en=['riddle','brainteaser'],es=['acertijo','retomental'],pt=['charada','desafio'],fr=['énigme','cassetête'])
+_V5('kinder_a',[("Kinder lösen das in 5 Sekunden 🧒","Erwachsene fangen an zu rechnen, Kinder schauen einfach hin 🧒 Welche Zahl gehört auf das Fragezeichen? Schreib sie vor der Lösung 👇","Ehrlich: gerechnet oder gesehen? 😅"),
+("Kids solve this in 5 seconds 🧒","Adults start calculating, kids just look 🧒 Which number belongs on the question mark? Comment it before the answer 👇","Be honest: did you calculate or just see it? 😅"),
+("Los niños lo resuelven en 5 segundos 🧒","Los adultos empiezan a calcular, los niños solo miran 🧒 ¿Qué número va en el signo de pregunta? Escríbelo antes de la solución 👇","Sé sincero: ¿calculaste o lo viste? 😅"),
+("As crianças resolvem em 5 segundos 🧒","Os adultos começam a fazer contas, as crianças só olham 🧒 Que número vai no ponto de interrogação? Escreve antes da solução 👇","Sê sincero: fizeste contas ou viste logo? 😅"),
+("Les enfants trouvent en 5 secondes 🧒","Les adultes commencent à calculer, les enfants regardent 🧒 Quel nombre va sur le point d’interrogation ? Écris-le avant la solution 👇","Sois honnête : calculé ou vu ? 😅")],_KI)
+_V5('kinder_b',[("KIWI = 0, RADAR = ?","KIWI ist 0, PIZZA ist 2. Und RADAR? 🍕 Mit Vokalen kommst du hier nicht weiter. Schreib deine Zahl 👇","Wie lange hast du gebraucht? 🍕"),
+("KIWI = 0, RADAR = ?","KIWI is 0, PIZZA is 2. So what is RADAR? 🍕 Counting vowels won’t help you here. Comment your number 👇","How long did it take you? 🍕"),
+("KIWI = 0, RADAR = ?","KIWI es 0, PIZZA es 2. ¿Y RADAR? 🍕 Contar vocales aquí no te sirve. Escribe tu número 👇","¿Cuánto tardaste? 🍕"),
+("KIWI = 0, RADAR = ?","KIWI é 0, PIZZA é 2. E RADAR? 🍕 Contar vogais aqui não ajuda. Escreve o teu número 👇","Quanto tempo demoraste? 🍕"),
+("KIWI = 0, RADAR = ?","KIWI, c’est 0. PIZZA, c’est 2. Et RADAR ? 🍕 Compter les voyelles ne sert à rien. Écris ton nombre 👇","Tu as mis combien de temps ? 🍕")],_KI)
+_V5('kinder_c',[("Welche Zahl fehlt? Kinder sehen es sofort 🔢","Je länger du rechnest, desto schwerer wird es 🔢 Kinder brauchen dafür nur 5 Sekunden. Welche Zahl fehlt? 👇","Wem schickst du das zum Verzweifeln? 😏"),
+("Which number is missing? Kids see it 🔢","The longer you calculate, the harder it gets 🔢 Kids only need 5 seconds for this. Which number is missing? 👇","Who are you sending this to? 😏"),
+("¿Qué número falta? Los niños lo ven 🔢","Cuanto más calculas, más difícil se vuelve 🔢 Los niños solo necesitan 5 segundos. ¿Qué número falta? 👇","¿A quién se lo mandas? 😏"),
+("Que número falta? As crianças veem 🔢","Quanto mais contas fazes, mais difícil fica 🔢 As crianças só precisam de 5 segundos. Que número falta? 👇","A quem vais enviar isto? 😏"),
+("Quel nombre manque ? Les enfants le voient 🔢","Plus tu calcules, plus c’est difficile 🔢 Les enfants n’ont besoin que de 5 secondes. Quel nombre manque ? 👇","Tu envoies ça à qui ? 😏")],_KI)

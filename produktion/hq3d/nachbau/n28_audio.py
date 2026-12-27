@@ -189,5 +189,20 @@ def figur(l,art):  # taucht / starr (figur_plan.py)
         for i,q in enumerate((523,659,784,1047)): add(fx,bell(q,1.1),J['sol']+.45+i*.06,.2)
         finish(f'{art}_{v}_{l}',vo,fx,D)
 taucht=lambda l:figur(l,'taucht');starr=lambda l:figur(l,'starr')
+def kinder(l):  # „Kinder loesen das in 5 Sekunden“ – Loecher zaehlen (kinder.html)
+    CD=[4.95,5.75,6.55];SOL=7.35;D=12.4
+    for v,(R0,n) in KI.items():
+        if v not in os.environ.get('V','abc'): continue
+        vo=np.zeros(int(D*SR));fx=vo.copy();e=add(vo,st(l,'v41_0'),.1);assert e<CD[0]-.05,(l,e);add(vo,st(l,'v41_1'),SOL+.25)
+        for x,t in zip(cnt(l),CD): add(vo,x,t);add(fx,pluck(520,.2),t,.26)
+        for i in range(5): t=.02+i*.2;add(fx,thud(70+8*i,.2),t+.22,.42);x=tt(.06);add(fx,np.sin(6.283*(620+90*i)*x)*np.exp(-70*x),t+.22,.16)
+        i=0;t=0.;ml=[0,4,7,4,9,7,4,2]
+        while t<D-.5: c=R0*[1,.75,.8409,.667][(i//8)%4];add(fx,pluck(c/2,.5),t,.22*(i%2==0));add(fx,pluck(c*2**(ml[i%8]/12),.28),t,.10);add(fx,rg.standard_normal(600)*np.exp(-np.arange(600)/110),t,.035*(i%4==2));i+=1;t+=.24
+        add(fx,whoosh(.45,700),SOL-.05,.2)
+        for k in range(4): add(fx,bell(660*2**([0,2,4,7][k]/12),.35),SOL+.45+k*.28,.12)
+        for k in range(n): x=tt(.09);h=SOL+1.75+k*.34;f=440*2**([0,2,4,5,7,9,11,12][k]/12);add(fx,np.sin(6.283*np.cumsum(f*(1+.5*x/.09))/SR)*np.exp(-22*x),h,.3);add(fx,bell(f*2,.5),h,.12)
+        for i,q in enumerate((523,659,784,1047)): add(fx,bell(q,1.1),SOL+1.75+n*.34+.1+i*.06,.18)
+        finish(f'kinder_{v}_{l}',vo,fx,D)
+KI=dict(a=(196,6),b=(174.6,5),c=(207.7,7))
 if __name__=='__main__':
     for l in sys.argv[2:] or 'de en es pt fr'.split(): globals()[sys.argv[1]](l);print(sys.argv[1],l)

@@ -1,0 +1,49 @@
+<!DOCTYPE html><html><body><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script><script type="module">
+// „Kinder loesen das in 5 Sekunden“: Spielzeugwuerfel im Regal, die Loecher in den Zeichen zaehlen. v=a|b|c, Glyphen kinder_glyphen.py, Ton n28_audio.py kinder
+import * as T from 'three';import {RoundedBoxGeometry as RB} from 'three/addons/geometries/RoundedBoxGeometry.js';
+import {g,U,go,el,tx,cl,eio,eo,bk,layer,N,Y} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';
+const P=(...a)=>a['de en es pt fr'.split(' ').indexOf(l)],GL=await(await fetch('/nachbau/kinder_glyphen.json')).json();
+const RE={a:[['1723',0],['6095',3],['8157',2],['9371',1],['8806',6]],b:[['KIWI',0],['TAXI',1],['PIZZA',2],['RADIO',4],['RADAR',5]],c:[['5312',0],['9087',4],['2159',1],['6663',3],['8886',7]]}[v];
+const LO=s=>[...s].reduce((q,c)=>q+GL[c].loch.length,0);for(const [w,n] of RE)if(LO(w)!==n||/[4B]/.test(w))throw new Error('Loecher '+w);const ANT=RE[4][1];window.LOES=ANT;
+const CD=[4.95,5.75,6.55],SOL=7.35,END=12.4,Z0=SOL+1.75,ZD=.34;
+const TX={t:P(['KINDER LÖSEN DAS','IN 5 SEKUNDEN'],['KIDS SOLVE THIS','IN 5 SECONDS'],['LOS NIÑOS LO RESUELVEN','EN 5 SEGUNDOS'],['AS CRIANÇAS RESOLVEM','EM 5 SEGUNDOS'],['LES ENFANTS TROUVENT','EN 5 SECONDES']),k:P('Welche Zahl fehlt?','Which number is missing?','¿Qué número falta?','Que número falta?','Quel nombre manque ?'),s:P(['ZÄHL DIE','LÖCHER!'],['COUNT THE','HOLES!'],['¡CUENTA LOS','AGUJEROS!'],['CONTA OS','BURACOS!'],['COMPTE LES','TROUS !'])};
+// Themen: Wand, Brett, Wuerfelfarben, Zeichenfarbe
+const TH={a:{w:['#3f8fe0','#1b4fa8'],b:'#d9a066',f:['#f7f3ea'],z:['#e8413c','#1f6fe0','#1fa860','#f08a12']},b:{w:['#2b6fd0','#123a86'],b:'#e6c08a',f:['#ef4444','#f59e0b','#22a85f','#3b82f6','#a855f7'],z:['#ffffff']},c:{w:['#1f5fc4','#0e2f73'],b:'#8a5a34',f:['#14285e'],z:['#ffd23f','#7fe0ff','#ff9fb8','#a5f08a']}}[v];
+const NZ=Math.max(...RE.map(r=>r[0].length)),S=NZ>4?1.34:1.56,GA=NZ>4?1.42:1.66,YR=i=>620+i*232,PX=x=>(x-540)/100,PY=y=>(960-y)/100,FL=i=>PY(YR(i)+S*50);
+const r=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r.setPixelRatio(1);r.setSize(1080,1920);r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.12;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;
+const s=new T.Scene(),cam=new T.PerspectiveCamera(30,1080/1920,1,80);cam.position.set(0,0,9.6/Math.tan(Math.PI/12));
+{const es=new T.Scene();es.background=new T.Color('#5a6a90');const lf=(w,h,x,y,z,c,k)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(k),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);es.add(m);};lf(4,5,-6,5,5,'#fff4e2',5);lf(2,6,7,2,3,'#d6e6ff',4);lf(6,3,0,8,1,'#fff',4);lf(8,3,0,0,10,'#fff',1.1);s.environment=new T.PMREMGenerator(r).fromScene(es,.02).texture;s.environmentIntensity=.62;}
+const key=new T.DirectionalLight('#fff3e0',2.5);key.position.set(-7,13,15);key.castShadow=true;key.shadow.mapSize.set(2048,2048);Object.assign(key.shadow.camera,{left:-8,right:8,top:12,bottom:-12,near:1,far:50});key.shadow.radius=6;key.shadow.bias=-.0006;s.add(key,new T.HemisphereLight('#dfeaff','#6a5a50',.55));
+const add=(ge,m,x,y,z,p=s)=>{const o=new T.Mesh(ge,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o;};
+// Regal mit Holzbrettern
+const rn=(q=>()=>(q=(q*16807)%2147483647)/2147483647)(4711),holz=c=>{const k=document.createElement('canvas');k.width=1024;k.height=256;const q=k.getContext('2d');q.fillStyle=c;q.fillRect(0,0,1024,256);for(let i=0;i<170;i++){q.strokeStyle=`rgba(${rn()<.6?'70,35,10':'255,235,200'},${.04+rn()*.12})`;q.lineWidth=1+rn()*3;const y=rn()*256,a=rn()*8;q.beginPath();for(let x=0;x<=1024;x+=32)q.lineTo(x,y+Math.sin(x*.008+i)*a);q.stroke();}const t=new T.CanvasTexture(k);t.colorSpace=T.SRGBColorSpace;t.wrapS=t.wrapT=T.RepeatWrapping;t.anisotropy=8;return t;};
+const HB=new T.MeshStandardMaterial({map:holz(TH.b),roughness:.55}),RG=new T.Group();s.add(RG);
+{const k=document.createElement('canvas');k.width=540;k.height=960;const q=k.getContext('2d'),G=q.createRadialGradient(270,400,40,270,480,640);G.addColorStop(0,TH.w[0]);G.addColorStop(1,TH.w[1]);q.fillStyle=G;q.fillRect(0,0,540,960);for(let j=0;j<16;j++)for(let i=0;i<9;i++){const x=30+i*60+(j%2)*30,y=30+j*60;q.fillStyle='rgba(255,255,255,.07)';q.beginPath();q.arc(x,y,9,0,7);q.fill();}const t=new T.CanvasTexture(k);t.colorSpace=T.SRGBColorSpace;const w=add(new T.PlaneGeometry(20,26),new T.MeshStandardMaterial({map:t,roughness:.95}),0,0,-1.5,RG);w.castShadow=false;}
+for(let i=0;i<5;i++)add(new RB(18,.26,2.7,3,.06),HB,0,FL(i)-.13,-.2,RG);
+// Wuerfel
+const form=ch=>{const q=GL[ch],o=[];q.c.forEach((c,i)=>{if(q.loch.includes(i))return;const f=new T.Shape(c.map(p=>new T.Vector2(...p)));if(i===0)f.holes=q.loch.map(j=>new T.Path(q.c[j].map(p=>new T.Vector2(...p))));o.push(f);});return o;};
+const bbox=ch=>{const p=GL[ch].c[0].concat(...GL[ch].c.slice(1));const x=p.map(a=>a[0]),y=p.map(a=>a[1]);return[(Math.min(...x)+Math.max(...x))/2,(Math.min(...y)+Math.max(...y))/2];};
+const lack=(c,ro=.32)=>new T.MeshPhysicalMaterial({color:c,roughness:ro,clearcoat:.7,clearcoatRoughness:.22});
+const wuerfel=(ch,x,i,fa,zf,gr=S)=>{const G=new T.Group();G.position.set(x,FL(i)+gr/2,0);const k=v==='a'&&fa===TH.f[0]?new T.MeshPhysicalMaterial({map:holz('#f3dfb8'),roughness:.5,clearcoat:.35}):lack(fa);add(new RB(gr,gr,gr*.8,5,.17),k,0,0,0,G);const m=gr*1.02,[bx,by]=bbox(ch),ge=new T.ExtrudeGeometry(form(ch),{depth:.10/m,bevelEnabled:true,bevelThickness:.016,bevelSize:.012,bevelSegments:3,curveSegments:8});ge.translate(-bx,-by,0);ge.scale(m,m,m);add(ge,lack(zf,.25),0,0,gr*.4-.02,G);G.userData={ch,m,bx,by,z:gr*.4+.10};return G;};
+const px=q=>{const p=q.clone().project(cam);return[(p.x+1)*540,(1-p.y)*960];};
+const bild=()=>{r.setClearColor(0,0);r.render(s,cam);const c=new OffscreenCanvas(1080,1920);c.getContext('2d').drawImage(r.domElement,0,0);return c;};
+const BG=(()=>{return bild();})();RG.visible=false;
+const kachel=(G,i,x)=>{s.add(G);s.updateMatrixWorld();const b=bild();s.remove(G);const [cx,cy]=px(new T.Vector3(x,FL(i)+S/2,0)),R=130,o=new OffscreenCanvas(2*R,2*R);o.getContext('2d').drawImage(b,-(cx-R),-(cy-R));const sh=new OffscreenCanvas(2*R+80,2*R+80),q=sh.getContext('2d');q.filter='blur(13px) brightness(0)';q.drawImage(o,40,40);
+ const u=G.userData,L=GL[u.ch].loch.map(j=>GL[u.ch].c[j].map(p=>px(new T.Vector3(x+(p[0]-u.bx)*u.m,FL(i)+S/2+(p[1]-u.by)*u.m,u.z-.05))));return{o,sh,cx,cy,R,L,i};};
+const LU=.96,X0=-((NZ-1)*GA+2*S+LU)/2+S/2,ER=X0+(NZ-1)*GA+S+LU,KA=[],ERG=[];
+RE.forEach(([w,n],i)=>{const vz=(NZ-w.length)*GA/2;[...w].forEach((c,k)=>{const x=X0+vz+k*GA;KA.push(kachel(wuerfel(c,x,i,TH.f[k%TH.f.length],TH.z[(k+i)%TH.z.length]),i,x));});ERG[i]=i<4?[kachel(wuerfel(String(n),ER,i,Y,N),i,ER)]:['?',...Array(ANT)].map((a,k)=>kachel(wuerfel(k?String(k):'?',ER,i,k?(k===ANT?'#2fd677':Y):'#ff4d5e',k&&k!==ANT?N:'#ffffff'),i,ER));});
+const GX=540+(X0+(NZ-1)*GA+S/2+LU/2)*102;
+const zeig=(k,t,da,puls=0)=>{const u=(t-da)/.32,f=0,au=bk(cl(u)),q=1+.06*Math.exp(-9*Math.max(0,t-da-.2))*Math.cos(26*(t-da-.2)),ro=Math.sin(t*1.8+k.cx*.01+k.i)*.012,z=1+puls;if(u<-.0)return;g.save();g.beginPath();g.rect(0,0,1080,1920);g.translate(k.cx,k.cy+S*50);g.scale(au,au);g.globalAlpha=.42;g.drawImage(k.sh,-k.R-40+18,-k.R-40-S*50+14);g.globalAlpha=1;g.rotate(ro);g.scale(z*(2-q),z*q);g.drawImage(k.o,-k.R,-k.R-S*50);g.restore();};
+const fuell=(p,a,t)=>{if(a<=0)return;let cx=0,cy=0;p.forEach(q=>{cx+=q[0];cy+=q[1];});cx/=p.length;cy/=p.length;const z=1.18*bk(a);g.save();g.shadowColor='#3bff8a';g.shadowBlur=26;g.beginPath();p.forEach(([x,y],i)=>{const X=cx+(x-cx)*z,Y0=cy+(y-cy)*z;i?g.lineTo(X,Y0):g.moveTo(X,Y0);});g.closePath();g.fillStyle='#27e07a';g.fill();g.shadowBlur=0;g.lineWidth=5;g.strokeStyle='#fff';g.stroke();g.restore();};
+await go(END,`kinder_${v}_${l}`,[0,.7,2.5,CD[1]+.1,SOL+1,Z0+ZD*2,END-.6],t=>{const lo=t-SOL;g.drawImage(BG,0,0);{const x=540+700*Math.sin(t*.5-1),q=g.createRadialGradient(x,900,40,x,900,640);q.addColorStop(0,'rgba(255,248,225,.16)');q.addColorStop(1,'rgba(255,248,225,0)');g.fillStyle=q;g.fillRect(0,0,1080,1920);}
+ const da=i=>i===0?-.3:i*.2-.02;KA.forEach(k=>zeig(k,t,da(k.i)));
+ for(let i=0;i<5;i++)if(t>da(i)+.1){g.save();g.shadowColor='rgba(0,0,30,.45)';g.shadowBlur=10;g.shadowOffsetY=5;g.fillStyle='#fff';for(const d of[-15,11]){g.beginPath();g.roundRect(GX-24,YR(i)+d-6,48,14,7);g.fill();}g.restore();}
+ const nz=t<Z0?0:Math.min(ANT,1+Math.floor((t-Z0)/ZD));ERG.forEach((e,i)=>{const k=i<4?e[0]:e[nz];zeig(k,t,da(i),i<4?0:lo<0?.05*Math.sin(t*6)+.03:nz?.22*Math.exp(-7*(t-Z0-(nz-1)*ZD)):.02);});
+ if(lo>0){let q=0;KA.forEach(k=>{const z=k.i===4;k.L.forEach((p,j)=>{if(!z)fuell(p,cl((lo-.45-k.i*.28)/.22),t);else{fuell(p,cl((t-Z0-q*ZD)/.2),t);q++;}});});
+  const a=bk((t-Z0-ANT*ZD+.1)/.4);if(a>0){const k=ERG[4][0];g.save();g.lineWidth=13;g.strokeStyle='#2fd677';g.globalAlpha=cl(a);g.shadowColor='#2fd677';g.shadowBlur=30;g.beginPath();g.roundRect(k.cx-S*62*a,k.cy-S*62*a,S*124*a,S*124*a,34);g.stroke();g.restore();}}
+ const h=g.createLinearGradient(0,0,0,470);h.addColorStop(0,'rgba(8,14,56,.72)');h.addColorStop(.7,'rgba(8,14,56,.34)');h.addColorStop(1,'rgba(8,14,56,0)');g.fillStyle=h;g.fillRect(0,0,1080,470);
+ if(lo<0)U.title(TX.t,1,190,104,980);else U.title(TX.s,cl(lo/.3),205,124,960);
+ if(t>1.2&&t<CD[0]-.12)U.pill(TX.k,540,1712,60,bk((t-1.2)/.3),Y);
+ CD.forEach((c,i)=>{const e=CD[i+1]??SOL;if(t>=c&&t<e){const q=1+.35*(1-eo(cl((t-c)/.25)));g.save();g.translate(540,1712);g.scale(q,q);el(g,0,0,80,80,'#ff4d5e','#fff',11);tx(g,3-i,0,6,100,'#fff');g.restore();}});
+});
+</script></body></html>
