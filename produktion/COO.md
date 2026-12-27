@@ -1652,3 +1652,6 @@ Regel (Diyar 27.12. 14:48): "5 Pruefungen" beginnt nie mit Bechern/Kugel verfolg
 - Kinder loesen f 8888=8, g Ecken 14, h 66=12 Staebchen, i ADORA=5. Zahnrad 13 runter, 14 runter, 15 hoch, 16 runter, 17 hoch, 18 hoch, 19 runter, 20 hoch.
 - „3 Runden“: 28 Varianten in Arbeit (runde3.sh, /tmp/runde_n.log).
 - Merker: in Warteschleifen nie pgrep auf den eigenen Befehlstext (blockiert sich selbst) -> auf PID warten.
+- 22:41–23:30 eingeplant: raus pilz/mgarten/tasse/kaefer/ball, wandel5 mallk/mwgk/falterk, lebt3 kaefer7/kuerbis3/spuk2/spuk9/spuk5, pick3w x26/x27, pruef4 az, kinder f/g.
+- Fertig und geprueft, noch hochladen+einplanen: raus_eis 23.08. M · wandel5_mgruselr 16.09. M · wandel5_mwinterr 16.11. M. Fertig, Blatt noch ansehen: lebt3_kaktus9 06.05. E · wandel5_hutk 13.05. N · pick3w_x28 11.11. M · runde_ne4, si4.
+- Neustart nach Pause: kette_m.sh; vor28.sh kinder_h kinder_i zahn_13…20 huepf_<welt>… (Liste in /tmp/kz.sh, fertige in vor28_ok.txt); runde3.sh an4 go4 st3 … (nohup, nice 5). huepf_kater als ersten Test im Januar gegen stm_dez_stoppvier2 (14.01.) tauschen.
