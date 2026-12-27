@@ -188,3 +188,11 @@ XV.update(_ZB)
 
 from texte_wandel5 import W5 as _W5
 for _k,_v in _W5.items(): XV['wandel5_'+_k]=_v
+
+# Vorlage 28 ff. (27.12.): Zauberwuerfel-Erklaerung, Winkel
+XV['rubik']=dict(
+de=('Warum kriegst du den Zauberwürfel nie fertig? 🧩','Eine Seite fertig, weitergedreht, alles wieder kaputt? 🧩 So geht es wirklich: Schicht für Schicht. Wie weit kommst du? Schreib deine Stufe 1 bis 6 👇','Bis zu welcher Stufe kommst du? 1 bis 6 🧩',['zauberwürfel','lernen']),
+en=("Why can you never finish the Rubik's Cube? 🧩",'One side done, one more turn, everything is ruined again? 🧩 Here is how it really works: layer by layer. How far do you get? Comment your step 1 to 6 👇','Which step do you reach? 1 to 6 🧩',['rubikscube','learning']),
+es=('¿Por qué nunca terminas el cubo de Rubik? 🧩','¿Un lado listo, giras una vez más y todo se arruina? 🧩 Así funciona de verdad: capa por capa. ¿Hasta dónde llegas? Escribe tu paso del 1 al 6 👇','¿Hasta qué paso llegas? Del 1 al 6 🧩',['cuboderubik','aprender']),
+pt=('Porque nunca acabas o cubo mágico? 🧩','Um lado pronto, rodas mais uma vez e estraga-se tudo? 🧩 É assim que funciona: camada a camada. Até onde chegas? Escreve o teu passo de 1 a 6 👇','Até que passo chegas? De 1 a 6 🧩',['cubomagico','aprender']),
+fr=("Pourquoi tu ne finis jamais le Rubik's Cube ? 🧩","Une face finie, tu tournes encore et tout est cassé ? 🧩 Voilà comment ça marche vraiment : couche par couche. Tu vas jusqu'où ? Écris ton étape de 1 à 6 👇","Tu arrives à quelle étape ? De 1 à 6 🧩",['rubikscube','apprendre']))
