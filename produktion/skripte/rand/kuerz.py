@@ -21,6 +21,7 @@ def kuerz(l,f,o):
     for i in T: L[i]=max([L[j]+[i] for j in L if 29<=i-j<=31],key=len,default=[i]) # laengste Kette im Sekundentakt
     kette=max(L.values(),key=len);assert len(kette)>=5,kette
     ende=t0+(kette[-1]+1)/30;b=ende-ABZ
+    import os;a=float(os.environ.get("SCHNITT") or a) # von Hand, falls kein Atemloch vor dem Satz
     b=round(b*30)/30;a=round(a*30)/30;assert b-a>3,(a,b)
     x=int(.03*SR);A=p[:int(a*SR)+x].copy();B=p[int(b*SR):].copy();r=np.linspace(0,1,x)[:,None];A[-x:]=A[-x:]*(1-r)+B[:x]*r;q=np.concatenate([A,B[x:]])
     c=subprocess.run(['ffmpeg','-v','error','-y','-i',f,'-f','f32le','-ar',str(SR),'-ac','2','-i','-','-filter_complex',f"[0:v]fps=30,split=2[p][q];[p]trim=0:{a},setpts=PTS-STARTPTS[u];[q]trim={b},setpts=PTS-STARTPTS[w];[u][w]concat=n=2:v=1[v]",'-map','[v]','-map','1:a','-c:v','libx264','-preset','superfast','-crf','14','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest',o],input=q.tobytes());assert c.returncode==0
