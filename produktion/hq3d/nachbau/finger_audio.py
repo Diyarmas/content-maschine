@@ -2,7 +2,7 @@
 import sys,json,os;H0=os.path.dirname(os.path.abspath(__file__));sys.path[:0]=[H0,H0+'/..',H0+'/../../klang']
 from n28_audio import *;from effekte import fx as fk
 def finger(v,l):
-    vs=[st(l,f'fl_{v}_{i}') for i in range(7)];P=[.22,2.3,3.0,3.0,3.2,.55,3.4];t=.1;S=[];E=[]
+    vs=[st(l,f'fl_{v}n_{i}' if i in(2,3) else f'fl_{v}_{i}') for i in range(7)];P=[.22,2.3,3.0,3.0,3.2,.55,3.4];t=.1;S=[];E=[]
     for x,p in zip(vs,P): S.append(round(t,3));e=t+len(x)/SR;E.append(round(e,3));t=e+p
     D=round(t*30)/30;vo=np.zeros(int(D*SR));fx=vo.copy()
     for x,a in zip(vs,S): add(vo,x,a)
