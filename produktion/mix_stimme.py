@@ -21,6 +21,7 @@ def plan(f,v,D):
     if f=='flaeche': return [(f'flaeche_{v}_0',.1),('flaeche_1',D*.62),('flaeche_2',D-3.7)]
     if f in('schulte','streu'): return [('schulte_0',.05),('schulte_1',15.2),('schulte_2',26.1)]
     if f=='ringe': return [('schulte_0',.05),('schulte_1',62.),('schulte_2',91.1)]
+    if f=='seil' and v in('t5','t6'): return [('seil_lv_0',.1),('seil_lv_1',D-3.0)] # Versoehnungs-Ende
     if f=='seil':
         t=json.load(open('/home/claude/voice/seil_eins.json')).get(v);return [(hk(1),.1)]+([('seil_1',t)] if t and 3<t<D-6 else [])+[('seil_2',D-3.2)]
     if f in('duell','turm'): return [(hk(1),.1),(f+'_1',D*.6),(f+'_2',D-2.7)]

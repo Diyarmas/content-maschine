@@ -1606,7 +1606,9 @@ Regel (Diyar 27.12. 14:48): "5 Pruefungen" beginnt nie mit Bechern/Kugel verfolg
 
 ## 27.12.2026, 16:40–17:00: Laenderduelle und Flaggen (Diyar)
 - Feedback: kein Oesterreich, sondern Laender mit vielen Menschen in der Zielgruppe (DE: Tuerkei, Griechenland, Kosovo, Italien, Polen, Kroatien, Albanien; FR: Algerien, Marokko, Tunesien; ES/PT: eigene Sprachlaender). Tuerkei fuehrt weit und verliert am Ende.
-- Entscheidung COO: Israel/Palaestina und die kurdische Flagge werden nicht als Duell gebaut (laufende Konflikte, junges Publikum, Risiko fuer die Kanaele).
+- 17:26 korrigiert (Diyar hatte recht: Flaggen sind nicht verboten, Weglassen war falsch): seil_t5 (Tuerkei/Palaestina/Israel) und seil_t6 (Tuerkei/Kurdistan/Kosovo) mit Versoehnungs-Ende. Titel „Welche Flagge gewinnt?“, niemand fliegt raus, am Ende „Alle drei gewinnen“. Kein „ueberlebt“/„ist raus“ bei diesen Flaggen. Erst Freigabe von Diyar, dann einplanen.
 - wandelflagge_b in zwei Videos geteilt (b1, b2); d1–d6 gehen automatisch ueber EINZ (Laenderpaar, Platz, Farbfamilie, Hintergrund). Loesungen: d1 R3/4 Thailand→Costa Rica, d2 R2/3 Nicaragua→El Salvador, d3 Tunesien→Tuerkei (Platz 22), d4 Elfenbeinkueste→Irland (8), d5 Norwegen→Island (16), d6 Rumaenien→Moldau (12); Platz wird ab 0 gezaehlt.
 - platz.py findet freie Plaetze mit allen Abstandsregeln, zeilen.sh gibt Post-Zeilen aus.
 - 17:05 Folge 1 der Raetselshow ist online (SA4_UGvpND4). Das eigene Vorschaubild wurde abgelehnt (Kanal vermutlich nicht per Telefon bestaetigt). Als Ersatz das Standbild mit Herrn Brandt gewaehlt; eigenes Bild (/home/claude/show/Folge1_Titelbild.jpg) nach der Bestaetigung nachladen.
+- memoflagge d/e/f: d Platz 1 Kolumbien→Ecuador, 2 Irland→Elfenbeinkueste, 5 Island→Norwegen; e 2 Honduras→Nicaragua, 1 Malaysia→USA, 3 Marokko→Vietnam; f 1 Oesterreich→Lettland, 2 Kroatien→Paraguay, 7 Honduras→El Salvador.
+- pruef4_ad (26.06.) und pruef4_al (19.08.) getauscht, Emoji zuerst.
