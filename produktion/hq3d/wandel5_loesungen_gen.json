@@ -13,15 +13,15 @@
 "aussen Figur 0 gruen->tuerkis (5.2)"
 ],
 "donutr": [
-"aussen Figur 1 braun->gelb (4.8)",
+"aussen Figur 6 rot->pink (5.9)",
 "innen Figur 2 blau->tuerkis (6.4)"
 ],
 "eik": [
-"R2/1 Figur 9 braun->rot (6.4)"
+"R2/1 Figur 5 magenta->lila (5.4)"
 ],
 "eisr": [
-"innen Figur 2 orange->gruen (4.9)",
-"aussen Figur 1 braun->gelb (5.9)"
+"innen Figur 6 gelb->gruen (5.6)",
+"aussen Figur 7 magenta->lila (6.0)"
 ],
 "eulek": [
 "R3/3 Figur 5 lila->magenta (5.3)"
@@ -34,7 +34,7 @@
 "aussen Figur 0 rot->orange (5.3)"
 ],
 "herzk": [
-"R2/3 Figur 9 braun->gelb (6.3)"
+"R2/3 Figur 3 gelb->orange (6.4)"
 ],
 "hutk": [
 "R3/1 Figur 1 orange->rot (5.4)"
@@ -55,7 +55,7 @@
 "R2/1 Figur 7 blau->lila (5.2)"
 ],
 "mallk": [
-"R2/1 Figur 9 orange->gruen (6.0)"
+"R2/1 Figur 3 rot->pink (5.7)"
 ],
 "mallr": [
 "innen Figur 0 gelb->rot (6.0)",
@@ -111,7 +111,7 @@
 "innen Figur 1 gelb->orange (6.2)"
 ],
 "mleckerk": [
-"R3/3 Figur 2 braun->gelb (4.8)"
+"R3/3 Figur 3 rot->pink (5.5)"
 ],
 "mleckerr": [
 "aussen Figur 0 pink->magenta (5.6)",
@@ -182,10 +182,10 @@
 "aussen Figur 4 gelb->gruen (5.6)"
 ],
 "planetk": [
-"R4/2 Figur 9 orange->pink (5.2)"
+"R4/2 Figur 5 rot->pink (5.6)"
 ],
 "raketek": [
-"R4/1 Figur 9 braun->rot (6.1)"
+"R4/1 Figur 0 rot->pink (5.7)"
 ],
 "raketer": [
 "aussen Figur 7 rot->orange (5.5)",

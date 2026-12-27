@@ -1,20 +1,15 @@
 <!DOCTYPE html><meta charset="utf-8"><body style="margin:0"><script type="module">
-// cover.html : einheitliche Titelbilder (Diyar 27.12. 10:05: Profil soll einen Stil haben). ?q=<json {t:[z1,z2],k:reihe,b:bild,c:[x,y,w],l}>  Sicherer Bereich 3:4 = y 240–1680
-const q=JSON.parse(new URLSearchParams(location.search).get('q'));const c=document.createElement('canvas');c.width=1080;c.height=1920;document.body.append(c);const x=c.getContext('2d');await document.fonts.load('700 80px Fredoka');
-const L='#0c1233';const RE={finde:['#1fb6a6'],wandel:['#2f8cff'],wer:['#ff8a2a'],pruef:['#a45cff'],pick:['#ff4f8b'],trick:['#ff5247'],denk:['#ffc62e']};const F=RE[q.k][0];
+// cover.html : einheitliche Titelbilder, ruhige Fassung (Diyar 27.12. 10:11: Schrift und Farbe angenehmer). ?q=<json {t:[z1,z2],k:reihe,r:schild,b:bild,c:[x,y,w],s:'nacht'|'creme'}>  Sicherer Bereich 3:4 = y 240–1680
+const q=JSON.parse(new URLSearchParams(location.search).get('q'));const c=document.createElement('canvas');c.width=1080;c.height=1920;document.body.append(c);const x=c.getContext('2d');await document.fonts.load('500 80px Fredoka');
+const S={viral:{g:['#1c3862','#1a3259','#172c4e'],li:'rgba(96,150,235,.13)',t:'#f7f3e9',r:'rgba(247,243,233,.24)',p:'#f7f3e9',pt:'#1b3767',sh:'rgba(5,12,30,.45)',k:1},schwarz:{g:['#1d1e23','#131418','#0b0b0e'],li:'rgba(150,160,190,.16)',t:'#f7f3e9',r:'rgba(247,243,233,.20)',p:'#f7f3e9',pt:'#17181c',sh:'rgba(0,0,0,.6)',k:1},nacht:{g:['#34435f','#2a3750','#222d43'],li:'rgba(190,210,240,.16)',t:'#f3eee3',r:'rgba(243,238,227,.22)',p:'#f3eee3',pt:'#2a3750',sh:'rgba(8,12,24,.42)'},creme:{g:['#f6f0e4','#f1e9d9','#e9dfcb'],li:'rgba(255,255,255,.75)',t:'#34405c',r:'rgba(52,64,92,.10)',p:'#ffffff',pt:'#34405c',sh:'rgba(80,66,40,.28)'}}[q.s||'viral'];
+const F={finde:'#6fb3a8',wandel:'#7fa3d1',wer:'#e0a26c',pruef:'#a995cf',pick:'#d48fa6',trick:'#d98a7e',denk:'#d9bd72'}[q.k];
 const im=async s=>{const i=new Image();i.src=s;await i.decode();return i;};
-let g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#1a2a78');g.addColorStop(.55,'#1b2264');g.addColorStop(1,'#0f1440');x.fillStyle=g;x.fillRect(0,0,1080,1920);
-g=x.createRadialGradient(540,1000,60,540,1000,900);g.addColorStop(0,'rgba(108,140,255,.55)');g.addColorStop(1,'rgba(108,140,255,0)');x.fillStyle=g;x.fillRect(0,0,1080,1920);
-// feines Muster
-x.save();x.globalAlpha=.07;x.fillStyle='#fff';x.font='700 120px Fredoka';x.textAlign='center';x.textBaseline='middle';for(let r=0;r<13;r++)for(let i=0;i<7;i++){x.save();x.translate(i*190+(r%2?95:0)-20,r*165);x.rotate((i*7+r*3)%5*.14-.28);x.fillText('?',0,0);x.restore();}x.restore();
-// Karte mit Szene
-const X=76,Y=618,W=928,H=940,R=58;x.save();x.shadowColor='rgba(0,0,0,.55)';x.shadowBlur=46;x.shadowOffsetY=18;x.fillStyle=L;x.beginPath();x.roundRect(X-14,Y-14,W+28,H+28,R+12);x.fill();x.restore();
-g=x.createLinearGradient(0,Y,0,Y+H);g.addColorStop(0,'#ffe27a');g.addColorStop(.5,'#ffc62e');g.addColorStop(1,'#e8940f');x.fillStyle=g;x.beginPath();x.roundRect(X-10,Y-10,W+20,H+20,R+8);x.fill();x.fillStyle=L;x.beginPath();x.roundRect(X-1,Y-1,W+2,H+2,R);x.fill();
-x.save();x.beginPath();x.roundRect(X+4,Y+4,W-8,H-8,R-4);x.clip();const B=await im(q.b),[sx,sy,sw]=q.c;x.imageSmoothingQuality='high';x.drawImage(B,sx,sy,sw,sw*H/W,X,Y,W,H);g=x.createLinearGradient(0,Y+H-260,0,Y+H);g.addColorStop(0,'rgba(8,12,44,0)');g.addColorStop(1,'rgba(8,12,44,.55)');x.fillStyle=g;x.fillRect(X,Y,W,H);x.restore();
-// Titel
-const T=(s,y,f,mx)=>{let m=132;do{x.font=`700 ${m}px Fredoka`;m-=2;}while(x.measureText(s).width>mx);x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';x.strokeStyle=L;x.lineWidth=30;x.shadowColor='rgba(0,0,0,.4)';x.shadowBlur=14;x.shadowOffsetY=8;x.strokeText(s,540,y);x.shadowColor='transparent';x.fillStyle=f;x.fillText(s,540,y);};
-if(q.t[1]){T(q.t[0],352,'#fff',930);T(q.t[1],498,'#ffd23f',930);}else T(q.t[0],425,'#ffd23f',930);
-// Reihen-Schild
-x.font='700 58px Fredoka';const w=Math.min(860,x.measureText(q.r).width+110);x.fillStyle=L;x.beginPath();x.roundRect(540-w/2-9,Y+H-66,w+18,124,62);x.fill();g=x.createLinearGradient(0,Y+H-60,0,Y+H+56);g.addColorStop(0,F);g.addColorStop(1,F);x.fillStyle=g;x.beginPath();x.roundRect(540-w/2,Y+H-57,w,106,53);x.fill();x.fillStyle='rgba(255,255,255,.22)';x.beginPath();x.roundRect(540-w/2+16,Y+H-50,w-32,34,17);x.fill();x.fillStyle=q.k==='denk'?L:'#fff';x.textAlign='center';x.fillText(q.r,540,Y+H-1);
+let g=x.createLinearGradient(0,0,0,1920);S.g.forEach((f,i)=>g.addColorStop(i/2,f));x.fillStyle=g;x.fillRect(0,0,1080,1920);
+g=x.createRadialGradient(540,900,40,540,900,900);g.addColorStop(0,S.li);g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+if(S.k)for(const [a,b,r,o] of [[150,330,120,.05],[940,470,170,.045],[60,1080,150,.04],[1010,1290,130,.05],[250,1660,190,.045],[830,1720,110,.05],[560,250,90,.035]]){x.fillStyle=`rgba(255,255,255,${o})`;x.beginPath();x.arc(a,b,r,0,7);x.fill();}
+const X=80,Y=600,W=920,H=930,R=54;x.save();x.shadowColor=S.sh;x.shadowBlur=60;x.shadowOffsetY=22;x.fillStyle=S.g[2];x.beginPath();x.roundRect(X,Y,W,H,R);x.fill();x.restore();
+x.save();x.beginPath();x.roundRect(X,Y,W,H,R);x.clip();const B=await im(q.b),[sx,sy,sw]=q.c;x.imageSmoothingQuality='high';x.filter='saturate(.90)';x.drawImage(B,sx,sy,sw,sw*H/W,X,Y,W,H);x.filter='none';x.restore();x.lineWidth=5;x.strokeStyle=S.r;x.beginPath();x.roundRect(X,Y,W,H,R);x.stroke();
+const z=q.t.filter(Boolean);let m=108;x.letterSpacing='0px';do{x.font=`500 ${m}px Fredoka`;m-=2;}while(Math.max(...z.map(s=>x.measureText(s).width))>890);x.textAlign='center';x.textBaseline='middle';x.fillStyle=S.t;const lh=m*1.14;z.forEach((s,i)=>x.fillText(s,540,432+(i-(z.length-1)/2)*lh));
+x.font='500 50px Fredoka';const tw=x.measureText(q.r).width,w=tw+130,py=Y+H;x.save();x.shadowColor=S.sh;x.shadowBlur=24;x.shadowOffsetY=8;x.fillStyle=S.p;x.beginPath();x.roundRect(540-w/2,py-48,w,96,48);x.fill();x.restore();x.fillStyle=F;x.beginPath();x.arc(540-w/2+52,py,15,0,7);x.fill();x.fillStyle=S.pt;x.textAlign='left';x.fillText(q.r,540-w/2+84,py+3);
 window.ready=1;window.jpg=()=>c.toDataURL('image/jpeg',.93).split(',')[1];
 </script>

@@ -1,0 +1,48 @@
+# cover_bau.py <clip>[@sek][:x,y,w] … : einheitliche Titelbilder (blau, cover.html) in 5 Sprachen -> /home/claude/cov/b/tb_<clip>_<l>.jpg ; Szene aus dem fertigen Video (lokal oder GitHub), Titel = Post-Titel ohne Emojis, 2 Zeilen. Danach cover_hoch.sh
+import sys,json,re,os,subprocess as sp
+sys.path.insert(0,'/home/claude/content-maschine/produktion/hq3d')
+from texte_brief import X;from texte_var import XV;from texte_reihe import XR
+L=('de','en','es','pt','fr');O='/home/claude/voice/out/';W='/home/claude/hq/w/';S=json.load(open('/home/claude/voice/shas.json'))
+R=[('pruef4|pruef3|dez_pruef','pruef',('5 Prüfungen','5 tests','5 pruebas','5 testes','5 tests')),('wandel|gemaelde','wandel',('Was ändert sich?','What changes?','¿Qué cambia?','O que muda?','Qu’est-ce qui change ?')),
+('graben|gipfel|reich|duell|turm|seil|flaeche|month|nt_|stau|fibo|xm','wer',('Wer gewinnt?','Who wins?','¿Quién gana?','Quem ganha?','Qui gagne ?')),('pick|kz_pick|kugel','pick',('Such dir einen aus','Pick one','Elige uno','Escolhe um','Choisis-en un')),
+('finger|gedanke|versteck','trick',('Zaubertrick','Magic trick','Truco de magia','Truque de magia','Tour de magie')),('lebt3|blase|balken|springer|springt|jacke|pingu|zaehl|blick|schatten|dieb|haus|goldfisch|bahn|spirale|runde|tank|streu','finde',('Findest du es?','Can you find it?','¿Lo encuentras?','Consegues encontrar?','Tu trouves ?'))]
+DK=('denk',('Kommst du drauf?','Can you solve it?','¿Lo resuelves?','Consegues resolver?','Tu trouves ?'))
+ZT={'pruef4':.33,'zwei':.2,'lebt3':.35,'wandel':.22,'pick3w':.10,'spirale':.01,'schnitt':.30,'runde':.12,'reich':.44,'gipfel':.2}
+EM=re.compile('[\U0001F000-\U0001FAFF\u2190-\u2BFF\uFE0F\u200d\u2600-\u27BF]')
+def titel(s):
+    s=re.sub('(?<=[\\w\\d%»”“])\\s*(?:'+EM.pattern+')+\\s*(?=[A-ZÀ-Ý¿¡])','. ',s);s=EM.sub('',s).strip(' –-:·');s=re.sub(r'\s+',' ',s)
+    if len(s)>46:
+        for z in(': ','! ','? ','. '):
+            p=s.split(z)
+            if len(p)>1 and 12<=len(p[0])<=44: s=p[0]+z.strip().replace(':','');break
+    w=s.split(' ');b=None
+    for i in range(1,len(w)):
+        a,c=' '.join(w[:i]),' '.join(w[i:])
+        if re.match(r'^[?!:»]',c) or a.endswith('«'): continue
+        k=max(len(a),len(c))+(-7 if re.search(r'[:.!?…]$',a) else -2 if a.endswith(',') else 1.5)
+        if b is None or k<b[0]: b=(k,a,c)
+    return [b[1],b[2]] if b and len(s)>13 else [s,'']
+def quelle(c,l):
+    f=f'stm_{c}_{l}.mp4'
+    return O+f if os.path.exists(O+f) else f'https://raw.githubusercontent.com/Diyarmas/content-maschine/{S[f]}/{f}'
+CR={('pruef4',True):[90,575,900],('pruef4',False):[45,520,990],('finger',True):[80,560,920],('reich',True):[66,560,948],('gipfel',True):[66,560,948],('lebt3',True):[66,500,948]}
+J=[]
+for a in sys.argv[1:]:
+    m=re.match(r'(\w+)(?:@([\d.]+))?(?::([\d,]+))?$',a);c=m[1];q=XV.get(c) or XR.get(c) or X.get(c)
+    if not q: print('KEIN TEXT',c);continue
+    k,p=next(((k,p) for r,k,p in R if re.match(r'(stm_)?('+r+')',c)),DK)
+    for i,l in enumerate(L):
+        u=quelle(c,l);b=f'{W}cov_{c}_{l}.jpg'
+        inf=json.loads(sp.run(['ffprobe','-v','error','-show_entries','format=duration:format_tags=comment','-of','json',u],capture_output=True,text=True).stdout or '{}').get('format',{})
+        if not inf: print('VIDEO FEHLT',c,l);continue
+        d=float(inf['duration']);rd='rand1' in str(inf.get('tags'));t=float(m[2]) if m[2] else d*next((v for r,v in ZT.items() if c.startswith(r)),.22)
+        sp.run(['ffmpeg','-nostdin','-v','error','-y','-ss',f'{t:.2f}','-i',u,'-frames:v','1','-q:v','2',b])
+        J.append(dict(q=dict(t=titel(q[l][0]),k=k,r=p[i],b='/w/'+os.path.basename(b),c=[float(x) for x in m[3].split(',')] if m[3] else CR.get((c.split('_')[0],rd),[66,470,948] if rd else [20,400,1040]),s='viral'),o=f'/home/claude/cov/b/tb_{c}_{l}.jpg'))
+json.dump(J,open('/home/claude/cov/l.json','w'));print(sp.run(['node','cover.mjs','/home/claude/cov/l.json'],cwd='/home/claude/content-maschine/produktion/hq3d',capture_output=True,text=True).stderr[-300:])
+from PIL import Image
+cs=[a.split('@')[0].split(':')[0] for a in sys.argv[1:]];B=Image.new('RGB',(5*216,len(cs)*288),'white')
+for y,c in enumerate(cs):
+    for x,l in enumerate(L):
+        f=f'/home/claude/cov/b/tb_{c}_{l}.jpg'
+        if os.path.exists(f): B.paste(Image.open(f).crop((0,240,1080,1680)).resize((214,285)),(x*216,y*288))
+B.save('/home/claude/cov/bogen.jpg',quality=88);[os.remove(W+f'cov_{c}_{l}.jpg') for c in cs for l in L if os.path.exists(W+f'cov_{c}_{l}.jpg')]

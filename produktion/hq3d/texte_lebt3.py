@@ -45,3 +45,7 @@ KO3=[('Links oder rechts: Wo hast du angefangen? 👀','Left or right: where did
 import json as _j,os as _o
 for n,v in enumerate(sorted(_j.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'nachbau/lebt3_extra.json'))),key=lambda x:(int(x[-1])*7+len(x)*3)%11)):
     w=re.sub(r'\d','',v);a=W[w];LB[v]={l:(TI3[n%5][i].format(p=a[i],e=a[5]),TX3[n%4][i].format(p=a[i],e=a[5]),KO3[n%3][i],TG[i]) for i,l in enumerate(L)}
+
+# Beispiel im Text darf nie die Loesung sein
+for _v2,_q in _j.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'nachbau/lebt3_extra.json'))).items():
+    if _q[2]+str(_q[3])=='B3': LB[_v2]={l:(a,b.replace('B3','A4'),c,d) for l,(a,b,c,d) in LB[_v2].items()}
