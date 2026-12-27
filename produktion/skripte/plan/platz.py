@@ -21,7 +21,8 @@ def fam(n,x=''):
     return n.split('_')[0]
 MIN=dict(wandel=2,lebt=2,pick=3,bahn=12,balken=10,blase=10,springer=10,handy=10,leser=10,spirale=10,gemaelde=12,taucht=9,starr=9,kinder=20,zahn=11,raus=8,huepf=5,pruef4=5,flagge=8,seil=8)
 V0,V1=map(D.date.fromisoformat,sys.argv[1:3]);C=sys.argv[3:]
-W=lambda n:''.join(c for c in n.split('_')[-1] if c.isalpha()).rstrip('kr') if fam(n) in('wandel','lebt','taucht','starr') else None
+WS=lambda x:x[:-1] if len(x)>4 and x[-1] in 'kr' else x
+W=lambda n:WS(''.join(c for c in n.split('_')[-1] if c.isalpha())) if fam(n) in('wandel','lebt','taucht','starr') else None
 def ok(l,c,t):
     if min(abs((t-x).total_seconds()) for x in P[l])<150*60: return False
     if fam(c)=='flagge' and any(fam(n,x) in('wandel','lebt') for n,x in N[l][t.date().isoformat()]): return False
@@ -34,7 +35,7 @@ def ok(l,c,t):
             if {fam(n,x),f}=={'wandel','lebt'} and k==0: return False
             if {fam(n,x),f}=={'raus','pick'} and k==0: return False
             if c.startswith('pruef4') and k==0 and n.startswith('runde'): return False
-            if W(c) and len(W(c))>3 and abs(k)<6 and W(c)[:5] in n: return False
+            if W(c) and len(W(c))>=3 and abs(k)<6 and W(c)[:5] in n: return False
     return True
 S=[];d=V0
 while d<=V1:
