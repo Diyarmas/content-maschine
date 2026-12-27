@@ -228,3 +228,10 @@ XV['gipfel']=dict(
  es=("¿Quién llega primero a la cima? 🏔️","Motivación, atajo, disciplina o contactos: ¿quién termina arriba? 🏆 ¡Decide antes de que el primero se rinda! ¿Por quién apuestas? 👇","¿Y cuál te ha llevado más lejos en la vida? 🏔️",["simulacion","quiengana"]),
  pt=("Quem chega primeiro ao topo? 🏔️","Motivação, atalho, disciplina ou contactos: quem acaba lá em cima? 🏆 Decide antes de o primeiro desistir! Em quem apostas? 👇","E qual deles te levou mais longe na vida? 🏔️",["simulação","quemganha"]),
  fr=("Qui arrive en haut en premier ? 🏔️","Motivation, raccourci, discipline ou relations : qui finit tout en haut ? 🏆 Décide avant que le premier abandonne ! Tu paries sur qui ? 👇","Et lequel t’a mené le plus loin dans la vie ? 🏔️",["simulation","quigagne"]))
+
+XV['reich']=dict(
+ de=("Wer wird zuerst reich? 💰","Job, Lotto, Erbe oder Sparen: Wer knackt zuerst die Million? 💰 Entscheide dich, bevor die Truhe aufgeht! Auf wen setzt du? 👇","Und wie würdest du im echten Leben reich werden? 💰",["simulation","werwinnt"]),
+ en=("Who gets rich first? 💰","Job, lottery, inheritance or saving: who hits the million first? 💰 Lock in your pick before the chest opens! Who is your money on? 👇","And how would you get rich in real life? 💰",["simulation","whowins"]),
+ es=("¿Quién se hace rico primero? 💰","Trabajo, lotería, herencia o ahorro: ¿quién llega antes al millón? 💰 ¡Decide antes de que se abra el cofre! ¿Por quién apuestas? 👇","¿Y cómo te harías rico en la vida real? 💰",["simulacion","quiengana"]),
+ pt=("Quem fica rico primeiro? 💰","Trabalho, lotaria, herança ou poupança: quem chega primeiro ao milhão? 💰 Decide antes de o baú se abrir! Em quem apostas? 👇","E como ficarias rico na vida real? 💰",["simulação","quemganha"]),
+ fr=("Qui devient riche en premier ? 💰","Travail, loto, héritage ou épargne : qui atteint le million en premier ? 💰 Décide avant que le coffre s’ouvre ! Tu paries sur qui ? 👇","Et toi, tu deviendrais riche comment dans la vraie vie ? 💰",["simulation","quigagne"]))
