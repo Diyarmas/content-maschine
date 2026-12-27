@@ -1,0 +1,31 @@
+<!DOCTYPE html><html><body><script type="module">
+// Kartentrick „Merk dir eine Karte – deine ist weg“: alle Karten werden heimlich getauscht (gleiche Zahl, andere Farbe). Aufloesung im selben Video. ?l= ; Ton/Zeiten gedanke_audio.py
+import {g,U,js,go,rr,el,tx,cl,eio,eo,bk,N,Y} from '/nachbau/nb.js';import {l} from '/nachbau/t.js';import {karte,tisch,ruecken,KB,KH} from '/nachbau/karten.js';
+const I=['de','en','es','pt','fr'].indexOf(l),P=(...a)=>a[I],PI=Math.PI,J=await js('gedanke_'+l);
+const V=[['D','7'],['K','9'],['G','6'],['R','8'],['D','10'],['K','5']],A=[['K','8'],['G','10'],['G','7'],['R','9'],['D','6']];
+if(A.some(a=>V.some(v=>v[0]===a[0]&&v[1]===a[1])))throw Error('Karte doppelt');window.LOES='keine Karte gleich';
+const im=async n=>{const i=new Image();i.src=n;await i.decode();return i;};const MK=await im(`/marke/${l}_96.png`),BG=tisch(0),BK=ruecken(),KV=V.map(k=>karte(...k)),KA=A.map(k=>karte(...k));
+const TX={a:P(['MERK DIR','EINE KARTE!'],['REMEMBER','ONE CARD!'],['¡MEMORIZA','UNA CARTA!'],['MEMORIZA','UMA CARTA!'],['RETIENS','UNE CARTE !']),b:P(['ICH LESE','DEINE GEDANKEN …'],['READING','YOUR MIND …'],['LEYENDO','TU MENTE …'],['A LER','A TUA MENTE …'],['JE LIS','TES PENSÉES …']),c:P(['DEINE KARTE','IST WEG!'],['YOUR CARD','IS GONE!'],['¡TU CARTA','DESAPARECIÓ!'],['A TUA CARTA','DESAPARECEU!'],['TA CARTE','A DISPARU !']),d:P(['SCHAU MAL','GENAU HIN …'],['LOOK','CLOSELY …'],['FÍJATE','BIEN …'],['OLHA COM','ATENÇÃO …'],['REGARDE','BIEN …']),e:P(['ALLE KARTEN','SIND ANDERS!'],['EVERY CARD','IS DIFFERENT!'],['¡TODAS SON','DIFERENTES!'],['SÃO TODAS','DIFERENTES!'],['TOUTES SONT','DIFFÉRENTES !']),v:P('Vorher','Before','Antes','Antes','Avant'),n:P('Nachher','After','Después','Depois','Après'),q:P('Reingefallen? Ja oder nein?','Did it fool you? Yes or no?','¿Caíste? ¿Sí o no?','Caíste? Sim ou não?','Tu t’es fait avoir ?')};
+let sd=77;const rn=()=>(sd=(sd*16807)%2147483647)/2147483647;const DR=[...Array(12)].map(()=>(rn()-.5)*.07),FU=[...Array(70)].map(()=>[rn()*6.3,90+rn()*430,.6+rn()*1.6,2+rn()*5]);
+const bild=(b,x,y,s,dr=0,fl=1,h=0,al=1)=>{g.save();g.globalAlpha=al;g.translate(x,y-h*16);g.rotate(dr);g.scale(s*Math.max(.02,Math.abs(fl)),s);g.shadowColor='rgba(0,0,0,.5)';g.shadowBlur=(16+30*h)*1;g.shadowOffsetX=6+10*h;g.shadowOffsetY=9+22*h;g.fillStyle='#e9e4d8';g.beginPath();g.roundRect(-KB/2,-KH/2,KB,KH,15);g.fill();g.shadowColor='transparent';g.drawImage(b,-KB/2,-KH/2,KB,KH);g.restore();};
+const PV=[0,1,2,3,4,5].map(i=>[232+(i%3)*308,770+(i/3|0)*452]),PN=[0,1,2,3,4].map(i=>[232+(i%3)*308,770+(i/3|0)*452]),SK=1.62,MI=[540,996];
+const leer=(x,y,s,p)=>{g.save();g.globalAlpha=p;g.translate(x,y);g.setLineDash([22,16]);g.lineWidth=6;g.strokeStyle='rgba(240,205,120,.9)';g.beginPath();g.roundRect(-KB*s/2,-KH*s/2,KB*s,KH*s,24);g.stroke();g.setLineDash([]);tx(g,'?',0,8,150*s/1.62,'rgba(240,205,120,.9)');g.restore();};
+await go(J.D,'gedanke_'+l,[.05,J.cd[1]+.3,J.zu+.3,J.zu+1.5,J.aus+.45,J.S[2]+.9,J.S[4]+.5,J.D-1],t=>{
+ g.drawImage(BG,0,0);const Z=J.S[3]-.1;
+ if(t<J.zu+.55){const f=t<J.zu?1:Math.cos(PI*cl((t-J.zu)/.42));PV.forEach(([x,y],i)=>{const q=Math.max(0,Math.sin(t*2.1-i*.9))*.35;bild(f>0?KV[i]:BK,x,y,SK,DR[i],f,q);});}
+ else if(t<J.aus){const u=t-J.zu-.55,z=eio(cl(u/.45)),T=J.aus-J.zu-1.25,w=cl((u-.45)/T);const G=g.createRadialGradient(MI[0],MI[1],40,MI[0],MI[1],560);G.addColorStop(0,`rgba(255,214,120,${.42*z})`);G.addColorStop(1,'rgba(255,214,120,0)');g.fillStyle=G;g.fillRect(0,0,1080,1920);
+  FU.forEach(([a,r,v,s])=>{const b=a+t*v,e=r*(1.05-.35*Math.sin(t*1.7+a));g.fillStyle=`rgba(255,226,150,${.75*z*Math.abs(Math.sin(t*3+a*5))})`;g.beginPath();g.arc(MI[0]+Math.cos(b)*e,MI[1]+Math.sin(b)*e*.9,s,0,7);g.fill();});
+  const O=[...Array(6).keys()].map(i=>{const a=i/6*2*PI+w*w*(3-2*w)*4*PI,r=z<1?0:300*Math.sin(PI*Math.min(1,w*1.02))**.7;return[i,PV[i][0]+(MI[0]+Math.cos(a)*r-PV[i][0])*z,PV[i][1]+(MI[1]+Math.sin(a)*r*.8-PV[i][1])*z,r,a];}).sort((p,q)=>p[2]-q[2]);O.forEach(([i,x,y,r,a])=>bild(BK,x,y,SK*(1-.22*z),DR[i]*(1+z)+(r?.25*Math.cos(a):0),1,.5*z));}
+ else if(t<Z){PN.forEach(([x,y],i)=>{const u=cl((t-J.aus-i*.13)/.42),e=eo(u);if(u<=0){bild(BK,MI[0],MI[1],SK*.78,DR[i]*2,1,.4);return;}const f=Math.cos(PI*(1-e));bild(f>0?KA[i]:BK,MI[0]+(x-MI[0])*e,MI[1]+(y-MI[1])*e,SK*(.78+.22*e),DR[i+6]*e,f,.6*(1-e));});if(t>=J.S[2]-.1)leer(PV[5][0],PV[5][1],SK,bk(cl((t-J.S[2]+.1)/.3)));}
+ else{const u=eio(cl((t-Z)/.6)),k=J.S[4],s=1.02;
+  rr(g,40,548,1000,500,40,`rgba(4,22,14,${.62*u})`,`rgba(240,205,120,${.5*u})`,4);rr(g,40,1090,1000,440,40,`rgba(4,22,14,${.62*u})`,`rgba(240,205,120,${.5*u})`,4);
+  V.forEach((_,i)=>{const x=126+i*165.5,y=832;bild(KV[i],x,y+60*(1-u),s*.86,0,1,.1,u);});
+  const O=[2,3,4,0,1];O.forEach((n,j)=>{const x=126+j*165.5,y=1352,[a,b]=PN[n];bild(KA[n],a+(x-a)*u,b+(y-b)*u,SK+(s*.86-SK)*u,DR[n+6]*(1-u),1,.3*(1-u));});
+  U.pill(TX.v,540,618,54,bk((t-Z-.35)/.3),'#fff');U.pill(TX.n,540,1160,54,bk((t-Z-.35)/.3),Y);
+  if(t>k-.1)O.forEach((n,j)=>{const p=bk(cl((t-k-j*.22)/.3));if(p<=0)return;const x=126+j*165.5;for(const y of[832,1352]){g.save();g.translate(x,y);g.scale(p,p);g.lineWidth=9;g.strokeStyle='#ff4d5e';g.beginPath();g.arc(0,0,62,0,7);g.stroke();g.restore();}tx(g,'≠',x,1062,72*p,'#ff8a94',12,'center','#1b0d12');});}
+ const G=g.createLinearGradient(0,0,0,520);G.addColorStop(0,'rgba(2,14,9,.78)');G.addColorStop(.7,'rgba(2,14,9,.42)');G.addColorStop(1,'rgba(2,14,9,0)');g.fillStyle=G;g.fillRect(0,0,1080,520);
+ if(t<J.zu)U.title(TX.a,1,310,128,930);else if(t<J.S[2]-.05)U.title(TX.b,(t-J.zu)/.3,310,112,930);else if(t<Z)U.title(TX.c,(t-J.S[2]+.05)/.3,310,124,930);else if(t<J.S[4]-.05)U.title(TX.d,(t-Z)/.3,310,124,930);else U.title(TX.e,(t-J.S[4]+.05)/.3,310,120,930);
+ J.cd.forEach((c,i)=>{const e=J.cd[i+1]??J.zu;if(t>=c&&t<e){const q=1+.35*(1-eo(cl((t-c)/.25)));g.save();g.translate(540,1628);g.scale(q,q);el(g,0,0,92,92,'#ff4d5e','#fff',11);tx(g,3-i,0,6,112,'#fff');g.restore();}});
+ if(t>J.S[4]+1.5)U.pill(TX.q,540,1650,60,bk((t-J.S[4]-1.5)/.3),Y);
+ g.drawImage(MK,40,1796);});
+</script></body></html>

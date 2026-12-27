@@ -214,4 +214,9 @@ XV['finger_b']=dict(
  es=('Yo sé en qué carta terminas 🃏','Pon el dedo en cualquier corazón y sigue los tres pasos 🃏 Al final te muestro tu carta. ¿Te funcionó? Escribe sí o no 👇','¿Sí o no? ¿Era tu carta? 🃏',['trucodecartas','retomental']),
  pt=('Eu sei em que carta vais parar 🃏','Põe o dedo em qualquer carta de copas e segue os três passos 🃏 No fim mostro-te a tua carta. Funcionou contigo? Escreve sim ou não 👇','Sim ou não: era a tua carta? 🃏',['truquedecartas','desafiomental']),
  fr=('Je sais sur quelle carte tu vas finir 🃏',"Pose ton doigt sur n'importe quel cœur et suis les trois étapes 🃏 À la fin, je te montre ta carte. Ça a marché ? Écris oui ou non 👇","Oui ou non : c'était ta carte ? 🃏",['tourdecartes','defimental']))
-
+XV['gedanke']=dict(
+ de=('Deine Karte ist weg! Wie geht das? 🃏','Merk dir eine Karte, aber verrate sie mir nicht 🃏 Ich lasse genau deine verschwinden. Am Ende siehst du, wie der Trick geht. Reingefallen? 👇','Welche Karte hattest du dir gemerkt? 🃏',['kartentrick','gedankenlesen']),
+ en=('Your card is gone! How does it work? 🃏','Remember one card, but do not tell me 🃏 I will make exactly that one vanish. At the end you see how the trick works. Did it fool you? 👇','Which card did you pick? 🃏',['cardtrick','mindreading']),
+ es=('¡Tu carta desapareció! ¿Cómo se hace? 🃏','Memoriza una carta, pero no me digas cuál 🃏 Haré desaparecer justo la tuya. Al final ves cómo funciona el truco. ¿Caíste? 👇','¿Qué carta memorizaste? 🃏',['trucodecartas','retomental']),
+ pt=('A tua carta desapareceu! Como se faz? 🃏','Memoriza uma carta, mas não me digas qual 🃏 Vou fazer desaparecer mesmo a tua. No fim vês como funciona o truque. Caíste? 👇','Que carta memorizaste? 🃏',['truquedecartas','desafiomental']),
+ fr=("Ta carte a disparu ! Comment ça marche ? 🃏","Retiens une carte, mais ne me dis pas laquelle 🃏 Je fais disparaître exactement la tienne. À la fin, tu vois le secret du tour. Tu t'es fait avoir ? 👇","Tu avais retenu quelle carte ? 🃏",['tourdecartes','defimental']))
