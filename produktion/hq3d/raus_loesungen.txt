@@ -1,1 +1,2 @@
 Rausflug (raus.html) – wer bleibt übrig: monster orange Streifen · kater orange · robo rot · dino türkis Zickzack · donut rosa Streusel · mtier rote Schnecke · planet lila Sterne · mwg weißes Monster (Wolle) · schnecke rote Punkte. Neu berechnen: node raus_loes.mjs <welt,…>
+eule schwarzer Zylinder · pilz Regenbogen · mgarten Falter rosa · tasse grün Streifen · kaefer grün Sterne · ball Fußball · eis weiß Schirmchen
