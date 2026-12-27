@@ -1562,3 +1562,11 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
 - 27.12. 10:14 DIYAR: Variante A gefaellt, aber im Blau des viralen 5-Pruefungen-Videos (Stil „viral“ in cover.html, #1c3862→#172c4e aus Screenshot gemessen) + Schwarz-Variante sehen; „aendere dann das Design fuer alle Videos und check nochmal doppelt, aber schick erst das moegliche Design“. v3 geschickt, WARTET AUF OK.
 - 27.12. 10:11 DIYAR: erste Titelbild-Fassung „zu aggressiv“ (Schrift + Farbe) → ruhige Fassung ohne Umrisse/Gold, normale Schreibweise; A Nachtblau (Empfehlung) / B Creme, wartet auf seine Wahl.
 - 27.12. 10:05 DIYAR: Profil (ES TikTok) ohne einheitlichen Stil, „keine Ahnung wie man das fixt“. → VORSCHLAG Titelbilder: hq3d/cover.html + cover.mjs (blauer Grund mit „?“-Muster, Titel weiss/gelb, Szene in goldener Karte, Farb-Schild je Reihe; sicherer Bereich 3:4). Vorschau an Diyar 10:15, WARTET AUF OK. Danach: videoThumbnailUrl bei allen neuen Posts, vorhandene wochenweise ab morgen. TikTok nimmt eigene Titelbilder nur bei Business-Konten → mit einem Post testen; sonst Szene/Rahmen im Video. Titelbild darf Loesung nie zeigen.
+
+## 27.12. Mittag
+- 10:18 Diyar: blaue Titelbilder freigegeben („mach blau“). Titelbild-Bau: hq3d/cover_bau.py (neue Clips), cover_kal.py (schon geplante Posts direkt aus dem Kalender). „Nur einer lebt“: Titelbild IMMER bei ~2,3 s nehmen, sonst blinzelt die Loesung.
+- r3.mjs rendert den Sicherheitsrand jetzt gleich mit (spart einen Durchgang). kette_m.sh kann auch pruef4.
+- Neu: gen_pick.py = 40 gemischte „Such dir einen aus“-Welten (pick3w x01–x40).
+- Vorlage Reel 11:28 (Flaechenkampf): eigene Version nachbau/revier.html „1 Dino gegen 500 Kaefer“, Seed 278, Dino gewinnt 50,9 %. NICHT eingeplant, wartet auf Diyar.
+- Auftrag 11:38 (Suchraetsel): nachbau/leser.html „Wer liest hier, statt zu scrollen?“, Loesung C7. NICHT eingeplant, wartet auf Diyar.
+- Verschobene Posts koennen ihre Videodatei verlieren (EN dez_tier 28.12. war weg): vor dem Posten Datei per HEAD pruefen (cover_kal.py meldet VIDEO FEHLT).
