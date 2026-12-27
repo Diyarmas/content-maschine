@@ -24,9 +24,9 @@ def jahr27(l):
         for k in range(14): wadd(fx,rg.standard_normal(260)*np.exp(-np.arange(260)/60),h+.15+rg.random()*.55,.10,D)
     finish('jahr27_'+l,v,fx,D)
 def gitter(l,art):
-    for v in '1234':
+    for v in os.environ.get('V','1234'):
         J=json.load(open(W+f'{art}_{v}.json'));D=453/30;vo=np.zeros(int(D*SR));fx=vo.copy();add(vo,st(l,'v35_0' if art=='blase' else 'v38_0'),.12)
-        R0=[196,220,174.6,233][int(v)-1];sc=[1,9/8,5/4,3/2,5/3,2,9/4,5/2,3];B=D/32
+        R0=[196,220,174.6,233,207.7,185][int(v)-1];sc=[1,9/8,5/4,3/2,5/3,2,9/4,5/2,3];B=D/32
         for i in range(32): c=R0*[1,.75,.8409,.667][(i//4)%4];wadd(fx,pluck(c/2,.6),i*B,.26,D);wadd(fx,pluck(c*[1,1.5,2,1.5][i%4],.3),i*B+B/2,.09,D);wadd(fx,thud(60,.14),i*B,.22,D)
         for p,c in J['pops']:
             f=R0*2*sc[c%9]
@@ -35,9 +35,9 @@ def gitter(l,art):
         finish(f'{art}_{v}_{l}',vo,fx,D)
 blase=lambda l:gitter(l,'blase');balken=lambda l:gitter(l,'balken')
 def springer(l):
-    for v in '123':
+    for v in os.environ.get('V','123'):
         J=json.load(open(W+f'springer_{v}.json'));D=8.;vo=np.zeros(int(D*SR));fx=vo.copy();add(vo,st(l,'v32_0'),.12)
-        R0=[146.8,164.8,130.8][int(v)-1];B=.5
+        R0=[146.8,164.8,130.8,155.6,138.6][int(v)-1];B=.5
         for i in range(16): c=R0*[1,1.189,.8909,.75][i//4];wadd(fx,pluck(c,.6),i*B,.3,D);wadd(fx,pluck(c*[2,3,2.378,3][i%4],.3),i*B+B/2,.12,D);wadd(fx,thud(62,.16),i*B,.32,D)
         for z in J['z']:
             for k in range(8):
@@ -81,7 +81,7 @@ def mat(m,k=0):
     for t0,f in((.16,760),(.25,1050),(.33,880)): q=tt(.07);i=int(t0*SR);y[i:i+len(q)]+=.42*np.sin(6.283*np.cumsum(f*(1+.9*q/.07))/SR)*np.exp(-45*q)
     return y
 def bahn(l):
-    for v,folge in {'1':'MWH','2':'HMW','3':'WMH'}.items():
+    for v,folge in {'1':'MWH','2':'HMW','3':'WMH','4':'WHM','5':'MHW'}.items():
         D=352/30;R=D/2;vo=np.zeros(int(D*SR));fx=vo.copy();e=add(vo,st(l,'v30_0'),.08);assert e<3.3,e
         for r in range(2):
             for k,h in enumerate((101,130,159)): add(fx,mat(folge[k]),r*R+h/30,.62)
@@ -89,8 +89,8 @@ def bahn(l):
                 n=int((b-a)*SR);y=np.convolve(rg.standard_normal(n),np.ones(30)/30,'same')*np.sin(np.linspace(0,np.pi,n));add(fx,y,r*R+a,.10)
         finish(f'bahn_{v}_{l}',vo,fx,D)
 def gemaelde(l):
-    for v in '12':
-        D=12.;vo=np.zeros(int(D*SR));fx=vo.copy();add(vo,st(l,'v36_0'),.12);B=.75;R0={'1':110,'2':98}[v]
+    for v in '123':
+        D=12.;vo=np.zeros(int(D*SR));fx=vo.copy();add(vo,st(l,'v36_0'),.12);B=.75;R0={'1':110,'2':98,'3':104}[v]
         ch=[(2,2.378,3,3.564),(1.782,2.245,2.67,3.564),(1.587,2,2.378,3.175),(1.888,2.245,2.83,3.775)]
         for i in range(16):
             c=ch[(i//2)%4];add(fx,pluck(R0*c[0]/2,.7),i*B,.30)

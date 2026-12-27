@@ -3,7 +3,7 @@ import sys,os;H0=os.path.dirname(os.path.abspath(__file__));sys.path[:0]=[H0,H0+
 from n28_audio import *;from effekte import fx as fk
 v=A[0];Z=[(2.1,2.1,1.1)]*3;DR=0.;T=0;R=[]
 for m,s,a in Z: R.append((T,T+m,T+m+DR,T+m+DR+s,T+m+DR+s+a));T=R[-1][4]
-D=T+3.1;f=np.zeros(int(D*SR));B=.2625;tr={'a':.944,'b':1.06}[v];ch=[(262,330,392,523),(220,262,330,440),(175,220,262,349),(196,247,294,392)];mu=[0,2,1,3,0,2,3,1]
+D=T+3.1;f=np.zeros(int(D*SR));B=.2625;tr={'a':.944,'b':1.06,'c':1.122}[v];ch=[(262,330,392,523),(220,262,330,440),(175,220,262,349),(196,247,294,392)];mu=[0,2,1,3,0,2,3,1]
 frei=lambda t:any(r[3]-.22<=t<r[3]+.5 for r in R)
 i=0
 while i*B<D-.35:

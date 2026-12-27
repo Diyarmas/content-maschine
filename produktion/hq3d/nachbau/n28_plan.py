@@ -39,8 +39,8 @@ def balken(v,ziel,seed):
     for c in range(40):
         if c!=ziel: assert (A[c][10:F-10]>=.999).sum()>=28,c
     json.dump(dict(w=A.tolist(),pops=sorted(voll),ziel=ziel),open(W+f'balken_{v}.json','w'));print('balken',v,'ABCD'[ziel%4]+str(ziel//4+1),len(voll))
-for v,(a,b) in {'1':(21,3501),'2':(13,3502),'3':(29,3503),'4':(7,3504)}.items(): blase(v,a,b)
-for v,(a,b) in {'1':(26,3801),'2':(9,3802),'3':(19,3803),'4':(32,3804)}.items(): balken(v,a,b)
+for v,(a,b) in {'1':(21,3501),'2':(13,3502),'3':(29,3503),'4':(7,3504),'5':(18,3505),'6':(11,3506)}.items(): blase(v,a,b)
+for v,(a,b) in {'1':(26,3801),'2':(9,3802),'3':(19,3803),'4':(32,3804),'5':(22,3805),'6':(13,3806)}.items(): balken(v,a,b)
 def springer(v,ziel,seed):
     r=np.random.default_rng(seed);ring=[(0,0),(2,1),(0,2),(1,0),(2,2),(0,1),(2,0),(1,2)]
     kn=lambda a,b:sorted((abs(a[0]-b[0]),abs(a[1]-b[1])))==[1,2];assert all(kn(ring[i],ring[(i+1)%8]) for i in range(8))
@@ -61,4 +61,4 @@ def springer(v,ziel,seed):
         Z.append(dict(p=[list(map(int,x)) for x in p[:8]],o=int(r.integers(30))))
     bad=[[k for k in range(8) if not kn(z['p'][k],z['p'][(k+1)%8])] for z in Z];assert [i for i,b in enumerate(bad) if b]==[ziel] and len(bad[ziel])==2,bad
     json.dump(dict(z=Z,ziel=ziel),open(W+f'springer_{v}.json','w'));print('springer',v,'abcde'[ziel%5]+str(ziel//5+1),'falsch bei Bild',[ (k*30+Z[ziel]['o'])%240 for k in bad[ziel]])
-for v,(a,b) in {'1':(17,3201),'2':(6,3202),'3':(23,3203)}.items(): springer(v,a,b)
+for v,(a,b) in {'1':(17,3201),'2':(6,3202),'3':(23,3203),'4':(12,3204),'5':(9,3205)}.items(): springer(v,a,b)

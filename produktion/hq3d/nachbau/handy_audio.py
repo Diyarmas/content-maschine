@@ -1,9 +1,10 @@
 # eigene leise Begleitung fuer handy.html
 import sys,os;H0=os.path.dirname(os.path.abspath(__file__));sys.path[:0]=[H0,H0+'/..',H0+'/../../klang'];A=sys.argv[1:];v='a'
-if A and A[0] in('a','b'): v=A.pop(0)
+if A and A[0] in('a','b','c'): v=A.pop(0)
 sys.argv=['x']
 from n28_audio import *;from effekte import fx as fk
 D=13.4;f=np.zeros(int(D*SR));B=60/116/2;i=0;ch=[(294,370,440,554),(247,294,370,440),(196,247,294,370),(220,277,330,392)];mu=[0,2,1,3,2,1,3,2]
+if v=='c': ch=[tuple(q*.944 for q in c) for c in ch[1:]+ch[:1]];mu=mu[5:]+mu[:5]
 if v=='b': ch=[tuple(q*1.122 for q in c) for c in ch[2:]+ch[:2]];mu=mu[3:]+mu[:3]
 while i*B<10-.05:
     c=ch[(i//8)%4];t=i*B;add(f,pluck(c[mu[i%8]]*2,.28),t,.17)
