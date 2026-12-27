@@ -600,8 +600,9 @@ _V5('kinder_c',[("Welche Zahl fehlt? Kinder sehen es sofort 🔢","Je länger du
 ("Quel nombre manque ? Les enfants le voient 🔢","Plus tu calcules, plus c’est difficile 🔢 Les enfants n’ont besoin que de 5 secondes. Quel nombre manque ? 👇","Tu envoies ça à qui ? 😏")],_KI)
 
 # 27.12. 20:40: 12 Zahnrad-Raetsel (zahn.html). Loesung nie im Text; {w} = Figur im Eimer.
-_ZF={'1':('Der Kater','The cat','El gato','O gato','Le chat','🐱'),'2':('Der Roboter','The robot','El robot','O robô','Le robot','🤖'),'3':('Die Eule','The owl','El búho','A coruja','Le hibou','🦉'),'4':('Das Monster','The monster','El monstruo','O monstro','Le monstre','👾'),'5':('Der Dino','The dino','El dino','O dino','Le dino','🦖'),'6':('Der Kater','The cat','El gato','O gato','Le chat','😼'),'7':('Der Roboter','The robot','El robot','O robô','Le robot','🤖'),'8':('Das Monster','The monster','El monstruo','O monstro','Le monstre','👾'),'9':('Die Schnecke','The snail','El caracol','O caracol','L’escargot','🐌'),'10':('Der Dino','The dino','El dino','O dino','Le dino','🦕'),'11':('Die Eule','The owl','El búho','A coruja','Le hibou','🦉'),'12':('Der Kater','The cat','El gato','O gato','Le chat','😺')}
-_ZN={'1':5,'2':6,'3':4,'4':7,'5':4,'6':6,'7':8,'8':5,'9':6,'10':6,'11':4,'12':7}
+_ZF={'1':('Der Kater','The cat','El gato','O gato','Le chat','🐱'),'2':('Der Roboter','The robot','El robot','O robô','Le robot','🤖'),'3':('Die Eule','The owl','El búho','A coruja','Le hibou','🦉'),'4':('Das Monster','The monster','El monstruo','O monstro','Le monstre','👾'),'5':('Der Dino','The dino','El dino','O dino','Le dino','🦖'),'6':('Der Kater','The cat','El gato','O gato','Le chat','😼'),'7':('Der Roboter','The robot','El robot','O robô','Le robot','🤖'),'8':('Das Monster','The monster','El monstruo','O monstro','Le monstre','👾'),'9':('Die Schnecke','The snail','El caracol','O caracol','L’escargot','🐌'),'10':('Der Dino','The dino','El dino','O dino','Le dino','🦕'),'11':('Die Eule','The owl','El búho','A coruja','Le hibou','🦉'),'12':('Der Kater','The cat','El gato','O gato','Le chat','😺'),
+'13':('Das Monster','The monster','El monstruo','O monstro','Le monstre','👾'),'14':('Die Schnecke','The snail','El caracol','O caracol','L’escargot','🐌'),'15':('Der Roboter','The robot','El robot','O robô','Le robot','🤖'),'16':('Der Uhu','The owl','El búho','O mocho','Le hibou','🦉'),'17':('Der Dino','The dino','El dino','O dino','Le dino','🦖'),'18':('Der Kater','The cat','El gato','O gato','Le chat','🐈'),'19':('Der Pilz','The mushroom','El hongo','O cogumelo','Le champignon','🍄'),'20':('Der Kaktus','The cactus','El cactus','O cato','Le cactus','🌵')}
+_ZN={'1':5,'2':6,'3':4,'4':7,'5':4,'6':6,'7':8,'8':5,'9':6,'10':6,'11':4,'12':7,'13':5,'14':6,'15':4,'16':7,'17':5,'18':6,'19':4,'20':8}
 _ZT=[ # Titel, Text, Kommentar
 [("Hoch oder runter? {n} Zahnräder ⚙️","{w} sitzt im Eimer und wartet {e} Rad 1 dreht sich schon. Geht es hoch oder runter? Schreib es vor der Lösung 👇","Bei welchem Rad warst du unsicher? ⚙️"),
 ("Up or down? {n} gears ⚙️","{w} is sitting in the bucket, waiting {e} Gear 1 is already turning. Up or down? Comment before the answer 👇","Which gear confused you? ⚙️"),
@@ -650,3 +651,45 @@ _RT=[[("Wer bleibt als Letzter übrig? {e}","Zehn starten, dreimal fliegen drei 
 ("Dix entrent, un seul gagne {e}","Dix entrent, neuf sont éliminés {e} Tu prends lequel ? Regarde jusqu’au bout et écris si tu avais raison 👇","As-tu choisi le gagnant du premier coup ? 🏆")]]
 _RG=dict(de=['suchspiel','konzentration'],en=['focustest','attentiontest'],es=['retovisual','concentracion'],pt=['desafiovisual','concentracao'],fr=['testdattention','concentration'])
 for _i,(_w,_e) in enumerate(_RE.items()): XV['raus_'+_w]={l:(*[x.replace('{e}',_e) for x in _RT[_i%3][i]],_RG[l]) for i,l in enumerate(('de','en','es','pt','fr'))}
+
+# 27.12. 22:55: „Kinder loesen das“ f-i (Loecher 8888=8, Ecken 14, Staebchen 66=12, ADORA=5). Regel nie im Text.
+_V5('kinder_f',[("Nur eine Zahl fehlt. Siehst du sie? 👶","Taschenrechner weg, der hilft dir hier kein Stück 📵 7135 ist 0, 6908 ist 5. Und 8888? Schreib deine Antwort 👇","Welche Zeile hat dir geholfen? 👀"),
+("One number is missing. Do you see it? 👶","Put the calculator away, it won’t help you here 📵 7135 is 0, 6908 is 5. What about 8888? Drop your answer 👇","Which row helped you? 👀"),
+("Falta un número. ¿Lo ves? 👶","Guarda la calculadora, aquí no te ayuda 📵 7135 es 0 y 6908 es 5. ¿Y 8888? Escribe tu respuesta 👇","¿Qué fila te ayudó? 👀"),
+("Falta um número. Consegues vê-lo? 👶","Guarda a calculadora, aqui não te ajuda 📵 7135 é 0 e 6908 é 5. E 8888? Escreve a tua resposta 👇","Que linha te ajudou? 👀"),
+("Il manque un nombre. Tu le vois ? 👶","Range la calculatrice, elle ne t’aidera pas ici 📵 7135 fait 0, 6908 fait 5. Et 8888 ? Écris ta réponse 👇","Quelle ligne t’a aidé ? 👀")],_KI)
+_V5('kinder_g',[("Formen statt Zahlen: Was kommt raus? 🔺","Kreis, Dreieck, Kreis ergibt 3 🔺 Klingt komisch, ist aber ganz einfach. Was kommt bei der letzten Reihe raus? 👇","Hast du beim Kreis gestutzt? 😄"),
+("Shapes instead of numbers: what’s the answer? 🔺","Circle, triangle, circle makes 3 🔺 Sounds odd, but it’s really simple. What does the last row give? 👇","Did the circle confuse you? 😄"),
+("Figuras en vez de números: ¿cuánto da? 🔺","Círculo, triángulo, círculo da 3 🔺 Suena raro, pero es muy simple. ¿Cuánto da la última fila? 👇","¿Te confundió el círculo? 😄"),
+("Formas em vez de números: quanto dá? 🔺","Círculo, triângulo, círculo dá 3 🔺 Parece estranho, mas é muito simples. Quanto dá a última linha? 👇","O círculo confundiu-te? 😄"),
+("Des formes au lieu de nombres : ça fait combien ? 🔺","Rond, triangle, rond, ça fait 3 🔺 Bizarre, mais tout simple. Combien donne la dernière ligne ? 👇","Le rond t’a fait hésiter ? 😄")],_KI)
+_V5('kinder_h',[("12 = 7 und 74 = 7? Und 66? 💡","12 ist 7, 74 ist auch 7 💡 Kein Tippfehler. Wer hinschaut statt rechnet, ist hier im Vorteil. Was ist 66? 👇","Zeig das mal einem Matheprofi 😏"),
+("12 = 7 and 74 = 7? What about 66? 💡","12 is 7, and 74 is 7 too 💡 Not a typo. Looking beats calculating here. What is 66? 👇","Show this to someone who’s good at math 😏"),
+("¿12 = 7 y 74 = 7? ¿Y 66? 💡","12 es 7 y 74 también es 7 💡 No es un error. Aquí gana quien mira, no quien calcula. ¿Cuánto es 66? 👇","Enséñaselo a alguien bueno en mates 😏"),
+("12 = 7 e 74 = 7? E 66? 💡","12 é 7 e 74 também é 7 💡 Não é engano. Aqui ganha quem olha, não quem calcula. Quanto é 66? 👇","Mostra isto a alguém bom a matemática 😏"),
+("12 = 7 et 74 = 7 ? Et 66 ? 💡","12 fait 7, et 74 fait 7 aussi 💡 Ce n’est pas une erreur. Ici, mieux vaut regarder que calculer. Combien fait 66 ? 👇","Montre ça à quelqu’un de fort en maths 😏")],_KI)
+_V5('kinder_i',[("DODO = 4, KILO = 1. Und ADORA? 🧸","Buchstaben zählen? Silben zählen? Beides falsch 🧸 DODO ist 4, CIAO ist 2. Welche Zahl gehört zu ADORA? 👇","Was hast du zuerst gezählt? 🤓"),
+("DODO = 4, KILO = 1. What about ADORA? 🧸","Counting letters? Counting syllables? Both wrong 🧸 DODO is 4, CIAO is 2. Which number goes with ADORA? 👇","What did you count first? 🤓"),
+("DODO = 4, KILO = 1. ¿Y ADORA? 🧸","¿Contar letras? ¿Contar sílabas? Ninguna de las dos 🧸 DODO es 4 y CIAO es 2. ¿Qué número va con ADORA? 👇","¿Qué contaste primero? 🤓"),
+("DODO = 4, KILO = 1. E ADORA? 🧸","Contar letras? Contar sílabas? Nenhuma das duas 🧸 DODO é 4 e CIAO é 2. Que número vai com ADORA? 👇","O que contaste primeiro? 🤓"),
+("DODO = 4, KILO = 1. Et ADORA ? 🧸","Compter les lettres ? Les syllabes ? Ni l’un ni l’autre 🧸 DODO fait 4, CIAO fait 2. Quel nombre va avec ADORA ? 👇","Tu as compté quoi en premier ? 🤓")],_KI)
+
+# 27.12. 23:05: „Alle huepfen, nur einer nicht“ (huepf.html). Koordinate nie im Text.
+_HE=dict(kater='🐱',monster='👾',robo='🤖',dino='🦖',eule='🦉',schnecke='🐌',pilz='🍄',kaefer='🐞',donut='🍩',kaktus='🌵',tasse='☕',eis='🍦',ei='🥚',mwg='🏠',mtier='🐾',mgarten='🌷',mbunt='🎨',mparty='🎉',mall='🚀',ball='⚽',mkoenig='👑',mlecker='🍭',kuerbis='🎃',spuk='👻',schnee='⛄')
+_HT=[
+[("Alle hüpfen, nur einer nicht {e}","19 hüpfen ständig, einer tut nur so {e} Schau genau hin und schreib Buchstabe und Zahl, bevor die Zeit abläuft 👇","Bei welchem warst du dir erst sicher? 😅"),
+("Everyone jumps except one {e}","19 keep jumping, one is just pretending {e} Look closely and comment letter and number before time runs out 👇","Which one were you sure about at first? 😅"),
+("Todos saltan menos uno {e}","19 saltan sin parar y uno solo disimula {e} Mira bien y escribe letra y número antes de que acabe el tiempo 👇","¿Con cuál estabas seguro al principio? 😅"),
+("Todos saltam menos um {e}","19 saltam sem parar e um só finge {e} Olha bem e escreve letra e número antes de o tempo acabar 👇","De qual tinhas a certeza no início? 😅"),
+("Tous sautent sauf un {e}","19 sautent sans arrêt, un seul fait semblant {e} Regarde bien et écris lettre et chiffre avant la fin du temps 👇","Lequel te semblait évident au début ? 😅")],
+[("Wer bleibt die ganze Zeit unten? {e}","Einer von ihnen macht heute nicht mit {e} Er zuckt, aber er springt nie. Wie schnell findest du ihn? 👇","Schreib deine Sekunden dazu ⏱️"),
+("Who stays on the ground the whole time? {e}","One of them isn’t joining in today {e} It twitches, but it never jumps. How fast can you find it? 👇","Add your time in seconds ⏱️"),
+("¿Quién no despega nunca? {e}","Uno de ellos hoy no participa {e} Se mueve un poco, pero nunca salta. ¿Qué tan rápido lo encuentras? 👇","Escribe también tus segundos ⏱️"),
+("Quem fica sempre no chão? {e}","Um deles hoje não participa {e} Mexe-se um pouco, mas nunca salta. Quão depressa o encontras? 👇","Escreve também os teus segundos ⏱️"),
+("Qui reste au sol tout le temps ? {e}","L’un d’eux ne participe pas aujourd’hui {e} Il bouge un peu, mais ne saute jamais. Tu le trouves en combien de temps ? 👇","Ajoute ton temps en secondes ⏱️")],
+[("Findest du den Sprungmuffel? {e}","Je länger du hinschaust, desto mehr hüpft alles durcheinander {e} Nur einer hat keine Lust. In welchem Feld sitzt er? 👇","Zeig es jemandem, der gute Augen hat 👀"),
+("Can you find the lazy one? {e}","The longer you look, the more everything jumps around {e} Only one can’t be bothered. Which square is it in? 👇","Show it to someone with sharp eyes 👀"),
+("¿Encuentras al perezoso? {e}","Cuanto más miras, más salta todo {e} Solo uno no tiene ganas. ¿En qué casilla está? 👇","Enséñaselo a alguien con buena vista 👀"),
+("Encontras o preguiçoso? {e}","Quanto mais olhas, mais tudo salta {e} Só um não tem vontade. Em que casa está? 👇","Mostra a alguém com bons olhos 👀"),
+("Tu trouves le paresseux ? {e}","Plus tu regardes, plus tout saute partout {e} Un seul n’a pas envie. Dans quelle case est-il ? 👇","Montre-le à quelqu’un qui a de bons yeux 👀")]]
+for _i,(_w,_e) in enumerate(_HE.items()): XV['huepf_'+_w]={l:(*[x.replace('{e}',_e) for x in _HT[_i%3][i]],dict(de=['suchspiel','sehtest'],en=['attentiontest','focustest'],es=['retovisual','acertijos'],pt=['desafiovisual','charada'],fr=['testvisuel','énigme'])[l]) for i,l in enumerate(('de','en','es','pt','fr'))}

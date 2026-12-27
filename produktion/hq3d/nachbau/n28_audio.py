@@ -192,8 +192,8 @@ taucht=lambda l:figur(l,'taucht');starr=lambda l:figur(l,'starr')
 def kinder(l):  # „Kinder loesen das in 5 Sekunden“ – Loecher zaehlen (kinder.html)
     CD=[4.95,5.75,6.55];SOL=7.35;D=12.4
     for v,(R0,n) in KI.items():
-        if v not in os.environ.get('V','abcde'): continue
-        vo=np.zeros(int(D*SR));fx=vo.copy();e=add(vo,st(l,'v41_0'),.1);assert e<CD[0]-.05,(l,e);add(vo,st(l,'v42_1' if v in 'de' else 'v41_1'),SOL+.25);Z0,ZD=(1.6,.21) if v in 'de' else (1.75,.34)
+        if v not in os.environ.get('V','abcdefghi'): continue
+        vo=np.zeros(int(D*SR));fx=vo.copy();e=add(vo,st(l,'v41_0'),.1);assert e<CD[0]-.05,(l,e);add(vo,st(l,'v42_1' if v in 'deh' else 'v44_0' if v=='g' else 'v41_1'),SOL+.25);Z0,ZD=(1.6,.21) if v in 'deh' else (1.6,.2) if v in 'g' else (1.75,.34)
         for x,t in zip(cnt(l),CD): add(vo,x,t);add(fx,pluck(520,.2),t,.26)
         for i in range(5): t=.02+i*.2;add(fx,thud(70+8*i,.2),t+.22,.42);x=tt(.06);add(fx,np.sin(6.283*(620+90*i)*x)*np.exp(-70*x),t+.22,.16)
         i=0;t=0.;ml=[0,4,7,4,9,7,4,2]
@@ -203,7 +203,7 @@ def kinder(l):  # „Kinder loesen das in 5 Sekunden“ – Loecher zaehlen (kin
         for k in range(n): x=tt(.09);h=SOL+Z0+k*ZD;f=440*2**(([0,2,4,5,7,9,11][k%7]+12*(k//7))/12);add(fx,np.sin(6.283*np.cumsum(f*(1+.5*x/.09))/SR)*np.exp(-22*x),h,.3);add(fx,bell(f*2,.5),h,.12)
         for i,q in enumerate((523,659,784,1047)): add(fx,bell(q,1.1),SOL+Z0+n*ZD+.1+i*.06,.18)
         finish(f'kinder_{v}_{l}',vo,fx,D)
-KI=dict(a=(196,6),b=(174.6,5),c=(207.7,7),d=(185,13),e=(220,14))
+KI=dict(a=(196,6),b=(174.6,5),c=(207.7,7),d=(185,13),e=(220,14),f=(174.6,8),g=(196,14),h=(207.7,12),i=(185,5))
 def zahn(l):  # Zahnraeder (zahn.html, zahn_plan.py), nur vorhandene Stimmen a_gear_0/1/3/4
     setlang(l);dl=lev(trim(load(dict(de='die_losung',en='the_answer',es='la_solucion',pt='a_solucao',fr='la_solution')[l])))
     for v in os.environ.get('V','1,2,3,4,5,6,7,8,9,10,11,12').split(','):

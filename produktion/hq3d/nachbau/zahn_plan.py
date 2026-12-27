@@ -5,7 +5,9 @@ V={ # v: Zaehne, Verbindungen, Seil links?, Startrichtung (1 = im Uhrzeigersinn)
 '1':([16,10,14,12,16],'zzzz',1,1,20,'kater0','gold'),'2':([12,16,10,14,10,16],'zzzzz',0,1,19,'robo2','stahl'),'3':([18,12,16,14],'zrz',0,-1,20,'eule1','kupfer'),
 '4':([14,10,16,12,10,14,16],'zzzzzz',1,-1,18,'monster3','rosa'),'5':([16,12,14,18],'zxz',1,1,20,'dino0','gruen'),'6':([12,14,10,16,12,14],'zzrzz',1,1,18,'kater6','blau'),
 '7':([14,12,10,16,10,14,12,16],'zzzzzzz',0,-1,17,'robo5','gold'),'8':([16,10,16,12,14],'zxzz',0,-1,19,'monster6','stahl'),'9':([14,12,16,10,14,16],'zrzxz',1,-1,17,'schnecke3','kupfer'),
-'10':([10,16,12,14,10,16],'zzzzz',1,-1,19,'dino4','rosa'),'11':([16,14,12,16],'xzz',0,1,20,'eule5','gruen'),'12':([12,10,14,12,16,10,14],'zzzrzz',0,1,17,'kater4','blau')}
+'10':([10,16,12,14,10,16],'zzzzz',1,-1,19,'dino4','rosa'),'11':([16,14,12,16],'xzz',0,1,20,'eule5','gruen'),'12':([12,10,14,12,16,10,14],'zzzrzz',0,1,17,'kater4','blau'),
+'13':([14,16,10,12,14],'zzrz',1,1,19,'monster1','kupfer'),'14':([16,12,10,14,12,16],'zxzzz',0,-1,18,'schnecke5','blau'),'15':([10,14,16,12],'zzx',1,-1,20,'robo3','rosa'),'16':([12,16,10,14,12,10,16],'zzrzzz',0,-1,17,'eule2','gold'),
+'17':([16,12,16,10,14],'rzzz',0,1,19,'dino7','stahl'),'18':([14,10,12,16,12,14],'zzzzx',1,-1,18,'kater1','gruen'),'19':([12,18,12,14],'zzz',1,1,20,'pilz1','kupfer'),'20':([10,14,12,16,10,12,14,16],'zzzzzxz',0,1,16,'kaktus2','gold')}
 def plan(N,L,left,M,seed,tries):
     r=np.random.default_rng(seed);best=None;A=M*.92;R=[M*n/2+A for n in N];n=len(N)
     for q in range(tries):

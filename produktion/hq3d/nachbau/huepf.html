@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><body><script type="module">
+// „Alle huepfen, nur einer nicht“ (27.12.): 20 Figuren aus den pick3w-Welten, 19 springen immer wieder, eine zuckt nur. ?v=<welt>&l= ; Plan/Ton huepf_audio.py
+import {g,U,js,go,el,tx,cl,eio,eo,bk,N,Y} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';
+const J=await js(`huepf_${v}`),I=['de','en','es','pt','fr'].indexOf(l),P=(...a)=>a[I],PI=Math.PI,D=.56;
+const im=async n=>{const i=new Image();i.src=n;await i.decode();return i;},WP=`/nachbau/p3/${v}/`;const BG=await im(WP+'bg.jpg'),IT=await Promise.all([...Array(10).keys()].map(i=>im(WP+`i${i}.png`))),ZU=await Promise.all([...Array(10).keys()].map(i=>im(WP+`b${i}.png`).catch(()=>IT[i]))),MK=await im(`/marke/${l}_96.png`);
+const TX={a:P(['ALLE HÜPFEN','NUR EINER NICHT!'],['EVERYONE JUMPS','EXCEPT ONE!'],['TODOS SALTAN','¡MENOS UNO!'],['TODOS SALTAM','MENOS UM!'],['TOUS SAUTENT','SAUF UN !']),q:P(['WELCHER','IST ES?'],['WHICH ONE','IS IT?'],['¿CUÁL','ES?'],['QUAL','É?'],['C’EST','LEQUEL ?']),k:P('Schreib Buchstabe + Zahl!','Comment letter + number!','¡Escribe letra + número!','Escreve letra + número!','Écris lettre + chiffre !'),e:P(['HATTEST DU','IHN?'],['DID YOU','GET IT?'],['¿LO','VISTE?'],['ACERTASTE?'],['TU','L’AVAIS ?']),d:P('Dann tippe doppelt!','Then double tap!','¡Toca dos veces!','Toca duas vezes!','Tape deux fois !')};
+const W=214,H=200,X=c=>200+c*228,YY=r=>628+r*206,Z=J.z,ZN='ABCD'[Z%4]+((Z/4|0)+1);window.LOES=`huepf_${v}: ${ZN}`;
+const DK=document.createElement('canvas');DK.width=1080;DK.height=1920;{const q=DK.getContext('2d');q.drawImage(BG,0,0,1080,1920);}
+const figur=(i,t,dim)=>{const f=J.f[i],x=X(i%4),y=YY(i/4|0);let h=0,sq=0;for(const [a,hh] of f.j){const u=(t-a)/D;if(u>=0&&u<=1){h=hh*4*u*(1-u);sq=.07*Math.sin(u*PI);}else if(u>1&&u<1.28)sq=-.13*Math.sin((u-1)/.28*PI);else if(u<0&&u>-.2)sq=-.1*Math.sin(-u/.2*PI);}
+ if(i===Z)for(const a of J.d){const u=(t-a)/.42;if(u>0&&u<1)sq=-.09*Math.sin(u*PI);}
+ const bl=((t+f.p*1.7)%3.9)<.14;g.save();g.globalAlpha=dim;g.translate(x,y);const s=1-h/230,q=g.createRadialGradient(0,82,4,0,82,80);q.addColorStop(0,`rgba(8,8,34,${.46*s})`);q.addColorStop(1,'rgba(8,8,34,0)');g.fillStyle=q;g.beginPath();g.ellipse(0,82,80*s,21*s,0,0,7);g.fill();g.translate(0,84-h);g.rotate(Math.sin(t*2+f.p)*.018);g.scale(1-sq*.6,1+sq+.012*Math.sin(t*2.7+f.p));g.drawImage(bl?ZU[f.b]:IT[f.b],-W/2,-84-H/2,W,H);g.restore();};
+const lab=(t)=>{const a=cl((t-.6)/.35);if(a<=0)return;g.globalAlpha=a;for(let c=0;c<4;c++){el(g,X(c),488,33,33,'#fff',N,7);tx(g,'ABCD'[c],X(c),492,42,N);}for(let r=0;r<5;r++){el(g,66,YY(r)+30,31,31,Y,N,7);tx(g,r+1,66,YY(r)+34,40,N);}g.globalAlpha=1;};
+await go(J.dur,`huepf_${v}_${l}`,[.05,2.4,J.ask-1,J.ask+1,J.cd[1]+.15,J.sol+.2,J.zoom+1.3,J.tap+.7],t=>{
+ const k=eio(cl((t-J.zoom)/.65)),s=1+1.25*k,x=540+(X(Z%4)-540)*k,y=960+(YY(Z/4|0)-930)*k;
+ g.save();g.translate(540,960);g.scale(s,s);g.translate(-x,-y);g.drawImage(BG,-324,-576,1728,3072);g.drawImage(DK,0,0);for(let i=0;i<20;i++)if(i!==Z)figur(i,t,1-.35*k);lab(t);figur(Z,t,1);g.restore();
+ if(k>.02){g.save();g.globalAlpha=k*.5;g.fillStyle='rgba(8,6,34,1)';g.beginPath();g.rect(0,0,1080,1920);g.arc(540,930,300,0,2*PI,true);g.fill('evenodd');g.restore();g.lineWidth=16;g.strokeStyle='#2fd677';g.globalAlpha=k;g.beginPath();g.arc(540,930,300+6*Math.sin(t*6),0,7);g.stroke();g.globalAlpha=1;U.pill(ZN,540,1330,104,bk((t-J.zoom-.45)/.35),'#2fd677');}
+ {const q=g.createLinearGradient(0,0,0,450);q.addColorStop(0,'rgba(10,8,40,.62)');q.addColorStop(.7,'rgba(10,8,40,.26)');q.addColorStop(1,'rgba(10,8,40,0)');g.fillStyle=q;g.fillRect(0,0,1080,450);}
+ if(t<J.ask)U.title(TX.a,1,200,112,990);else if(t<J.sol)U.title(TX.q,(t-J.ask)/.3,190,112,960);else if(t>=J.tap-.05)U.title(TX.e,(t-J.tap+.05)/.3,205,118,960);
+ if(t>=J.ask&&t<J.cd[0]-.05)U.pill(TX.k,540,1712,56,bk((t-J.ask-.15)/.3),Y);if(t>=J.tap+.7)U.pill(TX.d,540,1600,66,bk((t-J.tap-.7)/.3),'#ff7fd0');
+ J.cd.forEach((c,i)=>{const e=J.cd[i+1]??J.sol;if(t>=c&&t<e){const q=1+.35*(1-eo(cl((t-c)/.25)));g.save();g.translate(540,1712);g.scale(q,q);el(g,0,0,80,80,'#ff4d5e','#fff',11);tx(g,3-i,0,6,100,'#fff');g.restore();}});
+ g.drawImage(MK,40,1796);});
+</script></body></html>
