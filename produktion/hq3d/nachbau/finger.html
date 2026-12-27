@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><body><script type="module">
+// „Ich weiss, wo dein Finger landet“: 4x5-Feld, drei Wegregeln, alle Startwege enden auf demselben Feld. ?v=a&l= ; Feld geprueft mit finger_plan.py, Ton/Zeiten finger_audio.py
+import {g,U,js,go,rr,el,tx,cl,eio,eo,bk,N,Y} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';
+const I=['de','en','es','pt','fr'].indexOf(l),P=(...a)=>a[I],PI=Math.PI,J=await js(`finger_${v}_${l}`);
+const FO={a:{f:'DRKDGKRGGDGKRRKDKDGR',bg:'rakete',k:{D:['dino',[0,4,5,8,6]],K:['kater',[0,4,8,1,9]],G:['spuk',[4,9,2,3,8]],R:['rakete',[1,3,9,4,2]]},n:P(['DINO','KATZE','GEIST','RAKETE'],['DINOSAUR','CAT','GHOST','ROCKET'],['DINOSAURIO','GATO','FANTASMA','COHETE'],['DINOSSAURO','GATO','FANTASMA','FOGUETÃO'],['DINOSAURE','CHAT','FANTÔME','FUSÉE'])}}[v];
+const F=[...FO.f],C=4,KL='DKGR';const erste=(p,ds,k)=>{const o=[];for(const [a,b] of ds){let x=p%C+a,y=(p/C|0)+b;while(x>=0&&x<C&&y>=0&&y<5){if(F[y*C+x]===k){o.push(y*C+x);break;}x+=a;y+=b;}}return o;};
+const WE=[];F.forEach((f,p)=>{if(f!=='D')return;for(const q of erste(p,[[-1,0],[1,0]],'K'))for(const r of erste(q,[[0,-1],[0,1]],'G'))for(const z of erste(r,[[-1,-1],[1,-1],[-1,1],[1,1]],'R'))WE.push([p,q,r,z]);});
+const ZI=WE[0][3];if(WE.some(w=>w[3]!==ZI))throw Error('Ziel nicht eindeutig');window.LOES=`Ziel ${'ABCD'[ZI%C]}${(ZI/C|0)+1}, ${WE.length} Wege`;
+const im=async n=>{const i=new Image();i.src=n;await i.decode();return i;};const BG=await im(`/nachbau/p3/${FO.bg}/bg.jpg`),MK=await im(`/marke/${l}_96.png`);
+const zl={};const B=[];for(const f of F){const n=zl[f]=(zl[f]??-1)+1;const [w,i]=FO.k[f];B.push(await im(`/nachbau/p3/${w}/i${i[n]}.png`));}
+const X=p=>171+(p%C)*246,YY=p=>622+(p/C|0)*222,TW=230,TH=206;
+// Platte einmal zeichnen: Glasplatte mit Kante, Glanz und Schatten
+const pl=(a,b,rim)=>{const c=new OffscreenCanvas(290,280),q=c.getContext('2d');q.translate(30,24);q.save();q.shadowColor='rgba(0,0,10,.55)';q.shadowBlur=22;q.shadowOffsetY=14;q.fillStyle=b;q.beginPath();q.roundRect(0,10,TW,TH,36);q.fill();q.restore();const G=q.createLinearGradient(0,0,0,TH);G.addColorStop(0,a);G.addColorStop(1,b);q.fillStyle=G;q.beginPath();q.roundRect(0,0,TW,TH,36);q.fill();q.save();q.clip();const S=q.createLinearGradient(0,0,TW*.7,TH);S.addColorStop(0,'rgba(255,255,255,.34)');S.addColorStop(.42,'rgba(255,255,255,.05)');S.addColorStop(.43,'rgba(255,255,255,0)');q.fillStyle=S;q.fillRect(0,0,TW,TH);q.restore();q.lineWidth=5;q.strokeStyle=rim;q.beginPath();q.roundRect(2.5,2.5,TW-5,TH-5,34);q.stroke();return c;};
+const P0=pl('#41578f','#1d2a56','rgba(190,215,255,.5)'),P1=pl('#ffd96a','#d98a12','#fff3bd'),P2=pl('#4fe39a','#0f8a4f','#d6ffe8');
+let sd=977;const rn=()=>(sd=(sd*16807)%2147483647)/2147483647;const PH=F.map(()=>rn()*6.3),ST=[...Array(46)].map(()=>({x:rn()*1080,y:rn()*1500,s:1.5+rn()*3.5,p:rn()*6.3}));
+const TX={h:P(['ICH WEISS, WO DEIN','FINGER LANDET!'],['I KNOW WHERE YOUR','FINGER WILL LAND!'],['¡YO SÉ DÓNDE','TERMINA TU DEDO!'],['EU SEI ONDE O TEU','DEDO VAI PARAR!'],['JE SAIS OÙ TON','DOIGT VA ATTERRIR !']),
+ s:[P(['FINGER AUF','EINEN DINO'],['FINGER ON','ANY DINOSAUR'],['EL DEDO EN','UN DINOSAURIO'],['O DEDO NUM','DINOSSAURO'],['LE DOIGT SUR','UN DINOSAURE']),P(['LINKS ODER RECHTS','ZUR KATZE'],['LEFT OR RIGHT','TO A CAT'],['IZQUIERDA O DERECHA','A UN GATO'],['ESQUERDA OU DIREITA','ATÉ UM GATO'],['GAUCHE OU DROITE','JUSQU’AU CHAT']),P(['HOCH ODER RUNTER','ZUM GEIST'],['UP OR DOWN','TO A GHOST'],['ARRIBA O ABAJO','A UN FANTASMA'],['CIMA OU BAIXO','ATÉ UM FANTASMA'],['HAUT OU BAS','JUSQU’AU FANTÔME']),P(['SCHRÄG','ZUR RAKETE'],['DIAGONALLY','TO A ROCKET'],['EN DIAGONAL','A UN COHETE'],['NA DIAGONAL','ATÉ UM FOGUETÃO'],['EN DIAGONALE','JUSQU’À LA FUSÉE'])],
+ z:P(['DEIN FINGER IST','GENAU HIER!'],['YOUR FINGER IS','RIGHT HERE!'],['¡TU DEDO ESTÁ','JUSTO AQUÍ!'],['O TEU DEDO ESTÁ','MESMO AQUI!'],['TON DOIGT EST','JUSTE ICI !']),e:P(['ALLE WEGE FÜHREN','HIERHER'],['EVERY PATH','LEADS HERE'],['TODOS LOS CAMINOS','LLEVAN AQUÍ'],['TODOS OS CAMINHOS','VÊM DAR AQUI'],['TOUS LES CHEMINS','MÈNENT ICI']),q:P('Hat’s geklappt? Ja oder nein?','Did it work? Yes or no?','¿Funcionó? ¿Sí o no?','Funcionou? Sim ou não?','Ça a marché ? Oui ou non ?')};
+const pfeil=(x,y,a,L,u)=>{g.save();g.translate(x,y);g.rotate(a);g.translate(10*Math.sin(u*7),0);g.beginPath();g.moveTo(26,-17);g.lineTo(L-44,-17);g.lineTo(L-44,-46);g.lineTo(L,0);g.lineTo(L-44,46);g.lineTo(L-44,17);g.lineTo(26,17);g.closePath();g.lineJoin='round';g.lineWidth=16;g.strokeStyle=N;g.stroke();g.fillStyle=Y;g.fill();g.restore();};
+const FB=['#ff5d8f','#5ec8f2','#ffd23f','#7be495','#ff9b45','#c79bff'];
+const finger=(x,y,c,z=1)=>{g.save();g.translate(x,y);g.scale(z,z);const G=g.createRadialGradient(0,0,8,0,0,74);G.addColorStop(0,c);G.addColorStop(1,'rgba(255,255,255,0)');g.globalAlpha*=.85;g.fillStyle=G;g.beginPath();g.arc(0,0,74,0,7);g.fill();g.globalAlpha=1;el(g,0,0,30,30,c,'#fff',8);g.restore();};
+const szene=t=>{const ph=t<J.S[1]?-1:t<J.S[2]?0:t<J.S[3]?1:t<J.S[4]?2:t<J.S[5]?3:4,an=t>=J.S[5];
+ g.drawImage(BG,0,0,1080,1920);for(const s of ST){g.fillStyle=`rgba(255,255,255,${.25+.5*Math.abs(Math.sin(t*1.3+s.p))})`;g.beginPath();g.arc(s.x,s.y,s.s,0,7);g.fill();}
+ F.forEach((f,p)=>{const k=KL.indexOf(f),akt=k===ph,x=X(p),y=YY(p),zi=an&&p===ZI,u=akt?cl((t-J.S[ph+1])/.35):0;const hop=akt?Math.abs(Math.sin((t-J.S[ph+1])*4.2+(p%C)*.5))*13*u:0;const ein=ph<0?1:1,dy=4*Math.sin(t*2+PH[p]);
+  g.save();g.translate(x,y);const s=zi?1+.05*Math.sin(t*6):1+.03*u;g.scale(s*ein,s*ein);if(an&&!zi)g.globalAlpha=t<J.S[6]?1-.62*cl((t-J.S[5])/.25):.38+.42*cl((t-J.S[6])/.4);
+  const D=(c,a)=>{if(a<=0)return;const o=g.globalAlpha;g.globalAlpha=o*a;g.drawImage(c,-TW/2-30,-TH/2-24);g.globalAlpha=o;};D(P0,1);if(zi)D(P2,1);else D(P1,u);
+  const q=g.createRadialGradient(0,0,3,0,0,64);q.addColorStop(0,'rgba(4,6,26,.55)');q.addColorStop(1,'rgba(4,6,26,0)');g.save();g.translate(0,78);g.scale(1,.24);g.fillStyle=q;g.beginPath();g.arc(0,0,64,0,7);g.fill();g.restore();
+  const KF=f==='R'?.80:f==='D'?.90:.84,W=232*KF,H=217*KF;g.translate(0,-4-hop+(an?0:dy));g.rotate(.03*Math.sin(t*1.7+PH[p]));g.drawImage(B[p],-W/2,-H/2,W,H);g.restore();});
+ if(t>=J.S[6]){const T0=J.S[6]+.15,L=J.zi-T0,u=cl((t-T0)/L)*3;WE.forEach((w,i)=>{const o=(i-(WE.length-1)/2)*9,pt=k=>[X(w[k])+o,YY(w[k])+o*.8+34];g.lineCap='round';g.lineJoin='round';g.beginPath();g.moveTo(...pt(0));let e=pt(0);for(let k=0;k<3;k++){const q=eio(cl(u-k));if(q<=0)break;const a=pt(k),b=pt(k+1);e=[a[0]+(b[0]-a[0])*q,a[1]+(b[1]-a[1])*q];g.lineTo(...e);}g.lineWidth=17;g.strokeStyle='rgba(12,14,46,.8)';g.stroke();g.lineWidth=9;g.strokeStyle=FB[i%6];g.stroke();if(u<3)finger(e[0],e[1],FB[i%6],.8);});
+  if(t>=J.zi)finger(X(ZI),YY(ZI)+34,'#2fd677',1+.12*Math.sin(t*8));}
+};
+await go(J.D,`finger_${v}_${l}`,[.05,J.S[1]+1.2,J.S[2]+2,J.S[3]+2,J.S[4]+2,J.S[5]+.9,J.S[6]+1.4,J.zi+1.6],t=>{
+ const k=eio(cl((t-J.S[5]+.05)/.35))*(1-eio(cl((t-J.S[6]+.25)/.4))),s=1+.42*k;g.save();g.translate(540,1010);g.scale(s,s);g.translate(-540-(X(ZI)-540)*.75*k,-1010-(YY(ZI)-1010)*.75*k);szene(t);g.restore();
+ if(k>.02){g.globalAlpha=k;g.lineWidth=15;g.strokeStyle='#2fd677';const x=540+(X(ZI)-540)*(1-.75*k)*s,y=1010+(YY(ZI)-1010)*(1-.75*k)*s;g.beginPath();g.arc(x,y,(176+9*Math.sin(t*9))*1,0,7);g.stroke();g.globalAlpha=1;}
+ const G=g.createLinearGradient(0,0,0,500);G.addColorStop(0,'rgba(6,8,34,.72)');G.addColorStop(.75,'rgba(6,8,34,.35)');G.addColorStop(1,'rgba(6,8,34,0)');g.fillStyle=G;g.fillRect(0,0,1080,500);
+ const ph=[1,2,3,4].filter(i=>t>=J.S[i]-.05).length;
+ if(t<J.S[1]-.05)U.title(TX.h,1,300,104,930);else if(t<J.S[5]-.05)U.title(TX.s[ph-1],(t-J.S[ph]+.05)/.3,300,104,930);else if(t<J.S[6]-.05)U.title(TX.z,(t-J.S[5]+.05)/.3,300,112,930);else U.title(TX.e,(t-J.S[6]+.05)/.3,300,104,930);
+ const q=[null,[0,PI],[-PI/2,PI/2],[PI/4,-PI/4,3*PI/4,-3*PI/4]][ph-1];if(q&&t<J.S[5]-.05){const u=bk((t-J.S[ph]-.1)/.3);if(u>0){g.save();g.translate(540,1738);g.scale(u,u);el(g,0,0,104,104,'rgba(12,16,56,.88)','rgba(190,215,255,.6)',6);for(const a of q)pfeil(0,0,a,ph===4?104:108,t);g.restore();}}
+ if(t>=J.zi+.1)U.pill(TX.q,540,1705,60,bk((t-J.zi-.1)/.3),Y);if(t>=J.zi)U.conf(t-J.zi,540,1000);
+ g.drawImage(MK,40,1796);});
+</script></body></html>
