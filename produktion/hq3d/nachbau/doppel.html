@@ -20,6 +20,8 @@ go(END,`dp_${v}_${l}`,[.05,3,4.2,8.2,12.5,20.5,26.5,32.5,38.5,42.5,44.8,45.5,47.
  F((c*100).toFixed(1)+'%',X0+20,by+31,36,'#fff','left');F(((1-c)*100).toFixed(1)+'%',X0+AW-20,by+31,36,'#fff','right');
  // Zeit
  const re=Math.max(0,V.D-q),s=Math.ceil(re-.001),rot=re<=5.001;const pz=rot&&!over?1+.16*Math.max(0,1-((s-re)*3)):1;g.save();g.translate(540,1612);g.scale(pz,pz);F('0:'+String(s).padStart(2,'0'),0,0,rot?76:64,rot?'#ff5a4e':'#fff');g.restore();
+ // Kugelzaehler: macht die Verdopplung alle 4 s ablesbar (springt genau mit der Kugelzahl)
+ {const pu=dv!=null&&q-dv<.4?1+.45*(1-eo((q-dv)/.4)):1;g.drawImage(GL[0],X0-8,1612-48,96,96);g.save();g.translate(X0+84,1612);g.scale(pu,pu);F('×'+A.n,0,0,58,pu>1?'#fff3b0':'#ffce3a','left');g.restore();g.drawImage(GL[1],X0+AW-88,1612-48,96,96);F('×500',X0+AW-84,1612,58,'#b98cff','right');}
  if(over){const u=cl((t-TE)/.3);g.fillStyle=`rgba(0,0,4,${.62*u})`;g.fillRect(0,0,1080,1920);const z=eo(u)*(1+.02*Math.sin((t-TE)*7));g.save();g.globalAlpha=u;g.translate(540,960);g.scale(.7+.3*z,.7+.3*z);g.drawImage(WI,-540,-160);g.restore();}
  g.drawImage(MK,40,1796);});
 </script></body></html>

@@ -14,8 +14,8 @@ def titel(s):
     if len(s)>46:
         for z in(': ','! ','? ','. '):
             p=s.split(z)
-            if len(p)>1 and 12<=len(p[0])<=44: s=p[0]+z.strip().replace(':','');break
-    w=s.split(' ');b=None
+            if len(p)>1 and 12<=len(p[0])<=44 and not re.search(r'\b(Nr|n|N)$',p[0]): s=p[0]+z.strip().replace(':','');break
+    s=re.sub(r'(Nr\.|n\.º|n°|no\.) (?=\d)','\\1\u00a0',s);w=s.split(' ');b=None
     for i in range(1,len(w)):
         a,c=' '.join(w[:i]),' '.join(w[i:])
         if re.match(r'^[?!:»]',c) or a.endswith('«'): continue

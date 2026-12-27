@@ -1590,3 +1590,9 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
 ## 27.12. 15:20 Neue Varianten der Vorlagen (Loesungen)
 flaggen_c: Frankreich→Italien (oben rechts), Ungarn→Bulgarien (Mitte links), Niederlande→Luxemburg (Mitte links) · memo_c: Ei rot→rosa Herzen Platz 1, Katze gelb→orange Platz 5, Roboter gelb→orange Platz 3 · memo_d: Wasserball→Volleyball Platz 2, Schnecke blau→tuerkis Platz 4, Dino blau→tuerkis Platz 6 · handy_c H3 · leser_c B8 · gemaelde_3 D2 · bahn_4 Bahn 1, bahn_5 Bahn 6 · spirale_3 7, spirale_4 18 · blase_4 C2 · balken_4 A9.
 Regel (Diyar 27.12. 14:48): "5 Pruefungen" beginnt nie mit Bechern/Kugel verfolgen, neue Folgen immer mit Emoji.
+
+## 27.12. 15:41 Diyar: Flaggen-Video „kompletter Schmutz“, Loesung sofort sichtbar
+- Ursache (Original @oddskillsapp selbst nachgesehen): dort verschwinden alle Flaggen kurz, bevor die geaenderte erscheint; bei uns harter Schnitt → Wechsel springt ins Auge. Beim Vorlagen-Abgleich uebersehen. LEHRE: bei Merk-/Wechsel-Raetseln immer die Uebergangs-Bilder (0,1-s-Schritte) des Originals ansehen.
+- Neu (Diyar 15:42: „wie das Tassen-Video, aehnliche Farben, schwerer“): `nachbau/wandelflagge.html` = 30 wehende Flaggen, 2 Runden, eine Flagge wird je ~15 s langsam zu einer aehnlichen. Loesungen: a R3/4 Irland→Italien, R5/2 Oesterreich→Lettland · b R4/3 Niederlande→Luxemburg, R2/4 Senegal→Mali · c R3/3 Kolumbien→Ecuador, R5/4 Katar→Bahrain. Ersetzen flaggen_a/b/c an denselben Terminen. flaggen_a/b/c nicht mehr einplanen.
+- doppel_a (12.01.): Kugelzaehler ×1…×512 neben dem Countdown ergaenzt, Datei getauscht. Countdown lief nie falsch (Einzelbilder geprueft), Kugelzahl verdoppelt sich exakt alle 4 s; auch im Original wandert der Balken zwischen den Spruengen (28,6 s 14,8 % → 31,8 s 17,5 %).
+- Titelbild „5 Pruefungen“ nach Umbau: Standardzeit zeigt jetzt die Becher-Aufloesung → immer @Sekunde einer Merk-Szene angeben (k: @32.6).
