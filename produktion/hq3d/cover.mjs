@@ -1,0 +1,2 @@
+// node cover.mjs <liste.json [{q:{…},o:ausgabe.jpg}]>
+import fs from 'fs';import {start,open} from './srv.mjs';const [s,p]=await start();for(const a of JSON.parse(fs.readFileSync(process.argv[2]))){const [b,g]=await open(`http://localhost:${p}/cover.html?q=${encodeURIComponent(JSON.stringify(a.q))}`);await g.waitForFunction('window.ready');fs.writeFileSync(a.o,Buffer.from(await g.evaluate(()=>jpg()),'base64'));await b.close();}s.close();process.exit(0);

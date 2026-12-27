@@ -1,0 +1,212 @@
+{
+"autok": [
+"R3/1 Figur 0 rot->pink (6.2)"
+],
+"ballk": [
+"R3/1 Figur 7 gelb->orange (5.3)"
+],
+"bootk": [
+"R4/2 Figur 2 gelb->rot (6.2)"
+],
+"dinor": [
+"innen Figur 6 tuerkis->blau (5.7)",
+"aussen Figur 0 gruen->tuerkis (5.2)"
+],
+"donutr": [
+"aussen Figur 1 braun->gelb (4.8)",
+"innen Figur 2 blau->tuerkis (6.4)"
+],
+"eik": [
+"R2/1 Figur 9 braun->rot (6.4)"
+],
+"eisr": [
+"innen Figur 2 orange->gruen (4.9)",
+"aussen Figur 1 braun->gelb (5.9)"
+],
+"eulek": [
+"R3/3 Figur 5 lila->magenta (5.3)"
+],
+"falterk": [
+"R4/1 Figur 4 rot->pink (5.8)"
+],
+"hausr": [
+"innen Figur 6 pink->orange (5.5)",
+"aussen Figur 0 rot->orange (5.3)"
+],
+"herzk": [
+"R2/3 Figur 9 braun->gelb (6.3)"
+],
+"hutk": [
+"R3/1 Figur 1 orange->rot (5.4)"
+],
+"kaeferr": [
+"innen Figur 5 magenta->pink (4.9)",
+"aussen Figur 0 rot->braun (4.8)"
+],
+"katerr": [
+"aussen Figur 6 blau->lila (5.1)",
+"innen Figur 8 gelb->gruen (5.3)"
+],
+"kofferr": [
+"aussen Figur 0 rot->orange (5.6)",
+"innen Figur 6 gelb->orange (5.9)"
+],
+"kuerbisk": [
+"R2/1 Figur 7 blau->lila (5.2)"
+],
+"mallk": [
+"R2/1 Figur 9 orange->gruen (6.0)"
+],
+"mallr": [
+"innen Figur 0 gelb->rot (6.0)",
+"aussen Figur 8 gelb->orange (6.2)"
+],
+"mchampk": [
+"R4/2 Figur 8 magenta->lila (4.9)"
+],
+"mchampr": [
+"aussen Figur 5 orange->rot (5.0)",
+"innen Figur 4 orange->gelb (6.3)"
+],
+"mdessertk": [
+"R3/1 Figur 7 orange->gruen (4.8)"
+],
+"mdessertr": [
+"innen Figur 5 gruen->gelb (6.0)",
+"aussen Figur 0 rot->pink (5.9)"
+],
+"mgartenk": [
+"R1/3 Figur 5 orange->pink (5.6)"
+],
+"mgartenr": [
+"innen Figur 8 pink->magenta (4.9)",
+"aussen Figur 9 orange->rot (6.2)"
+],
+"mgeschenkk": [
+"R3/2 Figur 3 gruen->tuerkis (5.2)"
+],
+"mgeschenkr": [
+"innen Figur 1 rot->magenta (5.2)",
+"aussen Figur 7 lila->magenta (5.3)"
+],
+"mglueckk": [
+"R4/1 Figur 9 orange->gelb (6.5)"
+],
+"mglueckr": [
+"aussen Figur 2 gruen->gelb (6.4)",
+"innen Figur 0 rot->pink (5.5)"
+],
+"mgruselk": [
+"R2/3 Figur 8 pink->rot (5.4)"
+],
+"mgruselr": [
+"aussen Figur 0 rot->orange (6.1)",
+"innen Figur 7 orange->rot (5.6)"
+],
+"mkoenigk": [
+"R1/2 Figur 9 gelb->gruen (5.3)"
+],
+"mkoenigr": [
+"aussen Figur 0 rot->pink (5.8)",
+"innen Figur 1 gelb->orange (6.2)"
+],
+"mleckerk": [
+"R3/3 Figur 2 braun->gelb (4.8)"
+],
+"mleckerr": [
+"aussen Figur 0 pink->magenta (5.6)",
+"innen Figur 5 gelb->orange (6.3)"
+],
+"monsterr": [
+"innen Figur 7 tuerkis->blau (5.0)",
+"aussen Figur 2 gelb->gruen (5.7)"
+],
+"mpartyk": [
+"R2/1 Figur 8 orange->gruen (4.9)"
+],
+"mpartyr": [
+"aussen Figur 7 rot->orange (5.2)",
+"innen Figur 4 rot->orange (6.4)"
+],
+"mreisek": [
+"R4/1 Figur 0 gelb->gruen (5.0)"
+],
+"mreiser": [
+"innen Figur 7 rot->orange (6.6)",
+"aussen Figur 9 rot->orange (5.2)"
+],
+"mschatzk": [
+"R1/2 Figur 7 orange->gelb (5.0)"
+],
+"mschatzr": [
+"innen Figur 0 rot->orange (6.1)",
+"aussen Figur 3 gruen->tuerkis (6.0)"
+],
+"msommerk": [
+"R2/1 Figur 5 orange->rot (5.6)"
+],
+"msommerr": [
+"aussen Figur 7 orange->rot (5.8)",
+"innen Figur 9 blau->lila (5.8)"
+],
+"mspielk": [
+"R3/2 Figur 6 gruen->gelb (5.4)"
+],
+"mspielr": [
+"innen Figur 3 blau->tuerkis (6.5)",
+"aussen Figur 4 gelb->orange (5.6)"
+],
+"mtierk": [
+"R1/2 Figur 3 blau->tuerkis (6.0)"
+],
+"mtierr": [
+"innen Figur 6 magenta->blau (6.3)",
+"aussen Figur 2 gruen->gelb (6.1)"
+],
+"mwgk": [
+"R2/3 Figur 0 blau->tuerkis (5.7)"
+],
+"mwgr": [
+"aussen Figur 5 gelb->gruen (6.0)",
+"innen Figur 9 orange->gelb (6.5)"
+],
+"mwinterk": [
+"R3/1 Figur 8 tuerkis->blau (5.7)"
+],
+"mwinterr": [
+"aussen Figur 6 magenta->lila (5.5)",
+"innen Figur 4 rot->pink (5.5)"
+],
+"pilzr": [
+"innen Figur 2 magenta->pink (5.5)",
+"aussen Figur 4 gelb->gruen (5.6)"
+],
+"planetk": [
+"R4/2 Figur 9 orange->pink (5.2)"
+],
+"raketek": [
+"R4/1 Figur 9 braun->rot (6.1)"
+],
+"raketer": [
+"aussen Figur 7 rot->orange (5.5)",
+"innen Figur 2 gelb->orange (4.8)"
+],
+"robor": [
+"innen Figur 5 magenta->pink (6.5)",
+"aussen Figur 4 pink->orange (5.1)"
+],
+"schnecker": [
+"innen Figur 0 gelb->rot (5.7)",
+"aussen Figur 3 magenta->lila (5.0)"
+],
+"spukk": [
+"R2/2 Figur 2 pink->rot (5.3)"
+],
+"steink": [
+"R1/3 Figur 2 gruen->tuerkis (5.2)"
+],
+"trankr": [
+"innen Figur 0 rot->pink (6.4)",
+"aussen Figur 2 gelb->gruen (5.9)"
+]
+}
