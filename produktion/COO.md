@@ -1546,3 +1546,4 @@ KDP v4 / Cover v3 / Kindle v5 gebaut und geprüft, Details in knobelzeit/buch/BU
 - Bis zur ersten Auswertung neue Clips eher erwachsen bauen: Karten, Metall, Glas, Stein, echte Gegenstaende statt Figuren mit Gesicht. Fertige Figuren-Clips bleiben im Plan.
 - Direkter Vergleich: `finger_a` (bunte Figuren) gegen `finger_b` (Spielkarten auf Filz), gleicher Trick, gleiche Regeln. Erst nach Diyars OK einplanen.
 - Bewertung nur ueber mehrere Sprachen/Netze zusammen, nicht aus einem Post.
+- 27.12. 08:20 pruef4_aj 31.07. · ak 07.08. · am 13.08. · al 19.08. (Abendreihe) · runde_ta4 02.09. · runde_fe4 13.09. (Mittag). Rand-Reparatur im Kalender: seil_s14, lebt3_planet8 (nur FR), wandel3_hafen, pingu_hase, pick3w_planet. pingu_hase: Text versprach eine Markierung, die es im 6-s-Loop nicht gibt → „bevor das Video von vorn losgeht“ (5 Sprachen).
