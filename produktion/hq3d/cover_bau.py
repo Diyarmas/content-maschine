@@ -7,14 +7,14 @@ R=[('pruef4|pruef3|dez_pruef','pruef',('5 Prüfungen','5 tests','5 pruebas','5 t
 ('doppel|revier|graben|gipfel|reich|duell|turm|seil|flaeche|month|nt_|stau|fibo|xm','wer',('Wer gewinnt?','Who wins?','¿Quién gana?','Quem ganha?','Qui gagne ?')),('pick|kz_pick|kugel','pick',('Such dir einen aus','Pick one','Elige uno','Escolhe um','Choisis-en un')),
 ('finger|gedanke|versteck','trick',('Zaubertrick','Magic trick','Truco de magia','Truque de magia','Tour de magie')),('leser|handy|lebt3|blase|balken|springer|springt|jacke|pingu|zaehl|blick|schatten|dieb|haus|goldfisch|bahn|spirale|runde|tank|streu','finde',('Findest du es?','Can you find it?','¿Lo encuentras?','Consegues encontrar?','Tu trouves ?'))]
 DK=('denk',('Kommst du drauf?','Can you solve it?','¿Lo resuelves?','Consegues resolver?','Tu trouves ?'))
-ZT={'doppel':.56,'revier':.05,'memo_d':.64,'memo':.03,'flaggen':.03,'leser':.02,'handy':.02,'pruef4':.33,'zwei':.2,'lebt3':.09,'wandel':.22,'pick3w':.10,'spirale':.01,'schnitt':.30,'runde':.12,'reich':.44,'gipfel':.2}
+ZT={'wandelflagge':.03,'memoflagge':.03,'doppel':.56,'revier':.05,'memo_d':.64,'memo':.03,'flaggen':.03,'leser':.02,'handy':.02,'pruef4':.33,'zwei':.2,'lebt3':.09,'wandel':.22,'pick3w':.10,'spirale':.01,'schnitt':.30,'runde':.12,'reich':.44,'gipfel':.2}
 EM=re.compile('[\U0001F000-\U0001FAFF\u2190-\u2BFF\uFE0F\u200d\u2600-\u27BF]')
 def titel(s):
     s=re.sub('(?<=[\\w\\d%»”“])\\s*(?:'+EM.pattern+')+\\s*(?=[A-ZÀ-Ý¿¡])','. ',s);s=EM.sub('',s).strip(' –-:·');s=re.sub(r'\s+',' ',s)
     if len(s)>46:
         for z in(': ','! ','? ','. '):
             p=s.split(z)
-            if len(p)>1 and 12<=len(p[0])<=44 and not re.search(r'\b(Nr|n|N)$',p[0]): s=p[0]+z.strip().replace(':','');break
+            if len(p)>1 and 12<=len(p[0])<=44 and not re.search(r'\b(Nr|n|N|no|No)$',p[0]): s=p[0]+z.strip().replace(':','');break
     s=re.sub(r'(Nr\.|n\.º|n°|no\.) (?=\d)','\\1\u00a0',s);w=s.split(' ');b=None
     for i in range(1,len(w)):
         a,c=' '.join(w[:i]),' '.join(w[i:])
@@ -24,7 +24,7 @@ def titel(s):
     return [b[1],b[2]] if b and len(s)>13 else [s,'']
 def quelle(c,l):
     f=f'stm_{c}_{l}.mp4'
-    return O+f if os.path.exists(O+f) else f'https://raw.githubusercontent.com/Diyarmas/content-maschine/{S[f]}/{f}'
+    return O+f if os.path.exists(O+f) else f'https://raw.githubusercontent.com/Diyarmas/content-maschine/{S.get(f,0)}/{f}'
 CR={('pruef4',True):[90,575,900],('pruef4',False):[45,520,990],('finger',True):[80,560,920],('reich',True):[66,560,948],('gipfel',True):[66,560,948],('lebt3',True):[66,500,948]}
 J=[]
 for a in sys.argv[1:]:

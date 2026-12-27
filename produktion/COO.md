@@ -1596,3 +1596,16 @@ Regel (Diyar 27.12. 14:48): "5 Pruefungen" beginnt nie mit Bechern/Kugel verfolg
 - Neu (Diyar 15:42: „wie das Tassen-Video, aehnliche Farben, schwerer“): `nachbau/wandelflagge.html` = 30 wehende Flaggen, 2 Runden, eine Flagge wird je ~15 s langsam zu einer aehnlichen. Loesungen: a R3/4 Irland→Italien, R5/2 Oesterreich→Lettland · b R4/3 Niederlande→Luxemburg, R2/4 Senegal→Mali · c R3/3 Kolumbien→Ecuador, R5/4 Katar→Bahrain. Ersetzen flaggen_a/b/c an denselben Terminen. flaggen_a/b/c nicht mehr einplanen.
 - doppel_a (12.01.): Kugelzaehler ×1…×512 neben dem Countdown ergaenzt, Datei getauscht. Countdown lief nie falsch (Einzelbilder geprueft), Kugelzahl verdoppelt sich exakt alle 4 s; auch im Original wandert der Balken zwischen den Spruengen (28,6 s 14,8 % → 31,8 s 17,5 %).
 - Titelbild „5 Pruefungen“ nach Umbau: Standardzeit zeigt jetzt die Becher-Aufloesung → immer @Sekunde einer Merk-Szene angeben (k: @32.6).
+
+## 27.12. 15:54–16:35 Diyar: Flaggen-Videos
+- „Tassen-Video“ meinte „Merk dir alle!“ (memo). NEU `nachbau/memoflagge.html` (+`memoflagge_audio.py`): 4/6/9 fast gleiche Flaggen, drehen sich um, eine ist getauscht, Aufloesung klappt alt→neu mit Namen. Loesungen: a Platz 3 Irland→Italien, Platz 2 Niederlande→Luxemburg, Platz 7 Slowakei→Slowenien · b Platz 4 Indonesien→Polen, Platz 4 Guinea→Mali, Platz 6 Australien→Neuseeland · c Platz 2 Elfenbeinkueste→Irland, Platz 5 Rumaenien→Moldau, Platz 8 Katar→Bahrain.
+- wandelflagge b/c mit neuer Aufloesung (Lichtkreis, Karten Vorher/Nachher, Verwandlung in 5 Schritten + klang). Diyar 16:29: „Luxemburg/Niederlande sehr nice, mach 2 Videos draus“ → b1 (Reihe 4 Platz 3 Niederlande→Luxemburg, blau) und b2 (Reihe 3 Platz 2 Senegal→Mali, lila), je 1 Runde, ~31 s. Ersetzen wandelflagge_b am 22.05. bzw. freier Platz.
+- Alle alten flaggen_a/b/c-Posts sind ersetzt (wandelflagge_a, spirale_4, bahn_4, memoflagge_a).
+- Diyar 16:21: Rage-Bait-Seil-Arena, Tuerkei fuehrt weit und verliert im letzten Moment. Gebaut: seil t1 (Oesterreich gewinnt, Tuerkei fuehrt 38:24 und verliert in den letzten 1,5 s; echter Lauf, Seed 5353123), t2 vorbereitet (NL/TR/DE, Seed 5304691). Tuerkei/Palaestina/Israel und Tuerkei/kurdische Flagge/Kosovo NICHT gebaut: laufende Konflikte mit Toten, Hass in Kommentaren, viele Kinder im Publikum, Sperr-Risiko. Diyar gesagt.
+- Kommentar-Skript: YouTube-Namen MIT „@“ uebergeben, Facebook/Instagram mit vollem Namen wie in der Liste.
+
+## 27.12.2026, 16:40–17:00: Laenderduelle und Flaggen (Diyar)
+- Feedback: kein Oesterreich, sondern Laender mit vielen Menschen in der Zielgruppe (DE: Tuerkei, Griechenland, Kosovo, Italien, Polen, Kroatien, Albanien; FR: Algerien, Marokko, Tunesien; ES/PT: eigene Sprachlaender). Tuerkei fuehrt weit und verliert am Ende.
+- Entscheidung COO: Israel/Palaestina und die kurdische Flagge werden nicht als Duell gebaut (laufende Konflikte, junges Publikum, Risiko fuer die Kanaele).
+- wandelflagge_b in zwei Videos geteilt (b1, b2); d1–d6 gehen automatisch ueber EINZ (Laenderpaar, Platz, Farbfamilie, Hintergrund). Loesungen: d1 R3/3 Thailand→Costa Rica, d2 R2/3 Nicaragua→El Salvador, d3 Tunesien→Tuerkei (Platz 22), d4 Elfenbeinkueste→Irland (8), d5 Norwegen→Island (16), d6 Rumaenien→Moldau (12); Platz wird ab 0 gezaehlt.
+- platz.py findet freie Plaetze mit allen Abstandsregeln, zeilen.sh gibt Post-Zeilen aus.

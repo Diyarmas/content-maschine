@@ -16,6 +16,7 @@ def plan(c,l):
     elif f=='pick3w' and (d:=J(f'pick_{v}_{l}')): P=[('kamera',d['q'],.24,'a'),(f"riser{d['rv']-d['cd'][-1]+.75:.2f}",d['rv']-.02,.14,'e'),('schlag',d['rv'],.24,'a'),('magie',d['rv']+.25,.13,'a')] # Standbild nach dem Mischen | Aufdecken
     elif f=='lebt3' and (d:=J(f'al{v}_{l}')): P=[('ticktack',d['sol']-.05,.15,'e'),('kamera',d['zoom'],.26,'a'),('magie',d['zoom']+.55,.12,'a')]
     elif f=='zwei' and (d:=J(f'zwei_{v}_{l}')): P=[('woosh',r['a'],.18,'a') for r in d['r'][1:]]+[('ding',r['e'],.12,'a') for r in d['r']]
+    elif f=='wandelflagge' and v!='a' and (d:=J('wandel3'+dict(a='h2',b='h3',c='h1',b1='h3k',b2='h1k',d1='h2k',d2='h3k',d3='h1k',d4='h2k',d5='h3k',d6='h1k')[v])): P=[x for r in d['r'] for x in ((f'riser1.10',r['s']-.02,.12,'e'),('woosh',r['s'],.26,'a'),('schlag',r['s']+.5,.24,'a'),('papier',r['s']+1.35,.34,'a'),('papier',r['s']+1.77,.34,'a'),('magie',r['s']+2.1,.15,'a'),*[('klick',r['s']+2.5+.16*i,.16,'a') for i in range(5)])] # Lichtkreis, zwei Karten, Verwandlung, 5 Schritte
     elif c=='winkel' and (d:=J(f'winkel_{l}')): P=[('klick',d['p1'],.3,'a'),('klick',d['p2'],.3,'a'),('papier',d['S'][3],.2,'a'),('metall',d['auf'],.12,'a'),('magie',d['p2']+.3,.12,'a')]
     return P
 def misch(c,l,f):
