@@ -1,3 +1,4 @@
 lebt3_schnecke0 A3 · lebt3_pilz2 D4 · wandel5_ballk R3/1 Smiley gelb→orange · wandel5_hausr innen rosa Haus→orange, außen rotes Dach→orange · wandel5_eik R2/1 lila Ei mit Sternen→blau
 wandel5_spukk R2/2 rosa Geist→apricot · lebt3_kuerbis1 A1 (nur 15.09.–03.11.)
 wandel5_mschatzk R1/2 brauner Koffer→oliv | lebt3_spuk0 D3 | lebt3_kaefer5 B1
+huepf: haus B3 · schneckeg1 D3 · koffer D2 · robog0 A3 · hut D4 · falter B2 · donutg0 A2 · kaeferg0 D2 · mreise A2 · lebt3_kaktus8 B2 · lebt3_donut5 B4 · wandel5_mkoenigr aussen roter Drache→pink, innen gelber Kaktus→rosa · wandel5_mleckerk R3/3 rote Punktetasse→pink

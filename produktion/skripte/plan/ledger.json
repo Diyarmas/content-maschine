@@ -49839,5 +49839,1877 @@
 "net": "fity",
 "draft": false,
 "txt": "schnitt_o_pilz"
+},
+"1219093128429521679": {
+"b": "8100147",
+"t": "2027-09-24T17:00",
+"id": 490464004,
+"n": "seil_s20",
+"net": "fity",
+"draft": false,
+"txt": "seil_s20"
+},
+"5180386282257467568": {
+"b": "8382915",
+"t": "2027-09-24T17:00",
+"id": 490464078,
+"n": "seil_s20",
+"net": "fity",
+"draft": false,
+"txt": "seil_s20"
+},
+"-8651153317819035933": {
+"b": "8586907",
+"t": "2027-09-24T17:00",
+"id": 490464146,
+"n": "seil_s20",
+"net": "fity",
+"draft": false,
+"txt": "seil_s20"
+},
+"-5282203867697429634": {
+"b": "8441257",
+"t": "2027-09-24T17:00",
+"id": 490464204,
+"n": "seil_s20",
+"net": "fity",
+"draft": false,
+"txt": "seil_s20"
+},
+"2457493240849907849": {
+"b": "7925556",
+"t": "2027-09-25T17:00",
+"id": 490464306,
+"n": "ringe_f6",
+"net": "fity",
+"draft": false,
+"txt": "ringe_f6"
+},
+"-7736163405988937401": {
+"b": "8100147",
+"t": "2027-09-25T17:00",
+"id": 490464404,
+"n": "ringe_f6",
+"net": "fity",
+"draft": false,
+"txt": "ringe_f6"
+},
+"-3558829988543444547": {
+"b": "8382915",
+"t": "2027-09-25T17:00",
+"id": 490464536,
+"n": "ringe_f6",
+"net": "fity",
+"draft": false,
+"txt": "ringe_f6"
+},
+"9038834675404916887": {
+"b": "8586907",
+"t": "2027-09-25T17:00",
+"id": 490464633,
+"n": "ringe_f6",
+"net": "fity",
+"draft": false,
+"txt": "ringe_f6"
+},
+"5547153454063043563": {
+"b": "8441257",
+"t": "2027-09-25T17:00",
+"id": 490464732,
+"n": "ringe_f6",
+"net": "fity",
+"draft": false,
+"txt": "ringe_f6"
+},
+"5329118816653823937": {
+"b": "7925556",
+"t": "2027-07-18T07:00",
+"id": 490466245,
+"n": "huepf_auto",
+"net": "fity",
+"draft": false,
+"txt": "huepf_auto"
+},
+"5813675132013332597": {
+"b": "8100147",
+"t": "2027-07-18T02:00",
+"id": 490466335,
+"n": "huepf_auto",
+"net": "fity",
+"draft": false,
+"txt": "huepf_auto"
+},
+"1923305097309079827": {
+"b": "8382915",
+"t": "2027-07-18T03:00",
+"id": 490466428,
+"n": "huepf_auto",
+"net": "fity",
+"draft": false,
+"txt": "huepf_auto"
+},
+"-8357895149250985838": {
+"b": "8586907",
+"t": "2027-07-18T07:30",
+"id": 490466499,
+"n": "huepf_auto",
+"net": "fity",
+"draft": false,
+"txt": "huepf_auto"
+},
+"7683652941793083552": {
+"b": "8441257",
+"t": "2027-07-18T08:00",
+"id": 490466595,
+"n": "huepf_auto",
+"net": "fity",
+"draft": false,
+"txt": "huepf_auto"
+},
+"-4588815600436556263": {
+"b": "7925556",
+"t": "2027-09-26T17:00",
+"id": 490468391,
+"n": "kugel_pirat",
+"net": "fity",
+"draft": false,
+"txt": "kugel_pirat"
+},
+"-4984999979478200769": {
+"b": "8100147",
+"t": "2027-09-26T17:00",
+"id": 490468443,
+"n": "kugel_pirat",
+"net": "fity",
+"draft": false,
+"txt": "kugel_pirat"
+},
+"-8862401271753785288": {
+"b": "8382915",
+"t": "2027-09-26T17:00",
+"id": 490468482,
+"n": "kugel_pirat",
+"net": "fity",
+"draft": false,
+"txt": "kugel_pirat"
+},
+"8891020335620506301": {
+"b": "8586907",
+"t": "2027-09-26T17:00",
+"id": 490468533,
+"n": "kugel_pirat",
+"net": "fity",
+"draft": false,
+"txt": "kugel_pirat"
+},
+"7360130989209111993": {
+"b": "8441257",
+"t": "2027-09-26T17:00",
+"id": 490468593,
+"n": "kugel_pirat",
+"net": "fity",
+"draft": false,
+"txt": "kugel_pirat"
+},
+"-6156978398060527212": {
+"b": "8100147",
+"t": "2027-09-27T17:00",
+"id": 490468664,
+"n": "schnitt_o_wikinger",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_wikinger"
+},
+"-2788718804296317655": {
+"b": "7925556",
+"t": "2027-07-23T20:00",
+"id": 490469691,
+"n": "huepf_monsterg3",
+"net": "fity",
+"draft": false,
+"txt": "huepf_monsterg3"
+},
+"-3361056275292730166": {
+"b": "8100147",
+"t": "2027-07-23T13:00",
+"id": 490469739,
+"n": "huepf_monsterg3",
+"net": "fity",
+"draft": false,
+"txt": "huepf_monsterg3"
+},
+"4031568155507642201": {
+"b": "8382915",
+"t": "2027-07-23T20:00",
+"id": 490469832,
+"n": "huepf_monsterg3",
+"net": "fity",
+"draft": false,
+"txt": "huepf_monsterg3"
+},
+"-3344717978028130092": {
+"b": "8586907",
+"t": "2027-07-23T20:00",
+"id": 490469896,
+"n": "huepf_monsterg3",
+"net": "fity",
+"draft": false,
+"txt": "huepf_monsterg3"
+},
+"-3246047510320493875": {
+"b": "8441257",
+"t": "2027-07-23T20:00",
+"id": 490469948,
+"n": "huepf_monsterg3",
+"net": "fity",
+"draft": false,
+"txt": "huepf_monsterg3"
+},
+"-5569934064496390426": {
+"b": "7925556",
+"t": "2027-09-28T17:00",
+"id": 490471570,
+"n": "murmel_o_clown",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_clown"
+},
+"-808092097300904316": {
+"b": "8100147",
+"t": "2027-09-28T17:00",
+"id": 490471627,
+"n": "murmel_o_clown",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_clown"
+},
+"7080184691721390411": {
+"b": "8382915",
+"t": "2027-09-28T17:00",
+"id": 490471714,
+"n": "murmel_o_clown",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_clown"
+},
+"1477013292616273560": {
+"b": "8586907",
+"t": "2027-09-28T17:00",
+"id": 490471779,
+"n": "murmel_o_clown",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_clown"
+},
+"-1386817720029721140": {
+"b": "8441257",
+"t": "2027-09-28T17:00",
+"id": 490471849,
+"n": "murmel_o_clown",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_clown"
+},
+"-4282618820644942075": {
+"b": "7925556",
+"t": "2027-09-29T17:00",
+"id": 490471938,
+"n": "sort_eule",
+"net": "fity",
+"draft": false,
+"txt": "sort_eule"
+},
+"7296198535620546509": {
+"b": "8100147",
+"t": "2027-09-29T17:00",
+"id": 490471998,
+"n": "sort_eule",
+"net": "fity",
+"draft": false,
+"txt": "sort_eule"
+},
+"4213307413349155317": {
+"b": "8382915",
+"t": "2027-09-29T17:00",
+"id": 490472097,
+"n": "sort_eule",
+"net": "fity",
+"draft": false,
+"txt": "sort_eule"
+},
+"5517718688948307026": {
+"b": "8586907",
+"t": "2027-09-29T17:00",
+"id": 490472144,
+"n": "sort_eule",
+"net": "fity",
+"draft": false,
+"txt": "sort_eule"
+},
+"-1308988282897347682": {
+"b": "8441257",
+"t": "2027-09-29T17:00",
+"id": 490472210,
+"n": "sort_eule",
+"net": "fity",
+"draft": false,
+"txt": "sort_eule"
+},
+"-8991519887630252746": {
+"b": "7925556",
+"t": "2027-07-28T07:00",
+"id": 490474999,
+"n": "huepf_herz",
+"net": "fity",
+"draft": false,
+"txt": "huepf_herz"
+},
+"-4364492352121452676": {
+"b": "8100147",
+"t": "2027-07-28T02:00",
+"id": 490475059,
+"n": "huepf_herz",
+"net": "fity",
+"draft": false,
+"txt": "huepf_herz"
+},
+"6473916512102731128": {
+"b": "8382915",
+"t": "2027-07-28T03:00",
+"id": 490475118,
+"n": "huepf_herz",
+"net": "fity",
+"draft": false,
+"txt": "huepf_herz"
+},
+"-1896013024092995436": {
+"b": "8586907",
+"t": "2027-07-28T07:30",
+"id": 490475162,
+"n": "huepf_herz",
+"net": "fity",
+"draft": false,
+"txt": "huepf_herz"
+},
+"7335563402978019787": {
+"b": "8441257",
+"t": "2027-07-28T08:00",
+"id": 490475218,
+"n": "huepf_herz",
+"net": "fity",
+"draft": false,
+"txt": "huepf_herz"
+},
+"6518372054989490048": {
+"b": "7925556",
+"t": "2027-09-30T17:00",
+"id": 490475274,
+"n": "schulte_a6",
+"net": "fity",
+"draft": false,
+"txt": "schulte_a6"
+},
+"1844209381473141900": {
+"b": "8100147",
+"t": "2027-09-30T17:00",
+"id": 490475318,
+"n": "schulte_a6",
+"net": "fity",
+"draft": false,
+"txt": "schulte_a6"
+},
+"-555898669605696761": {
+"b": "8382915",
+"t": "2027-09-30T17:00",
+"id": 490475366,
+"n": "schulte_a6",
+"net": "fity",
+"draft": false,
+"txt": "schulte_a6"
+},
+"748966603997924292": {
+"b": "8586907",
+"t": "2027-09-30T17:00",
+"id": 490475423,
+"n": "schulte_a6",
+"net": "fity",
+"draft": false,
+"txt": "schulte_a6"
+},
+"2220197968936390272": {
+"b": "8441257",
+"t": "2027-09-30T17:00",
+"id": 490475487,
+"n": "schulte_a6",
+"net": "fity",
+"draft": false,
+"txt": "schulte_a6"
+},
+"-3332909793718743216": {
+"b": "7925556",
+"t": "2027-08-03T20:00",
+"id": 490479504,
+"n": "huepf_euleg6",
+"net": "fity",
+"draft": false,
+"txt": "huepf_euleg6"
+},
+"-430354911738704405": {
+"b": "8100147",
+"t": "2027-08-03T13:00",
+"id": 490479544,
+"n": "huepf_euleg6",
+"net": "fity",
+"draft": false,
+"txt": "huepf_euleg6"
+},
+"2496708552489387644": {
+"b": "8382915",
+"t": "2027-08-03T20:00",
+"id": 490479600,
+"n": "huepf_euleg6",
+"net": "fity",
+"draft": false,
+"txt": "huepf_euleg6"
+},
+"-5889761034437310287": {
+"b": "8586907",
+"t": "2027-08-03T20:00",
+"id": 490479667,
+"n": "huepf_euleg6",
+"net": "fity",
+"draft": false,
+"txt": "huepf_euleg6"
+},
+"-3355866904931384521": {
+"b": "8441257",
+"t": "2027-08-03T20:00",
+"id": 490479735,
+"n": "huepf_euleg6",
+"net": "fity",
+"draft": false,
+"txt": "huepf_euleg6"
+},
+"-4862375038488523252": {
+"b": "7925556",
+"t": "2027-10-01T17:00",
+"id": 490479786,
+"n": "schnitt_o_cowboy",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_cowboy"
+},
+"6671715274348446797": {
+"b": "8100147",
+"t": "2027-10-01T17:00",
+"id": 490479860,
+"n": "schnitt_o_cowboy",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_cowboy"
+},
+"6692055834614318970": {
+"b": "8382915",
+"t": "2027-10-01T17:00",
+"id": 490479920,
+"n": "schnitt_o_cowboy",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_cowboy"
+},
+"-8114256350100700323": {
+"b": "8586907",
+"t": "2027-10-01T17:00",
+"id": 490479989,
+"n": "schnitt_o_cowboy",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_cowboy"
+},
+"5192742346180152581": {
+"b": "8441257",
+"t": "2027-10-01T17:00",
+"id": 490480056,
+"n": "schnitt_o_cowboy",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_cowboy"
+},
+"-6909783496683664130": {
+"b": "7925556",
+"t": "2027-10-02T17:00",
+"id": 490480103,
+"n": "flaeche_mangokiwi",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_mangokiwi"
+},
+"-784095587940024290": {
+"b": "8100147",
+"t": "2027-10-02T17:00",
+"id": 490480171,
+"n": "flaeche_mangokiwi",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_mangokiwi"
+},
+"806031497752626486": {
+"b": "8382915",
+"t": "2027-10-02T17:00",
+"id": 490480229,
+"n": "flaeche_mangokiwi",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_mangokiwi"
+},
+"1540897432255021687": {
+"b": "8586907",
+"t": "2027-10-02T17:00",
+"id": 490480283,
+"n": "flaeche_mangokiwi",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_mangokiwi"
+},
+"-174263327966345715": {
+"b": "8441257",
+"t": "2027-10-02T17:00",
+"id": 490480331,
+"n": "flaeche_mangokiwi",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_mangokiwi"
+},
+"9038604736369214066": {
+"b": "7925556",
+"t": "2027-10-03T17:00",
+"id": 490487178,
+"n": "duell_k500x10h10",
+"net": "fity",
+"draft": false,
+"txt": "duell_k500x10h10"
+},
+"-6882795762852607305": {
+"b": "8100147",
+"t": "2027-10-03T17:00",
+"id": 490487249,
+"n": "duell_k500x10h10",
+"net": "fity",
+"draft": false,
+"txt": "duell_k500x10h10"
+},
+"5541277925719622760": {
+"b": "8382915",
+"t": "2027-10-03T17:00",
+"id": 490487320,
+"n": "duell_k500x10h10",
+"net": "fity",
+"draft": false,
+"txt": "duell_k500x10h10"
+},
+"-3371900887889197754": {
+"b": "8586907",
+"t": "2027-10-03T17:00",
+"id": 490487408,
+"n": "duell_k500x10h10",
+"net": "fity",
+"draft": false,
+"txt": "duell_k500x10h10"
+},
+"2400757965512721139": {
+"b": "8441257",
+"t": "2027-10-03T17:00",
+"id": 490487528,
+"n": "duell_k500x10h10",
+"net": "fity",
+"draft": false,
+"txt": "duell_k500x10h10"
+},
+"-5613038847865697545": {
+"b": "7925556",
+"t": "2027-08-08T07:00",
+"id": 490489094,
+"n": "huepf_haus",
+"net": "fity",
+"draft": false,
+"txt": "huepf_haus"
+},
+"-5122315566187460259": {
+"b": "8100147",
+"t": "2027-08-08T02:00",
+"id": 490489138,
+"n": "huepf_haus",
+"net": "fity",
+"draft": false,
+"txt": "huepf_haus"
+},
+"1953998955286316541": {
+"b": "8382915",
+"t": "2027-08-08T03:00",
+"id": 490489190,
+"n": "huepf_haus",
+"net": "fity",
+"draft": false,
+"txt": "huepf_haus"
+},
+"-7684172525029603275": {
+"b": "8586907",
+"t": "2027-08-08T07:30",
+"id": 490489256,
+"n": "huepf_haus",
+"net": "fity",
+"draft": false,
+"txt": "huepf_haus"
+},
+"-6526324940407027381": {
+"b": "8441257",
+"t": "2027-08-08T08:00",
+"id": 490489302,
+"n": "huepf_haus",
+"net": "fity",
+"draft": false,
+"txt": "huepf_haus"
+},
+"-5114229366660116770": {
+"b": "7925556",
+"t": "2027-08-13T07:00",
+"id": 490489355,
+"n": "huepf_schneckeg1",
+"net": "fity",
+"draft": false,
+"txt": "huepf_schneckeg1"
+},
+"-3025607836659397400": {
+"b": "8100147",
+"t": "2027-08-13T02:00",
+"id": 490489401,
+"n": "huepf_schneckeg1",
+"net": "fity",
+"draft": false,
+"txt": "huepf_schneckeg1"
+},
+"5648853133050071160": {
+"b": "8382915",
+"t": "2027-08-13T03:00",
+"id": 490489446,
+"n": "huepf_schneckeg1",
+"net": "fity",
+"draft": false,
+"txt": "huepf_schneckeg1"
+},
+"965926252013833611": {
+"b": "8586907",
+"t": "2027-08-13T07:30",
+"id": 490489475,
+"n": "huepf_schneckeg1",
+"net": "fity",
+"draft": false,
+"txt": "huepf_schneckeg1"
+},
+"-7640591339462114013": {
+"b": "8441257",
+"t": "2027-08-13T08:00",
+"id": 490489520,
+"n": "huepf_schneckeg1",
+"net": "fity",
+"draft": false,
+"txt": "huepf_schneckeg1"
+},
+"8341446720770424929": {
+"b": "7925556",
+"t": "2027-08-19T07:00",
+"id": 490492817,
+"n": "huepf_koffer",
+"net": "fity",
+"draft": false,
+"txt": "huepf_koffer"
+},
+"-8782892776797213": {
+"b": "8100147",
+"t": "2027-08-19T02:00",
+"id": 490492854,
+"n": "huepf_koffer",
+"net": "fity",
+"draft": false,
+"txt": "huepf_koffer"
+},
+"-5694132236519714991": {
+"b": "8382915",
+"t": "2027-08-19T03:00",
+"id": 490492900,
+"n": "huepf_koffer",
+"net": "fity",
+"draft": false,
+"txt": "huepf_koffer"
+},
+"-1001660946328630770": {
+"b": "8586907",
+"t": "2027-08-19T07:30",
+"id": 490492945,
+"n": "huepf_koffer",
+"net": "fity",
+"draft": false,
+"txt": "huepf_koffer"
+},
+"2040131633387225799": {
+"b": "8441257",
+"t": "2027-08-19T08:00",
+"id": 490492991,
+"n": "huepf_koffer",
+"net": "fity",
+"draft": false,
+"txt": "huepf_koffer"
+},
+"-7650530566435356123": {
+"b": "7925556",
+"t": "2027-10-05T17:00",
+"id": 490491154,
+"n": "schnitt_o_yeti",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_yeti"
+},
+"9026249547351081759": {
+"b": "8100147",
+"t": "2027-10-05T17:00",
+"id": 490491198,
+"n": "schnitt_o_yeti",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_yeti"
+},
+"1042884644640738680": {
+"b": "8382915",
+"t": "2027-10-05T17:00",
+"id": 490491288,
+"n": "schnitt_o_yeti",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_yeti"
+},
+"-1996161243193390173": {
+"b": "8586907",
+"t": "2027-10-05T17:00",
+"id": 490491358,
+"n": "schnitt_o_yeti",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_yeti"
+},
+"-2082139685256608473": {
+"b": "8441257",
+"t": "2027-10-05T17:00",
+"id": 490491411,
+"n": "schnitt_o_yeti",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_yeti"
+},
+"5105196877596148666": {
+"b": "7925556",
+"t": "2027-10-06T17:00",
+"id": 490493057,
+"n": "ringe_f7",
+"net": "fity",
+"draft": false,
+"txt": "ringe_f7"
+},
+"8771702442493429323": {
+"b": "8100147",
+"t": "2027-10-06T17:00",
+"id": 490493115,
+"n": "ringe_f7",
+"net": "fity",
+"draft": false,
+"txt": "ringe_f7"
+},
+"-4109360535456692784": {
+"b": "8382915",
+"t": "2027-10-06T17:00",
+"id": 490493163,
+"n": "ringe_f7",
+"net": "fity",
+"draft": false,
+"txt": "ringe_f7"
+},
+"-5616017804872167671": {
+"b": "8586907",
+"t": "2027-10-06T17:00",
+"id": 490493210,
+"n": "ringe_f7",
+"net": "fity",
+"draft": false,
+"txt": "ringe_f7"
+},
+"2042477924624648838": {
+"b": "8441257",
+"t": "2027-10-06T17:00",
+"id": 490493275,
+"n": "ringe_f7",
+"net": "fity",
+"draft": false,
+"txt": "ringe_f7"
+},
+"-8797464720429791371": {
+"b": "8100147",
+"t": "2027-10-04T17:00",
+"id": 490490958,
+"n": "seil_s19",
+"net": "fity",
+"draft": false,
+"txt": "seil_s19"
+},
+"-5102623021992754375": {
+"b": "8382915",
+"t": "2027-10-04T17:00",
+"id": 490491014,
+"n": "seil_s19",
+"net": "fity",
+"draft": false,
+"txt": "seil_s19"
+},
+"2483466991921022126": {
+"b": "8586907",
+"t": "2027-10-04T17:00",
+"id": 490491054,
+"n": "seil_s19",
+"net": "fity",
+"draft": false,
+"txt": "seil_s19"
+},
+"-4076996422080053091": {
+"b": "8441257",
+"t": "2027-10-04T17:00",
+"id": 490491107,
+"n": "seil_s19",
+"net": "fity",
+"draft": false,
+"txt": "seil_s19"
+},
+"-5452143718407649722": {
+"b": "8100147",
+"t": "2027-10-07T17:00",
+"id": 490493330,
+"n": "turm_m8n8f12",
+"net": "fity",
+"draft": false,
+"txt": "turm_m8n8f12"
+},
+"-6782121820287185399": {
+"b": "7925556",
+"t": "2027-08-24T07:00",
+"id": 490519713,
+"n": "huepf_robog0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_robog0"
+},
+"1883583316266862402": {
+"b": "8100147",
+"t": "2027-08-24T02:00",
+"id": 490519778,
+"n": "huepf_robog0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_robog0"
+},
+"-2998054748706813088": {
+"b": "8382915",
+"t": "2027-08-24T03:00",
+"id": 490519859,
+"n": "huepf_robog0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_robog0"
+},
+"-6175010326070672038": {
+"b": "8586907",
+"t": "2027-08-24T07:30",
+"id": 490519926,
+"n": "huepf_robog0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_robog0"
+},
+"-2334477793548812097": {
+"b": "8441257",
+"t": "2027-08-24T08:00",
+"id": 490520004,
+"n": "huepf_robog0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_robog0"
+},
+"-7925641965942518882": {
+"b": "7925556",
+"t": "2027-10-08T17:00",
+"id": 490495157,
+"n": "tank_wg",
+"net": "fity",
+"draft": false,
+"txt": "tank_wg"
+},
+"3486464318756700701": {
+"b": "8100147",
+"t": "2027-10-08T17:00",
+"id": 490495205,
+"n": "tank_wg",
+"net": "fity",
+"draft": false,
+"txt": "tank_wg"
+},
+"-8412518458967899028": {
+"b": "8382915",
+"t": "2027-10-08T17:00",
+"id": 490495242,
+"n": "tank_wg",
+"net": "fity",
+"draft": false,
+"txt": "tank_wg"
+},
+"3676621763636448960": {
+"b": "8586907",
+"t": "2027-10-08T17:00",
+"id": 490495279,
+"n": "tank_wg",
+"net": "fity",
+"draft": false,
+"txt": "tank_wg"
+},
+"-8129039607461625744": {
+"b": "8441257",
+"t": "2027-10-08T17:00",
+"id": 490495311,
+"n": "tank_wg",
+"net": "fity",
+"draft": false,
+"txt": "tank_wg"
+},
+"-2551266841790365161": {
+"b": "7925556",
+"t": "2027-10-09T17:00",
+"id": 490495362,
+"n": "pick_pilz",
+"net": "fity",
+"draft": false,
+"txt": "pick_pilz"
+},
+"3784203474659133573": {
+"b": "8100147",
+"t": "2027-10-09T17:00",
+"id": 490495396,
+"n": "pick_pilz",
+"net": "fity",
+"draft": false,
+"txt": "pick_pilz"
+},
+"1683783586449672275": {
+"b": "8382915",
+"t": "2027-10-09T17:00",
+"id": 490495463,
+"n": "pick_pilz",
+"net": "fity",
+"draft": false,
+"txt": "pick_pilz"
+},
+"-1097319347450983663": {
+"b": "8586907",
+"t": "2027-10-09T17:00",
+"id": 490495512,
+"n": "pick_pilz",
+"net": "fity",
+"draft": false,
+"txt": "pick_pilz"
+},
+"-3052661703481472662": {
+"b": "8441257",
+"t": "2027-10-09T17:00",
+"id": 490499692,
+"n": "pick_pilz",
+"net": "fity",
+"draft": false,
+"txt": "pick_pilz"
+},
+"7820591791029374538": {
+"b": "7925556",
+"t": "2027-08-29T20:00",
+"id": 490524880,
+"n": "huepf_hut",
+"net": "fity",
+"draft": false,
+"txt": "huepf_hut"
+},
+"8951877187748514676": {
+"b": "8100147",
+"t": "2027-08-29T13:00",
+"id": 490524926,
+"n": "huepf_hut",
+"net": "fity",
+"draft": false,
+"txt": "huepf_hut"
+},
+"1334027604936509463": {
+"b": "8382915",
+"t": "2027-08-29T20:00",
+"id": 490524965,
+"n": "huepf_hut",
+"net": "fity",
+"draft": false,
+"txt": "huepf_hut"
+},
+"-5519548844105642277": {
+"b": "8586907",
+"t": "2027-08-29T20:00",
+"id": 490525000,
+"n": "huepf_hut",
+"net": "fity",
+"draft": false,
+"txt": "huepf_hut"
+},
+"5426780441829002781": {
+"b": "8441257",
+"t": "2027-08-29T20:00",
+"id": 490525041,
+"n": "huepf_hut",
+"net": "fity",
+"draft": false,
+"txt": "huepf_hut"
+},
+"-6297768837178244374": {
+"b": "7925556",
+"t": "2027-09-03T20:00",
+"id": 490525708,
+"n": "huepf_pilzg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_pilzg0"
+},
+"-7103557895012661163": {
+"b": "8100147",
+"t": "2027-09-03T13:00",
+"id": 490525744,
+"n": "huepf_pilzg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_pilzg0"
+},
+"3099584868393765843": {
+"b": "8382915",
+"t": "2027-09-03T20:00",
+"id": 490525787,
+"n": "huepf_pilzg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_pilzg0"
+},
+"-9137885163258100600": {
+"b": "8586907",
+"t": "2027-09-03T20:00",
+"id": 490525837,
+"n": "huepf_pilzg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_pilzg0"
+},
+"2136832932808444757": {
+"b": "8441257",
+"t": "2027-09-03T20:00",
+"id": 490525902,
+"n": "huepf_pilzg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_pilzg0"
+},
+"974333541270897789": {
+"b": "7925556",
+"t": "2027-09-08T07:00",
+"id": 490535547,
+"n": "huepf_falter",
+"net": "fity",
+"draft": false,
+"txt": "huepf_falter"
+},
+"6413603436945490551": {
+"b": "8100147",
+"t": "2027-09-08T02:00",
+"id": 490535595,
+"n": "huepf_falter",
+"net": "fity",
+"draft": false,
+"txt": "huepf_falter"
+},
+"3165791937749010792": {
+"b": "8382915",
+"t": "2027-09-08T03:00",
+"id": 490535625,
+"n": "huepf_falter",
+"net": "fity",
+"draft": false,
+"txt": "huepf_falter"
+},
+"-7508431196066266625": {
+"b": "8586907",
+"t": "2027-09-08T07:30",
+"id": 490535670,
+"n": "huepf_falter",
+"net": "fity",
+"draft": false,
+"txt": "huepf_falter"
+},
+"4780361990300583943": {
+"b": "8441257",
+"t": "2027-09-08T08:00",
+"id": 490535717,
+"n": "huepf_falter",
+"net": "fity",
+"draft": false,
+"txt": "huepf_falter"
+},
+"-8885244625588826465": {
+"b": "7925556",
+"t": "2027-09-13T20:00",
+"id": 490535767,
+"n": "huepf_kaktusg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_kaktusg0"
+},
+"8854163983798454487": {
+"b": "8100147",
+"t": "2027-09-13T13:00",
+"id": 490535844,
+"n": "huepf_kaktusg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_kaktusg0"
+},
+"9204685604458611743": {
+"b": "8382915",
+"t": "2027-09-13T20:00",
+"id": 490535904,
+"n": "huepf_kaktusg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_kaktusg0"
+},
+"-8444854994052628095": {
+"b": "8586907",
+"t": "2027-09-13T20:00",
+"id": 490535973,
+"n": "huepf_kaktusg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_kaktusg0"
+},
+"-7327068989052663925": {
+"b": "8441257",
+"t": "2027-09-13T20:00",
+"id": 490536016,
+"n": "huepf_kaktusg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_kaktusg0"
+},
+"-8462815522649718171": {
+"b": "7925556",
+"t": "2027-09-18T07:00",
+"id": 490538503,
+"n": "huepf_rakete",
+"net": "fity",
+"draft": false,
+"txt": "huepf_rakete"
+},
+"7187599390717856550": {
+"b": "8100147",
+"t": "2027-09-18T02:00",
+"id": 490538562,
+"n": "huepf_rakete",
+"net": "fity",
+"draft": false,
+"txt": "huepf_rakete"
+},
+"1543419246981760250": {
+"b": "8382915",
+"t": "2027-09-18T03:00",
+"id": 490538623,
+"n": "huepf_rakete",
+"net": "fity",
+"draft": false,
+"txt": "huepf_rakete"
+},
+"7556629169605595126": {
+"b": "8586907",
+"t": "2027-09-18T07:30",
+"id": 490538690,
+"n": "huepf_rakete",
+"net": "fity",
+"draft": false,
+"txt": "huepf_rakete"
+},
+"1779710919974014183": {
+"b": "8441257",
+"t": "2027-09-18T08:00",
+"id": 490538732,
+"n": "huepf_rakete",
+"net": "fity",
+"draft": false,
+"txt": "huepf_rakete"
+},
+"2841100306736432978": {
+"b": "7925556",
+"t": "2027-09-23T07:00",
+"id": 490538779,
+"n": "huepf_donutg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_donutg0"
+},
+"-680050260738224732": {
+"b": "8100147",
+"t": "2027-09-23T02:00",
+"id": 490538837,
+"n": "huepf_donutg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_donutg0"
+},
+"7260330670680132516": {
+"b": "8382915",
+"t": "2027-09-23T03:00",
+"id": 490538881,
+"n": "huepf_donutg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_donutg0"
+},
+"-1963979715063361881": {
+"b": "8586907",
+"t": "2027-09-23T07:30",
+"id": 490538922,
+"n": "huepf_donutg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_donutg0"
+},
+"8709048912089271257": {
+"b": "8441257",
+"t": "2027-09-23T08:00",
+"id": 490538964,
+"n": "huepf_donutg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_donutg0"
+},
+"-4128644978503497842": {
+"b": "7925556",
+"t": "2027-09-08T20:00",
+"id": 490540382,
+"n": "wandel5_mkoenigr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mkoenigr"
+},
+"-4290391703128292220": {
+"b": "8100147",
+"t": "2027-09-08T13:00",
+"id": 490540430,
+"n": "wandel5_mkoenigr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mkoenigr"
+},
+"-8875894938524563054": {
+"b": "8382915",
+"t": "2027-09-08T20:00",
+"id": 490540494,
+"n": "wandel5_mkoenigr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mkoenigr"
+},
+"7611128523028514329": {
+"b": "8586907",
+"t": "2027-09-08T20:00",
+"id": 490540566,
+"n": "wandel5_mkoenigr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mkoenigr"
+},
+"-3689767008835515987": {
+"b": "8441257",
+"t": "2027-09-08T20:00",
+"id": 490540629,
+"n": "wandel5_mkoenigr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mkoenigr"
+},
+"1894909004459821209": {
+"b": "7925556",
+"t": "2027-08-27T07:00",
+"id": 490540725,
+"n": "lebt3_kaktus8",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaktus8"
+},
+"-495827000418156498": {
+"b": "8100147",
+"t": "2027-08-27T02:00",
+"id": 490540799,
+"n": "lebt3_kaktus8",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaktus8"
+},
+"-262195676632497011": {
+"b": "8382915",
+"t": "2027-08-27T03:00",
+"id": 490540882,
+"n": "lebt3_kaktus8",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaktus8"
+},
+"8302349452740349883": {
+"b": "8586907",
+"t": "2027-08-27T07:30",
+"id": 490540973,
+"n": "lebt3_kaktus8",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaktus8"
+},
+"-3473545778332153010": {
+"b": "8441257",
+"t": "2027-08-27T08:00",
+"id": 490541019,
+"n": "lebt3_kaktus8",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaktus8"
+},
+"4668979928796057454": {
+"b": "7925556",
+"t": "2027-09-28T07:00",
+"id": 490542479,
+"n": "huepf_mspiel",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mspiel"
+},
+"2001609386763895840": {
+"b": "8100147",
+"t": "2027-09-28T02:00",
+"id": 490542522,
+"n": "huepf_mspiel",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mspiel"
+},
+"8501073730537016255": {
+"b": "8382915",
+"t": "2027-09-28T03:00",
+"id": 490542564,
+"n": "huepf_mspiel",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mspiel"
+},
+"-5995565374422233515": {
+"b": "8586907",
+"t": "2027-09-28T07:30",
+"id": 490542616,
+"n": "huepf_mspiel",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mspiel"
+},
+"-5313748076763984047": {
+"b": "8441257",
+"t": "2027-09-28T08:00",
+"id": 490542667,
+"n": "huepf_mspiel",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mspiel"
+},
+"-994878599359019392": {
+"b": "7925556",
+"t": "2027-10-11T17:00",
+"id": 490546005,
+"n": "turm_m6n9f16",
+"net": "fity",
+"draft": false,
+"txt": "turm_m6n9f16"
+},
+"3236047482326370610": {
+"b": "8100147",
+"t": "2027-10-11T17:00",
+"id": 490546091,
+"n": "turm_m6n9f16",
+"net": "fity",
+"draft": false,
+"txt": "turm_m6n9f16"
+},
+"-490597264914100751": {
+"b": "8382915",
+"t": "2027-10-11T17:00",
+"id": 490546149,
+"n": "turm_m6n9f16",
+"net": "fity",
+"draft": false,
+"txt": "turm_m6n9f16"
+},
+"4404039175707708650": {
+"b": "8586907",
+"t": "2027-10-11T17:00",
+"id": 490546209,
+"n": "turm_m6n9f16",
+"net": "fity",
+"draft": false,
+"txt": "turm_m6n9f16"
+},
+"-1778925320189885064": {
+"b": "8441257",
+"t": "2027-10-11T17:00",
+"id": 490546281,
+"n": "turm_m6n9f16",
+"net": "fity",
+"draft": false,
+"txt": "turm_m6n9f16"
+},
+"5852197327637203407": {
+"b": "7925556",
+"t": "2027-10-10T17:00",
+"id": 490542709,
+"n": "murmel_o_donut",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_donut"
+},
+"1921940239038955790": {
+"b": "8100147",
+"t": "2027-10-10T17:00",
+"id": 490542740,
+"n": "murmel_o_donut",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_donut"
+},
+"-2894761539753456962": {
+"b": "8382915",
+"t": "2027-10-10T17:00",
+"id": 490542794,
+"n": "murmel_o_donut",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_donut"
+},
+"8651657664371904048": {
+"b": "8586907",
+"t": "2027-10-10T17:00",
+"id": 490542857,
+"n": "murmel_o_donut",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_donut"
+},
+"-4149072729261912895": {
+"b": "8441257",
+"t": "2027-10-10T17:00",
+"id": 490547438,
+"n": "murmel_o_donut",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_donut"
+},
+"-7369164856225741926": {
+"b": "7925556",
+"t": "2027-10-03T12:00",
+"id": 490547080,
+"n": "huepf_kaeferg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_kaeferg0"
+},
+"2507484324044687717": {
+"b": "8100147",
+"t": "2027-10-03T07:00",
+"id": 490547190,
+"n": "huepf_kaeferg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_kaeferg0"
+},
+"1249430217086553928": {
+"b": "8382915",
+"t": "2027-10-03T12:00",
+"id": 490547251,
+"n": "huepf_kaeferg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_kaeferg0"
+},
+"-315746784622983751": {
+"b": "8586907",
+"t": "2027-10-03T12:00",
+"id": 490547314,
+"n": "huepf_kaeferg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_kaeferg0"
+},
+"-518941750527967139": {
+"b": "8441257",
+"t": "2027-10-03T13:00",
+"id": 490547386,
+"n": "huepf_kaeferg0",
+"net": "fity",
+"draft": false,
+"txt": "huepf_kaeferg0"
+},
+"-6766669359771005067": {
+"b": "8100147",
+"t": "2027-10-13T17:00",
+"id": 490548625,
+"n": "seil_s18",
+"net": "fity",
+"draft": false,
+"txt": "seil_s18"
+},
+"-421421701890553534": {
+"b": "8382915",
+"t": "2027-10-13T17:00",
+"id": 490548683,
+"n": "seil_s18",
+"net": "fity",
+"draft": false,
+"txt": "seil_s18"
+},
+"5442946355118405": {
+"b": "8586907",
+"t": "2027-10-13T17:00",
+"id": 490548733,
+"n": "seil_s18",
+"net": "fity",
+"draft": false,
+"txt": "seil_s18"
+},
+"5169937343794332760": {
+"b": "8441257",
+"t": "2027-10-13T17:00",
+"id": 490548790,
+"n": "seil_s18",
+"net": "fity",
+"draft": false,
+"txt": "seil_s18"
+},
+"-675971183672275042": {
+"b": "7925556",
+"t": "2027-10-14T17:00",
+"id": 490548844,
+"n": "schnitt_o_geist",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_geist"
+},
+"-4057640648074247299": {
+"b": "8100147",
+"t": "2027-10-14T17:00",
+"id": 490548896,
+"n": "schnitt_o_geist",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_geist"
+},
+"725798763058119721": {
+"b": "8382915",
+"t": "2027-10-14T17:00",
+"id": 490548950,
+"n": "schnitt_o_geist",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_geist"
+},
+"-471253925496012671": {
+"b": "8586907",
+"t": "2027-10-14T17:00",
+"id": 490548995,
+"n": "schnitt_o_geist",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_geist"
+},
+"1535651882308618407": {
+"b": "8441257",
+"t": "2027-10-14T17:00",
+"id": 490549052,
+"n": "schnitt_o_geist",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_geist"
+},
+"-8720666566535460578": {
+"b": "7925556",
+"t": "2027-10-15T17:00",
+"id": 490552599,
+"n": "pixel_friedhof",
+"net": "fity",
+"draft": false,
+"txt": "pixel_friedhof"
+},
+"6520412675513467408": {
+"b": "8100147",
+"t": "2027-10-15T17:00",
+"id": 490552684,
+"n": "pixel_friedhof",
+"net": "fity",
+"draft": false,
+"txt": "pixel_friedhof"
+},
+"6864244626884740258": {
+"b": "8382915",
+"t": "2027-10-15T17:00",
+"id": 490552728,
+"n": "pixel_friedhof",
+"net": "fity",
+"draft": false,
+"txt": "pixel_friedhof"
+},
+"8462440910359251310": {
+"b": "8586907",
+"t": "2027-10-15T17:00",
+"id": 490552752,
+"n": "pixel_friedhof",
+"net": "fity",
+"draft": false,
+"txt": "pixel_friedhof"
+},
+"2281191189635484811": {
+"b": "8441257",
+"t": "2027-10-15T17:00",
+"id": 490552783,
+"n": "pixel_friedhof",
+"net": "fity",
+"draft": false,
+"txt": "pixel_friedhof"
+},
+"5964473553236738105": {
+"b": "7925556",
+"t": "2027-10-16T17:00",
+"id": 490552878,
+"n": "pick_vampir",
+"net": "fity",
+"draft": false,
+"txt": "pick_vampir"
+},
+"-3232790469499075637": {
+"b": "8100147",
+"t": "2027-10-16T17:00",
+"id": 490552918,
+"n": "pick_vampir",
+"net": "fity",
+"draft": false,
+"txt": "pick_vampir"
+},
+"-2534592321962751479": {
+"b": "8382915",
+"t": "2027-10-16T17:00",
+"id": 490552953,
+"n": "pick_vampir",
+"net": "fity",
+"draft": false,
+"txt": "pick_vampir"
+},
+"-6369886086540144986": {
+"b": "8586907",
+"t": "2027-10-16T17:00",
+"id": 490552984,
+"n": "pick_vampir",
+"net": "fity",
+"draft": false,
+"txt": "pick_vampir"
+},
+"-7281642080510326771": {
+"b": "8441257",
+"t": "2027-10-16T17:00",
+"id": 490553020,
+"n": "pick_vampir",
+"net": "fity",
+"draft": false,
+"txt": "pick_vampir"
+},
+"5194071591587040567": {
+"b": "7925556",
+"t": "2027-10-18T17:00",
+"id": 490557715,
+"n": "schnitt_o_vampir",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_vampir"
+},
+"6119846445452706362": {
+"b": "8100147",
+"t": "2027-10-18T17:00",
+"id": 490557749,
+"n": "schnitt_o_vampir",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_vampir"
+},
+"3348543342016285633": {
+"b": "8382915",
+"t": "2027-10-18T17:00",
+"id": 490557786,
+"n": "schnitt_o_vampir",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_vampir"
+},
+"-5005957949517049947": {
+"b": "8586907",
+"t": "2027-10-18T17:00",
+"id": 490557821,
+"n": "schnitt_o_vampir",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_vampir"
+},
+"5347602263845716269": {
+"b": "8441257",
+"t": "2027-10-18T17:00",
+"id": 490557867,
+"n": "schnitt_o_vampir",
+"net": "fity",
+"draft": false,
+"txt": "schnitt_o_vampir"
+},
+"242797143422028476": {
+"b": "7925556",
+"t": "2027-10-17T17:00",
+"id": 490556919,
+"n": "murmel_o_geist",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_geist"
+},
+"-3390493477299338847": {
+"b": "8100147",
+"t": "2027-10-17T17:00",
+"id": 490556971,
+"n": "murmel_o_geist",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_geist"
+},
+"-3665548427417665486": {
+"b": "8382915",
+"t": "2027-10-17T17:00",
+"id": 490557015,
+"n": "murmel_o_geist",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_geist"
+},
+"5125032940393613503": {
+"b": "8586907",
+"t": "2027-10-17T17:00",
+"id": 490557050,
+"n": "murmel_o_geist",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_geist"
+},
+"-3858827520395620701": {
+"b": "7925556",
+"t": "2027-07-15T20:00",
+"id": 490559677,
+"n": "lebt3_donut5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_donut5"
+},
+"1866425300236388481": {
+"b": "8100147",
+"t": "2027-07-15T13:00",
+"id": 490559704,
+"n": "lebt3_donut5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_donut5"
+},
+"-3882789232916084513": {
+"b": "8382915",
+"t": "2027-07-15T20:00",
+"id": 490559738,
+"n": "lebt3_donut5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_donut5"
+},
+"-2546419297917385121": {
+"b": "8586907",
+"t": "2027-07-15T20:00",
+"id": 490559778,
+"n": "lebt3_donut5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_donut5"
+},
+"6606376028134656887": {
+"b": "8441257",
+"t": "2027-07-15T20:00",
+"id": 490559811,
+"n": "lebt3_donut5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_donut5"
+},
+"-8057384793411534749": {
+"b": "7925556",
+"t": "2027-09-14T07:00",
+"id": 490559852,
+"n": "wandel5_mleckerk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mleckerk"
+},
+"-5455652836967888979": {
+"b": "8100147",
+"t": "2027-09-14T02:00",
+"id": 490559905,
+"n": "wandel5_mleckerk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mleckerk"
+},
+"-3112432925156162754": {
+"b": "8382915",
+"t": "2027-09-14T03:00",
+"id": 490559953,
+"n": "wandel5_mleckerk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mleckerk"
+},
+"8434752688838231599": {
+"b": "8586907",
+"t": "2027-09-14T07:30",
+"id": 490560031,
+"n": "wandel5_mleckerk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mleckerk"
+},
+"4679269729495894895": {
+"b": "8441257",
+"t": "2027-09-14T08:00",
+"id": 490560072,
+"n": "wandel5_mleckerk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mleckerk"
 }
 }
