@@ -29,8 +29,9 @@ def hoer(x,l,t):
     if _m is None:
         from faster_whisper import WhisperModel;_m=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=2)
     y=np.interp(np.arange(0,len(x),SR/16000),np.arange(len(x)),x).astype(np.float32);y=np.concatenate([np.zeros(6000,np.float32),y,np.zeros(8000,np.float32)]);s,_=_m.transcribe(y,language=l,beam_size=3,condition_on_previous_text=False);h=' '.join(z.text for z in s).strip();a,b=nm(t),nm(h);r=difflib.SequenceMatcher(None,a,b).ratio();w=a.split()[0] if a else '';v=b.split()[0] if b else '';zahl=bool(re.match(r'\d',v)) or bool(re.match(r'\d',w));first=zahl or difflib.SequenceMatcher(None,w,v).ratio()>=.6;return r,h,first
-def eine(l,s):
-    d=call(f'text-to-speech/{V[l]}/with-timestamps?output_format=mp3_44100_128',dict(text='[excited] '+s,model_id='eleven_v3',language_code=l,voice_settings=dict(stability=0.0,similarity_boost=.8,style=.6,speed=1.1)));al=d['alignment'];return pcm(base64.b64decode(d['audio_base64'])),al['character_end_times_seconds'][-1]
+RUHIG=('e28_kn',) # tiefe, ernste Erzaehlung statt aufgeregt
+def eine(l,s,k=''):
+    r=k.startswith(RUHIG);d=call(f'text-to-speech/{V[l]}/with-timestamps?output_format=mp3_44100_128',dict(text=('[serious] ' if r else '[excited] [speaking fast] ' if l=='de' and k.startswith(('e28_kl','e28_ju')) else '[excited] ')+s,model_id='eleven_v3',language_code=l,voice_settings=dict(stability=.5 if r else 0.0,similarity_boost=.8,style=.6,speed=1.02 if r else 1.2 if k.startswith('e28_kl') else 1.1)));al=d['alignment'];return pcm(base64.b64decode(d['audio_base64'])),al['character_end_times_seconds'][-1]
 if __name__=='__main__':
     import soundfile as sf
     Lj=json.load(open(sys.argv[1]));U=call('user/subscription');rest=U['character_limit']-U['character_count'];z=sum(len(x[-1])+10 for x in Lj);print('Saetze',len(Lj),'Zeichen',z,'frei',rest,flush=True)
@@ -41,7 +42,7 @@ if __name__=='__main__':
         if not offen: break
         neu=[]
         with ThreadPoolExecutor(4) as ex:
-            for x,f in [(x,ex.submit(eine,x[0],x[-1])) for x in offen]:
+            for x,f in [(x,ex.submit(eine,x[0],x[-1],x[1])) for x in offen]:
                 l,k,t=x[0],x[1],x[-1];q=f'{l}/{k}'
                 try: a,en=f.result()
                 except Exception as e: print('FEHLER',q,e,flush=True);neu.append(x);continue

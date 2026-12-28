@@ -3,6 +3,8 @@ import sys,os,json,soundfile as sf
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H+'/texte');from erzaehl_2812 import T,L
 from erzaehl_2812b import B
 T.update(B)
+from erzaehl_2812c import C
+T.update(C)
 sys.path.insert(0,H);from straff import lade
 F={'nadel':('nd',{'nd01':.25,'nd02':4.9,'nd03':7.4,'nd04':11.1,'nd05':15.2,'nd06':19.4,'nd07':23.1,'nd08':25.6,'nd09':29.4,'nd10':35.0,'nd11':38.4,'nd12':41.2,'nd13':42.9,'nd14':46.6,'nd15':48.2},51.2),
 'schlange':('sl',{'sl01':.2,'sl02':2.3,'sl03':4.2,'sl04':9.0,'sl05':13.6,'sl06':16.8,'sl07':19.0,'sl08':21.6,'sl09':27.0,'sl10':34.4,'sl11':37.0,'sl12':41.6,'sl13':49.0,'sl14':54.0,'sl15':57.0,'sl16':61.0,'sl17':65.0},68.5),
@@ -14,7 +16,12 @@ F.update({
 'mord':('mo',{'mo01':.2,'mo02':4.6,'mo03':8.5,'mo04':10.6,'mo05':14.8,'mo06':17.6,'mo07':20.8,'mo08':26.3,'mo09':28.6,'mo10':32.9,'mo11':35.2,'mo12':39.9,'mo13':42.2,'mo14':46.7,'mo15':49.0,'mo16':53.0,'mo17':57.0,'mo18':61.0},64.8),
 'schneider':('sc',{'sc01':.2,'sc02':5.2,'sc03':10.2,'sc04':13.6,'sc05':18.2,'sc06':21.6,'sc07':28.0,'sc08':32.6,'sc09':38.5,'sc10':44.0,'sc11':51.0,'sc12':57.4},63.6),
 'gaenge':('ga',{'ga01':.2,'ga02':5.4,'ga03':10.4,'ga04':16.4,'ga05':20.6,'ga06':24.4,'ga07':29.6,'ga08':32.6,'ga09':40.6,'ga10':43.8,'ga11':47.2,'ga12':53.0,'ga13':55.6,'ga14':60.6,'ga15':64.0,'ga16':69.0,'ga17':73.2,'ga18':79.4,'ga19':84.4,'ga20':89.0},91.8)})
-GEM={'tueren','seile','tabletten','mord','schneider','gaenge'} # gemeinsamer Satzanfang fuer alle Sprachen -> Bild nur einmal rendern (r3)
+F.update({
+'angebot':('kn',{'kn01':.6,'kn02':2.7,'kn03':7.7,'kn04':9.9,'kn05':11.6,'kn06':15.6,'kn07':16.9,'kn08':18.1,'kn09':20.9,'kn10':22.9,'kn11':25.9,'kn12':28.8,'kn13':31.8,'kn14':34.7,'kn15':38.7,'kn16':41.2,'kn17':42.9,'kn18':46.3,'kn19':50.4,'kn20':54.6},59.9),
+'juenger':('ju',{'ju01':.12,'ju02':4.75,'ju03':6.0,'ju04':8.3,'ju05':11.8,'ju06':14.5,'ju07':17.4,'ju08':20.9,'ju09':23.7,'ju10':27.1,'ju11':28.3},29.8),
+'socken':('so',{'so01':.25,'so02':3.5,'so03':6.2,'so04':8.7,'so05':10.6,'so06':14.8,'so07':26.9,'so08':29.2,'so09':30.5},32.6),
+'klein':('kl',{'kl01':.15,'kl02':4.1,'kl03':7.4,'kl04':9.8,'kl05':11.8,'kl06':14.2,'kl07':17.1,'kl08':20.3,'kl09':23.7,'kl10':25.7,'kl11':27.4,'kl12':28.9,'kl13':30.5,'kl14':33.6,'kl15':37.0,'kl16':38.2,'kl17':40.3,'kl18':43.3,'kl19':44.6,'kl20':47.6,'kl21':49.0,'kl22':51.2,'kl23':53.8,'kl24':55.4,'kl25':59.3,'kl26':60.9,'kl27':63.0,'kl28':64.3},67.7)})
+GEM={'angebot','juenger','socken','klein','tueren','seile','tabletten','mord','schneider','gaenge'} # gemeinsamer Satzanfang fuer alle Sprachen -> Bild nur einmal rendern (r3)
 import re
 anz=lambda s:re.sub(r'\b([FO]|P) ([2L]) L\b',r'\1\2L',re.sub(r'2 (?:Komma|vírgula|virgule) 5 1','2,51',re.sub(r'2 (?:point|punto) 5 1','2.51',s)))
 def lae(l,k):
@@ -31,10 +38,10 @@ def takt(f):
     if f in GEM:
         t=0
         for n,k in enumerate(K):
-            q=J['z'][n];m=max(q['d'].values());q['dm']=m;a=V[k] if not n else max(t,min(V[k],t+.7));
+            q=J['z'][n];m=max(q['d'].values());q['dm']=m;a=V[k] if not n else max(t,min(V[k],t+(10.6 if k=='so07' else .7)));
             for l in L: q['a'][l]=round(a,3)
-            t=a+m+.07
-        for l in L: J['dur'][l]=round(t+{'tueren':3.2}.get(f,.9),2)
+            t=a+m+(.02 if f in ('klein','juenger') else .07)
+        for l in L: J['dur'][l]=round(t+{'tueren':3.2,'angebot':1.9,'klein':.12,'juenger':.55,'socken':1.1}.get(f,.9),2)
     json.dump(J,open(f'/home/claude/hq/w/erz_{f}.json','w'),ensure_ascii=False);return J
 if __name__=='__main__':
     for f in sys.argv[1:]: J=takt(f);print(f,J['dur'],'Vorlage',J['orig'])
