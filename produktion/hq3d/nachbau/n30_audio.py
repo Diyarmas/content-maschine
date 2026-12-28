@@ -1,7 +1,7 @@
 # eigene Musik + Geraeusche: roehren (22,83 s), springerei (48,0 s), penny (62,0 s). Aufruf: n30_audio.py [name …]
 import sys,os;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));A=sys.argv[1:];sys.argv=[sys.argv[0],'keins'];exec(open(os.path.dirname(os.path.abspath(__file__))+'/n29_audio.py').read().split("if 'fremd' in ZIEL:")[0]);ZIEL=A or ['roehren','springerei','penny']
 klack=lambda f=900:np.concatenate([bell(f,.05)*.5+np.pad(nz(.015,1500,9000)*np.exp(-300*tt(.015)),(0,len(bell(f,.05))-int(.015*SR)))*.8])
-if 'roehren' in ZIEL:
+for VR in [x for x in ZIEL if x in('roehren','roehren_2')]:
     D=22.83;s=Spur(D);B=60/112;LW=[(1.9,2.9),(5.25,6.3),(8.7,9.65),(12.2,13.02),(15.5,16.4),(18.95,19.95)];CH=[(55,(220,262,330)),(43.65,(175,220,262)),(49,(196,247,294)),(41.2,(165,196,247))]
     for k in range(int(D/B)+1):
         t=k*B;f,a=CH[(k//8)%4]
@@ -11,7 +11,7 @@ if 'roehren' in ZIEL:
         for j in range(4): s.add(pluck(a[(k+j)%3]*(2 if j%2 else 1),.26),t+j*B/4,.06);s.add(nz(.03,7000,15000)*np.exp(-90*tt(.03)),t+j*B/4,.035)
         if k%8==0:
             for q in a: s.add(feld(q,B*8+.1),t,.024)
-    ST=[lambda k:199*k,lambda k:k**4 if k else 0,lambda k:680+83*k]
+    ST=[lambda k:199*k,lambda k:k**4 if k else 0,lambda k:680+83*k] if VR=='roehren' else [lambda k:15*2**k,lambda k:55*k*(k+1)//2,lambda k:1000+34*k]
     for q,(a,b) in enumerate(LW):
         s.add(whoosh(.8,900),a-.75,.12+.03*q)
         for j in range(3):
@@ -21,8 +21,8 @@ if 'roehren' in ZIEL:
         s.add(thud(120,.14),b,.3)
     s.add(thud(48,.6),20.45,1.)
     for i,f in enumerate((523,659,784,1047)): s.add(bell(f,.8),20.45+i*.07,.22)
-    for i in range(19): s.add(klack(980+rg.random()*500),20.95+i*.03+rg.random()*.06,.2);s.add(thud(210,.05),21.0+i*.03,.12)
-    fertig('roehren',s)
+    for i in range(19 if VR=='roehren' else 0): s.add(klack(980+rg.random()*500),20.95+i*.03+rg.random()*.06,.2);s.add(thud(210,.05),21.0+i*.03,.12)
+    fertig(VR,s)
 
 if 'springerei' in ZIEL:
     D=48.;s=Spur(D,True);B=.5;KB=[(1.2,1000),(2.5,999),(4,996),(6,940),(8,886),(10,812),(12,750),(14,675),(16,599),(18,510),(18.6,485),(20,429),(22,350),(23.5,294),(25,261),(27,244),(29,193),(31,140),(33,88),(35,26),(36.5,4),(38,2),(39.4,1)]

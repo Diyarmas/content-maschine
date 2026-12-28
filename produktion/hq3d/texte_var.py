@@ -818,3 +818,56 @@ XV['milliarde_1']=dict(
  es=('¿Mil millones por tu casa o abrir la puerta? 🚪','A medianoche se abre la bóveda de tu sótano, y alguien toca desde adentro 🚪 ¿Tomas el dinero o abres la puerta? Escribe A o B 👇','¿A o B, y por qué? 🚪',['aob','historia']),
  pt=('Mil milhões pela tua casa ou abrir a porta? 🚪','À meia-noite abre-se o cofre na tua cave, e alguém bate lá de dentro 🚪 Ficas com o dinheiro ou abres a porta? Escreve A ou B 👇','A ou B, e porquê? 🚪',['aoub','historia']),
  fr=('Un milliard pour ta maison, ou ouvrir la porte ? 🚪','À minuit, le coffre de ta cave s’ouvre, et ça frappe de l’intérieur 🚪 Tu prends le milliard ou tu ouvres la porte ? Écris A ou B 👇','A ou B, et pourquoi ? 🚪',['aoub','histoire']))
+
+XV['roehren_2']=dict(
+ de=('Verdoppeln gewinnt immer, oder? 🟩','Grün verdoppelt sich, Pink legt jede Runde mehr drauf, Gelb hat nur Vorsprung 🟨 Wer ist zuerst bei 1.200? Tipp vor Runde 4 👇','Wärst du bei Grün geblieben? 👀',['simulation','werwinnt']),
+ en=('Doubling always wins, right? 🟩','Green doubles, pink adds more every round, yellow just has a head start 🟨 Who gets to 1,200 first? Guess before round 4 👇','Would you have stuck with green? 👀',['simulation','whowins']),
+ es=('Duplicar siempre gana, ¿no? 🟩','El verde se duplica, el rosa suma cada vez más y el amarillo solo tiene ventaja 🟨 ¿Quién llega primero a 1200? Decide antes de la ronda 4 👇','¿Te habrías quedado con el verde? 👀',['simulacion','quiengana']),
+ pt=('Duplicar ganha sempre, não é? 🟩','O verde duplica, o rosa soma cada vez mais e o amarelo só tem avanço 🟨 Quem chega primeiro a 1200? Decide antes da ronda 4 👇','Tinhas ficado com o verde? 👀',['simulação','quemganha']),
+ fr=('Doubler gagne toujours, non ? 🟩','Le vert double, le rose ajoute toujours plus, le jaune a juste de l’avance 🟨 Qui arrive en premier à 1 200 ? Choisis avant le tour 4 👇','Tu serais resté avec le vert ? 👀',['simulation','quigagne']))
+XV['springerei_2']=dict(
+ de=('30 Türme gegen 1.000 Bauern ♜','30 Türme halten die rote Linie, 1.000 Bauern wollen drüber ♜ Reicht das? Leg dich fest, bevor der letzte Bauer losläuft 👇','Türme oder Bauern: Auf wen hast du gesetzt? ♜',['schach','simulation']),
+ en=('30 rooks vs. 1,000 pawns ♜','30 rooks guard the red line and 1,000 pawns want to cross it ♜ Is that enough? Pick a side before the last pawn runs 👇','Rooks or pawns: who did you bet on? ♜',['chess','simulation']),
+ es=('30 torres contra 1000 peones ♜','30 torres defienden la línea roja y 1000 peones quieren cruzarla ♜ ¿Bastará? Elige bando antes de que corra el último peón 👇','¿Torres o peones? ¿Por quién apostaste? ♜',['ajedrez','simulacion']),
+ pt=('30 torres contra 1000 peões ♜','30 torres defendem a linha vermelha e 1000 peões querem passar ♜ Será que chega? Escolhe um lado antes de o último peão correr 👇','Torres ou peões: em quem apostaste? ♜',['xadrez','simulação']),
+ fr=('30 tours contre 1 000 pions ♜','30 tours gardent la ligne rouge et 1 000 pions veulent la franchir ♜ Ça suffira ? Choisis ton camp avant que le dernier pion parte 👇','Tours ou pions : tu avais parié sur qui ? ♜',['echecs','simulation']))
+
+XV['quetsch_2']=dict(
+ de=('Talent, Geduld, Angst oder Ego? 🧱','Die Wände kommen näher und jeder hat seinen eigenen Plan 🧱 Talent, Geduld, Angst oder Ego: Wer kommt raus? Leg dich fest 👇','Und was rettet dich, wenn es eng wird? 🧱',['simulation','werwinnt']),
+ en=('Talent, patience, fear or ego? 🧱','The walls are closing in and everyone has their own plan 🧱 Talent, patience, fear or ego: who gets out? Pick one 👇','And what saves you when it gets tight? 🧱',['simulation','whowins']),
+ es=('¿Talento, paciencia, miedo o ego? 🧱','Las paredes se acercan y cada uno tiene su plan 🧱 Talento, paciencia, miedo o ego: ¿quién sale? Elige uno 👇','¿Y a ti qué te salva cuando todo aprieta? 🧱',['simulacion','quiengana']),
+ pt=('Talento, paciência, medo ou ego? 🧱','As paredes aproximam-se e cada um tem o seu plano 🧱 Talento, paciência, medo ou ego: quem sai? Escolhe um 👇','E a ti, o que te salva quando aperta? 🧱',['simulação','quemganha']),
+ fr=('Talent, patience, peur ou ego ? 🧱','Les murs se rapprochent et chacun a son plan 🧱 Talent, patience, peur ou ego : qui s’en sort ? Choisis-en un 👇','Et toi, qu’est-ce qui te sauve quand ça coince ? 🧱',['simulation','quigagne']))
+
+XV['flaeche_sommerwinter']=dict(
+ de=('Sommer oder Winter: Wer gewinnt? ☀️','Orange will Sommer, Hellblau will Winter, und jeder Stern bringt einen neuen Trick ☀️❄️ Wer holt sich am Ende die ganze Fläche? Dein Tipp 👇','Bist du Team Sommer oder Team Winter? 😄',['simulation','werwinnt']),
+ en=('Summer or winter: who wins? ☀️','Orange wants summer, light blue wants winter, and every star brings a new trick ☀️❄️ Who takes the whole board in the end? Your guess 👇','Are you team summer or team winter? 😄',['simulation','whowins']),
+ es=('¿Verano o invierno: quién gana? ☀️','El naranja quiere verano, el celeste quiere invierno y cada estrella trae un truco nuevo ☀️❄️ ¿Quién se queda con todo? Tu apuesta 👇','¿Eres del equipo verano o del equipo invierno? 😄',['simulacion','quiengana']),
+ pt=('Verão ou inverno: quem ganha? ☀️','O laranja quer verão, o azul-claro quer inverno e cada estrela traz um truque novo ☀️❄️ Quem fica com tudo no fim? O teu palpite 👇','És da equipa verão ou da equipa inverno? 😄',['simulação','quemganha']),
+ fr=('Été ou hiver : qui gagne ? ☀️','L’orange veut l’été, le bleu clair veut l’hiver, et chaque étoile apporte une nouvelle astuce ☀️❄️ Qui prend tout à la fin ? Ton pari 👇','Tu es équipe été ou équipe hiver ? 😄',['simulation','quigagne']))
+XV['flaeche_tagnacht']=dict(
+ de=('Tag gegen Nacht: Wer gewinnt? 🌗','Gelb malt den Tag, Lila malt die Nacht, und die Führung wechselt schneller, als du denkst 🌗 Wer holt sich alles? Schreib dein Team 👇','Stehst du früh auf oder bleibst du lange wach? 🌗',['simulation','werwinnt']),
+ en=('Day vs. night: who wins? 🌗','Yellow paints the day, purple paints the night, and the lead flips faster than you think 🌗 Who takes it all? Comment your team 👇','Early bird or night owl? 🌗',['simulation','whowins']),
+ es=('Día contra noche: ¿quién gana? 🌗','El amarillo pinta el día, el morado pinta la noche, y la ventaja cambia más rápido de lo que crees 🌗 ¿Quién se lo lleva todo? Escribe tu equipo 👇','¿Madrugas o te acuestas tarde? 🌗',['simulacion','quiengana']),
+ pt=('Dia contra noite: quem ganha? 🌗','O amarelo pinta o dia, o roxo pinta a noite, e a liderança muda mais depressa do que pensas 🌗 Quem fica com tudo? Escreve a tua equipa 👇','Acordas cedo ou deitas-te tarde? 🌗',['simulação','quemganha']),
+ fr=('Jour contre nuit : qui gagne ? 🌗','Le jaune peint le jour, le violet peint la nuit, et l’avance change plus vite que tu ne crois 🌗 Qui rafle tout ? Écris ton équipe 👇','Lève-tôt ou couche-tard ? 🌗',['simulation','quigagne']))
+
+XV['doppelt_2']=dict(
+ de=('10 Millionen, und jeder Druck halbiert sie 💸','Jeder Druck kostet dich die Hälfte 💸 Wie oft musst du drücken, bis von 10,7 Millionen nur 1 Cent bleibt? Schreib deine Zahl zuerst 👇','Hättest du mehr oder weniger Drücke geschätzt? 💸',['simulation','mathe']),
+ en=('10 million, cut in half again and again 💸','Every press costs you half 💸 How many presses until 10.7 million is down to 1 cent? Comment your number first 👇','Did you guess more or fewer presses? 💸',['simulation','math']),
+ es=('10 millones, y cada toque los parte a la mitad 💸','Cada toque te quita la mitad 💸 ¿Cuántos toques hacen falta para que de 10,7 millones quede 1 céntimo? Escribe tu número antes 👇','¿Pensabas en más toques o en menos? 💸',['simulacion','matematicas']),
+ pt=('10 milhões, e cada toque corta a metade 💸','Cada toque tira-te metade 💸 Quantos toques são precisos para que de 10,7 milhões sobre 1 cêntimo? Escreve o teu número antes 👇','Pensavas em mais toques ou em menos? 💸',['simulação','matematica']),
+ fr=('10 millions, coupés en deux à chaque appui 💸','Chaque appui te coûte la moitié 💸 Combien d’appuis avant qu’il ne reste que 1 centime sur 10,7 millions ? Écris ton chiffre d’abord 👇','Tu pensais à plus d’appuis ou à moins ? 💸',['simulation','maths']))
+
+XV['fremd_2']=dict(
+ de=('1 Stunde mehr Schlaf pro Druck. Würdest du drücken? 😴','Jeder Druck schenkt dir eine Stunde Schlaf. Nur fehlt sie dann jemand anderem 😴 Wie oft würdest du drücken? Schreib deine Zahl 👇','Und wenn heute jemand für dich gedrückt hat? 😅',['gedankenspiel','würdestdudrücken']),
+ en=('1 extra hour of sleep per press. Would you press it? 😴','Every press gives you one more hour of sleep. Someone else loses it 😴 How many times would you press? Comment your number 👇','What if someone already pressed it on you today? 😅',['wouldyou','thoughtexperiment']),
+ es=('1 hora más de sueño por toque. ¿Lo presionarías? 😴','Cada toque te regala una hora de sueño. Pero otra persona la pierde 😴 ¿Cuántas veces lo presionarías? Escribe tu número 👇','¿Y si hoy alguien lo presionó por ti? 😅',['queharias','dilema']),
+ pt=('Mais 1 hora de sono por toque. Carregavas? 😴','Cada toque dá-te mais uma hora de sono. Só que outra pessoa fica sem ela 😴 Quantas vezes carregavas? Escreve o teu número 👇','E se hoje alguém carregou por ti? 😅',['oquefarias','dilema']),
+ fr=('1 heure de sommeil en plus par appui. Tu appuierais ? 😴','Chaque appui t’offre une heure de sommeil. Mais quelqu’un d’autre la perd 😴 Tu appuierais combien de fois ? Écris ton chiffre 👇','Et si quelqu’un avait déjà appuyé sur toi aujourd’hui ? 😅',['tuferaisquoi','dilemme']))
+XV['fremd_3']=dict(
+ de=('100 Likes pro Druck. Würdest du drücken? 💗','Jeder Druck bringt dir 100 Likes. Nur verschwinden sie bei jemand anderem 💗 Würdest du es heimlich tun? Ja oder nein? 👇','Würdest du es zugeben, wenn dich jemand fragt? 👀',['gedankenspiel','würdestdudrücken']),
+ en=('100 likes per press. Would you press it? 💗','Every press brings you 100 likes. They just vanish from someone else 💗 Would you do it in secret? Yes or no? 👇','Would you admit it if someone asked? 👀',['wouldyou','thoughtexperiment']),
+ es=('100 likes por toque. ¿Lo presionarías? 💗','Cada toque te da 100 likes. Solo que desaparecen de la cuenta de otra persona 💗 ¿Lo harías en secreto? ¿Sí o no? 👇','¿Lo admitirías si alguien te pregunta? 👀',['queharias','dilema']),
+ pt=('100 likes por toque. Carregavas? 💗','Cada toque dá-te 100 likes. Só que desaparecem da conta de outra pessoa 💗 Fazias isso em segredo? Sim ou não? 👇','Admitias se alguém te perguntasse? 👀',['oquefarias','dilema']),
+ fr=('100 likes par appui. Tu appuierais ? 💗','Chaque appui te rapporte 100 likes. Mais ils disparaissent chez quelqu’un d’autre 💗 Tu le ferais en secret ? Oui ou non ? 👇','Tu l’avouerais si on te posait la question ? 👀',['tuferaisquoi','dilemme']))

@@ -82,3 +82,19 @@ if 'quetsch' in ZIEL:
     s.add(whoosh(1.1,300),15.6,.3);s.add(whoosh(1.,300),24.1,.35);s.add(whoosh(.5,700),21.2,.16);s.add(whoosh(.4,900),26.5,.25);s.add(thud(60,.5),26.75,.8)
     s.x*=np.minimum(1,np.maximum(0,(D-X))*3.2)
     fertig('quetsch',s)
+if 'doppelt_2' in ZIEL:   # Rueckwaerts-Fassung: 10,7 Mio. 30-mal halbiert
+    s=Spur(22.4);DR=[.5,1.4,2.0,2.6,3.2,3.8,4.45,4.8,5.12,5.6,6.8,7.45,8.0,8.6,9.2,9.9,10.25,10.55,12.2,12.8,14.0,14.6,14.93,15.2,15.9,16.4,17.0,17.6,18.2,18.8];PR=[19.75-d-.32 for d in DR][::-1]
+    TL=[0,3,5,7,10]
+    for k in range(40):
+        t=k*.5;f=[55,55,49,43.65,41.2][(k//8)%5]
+        s.add(thud(54,.25),t,.45);s.add(bass(f,.4),t,.34)
+        if k%2: s.add(nz(.12,1200,7000)*np.exp(-28*tt(.12)),t,.16)
+        for j in range(2): s.add(nz(.035,7000,15000)*np.exp(-85*tt(.035)),t+j*.25,.045);s.add(pluck(f*8*2**(TL[(k*3+j*2)%5]/12),.3),t+j*.25,.06)
+    for i,t in enumerate(PR):
+        n=30-i;h=2**(n*.62/12);s.add(klick(),t,.8);s.add(thud(95,.16),t,.55);s.add(pluck(294*h,.4),t,.2);s.add(bell(587*h,.35),t+.01,.1)
+        m=min(26,int(1.55**min(n,8)));r2=np.random.default_rng(n)
+        for j in range(m): s.add(bell(1700+r2.integers(0,1900),.09),t+.05+r2.random()*.3,.05*min(1,3/m**.5+.25))
+        if n>9: x=nz(.4,1500,8000)*np.exp(-7*tt(.4));s.add(x[::-1],t+.02,min(.3,.05+.012*n))
+    s.add(whoosh(.35,700),2.65,.2);s.add(whoosh(.35,700),4.5,.2);s.add(whoosh(.35,700),12.9,.2)
+    s.add(bell(1320,.9),20.2,.5);s.add(bell(1760,.9),20.32,.4);s.add(bell(2640,.9),20.44,.25)
+    fertig('doppelt_2',s)
