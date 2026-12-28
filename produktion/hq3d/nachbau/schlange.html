@@ -1,5 +1,5 @@
 <!DOCTYPE html><html><body><style>@font-face{font-family:IN;font-weight:800;src:url(/nachbau/schrift/InterDisplay-ExtraBold.otf)}@font-face{font-family:IN;font-weight:600;src:url(/nachbau/schrift/Inter-SemiBold.otf)}</style><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js"}}</script><script type="module">
-// „Die Schlange im Brunnen“ – Szenenfolge am Original gemessen, eigene 3D-Szenen (grau, eine Farbe Rot), eigene Saetze und Stimme. ?v=1&l=
+// „Die Schlange im Brunnen“ – eigene 3D-Szenen (grau, eine Farbe Rot), eigene Saetze und Stimme. ?v=1&l=
 import * as T from 'three';import {g,U,go,cl,eo,eio,bk,rnd} from '/nachbau/nb.js';import {l} from '/nachbau/t.js';import {mann,M,me,schein,gl} from '/nachbau/mann.js';import {lade} from '/nachbau/erz.js';
 const PI=Math.PI;await Promise.all(['800 60px IN','600 30px IN'].map(f=>document.fonts.load(f)));const Q=await lade('schlange'),{A,D}=Q;
 const W=1080,H=1920,r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(1);r.setSize(W,H);r.toneMapping=T.NeutralToneMapping;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;

@@ -1,6 +1,7 @@
 
 ### 28.12. 04:20–05:20
-- Uhrzeiten nach Diyars Rückmeldung neu (28.12.–31.01., je Tag 5 Posts): Spanisch 2/9/14/18/22 · Englisch 2/7/13/18/22 · Portugiesisch 1/9/13/17/21 (deutsche Zeit, mind. 4 h Abstand). Deutsch und Französisch 6/10/14/17/20. Im Kalender 35 Tage je Sprache geprüft.
-- 28.12. gilt für diese drei Sprachen einmalig 6/10/14/18/22 (PT 6/10/14/17/21).
+- Uhrzeiten nach Diyars Rückmeldung neu (28.12.–31.01., je Tag 5 Posts): Spanisch und Englisch 2/7/12/16/20 · Portugiesisch 1/6/11/15/20 (deutsche Zeit, mind. 4 h Abstand, zwischen 20 und 1 Uhr startet nichts). Deutsch und Französisch 6/10/14/17/20. Im Kalender 35 Tage je Sprache geprüft.
+- 28.12. gilt für diese drei Sprachen einmalig 6/9:30/13/16:30/20.
 - „Der Schneider“ 16.01. (letzter Slot, alle Sprachen, alle Kanäle), „7 Gänge“ 08.01., springer_2 → 23.05., 7 Rohre → 24.05.
 - Neu gebaut: Zehn Millionen (angebot), Ein Jahr jünger (juenger), Socken im Dunkeln (socken), Immer kleiner (klein).
+- Getauscht: Zehn Millionen 12.01. (statt Fingertrick a), Socken 16.01. (statt Waschbecken), Immer kleiner 18.01. (statt Kaffee/Ballon), Jünger 24.01. (statt Flaschen), Schlange 28.01. (statt Plus), Zauberwürfel 31.01. (statt Zählen). Die sechs ersetzten Videos kommen in die Lücken im Mai.

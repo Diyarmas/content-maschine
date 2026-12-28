@@ -30,7 +30,7 @@ def lae(l,k):
     print('GESCHAETZT',l,k);return round(len(T[k][L.index(l)])/15,3)
 def takt(f):
     p,V,D=F[f];K=list(V);J=dict(z=[dict(k=k,a={},d={},s={}) for k in K],dur={},orig=D)
-    for i,l in enumerate(L): # Takt je Sprache: Satzanfang wie in der Vorlage, hoechstens .75 s Pause; lange Saetze schieben nach
+    for i,l in enumerate(L): # Takt je Sprache: Satzanfaenge fest, hoechstens .75 s Pause; lange Saetze schieben nach
         t=0
         for n,k in enumerate(K):
             d=lae(l,k);a=V[k] if not n else max(t,min(V[k],t+.75));q=J['z'][n];q['a'][l]=round(a,3);q['d'][l]=d;q['s'][l]=anz(T[k][i]);t=a+d+.09
@@ -44,4 +44,4 @@ def takt(f):
         for l in L: J['dur'][l]=round(t+{'tueren':3.2,'angebot':1.9,'klein':.12,'juenger':.55,'socken':1.1}.get(f,.9),2)
     json.dump(J,open(f'/home/claude/hq/w/erz_{f}.json','w'),ensure_ascii=False);return J
 if __name__=='__main__':
-    for f in sys.argv[1:]: J=takt(f);print(f,J['dur'],'Vorlage',J['orig'])
+    for f in sys.argv[1:]: J=takt(f);print(f,J['dur'],'Ziel',J['orig'])
