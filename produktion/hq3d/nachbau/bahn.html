@@ -1,5 +1,5 @@
 <!DOCTYPE html><html><body><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script><script type="module">
-// Nr. 30: sechs Murmelbahnen, jede Materialfolge genau einmal, eine Folge ist zu hoeren. Offen wie das Original. 2 gleiche Runden.
+// Nr. 30: sechs Murmelbahnen, jede Materialfolge genau einmal, eine Folge ist zu hoeren. Offen. 2 gleiche Runden.
 import * as T from 'three';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';import {g,U,layer,go,tx,rr,cl,N,rnd} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';const P=(...a)=>a['de en es pt fr'.split(' ').indexOf(l)];await document.fonts.load('700 80px Fredoka');
 const F=352,RF=176,HT=[101,130,159];   // Trefferbilder je Runde (3,37 / 4,33 / 5,3 s)
 const O={1:['HWM','MHW','WMH','HMW','MWH','WHM'],2:['WHM','HMW','MWH','MHW','HWM','WMH'],3:['MHW','WHM','HMW','WMH','MWH','HWM'],4:['WHM','MWH','HMW','WMH','HWM','MHW'],5:['HWM','WMH','MWH','WHM','HMW','MHW'],6:['MWH','WHM','HWM','MHW','WMH','HMW'],7:['WMH','HWM','MHW','WHM','HMW','MWH']}[v];

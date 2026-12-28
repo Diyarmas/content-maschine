@@ -1,6 +1,6 @@
 <!DOCTYPE html><html><body><script type="module">
 import {g,U,js,layer,go,tx,rnd,cl,N} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';const P=(...a)=>a['de en es pt fr'.split(' ').indexOf(l)];await document.fonts.load('700 80px Fredoka');
-// Nr. 35: 5x7 Blasen, genau eine schrumpft nur und platzt nie. Offen wie das Original.
+// Nr. 35: 5x7 Blasen, genau eine schrumpft nur und platzt nie. Offen.
 const J=await js('blase_'+v),F=453,X=i=>232+i*182,Yy=i=>500+i*156,R=70;
 const T=P(['WELCHE BLASE','PLATZT NIE?'],['WHICH BUBBLE','NEVER POPS?'],['¿QUÉ BURBUJA','NUNCA EXPLOTA?'],['QUE BOLHA','NUNCA REBENTA?'],['QUELLE BULLE','N’ÉCLATE JAMAIS ?']);
 const H={1:['#0b1238','#1c2f86','#ffd23f'],2:['#0a2433','#0f5a63','#ffd23f'],3:['#240b3a','#5a1d74','#ffd23f'],4:['#2b0d1e','#7a1f48','#ffd23f'],5:['#ffc4dd','#fff1f7','#b0296f'],6:['#04060f','#101a3a','#7df9ff'],7:['#7a3205','#f08a1c','#fff0b8'],8:['#06240f','#1d7a35','#d8ff5a']}[v],BU=v==='5'?['#ff6fae','#4fc3f7','#ffb938','#8bd450','#b07cf0','#ff8a5c']:v==='6'?['#25e6ff','#ff3df0','#9dff3d','#ffe03d']:v==='7'?['#ffd46b','#ff7a59','#fff0c2','#ffae3d']:v==='8'?['#b6ff3a','#5ff0b0','#f2ff7a','#8be04e']:null;

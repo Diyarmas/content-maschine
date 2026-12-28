@@ -8,7 +8,7 @@ const CF={kater:{sd:5,z:[[17,0,0,-26],[11,4,0,-44]]},monster:{sd:9,z:[[8,6,0,-24
 let sd=CF.sd*7919+13;const rn=()=>(sd=(sd*16807)%2147483647)/2147483647,R=(a,b)=>a+(b-a)*rn();for(let i=0;i<9;i++)rn();
 const N=30,W=262,H=245;const dreh=(i,h)=>{const c=new OffscreenCanvas(600,560),x=c.getContext('2d');if(h)x.filter=`hue-rotate(${h}deg)`;x.drawImage(i,0,0,600,560);return c;};
 const O=[];const TY=[];for(let k=0;k<3;k++){const p=[...Array(10).keys()];for(let i=9;i>0;i--){const j=Math.floor(rn()*(i+1));[p[i],p[j]]=[p[j],p[i]];}TY.push(...p);}
-for(let i=0;i<N;i++){const r=i/5|0,c=i%5,z=CF.z.findIndex(q=>q[0]===i);const h=z>=0?CF.z[z][2]:[0,[60,-75,120,170][Math.floor(rn()*4)],[-120,95,-45,200][Math.floor(rn()*4)]][Math.floor(i/10)];const ty=z>=0?CF.z[z][1]:TY[i];const x=128+c*206+(r%2?14:-14)+R(-13,13),y=505+r*201+R(-12,12);O.push({x,y,A:dreh(IT[ty],h),B:z>=0?dreh(IT[ty],CF.z[z][3]):null,z,p:R(0,6.3),w:R(1.2,2.1),ro:CF.dr?R(-3.1,3.1):R(-.12,.12),k:CF.dr?1:.92+r*.028});}
+for(let i=0;i<N;i++){const r=i/5|0,c=i%5,z=CF.z.findIndex(q=>q[0]===i);const h=z>=0?CF.z[z][2]:[0,[60,-75,120,170][Math.floor(rn()*4)],[-120,95,-45,200][Math.floor(rn()*4)]][Math.floor(i/10)];const ty=z>=0?CF.z[z][1]:TY[i];const x=128+c*206+(r%2?14:-14)+R(-13,13),y=505+r*201+R(-12,12);O.push({x,y,A:dreh(IT[ty],h),B:z>=0?dreh(IT[ty],CF.z[z][3]*1.15):null,z,p:R(0,6.3),w:R(1.2,2.1),ro:CF.dr?R(-3.1,3.1):R(-.12,.12),k:CF.dr?1:.92+r*.028});}
 O.forEach((o,i)=>{for(const q of[-1,1,-5,5]){const n=O[i+q];}});
 const ORD=[...O].sort((a,b)=>a.y-b.y);const HUE=[];for(let t=.6;t<Z.end;t+=.85)HUE.push([t,Math.floor(rn()*N)]);
 const stand=(i,t)=>cl((t-Z.r[i].a)/(Z.r[i].b-Z.r[i].a));
