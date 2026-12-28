@@ -24,3 +24,9 @@ wandel5_autok R3/1 rot gestreiftes Auto rot->pink
 wandel5_mgeschenkr innen Koffer rote->lila Schleife, aussen rosa Eule/lila Eule (Runde 2)
 lebt3_kaefer8 A2
 lebt3_eule3 D2
+pruef4_ef rot 9, weg Pilz, Wuerfel 15
+wandel5_mwinterk R3/1 tuerkiser Dino->blau
+wandel5_mwinterr aussen lila Geist->blau, innen rote Tasse->pink
+wandel5_mgruselr aussen rotes Monster->orange, innen oranger Sonnenbrillen-Dino->pink
+lebt3_tasse5 C5
+pick3w_x30 (Loesung im Video, Nummern nicht notiert)

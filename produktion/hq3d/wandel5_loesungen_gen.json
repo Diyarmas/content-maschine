@@ -208,5 +208,125 @@
 "trankr": [
 "innen Figur 0 rot->pink (6.4)",
 "aussen Figur 2 gelb->gruen (5.9)"
+],
+"ballw": [
+"Gondel Figur 7 gelb->gruen (5.6)"
+],
+"dinos": [
+"R3/1 Figur 2 gelb->orange (6.1)"
+],
+"donutw": [
+"Gondel Figur 0 pink->magenta (4.8)"
+],
+"eis": [
+"R4/2 Figur 7 tuerkis->gruen (5.1)"
+],
+"eisw": [
+"Gondel Figur 2 orange->rot (5.1)"
+],
+"eules": [
+"R1/2 Figur 0 orange->gruen (5.9)"
+],
+"falterw": [
+"Gondel Figur 5 gruen->gelb (6.4)"
+],
+"hauss": [
+"R4/3 Figur 0 rot->pink (5.6)"
+],
+"herzw": [
+"Gondel Figur 9 braun->pink (5.5)"
+],
+"huts": [
+"R1/4 Figur 1 orange->gelb (5.8)"
+],
+"kaeferw": [
+"Gondel Figur 5 magenta->pink (4.9)"
+],
+"kaktuss": [
+"R3/3 Figur 8 gelb->orange (6.2)"
+],
+"katerw": [
+"Gondel Figur 6 blau->tuerkis (5.7)"
+],
+"koffers": [
+"R2/4 Figur 6 gelb->orange (4.9)"
+],
+"mallw": [
+"Gondel Figur 3 rot->pink (5.7)"
+],
+"mchampw": [
+"Gondel Figur 5 orange->gruen (5.8)"
+],
+"mdesserts": [
+"R3/4 Figur 4 blau->tuerkis (5.8)"
+],
+"mgartenw": [
+"Gondel Figur 5 orange->gruen (5.3)"
+],
+"mgeschenks": [
+"R3/4 Figur 3 gruen->gelb (6.1)"
+],
+"mglueckw": [
+"Gondel Figur 0 rot->orange (5.2)"
+],
+"mgrusels": [
+"R2/3 Figur 7 orange->rot (5.6)"
+],
+"mkoenigw": [
+"Gondel Figur 9 gelb->orange (6.1)"
+],
+"mleckers": [
+"R4/1 Figur 2 braun->gelb (4.8)"
+],
+"monsterw": [
+"Gondel Figur 0 rot->orange (6.6)"
+],
+"mpartys": [
+"R2/4 Figur 1 blau->lila (4.9)"
+],
+"mreisew": [
+"Gondel Figur 9 rot->pink (6.2)"
+],
+"mschatzw": [
+"Gondel Figur 7 orange->gelb (5.0)"
+],
+"msommers": [
+"R1/4 Figur 5 orange->gelb (5.4)"
+],
+"mspielw": [
+"Gondel Figur 4 gelb->orange (5.6)"
+],
+"mtiers": [
+"R2/2 Figur 0 gelb->rot (6.1)"
+],
+"mwgw": [
+"Gondel Figur 8 magenta->lila (6.5)"
+],
+"mwinters": [
+"R1/4 Figur 6 magenta->pink (6.3)"
+],
+"pilzw": [
+"Gondel Figur 2 magenta->blau (6.2)"
+],
+"planets": [
+"R4/2 Figur 4 gruen->gelb (6.4)"
+],
+"raketew": [
+"Gondel Figur 2 gelb->gruen (5.2)"
+],
+"robos": [
+"R1/2 Figur 0 rot->pink (4.8)"
+],
+"schneckew": [
+"Gondel Figur 3 magenta->lila (5.8)"
+],
+"steins": [
+"R1/3 Figur 8 tuerkis->blau (5.4)"
+],
+"tassew": [
+"Gondel Figur 3 pink->rot (5.1)"
+],
+"tranks": [
+"R1/2 Figur 9 orange->gruen (6.4)"
 ]
 }

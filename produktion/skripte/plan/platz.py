@@ -21,7 +21,9 @@ def fam(n,x=''):
     return n.split('_')[0]
 MIN=dict(wandel=2,lebt=2,pick=3,bahn=12,balken=10,blase=10,springer=10,handy=10,leser=10,spirale=10,gemaelde=12,taucht=9,starr=9,kinder=20,zahn=11,raus=8,huepf=5,pruef4=5,flagge=8,seil=8)
 V0,V1=map(D.date.fromisoformat,sys.argv[1:3]);C=[a.split(':')[0] for a in sys.argv[3:]];NUR={a.split(':')[0]:a.split(':')[1].split(',') for a in sys.argv[3:] if ':' in a}
-WS=lambda x:x[:-1] if len(x)>4 and x[-1] in 'kr' else x
+import os as _os
+_WE=set(_os.listdir('/home/claude/content-maschine/produktion/hq3d/nachbau/p3'))
+WS=lambda x:x[:-1] if x[:-1] in _WE and x[-1] in 'krws' else x
 W=lambda n:WS(''.join(c for c in n.split('_')[-1] if c.isalpha())) if fam(n) in('wandel','lebt','taucht','starr') else None
 def ok(l,c,t):
     if min(abs((t-x).total_seconds()) for x in P[l])<150*60: return False
