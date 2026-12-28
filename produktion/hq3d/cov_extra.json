@@ -32,5 +32,39 @@
   "de": [
    "Welches Herz nimmst du? 💘 Findest du es wieder?"
   ]
+ },
+ "tempo_1": {
+  "de": [
+   "Wie viel Zeit spart schneller fahren?"
+  ],
+  "en": [
+   "How much time does speeding save?"
+  ],
+  "es": [
+   "¿Cuánto tiempo ahorra ir más rápido?"
+  ],
+  "pt": [
+   "Quanto tempo poupa ir mais depressa?"
+  ],
+  "fr": [
+   "Combien de temps gagne-t-on en roulant vite ?"
+  ]
+ },
+ "erbe_1": {
+  "de": [
+   "1 Milliarde oder 5 Millionen?"
+  ],
+  "en": [
+   "1 billion or 5 million?"
+  ],
+  "es": [
+   "¿Mil millones o 5 millones?"
+  ],
+  "pt": [
+   "Mil milhões ou 5 milhões?"
+  ],
+  "fr": [
+   "1 milliard ou 5 millions ?"
+  ]
  }
 }

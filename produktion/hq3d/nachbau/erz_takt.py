@@ -47,7 +47,7 @@ def takt(f):
     if f in GEM:
         t=0
         for n,k in enumerate(K):
-            q=J['z'][n];m=max(q['d'].values());q['dm']=m;a=V[k] if not n else max(t,min(V[k],t+(10.6 if k=='so07' else 9 if f=='tempo' else .7)));
+            q=J['z'][n];m=max(d for l,d in q['d'].items() if l!='de' or not os.environ.get('OHNE_DE'));q['dm']=m;a=V[k] if not n else max(t,min(V[k],t+(10.6 if k=='so07' else 9 if f=='tempo' else .7)));
             for l in L: q['a'][l]=round(a,3)
             t=a+m+(.02 if f in ('klein','juenger','erbe') else .07)
         for l in L: J['dur'][l]=round(t+{'tueren':3.2,'angebot':1.9,'klein':.12,'juenger':.55,'socken':1.1,'erbe':.6,'tempo':.85}.get(f,.9),2)

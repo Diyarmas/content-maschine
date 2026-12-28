@@ -17,3 +17,10 @@ lebt3_schnee2 D4 (Winter, noch kein Platz)
 lebt3_robo2 A1
 wandel5_mpartyr außen rot gestreiftes Auto→orange, innen Eis (Kirsche rot→braun)
 wandel5_steink R1/3 grüner Stein→türkisgrün
+lebt3_tasse8 A4
+pruef4_ee Blau, Becher 3, Wuerfel 15
+lebt3_planet1 D3
+wandel5_autok R3/1 rot gestreiftes Auto rot->pink
+wandel5_mgeschenkr innen Koffer rote->lila Schleife, aussen rosa Eule/lila Eule (Runde 2)
+lebt3_kaefer8 A2
+lebt3_eule3 D2
