@@ -268,6 +268,46 @@ def film(f,l):
         add(whoosh(2.0,600),a,.22);add(thud(50,.6),a+2.15,1.2);add(whoosh(1.2,300),Z(15),.4);add(thud(37,1.5),Z(15)+.98,2.0);add(nz(.9,40,500)*np.exp(-4*tt(.9)),Z(15)+.98,.4)
         add(whoosh(.7,900),Z(16)-.1,.35);add(bell(660,.8),Z(16)+.55,.14);add(whoosh(.3,1200),Z(17)-.2,.3);add(thud(60,.4),Z(17)-.1,1.2);add(thud(60,.4),Z(18)-.05,1.0);[add(bell(q,.6),Z(18)+i*.07,.08) for i,q in enumerate((523,659,784))]
         add(thud(42,.9),Z(19)-.1,1.3);add(whoosh(.3,1700),Z(20)+.8,.22);add(bell(880,.6),Z(20)+.92,.14)
+    if f=='zehn':
+        Z=lambda i:A['ze%02d'%i] if i<12 else D
+        AK=[(130.8,(262,330,392)),(110,(220,262,330)),(87.3,(220,262,349)),(98,(196,247,294))];beat(.1,Z(6)-.08,.5,AK,1.);pad(Z(6)-.1,Z(7)+.2,(73.4,110,146.8,174.6),.05);beat(Z(7),Z(10)-.1,.5,[AK[1],AK[2],AK[0],AK[3]],.9);pad(Z(10)-.1,Z(11)+.2,(82.4,123.5,164.8),.04);beat(Z(11),D-.2,.5,AK,1.05)
+        add(whoosh(.35,1300),0,.35);pap(.12,.25);sch(.72);add(whoosh(.7,350),Z(2)+.3,.25);[add(bell(q,.9),Z(2)+.7+i*.12,.07) for i,q in enumerate((1568,1319,1047))]
+        for i in range(10): pap(Z(3)+.02+i*.055,.2);add(thud(180,.05),Z(4)+i*.05,.5);pap(Z(4)+i*.05,.14)
+        for i in range(60): add(thud(150+i*2,.05),Z(5)+i*.0155,.28);pap(Z(5)+i*.0155,.05)
+        for k,u in ((3,.55),(4,.46),(5,.5),(8,.5),(9,.42)): t=Z(k)+(Z(k+1)-Z(k))*u;sch(t);kasse(t+.05,.13)
+        for k,u in ((3,.4),(4,.46),(5,.5)): sch(Z(k)+(Z(k+1)-Z(k))*u,.2)
+        for k in (3,4,5,7,8,9,10,11): sch(Z(k)-.06)
+        add(thud(50,.6),Z(6),1.4);add(nz(.4,60,600)*np.exp(-8*tt(.4)),Z(6),.3);a=Z(7);L=Z(8)-Z(7);add(bell(2093,.5),a+.05,.14);sch(a+L*.24);[add(bell(660+i*110,.16),a+L*.46+.1+i*.1,.09) for i in range(6)];y=tt(.7);add(np.sin(6.283*(520*y-250*y*y))*np.exp(-4*y),a+L*.70,.16);add(thud(46,.7),a+L*.70,1.4)
+        for k in (8,9):
+            for t in np.arange(Z(k)+.15,Z(k+1)-.2,.485): add(thud(105,.09),t,.55);add(nz(.03,900,4000)*np.exp(-90*tt(.03)),t,.08)
+        for t in np.arange(Z(10)+.3,Z(11)-.3,.62): add(thud(48,.25),t,.9);add(thud(44,.22),t+.2,.6)
+        ding(Z(11)+.75,.12);add(thud(60,.4),Z(11)+.72,1.)
+    if f=='milliarde':
+        Z=lambda i:A['mw%02d'%i] if i<20 else D
+        AK=[(98,(196,233,294)),(77.8,(196,233,311)),(87.3,(175,220,262)),(73.4,(185,220,294))];q_=lambda k,u:Z(k)+(Z(k+1)-Z(k))*u
+        beat(.1,Z(3)-.1,.46,AK,1.05,1.1);beat(Z(3)+.62,Z(8)-.1,.46,AK,.85);beat(Z(8),Z(10)-.1,.46,AK,1.);pad(Z(10)-.1,Z(13)+.2,(55,82.4,98,146.8),.05);pad(Z(10),Z(13),(196,233,294),.012);beat(Z(13),Z(14)-.1,.46,AK,.9);pad(Z(14)-.2,D,(49,73.4,98,116.5),.06);beat(Z(17),D-.3,.46,AK,1.1,1.2)
+        add(thud(40,1.),.02,1.7);[add(bell(1500+i*18,.03),.15+1.9*(i/46)**1.1,.05) for i in range(46)];kasse(2.05,.16);add(thud(60,.3),2.05,1.)
+        for t in np.arange(.5,Z(3)-.2,1.0): add(klack_(1900) if False else bell(1900,.03),t,.06)
+        sch(Z(2)-.08);pap(Z(2)+.1,.2);sch(q_(2,.52));[add(thud(46,.3),q_(2,.6)+i*.7,1.2) for i in range(2)]
+        y=tt(.62);add(np.sin(6.283*np.cumsum(300+1900*y/.62)/SR)*np.sin(np.pi*y/.62),Z(3)-.02,.14);add(nz(.62,900,8000)*np.sin(np.pi*y/.62),Z(3)-.02,.3);[add(nz(.03,1500,9000)*np.exp(-90*tt(.03)),Z(3)+i*.07,.2) for i in range(8)]
+        t=q_(3,.72);add(thud(70,.35),t,2.);add(nz(.1,300,3000)*np.exp(-30*tt(.1)),t,.4);y=tt(.35);add(np.sign(np.sin(6.283*150*y))*np.exp(-6*y),t+.08,.05)
+        for k in (4,5,6,7,8,9,10,11,12,13,14,15,16): sch(Z(k)-.06,.22)
+        for i in range(11): pap(q_(6,.36)+i*.05,.16)
+        for t in np.arange(Z(7)+.05,q_(7,.44),.24): add(thud(115,.08),t,.6)
+        t=q_(7,.30);y=tt(.5);add((np.sin(6.283*np.cumsum(240+90*np.sin(9*y))/SR)*nz(.5,100,2500))*np.sin(np.pi*y/.5),t,.14);pap(Z(8)-.02,.2);[add(bell(q,.3),Z(8)+.35+i*.09,.12) for i,q in enumerate((880,1175))]
+        a=q_(8,.36);b=a+(Z(9)-a)*.72
+        for t in np.arange(a,b,.055): add(bell(1320,.03),t,.06);add(thud(170,.03),t,.25)
+        for i in range(3): add(np.sin(6.283*170*tt(.16))*np.minimum(1,(.16-tt(.16))*40),a+i*.3,.16)
+        [add(bell(q,.35),Z(9)+.06+i*.08,.12) for i,q in enumerate((1319,1760))];sch(q_(9,.30));sch(q_(9,.62));[pap(q_(9,.62)+i*.07,.14) for i in range(6)]
+        add(thud(44,.9),Z(10),1.7);[add(bell(q,.35),Z(10)+.02+i*.12,.10) for i,q in enumerate((988,988,1319))];sch(q_(10,.60));add(bell(196,2.),q_(10,.62),.16);add(whoosh(1.4,260),Z(11),.35);add(thud(38,1.2),Z(12)+.05,1.6)
+        for t in np.arange(Z(12)+.2,q_(12,.46)-.1,.5): add(bell(1500,.05),t,.10)
+        sch(q_(12,.46));pap(q_(12,.5),.2);[add(bell(q,.3),Z(13)+.1+i*.05,.10) for i,q in enumerate((1047,1319))];add(thud(75,.25),q_(13,.28),1.)
+        for t in np.arange(Z(14),D-.2,.5): add(thud(44,.26),t,.8,mu);add(bell(1700,.03),t+.25,.05)
+        for x in (0,.26,.52):
+            t=Z(15)+.12+x*(E['mw15']-Z(15))*.9;add(thud(52,.6),t,2.4);add(thud(120,.2),t,1.4);y=tt(.8);add((np.sin(6.283*183*y)+.6*np.sin(6.283*311*y)+.4*np.sin(6.283*467*y))*np.exp(-6*y),t,.16);add(nz(.5,200,2500)*np.exp(-7*tt(.5)),t+.05,.18)
+        for k in (17,18): add(thud(56,.4),Z(k)-.04,1.4);[add(bell(q,.5),Z(k)+i*.06,.10) for i,q in enumerate((523,659) if k==17 else (587,740))]
+        for t in np.arange(Z(18)+.15,Z(19)-.1,.17): add(nz(.03,1500,6000)*np.exp(-90*tt(.03)),t,.18)
+        add(whoosh(.4,700),Z(19)-.1,.35);add(thud(46,.8),Z(19)+.2,1.7);ding(Z(19)+.55,.12)
     if f=='juenger':
         Z=lambda i:A['ju%02d'%i];t2,t3,t4,t5,t6,t7,t8,t9,t10,t11=Z(2)-.05,Z(3)-.35,Z(4)-.08,Z(5)-.08,Z(6)-.05,Z(7)-.08,Z(8)-.08,Z(9)-.08,Z(10),Z(11)-.05
         DR=[(t2-.22,1)];se=lambda a,b,x,y:[DR.append((x+(y-x)*(i-a)/(b-a),i)) for i in range(a,b+1)];se(2,5,t4+.1,t4+(t5-t4)*.46);se(6,10,t6+.25,t6+(t7-t6)*.52);se(11,20,t8+.15,t8+(t9-t8)*.5);se(21,25,t9+.15,t9+(t10-t9)*.36)

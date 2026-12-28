@@ -20,7 +20,7 @@ def fam(n,x=''):
     if n.startswith('zahn') or '⚙' in s: return 'zahn'
     return n.split('_')[0]
 MIN=dict(wandel=2,lebt=2,pick=3,bahn=12,balken=10,blase=10,springer=10,handy=10,leser=10,spirale=10,gemaelde=12,taucht=9,starr=9,kinder=20,zahn=11,raus=8,huepf=5,pruef4=5,flagge=8,seil=8)
-V0,V1=map(D.date.fromisoformat,sys.argv[1:3]);C=sys.argv[3:]
+V0,V1=map(D.date.fromisoformat,sys.argv[1:3]);C=[a.split(':')[0] for a in sys.argv[3:]];NUR={a.split(':')[0]:a.split(':')[1].split(',') for a in sys.argv[3:] if ':' in a}
 WS=lambda x:x[:-1] if len(x)>4 and x[-1] in 'kr' else x
 W=lambda n:WS(''.join(c for c in n.split('_')[-1] if c.isalpha())) if fam(n) in('wandel','lebt','taucht','starr') else None
 def ok(l,c,t):
@@ -45,13 +45,13 @@ O=[]
 for c in C:
     best=None
     for d,r in S:
-        ls=[l for i,l in enumerate(B) if len([x for x in P[l] if x.date()==d])<4 and ok(l,c,D.datetime.combine(d,D.time.fromisoformat(R[r][i])))]
+        ls=[l for i,l in enumerate(B) if l in NUR.get(c,B) and len([x for x in P[l] if x.date()==d])<4 and ok(l,c,D.datetime.combine(d,D.time.fromisoformat(R[r][i])))]
         if ls and (best is None or len(ls)>len(best[2])): best=(d,r,ls)
-        if len(ls)==5: break
+        if len(ls)==len(NUR.get(c,B)): break
     if not best: print('kein Platz',c);continue
     d,r,ls=best;Z={}
     for l in ls: Z[l]=D.datetime.combine(d,D.time.fromisoformat(R[r][list(B).index(l)]))
-    for l in [x for x in B if x not in ls]:
+    for l in [x for x in NUR.get(c,B) if x not in ls]:
         for d2,r2 in S:
             t=D.datetime.combine(d2,D.time.fromisoformat(R[r2][list(B).index(l)]))
             if len([x for x in P[l] if x.date()==d2])<4 and ok(l,c,t): Z[l]=t;break

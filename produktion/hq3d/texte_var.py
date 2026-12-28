@@ -770,3 +770,51 @@ XV['doppelt_1']=dict(
  es=('1 céntimo, duplicado 30 veces 🪙','Un céntimo, y cada toque lo duplica 🪙 ¿En qué toque ya eres millonario? Adivina antes de que lo muestre el video 👇','¿Habrías parado en el toque 15? 🪙',['simulacion','matematicas']),
  pt=('1 cêntimo, duplicado 30 vezes 🪙','Um cêntimo, e cada toque duplica-o 🪙 Em que toque já és milionário? Adivinha antes de o vídeo mostrar 👇','Terias parado no toque 15? 🪙',['simulação','matematica']),
  fr=("1 centime, doublé 30 fois 🪙","Un centime, et chaque appui le double 🪙 À quel appui tu deviens millionnaire ? Devine avant que la vidéo le montre 👇","Tu te serais arrêté à l'appui 15 ? 🪙",['simulation','maths']))
+
+# Texte bestehender Posts nachgetragen (fuer Titelbilder und Umplanen)
+XV['flaeche_feuereis']=dict(
+ de=('Feuer gegen Eis: Wer gewinnt?','Feuer gegen Eis 🔥 Zwei Kugeln kämpfen um jedes Feld und es kippt schneller, als du denkst. Wer gewinnt? Schreib dein Team 👇','Team Feuer oder Team Eis? 👇',['simulation','wergewinnt']),
+ en=('Fire vs. Ice: who wins?','Fire vs. Ice 🔥 Two balls fight for every single tile and it flips faster than you think. Who wins? Comment your team 👇','Team Fire or team Ice? 👇',['simulation','whowins']),
+ es=('Fuego contra Hielo: ¿quién gana?','Fuego contra Hielo 🔥 Dos bolas luchan por cada casilla y todo cambia más rápido de lo que crees. ¿Quién gana? Escribe tu equipo 👇','¿Equipo Fuego o equipo Hielo? 👇',['simulacion','quiengana']),
+ pt=('Fogo contra Gelo: quem ganha?','Fogo contra Gelo 🔥 Duas bolas lutam por cada quadrado e tudo muda mais depressa do que pensas. Quem ganha? Escreve a tua equipa 👇','Equipa Fogo ou equipa Gelo? 👇',['simulação','quemganha']),
+ fr=('Feu contre Glace : qui gagne ?','Feu contre Glace 🔥 Deux billes se battent pour chaque case et tout bascule plus vite que tu ne le crois. Qui gagne ? Écris ton équipe 👇','Équipe Feu ou équipe Glace ? 👇',['simulation','quigagne']))
+XV['dez_keks2']=dict(
+ de=('Wer ist der Keksdieb? 🍪','Die Kamera hat den Keksdieb erwischt 🍪 Fünf sehen fast gleich aus, nur einer passt genau. Wer war es? Schreib den Buchstaben 👇','A, B, C, D oder E? 🍪 Und was hat ihn verraten?',['detektiv','suchspiel']),
+ en=('Who is the cookie thief? 🍪','The camera caught the cookie thief 🍪 Five of them look almost the same, only one is an exact match. Who was it? Comment the letter 👇','A, B, C, D or E? 🍪 And what gave them away?',['riddle','detective']),
+ es=('¿Quién robó las galletas? 🍪','La cámara captó al ladrón de galletas 🍪 Los cinco se parecen, pero solo uno coincide del todo. ¿Quién fue? Escribe la letra 👇','¿A, B, C, D o E? 🍪 ¿Qué detalle lo delató?',['acertijos','detective']),
+ pt=('Quem roubou as bolachas? 🍪','A câmara apanhou o ladrão de bolachas 🍪 Os cinco são parecidos, mas só um bate certo. Quem foi? Escreve a letra 👇','A, B, C, D ou E? 🍪 Que detalhe o denunciou?',['charada','detetive']),
+ fr=('Qui a volé les biscuits ? 🍪',"La caméra a filmé le voleur de biscuits 🍪 Les cinq se ressemblent, mais un seul correspond. Qui est-ce ? Écris la lettre 👇","A, B, C, D ou E ? 🍪 Quel détail l'a trahi ?",['énigme','détective']))
+
+# Vorlagen 28.12. 12:49
+XV['roehren_1']=dict(
+ de=('Kann der Letzte noch gewinnen? 🟪','Gelb startet mit 680 Vorsprung, Pink fast bei null 🟪 Sechs Runden, drei Regeln. Auf welche Säule setzt du? Tipp vor Runde 4 👇','Ab welcher Runde hast du es kommen sehen? 👀',['simulation','werwinnt']),
+ en=('Can last place still win? 🟪','Yellow starts 680 ahead, pink almost at zero 🟪 Six rounds, three rules. Which column do you bet on? Guess before round 4 👇','In which round did you see it coming? 👀',['simulation','whowins']),
+ es=('¿Puede ganar el último? 🟪','El amarillo sale con 680 de ventaja y el rosa casi en cero 🟪 Seis rondas, tres reglas. ¿Por cuál apuestas? Decide antes de la ronda 4 👇','¿En qué ronda lo viste venir? 👀',['simulacion','quiengana']),
+ pt=('O último ainda pode ganhar? 🟪','O amarelo sai com 680 de avanço e o rosa quase em zero 🟪 Seis rondas, três regras. Em qual apostas? Decide antes da ronda 4 👇','Em que ronda viste o que ia acontecer? 👀',['simulação','quemganha']),
+ fr=("Le dernier peut encore gagner ? 🟪","Le jaune part avec 680 d'avance, le rose presque à zéro 🟪 Six tours, trois règles. Tu paries sur qui ? Choisis avant le tour 4 👇","À quel tour tu l'as vu venir ? 👀",['simulation','quigagne']))
+XV['springerei_1']=dict(
+ de=('50 Springer gegen 1.000 Bauern ♞','Ein einziger Bauer auf der roten Linie, und die Springer verlieren ♞ Halten 50 Springer 1.000 Bauern auf? Leg dich vorher fest 👇','Auf wen hast du gesetzt? ♞ oder ♟️',['schach','simulation']),
+ en=('50 knights vs. 1,000 pawns ♞','One single pawn on the red line and the knights lose ♞ Can 50 knights stop 1,000 pawns? Pick a side first 👇','Who did you bet on? ♞ or ♟️',['chess','simulation']),
+ es=('50 caballos contra 1000 peones ♞','Un solo peón en la línea roja y los caballos pierden ♞ ¿Pueden 50 caballos parar a 1000 peones? Elige bando antes de verlo 👇','¿Por quién apostaste? ♞ o ♟️',['ajedrez','simulacion']),
+ pt=('50 cavalos contra 1000 peões ♞','Um único peão na linha vermelha e os cavalos perdem ♞ Será que 50 cavalos travam 1000 peões? Escolhe um lado antes de ver 👇','Em quem apostaste? ♞ ou ♟️',['xadrez','simulação']),
+ fr=('50 cavaliers contre 1 000 pions ♞','Un seul pion sur la ligne rouge et les cavaliers ont perdu ♞ 50 cavaliers peuvent arrêter 1 000 pions ? Choisis ton camp avant 👇','Tu avais parié sur qui ? ♞ ou ♟️',['echecs','simulation']))
+
+XV['penny_1']=dict(
+ de=('Was, wenn sich 1 Penny jede halbe Sekunde verdoppelt? 🪙','Ein einziger Penny, und jede halbe Sekunde verdoppelt er sich 🪙 Bei welcher Sekunde würdest du auf Stopp drücken? Schreib deine Sekunde 👇','Hast du die eine silberne Münze gesehen? 👀',['mathe','simulation']),
+ en=('What if 1 penny doubled every half second? 🪙','One single penny, and it doubles every half second 🪙 At which second would you hit stop? Comment your second 👇','Did you spot the one silver coin? 👀',['math','simulation']),
+ es=('¿Y si un centavo se duplicara cada medio segundo? 🪙','Un solo centavo que se duplica cada medio segundo 🪙 ¿En qué segundo le darías a parar? Escribe tu segundo 👇','¿Viste la única moneda plateada? 👀',['matematicas','simulacion']),
+ pt=('E se um cêntimo duplicasse a cada meio segundo? 🪙','Um único cêntimo que duplica a cada meio segundo 🪙 Em que segundo carregavas no stop? Escreve o teu segundo 👇','Viste a única moeda prateada? 👀',['matematica','simulação']),
+ fr=('Et si un penny doublait toutes les demi-secondes ? 🪙','Un seul penny, et il double toutes les demi-secondes 🪙 À quelle seconde tu appuies sur stop ? Écris ta seconde 👇',"Tu as vu la seule pièce argentée ? 👀",['maths','simulation']))
+
+XV['zehn_1']=dict(
+ de=('10 € werden jede Nacht zehnmal so viel. Wann greifst du zu? 💶','Jede Nacht zehnmal so viel Geld, aber nur, solange du nichts ausgibst 💶 In welcher Nacht greifst du zu? Schreib deine Zahl 👇','Ehrlich: Hättest du die erste Woche geschafft? ☕',['geld','waswürdestdutun']),
+ en=('$10 becomes ten times more every night. When do you take it? 💵','Ten times more money every night, but only while you spend nothing 💵 On which night do you take it? Comment your number 👇','Honestly: would you make it through week one? ☕',['money','wouldyourather']),
+ es=('10 dólares se multiplican por diez cada noche. ¿Cuándo paras? 💵','Diez veces más dinero cada noche, pero solo mientras no gastes nada 💵 ¿En qué noche lo tomas? Escribe tu número 👇','Sé sincero: ¿aguantarías la primera semana? ☕',['dinero','queharias']),
+ pt=('10 € vezes dez todas as noites. Quando é que paras? 💶','Dez vezes mais dinheiro todas as noites, mas só enquanto não gastares nada 💶 Em que noite paras? Escreve o teu número 👇','Sê sincero: aguentavas a primeira semana? ☕',['dinheiro','oquefarias']),
+ fr=('10 € multipliés par dix chaque nuit. Tu t’arrêtes quand ? 💶','Dix fois plus d’argent chaque nuit, mais seulement si tu ne dépenses rien 💶 Tu t’arrêtes quelle nuit ? Écris ton chiffre 👇','Sois honnête : tu tiendrais la première semaine ? ☕',['argent','tuferaisquoi']))
+XV['milliarde_1']=dict(
+ de=('Eine Milliarde für dein Haus, oder die Tür öffnen? 🚪','Um Mitternacht geht der Tresor in deinem Keller auf, und von innen klopft es 🚪 Milliarde nehmen oder Tür öffnen? Schreib A oder B 👇','A oder B, und warum? 🚪',['aoderb','geschichte']),
+ en=('A billion for your house, or open the door? 🚪','At midnight the vault in your basement opens, and something knocks from inside 🚪 Take the billion or open the door? Comment A or B 👇','A or B, and why? 🚪',['aorb','story']),
+ es=('¿Mil millones por tu casa o abrir la puerta? 🚪','A medianoche se abre la bóveda de tu sótano, y alguien toca desde adentro 🚪 ¿Tomas el dinero o abres la puerta? Escribe A o B 👇','¿A o B, y por qué? 🚪',['aob','historia']),
+ pt=('Mil milhões pela tua casa ou abrir a porta? 🚪','À meia-noite abre-se o cofre na tua cave, e alguém bate lá de dentro 🚪 Ficas com o dinheiro ou abres a porta? Escreve A ou B 👇','A ou B, e porquê? 🚪',['aoub','historia']),
+ fr=('Un milliard pour ta maison, ou ouvrir la porte ? 🚪','À minuit, le coffre de ta cave s’ouvre, et ça frappe de l’intérieur 🚪 Tu prends le milliard ou tu ouvres la porte ? Écris A ou B 👇','A ou B, et pourquoi ? 🚪',['aoub','histoire']))

@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><body><style>@font-face{font-family:IN;font-weight:300 900;src:url(/nachbau/schrift/Fredoka.ttf)}</style><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js"}}</script><script type="module">
+// Drei Roehren: +199 je Runde gegen n^4 gegen 680+83 je Runde, wer ist zuerst bei 1.200? (22,83 s), kein Sprecher
+import * as E3 from '/nachbau/erz3d.js';import {grund,g,U,go,cl,eo,eio,bk,rnd} from '/nachbau/nb.js';import {l} from '/nachbau/t.js';
+const {T,M,me,PI,r,kam,licht,lein,pro,W,H}=E3,D=22.83,S5=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)];
+const HK=S5('Kann der Letzte noch gewinnen?','Can last place still win?','¿Puede ganar el último?','O último ainda pode ganhar?','Le dernier peut encore gagner ?'),Z0=S5('ZUERST BEI 1.200','FIRST TO 1,200','EL PRIMERO EN 1200','PRIMEIRO A CHEGAR A 1200','PREMIER À 1 200'),RU=S5('RUNDE','ROUND','RONDA','RONDA','TOUR'),WIN=S5('GEWINNT!','WINS!','¡GANA!','GANHA!','GAGNE !');
+const UN=[S5('jede Runde','every round','cada ronda','cada ronda','à chaque tour'),S5('Runde n','round n','ronda n','ronda n','tour n'),S5('Start bei 680','starts at 680','empieza en 680','começa em 680','départ à 680')];
+const zahl=n=>n<1000?''+n:S5(`${n/1000|0}.${(''+n%1000).padStart(3,'0')}`,`${n/1000|0},${(''+n%1000).padStart(3,'0')}`,''+n,''+n,`${n/1000|0}\u202f${(''+n%1000).padStart(3,'0')}`);
+const F=['#45d6c6','#ff5fa2','#ffcb3a'],LW=[[1.9,2.9],[5.25,6.3],[8.7,9.65],[12.2,13.02],[15.5,16.4],[18.95,19.95]],ST=[k=>199*k,k=>k?k**4:0,k=>680+83*k];
+r.toneMappingExposure=1.1;const S=new T.Scene();licht(S,{hi:1.15,h:'#eaf2ff',h2:'#33508c',d:'#fff3df',di:2.3,p:[-4,13,10],s:9});
+const c=.3,N=7,B=N*c,X0=[-2.62,0,2.62],G=22,YL=1200/49*c,YO=YL+.62;
+// runder Wuerfel
+const wf=(()=>{const a=c*.94,k=.035,s=new T.Shape(),h=a/2-k;s.moveTo(-h,-h);s.lineTo(h,-h);s.lineTo(h,h);s.lineTo(-h,h);s.closePath();const q=new T.ExtrudeGeometry(s,{depth:a-2*k,bevelEnabled:true,bevelThickness:k,bevelSize:k,bevelSegments:2,curveSegments:1});q.translate(0,0,-(a-2*k)/2);return q;})();
+const Q=rnd(4711);for(let i=0;i<9;i++)Q();const MAX=[1194,1296,1178];
+const TU=MAX.map((n,k)=>{const I=new T.InstancedMesh(wf,M(F[k],{roughness:.42,emissive:F[k],emissiveIntensity:.08}),n);I.castShadow=I.receiveShadow=true;I.frustumCulled=false;S.add(I);const sp=new T.InstancedMesh(wf,new T.MeshBasicMaterial({color:new T.Color(F[k]).multiplyScalar(.42)}),n);sp.frustumCulled=false;const sg=new T.Group();sg.scale.y=-1;sg.add(sp);S.add(sg);
+ const P=[];for(let i=0;i<n;i++){let L=-9;for(let q=0;q<6;q++){const a=ST[k](q),b=Math.min(n,ST[k](q+1));if(i>=a&&i<b){L=LW[q][0]+(LW[q][1]-LW[q][0])*((i-a+.5+(Q()-.5)*(k===1?9:3))/(b-a));L=Math.max(LW[q][0]-.02,Math.min(LW[q][1],L));}}
+  const e=i%49;P.push({x:X0[k]+((e%7)-3)*c,z:((e/7|0)-3)*-c,y:(i/49|0)*c+c/2,L,rx:X0[k]+(Q()-.5)*(B-c),rz:(Q()-.5)*(B-c),a:(Q()-.5)*(k===1?16:7),b:(Q()-.5)*(k===1?16:7),h:YO-.1-Q()*.45});}
+ return {I,sp,P,n};});
+// Rahmen, Boden
+const weiss=new T.MeshBasicMaterial({color:'#e8f0ff'}),dun=new T.MeshBasicMaterial({color:'#8fb0e8',transparent:true,opacity:.75});const st=(a,b,m=weiss,d=.022)=>{const A=new T.Vector3(...a),Z=new T.Vector3(...b),q=new T.Mesh(new T.CylinderGeometry(d,d,A.distanceTo(Z),8),m);q.position.copy(A).add(Z).multiplyScalar(.5);q.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),Z.clone().sub(A).normalize());S.add(q);return q;};
+const w=B/2+.05;for(const x of X0){for(const a of[-1,1])for(const b of[-1,1])st([x+a*w,0,b*w],[x+a*w,YO,b*w],b>0?weiss:dun,b>0?.02:.014);for(const y of[YO,YL])for(const [p,q] of[[[-1,-1],[1,-1]],[[1,-1],[1,1]],[[1,1],[-1,1]],[[-1,1],[-1,-1]]])st([x+p[0]*w,y,p[1]*w],[x+q[0]*w,y,q[1]*w],p[1]+q[1]>0?weiss:dun,y===YL&&p[1]+q[1]>1?.045:.018);
+ const fu=me(new T.BoxGeometry(B+.34,.1,B+.34),M('#5c7fc4',{roughness:.35,metalness:.3}),S,x,-.05,0);const gl=new T.Mesh(new T.BoxGeometry(2*w,YO,2*w),new T.MeshPhysicalMaterial({color:'#bcd3ff',transparent:true,opacity:.055,roughness:.05,depthWrite:false}));gl.position.set(x,YO/2,0);S.add(gl);}
+const bo=new T.Mesh(new T.PlaneGeometry(60,40),new T.MeshStandardMaterial({color:'#1a3566',roughness:.5,transparent:true,opacity:.8}));bo.rotation.x=-PI/2;bo.position.y=-.1;bo.receiveShadow=true;S.add(bo);const wa=new T.Mesh(new T.PlaneGeometry(80,50),new T.MeshBasicMaterial({map:E3.verlauf('#1f4075','#1a3462','#1d3a6c')}));wa.position.set(0,16,-14);S.add(wa);S.background=new T.Color('#183260');
+// Ueberlauf: pinke Wuerfel purzeln nach vorn
+const NU=19,UB=new T.InstancedMesh(wf,M(F[1],{roughness:.42,emissive:F[1],emissiveIntensity:.1}),NU);UB.castShadow=true;UB.frustumCulled=false;S.add(UB);const UP=[...Array(NU)].map((_,i)=>({x0:(Q()-.5)*1.5,x1:-1.25+(i%7)*.42+(Q()-.5)*.12,z1:1.8+(i/7|0)*.95+(Q()-.5)*.16,t:20.32+i*.034+Q()*.05,a:Q()*3,b:PI*(Q()-.5)*.8}));
+const ob=new T.Object3D(),MT=ob.matrix,se=(I,i,x,y,z,a,b,d,s=1)=>{ob.position.set(x,y,z);ob.rotation.set(a,b,d);ob.scale.setScalar(s);ob.updateMatrix();I.setMatrixAt(i,ob.matrix);};
+kam.fov=26;kam.updateProjectionMatrix();window.LOES={1:'n^4 gewinnt mit 1296, +199 = 1194, +83 = 1178'};
+await go(D,`roehren_1_${l}`,[0,.8,2,2.6,5,6,7,8.6,9,10,12.3,13,14,15.4,16,17,18.8,19.2,19.6,20.2,20.7,21,21.4,22.5],t=>{
+ grund(t);const k=LW.filter(q=>t>=q[0]-.12).length,an=t>20.45;
+ const Z=TU.map((u,j)=>{let n=0;u.P.forEach((p,i)=>{const h=p.h-p.y,f=Math.sqrt(2*h/G),v=t-(p.L-f);if(p.L<0||t>=p.L){n++;const d=t-p.L,s=d>=0&&d<.16&&p.L>0?1+.0*d:1;se(u.I,i,p.x,p.y,p.z,0,0,0,s);se(u.sp,i,p.x,p.y+.12,p.z,0,0,0);}else if(v<=0){se(u.I,i,0,-99,0,0,0,0,.001);se(u.sp,i,0,-99,0,0,0,0,.001);}else{const y=p.h-.5*G*v*v,q=Math.pow(v/f,3),R=1-cl((v/f-.72)/.28);se(u.I,i,p.rx+(p.x-p.rx)*q,y,p.rz+(p.z-p.rz)*q,p.a*(1-v/f)*R,p.b*(1-v/f)*R,p.a*.6*(1-v/f)*R);se(u.sp,i,p.rx+(p.x-p.rx)*q,y+.12,p.rz+(p.z-p.rz)*q,0,0,0);}});u.I.instanceMatrix.needsUpdate=true;u.sp.instanceMatrix.needsUpdate=true;return n;});
+ UP.forEach((p,i)=>{const u=t-p.t;if(u<0){se(UB,i,0,-99,0,0,0,0,.001);return;}const y0=26.6*c,dr=.16,z0=B/2+.02;if(u<dr){const q=u/dr;se(UB,i,p.x0,y0+.12*Math.sin(q*PI),.6+(z0+.18-.6)*q,q*1.6,0,0);return;}const v=u-dr,f=Math.sqrt(2*(y0-c/2)/G),q=cl(v/f);let y=y0-.5*G*v*v,z=z0+.18+(p.z1-z0-.18)*q,x=p.x0+(p.x1-p.x0)*q,ro=1;if(v>=f){const m=v-f,b=.5;y=c/2-.1+(m<.26?Math.max(0,2.1*m-8.1*m*m):0);ro=0;}se(UB,i,x,Math.max(c/2-.1,y),z,ro?p.a+v*9:0,p.b+(ro?v*5:0),ro?v*6:0);});UB.instanceMatrix.needsUpdate=true;
+ const dx=.12*Math.sin(t*.25),wk=t>20.45&&t<20.9?.04*Math.sin(t*80)*(20.9-t)*2:0;kam.position.set(6.2+dx,9.6,33);kam.lookAt(.12,4.95+wk,0);kam.updateMatrixWorld();r.render(S,kam);g.drawImage(r.domElement,0,0);
+ // 1.200-Schild je Linie links
+ {const [a,b]=pro(new T.Vector3(X0[0]+w+.21,YL,w));g.fillStyle='#0f1f3d';g.beginPath();g.roundRect(a-52,b-22,104,44,22);g.fill();U.satz(zahl(1200),a,b+1,29,{mx:84});}
+ {const q=g.createLinearGradient(0,0,0,620);q.addColorStop(0,'rgba(26,52,98,.95)');q.addColorStop(.8,'rgba(26,52,98,.55)');q.addColorStop(1,'rgba(26,52,98,0)');g.fillStyle=q;g.fillRect(0,0,1080,620);}
+ const hoch=(x,y,m,f,a=1)=>{U.satz('n',x-m*.13,y,m,{f,a});U.satz('4',x+m*.31,y-m*.3,m*.56,{f,a});};
+ if(!an)U.satz(HK,540,196,72,{mx:940});else{const u=bk(cl((t-20.45)/.3)),m=96*(.6+.4*u);g.font=`800 ${m}px IN`;const b=g.measureText(WIN).width+m*1.15;hoch(540-b/2+m*.4,196,m,F[1]);U.satz(WIN,540-b/2+m*1.15,196,m,{f:F[1],al:'left'});}
+ g.fillStyle='rgba(120,165,240,.24)';g.beginPath();g.roundRect(385,250,310,54,27);g.fill();U.satz(k?RU+' '+k:Z0,540,278,29,{mx:280,sp:1});
+ const SX=X0.map(x=>pro(new T.Vector3(x,YO+.1,0))[0]),pu=j=>{const q=LW.find(q=>t>=q[0]&&t<q[1]+.1);return q&&t<LW[k-1][1]?1.06:1;};
+ U.satz('+199',SX[0],366,86,{f:F[0]});hoch(SX[1],372,96,F[1]);U.satz('+83',SX[2],366,86,{f:F[2]});for(const i of[0,1])U.satz('vs',(SX[i]+SX[i+1])/2,366,32,{w:600,f:'#a9c3ee'});UN.forEach((s,i)=>U.satz(s,SX[i],426,33,{w:600,mx:270,f:'#dfe9fb'}));
+ Z.forEach((n,i)=>U.satz(zahl(n),SX[i],497,82*pu(i)*(an&&i===1?1.12:1),{f:an&&i===1?F[1]:'#fff'}));
+});
+</script></body></html>

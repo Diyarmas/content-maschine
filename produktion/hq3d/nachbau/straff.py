@@ -1,6 +1,6 @@
 # straff.py: Sprechpausen in Aufnahmen kuerzen (nur Stille herausschneiden, NIE dehnen/stauchen). x,sr -> x. Benutzt von erz_takt/erz_audio fuer die Filme in STRAFF
 import numpy as np,soundfile as sf
-STRAFF={'tu','se','ta','mo','sc','ga','ju','so','kl'}
+STRAFF={'mw','tu','se','ta','mo','sc','ga','ju','so','kl'}
 def straff(x,s,mx=.12,lim=.17,th=.018):
     x=x if x.ndim==1 else x.mean(1);h=int(.01*s);n=len(x)//h;e=np.array([np.sqrt((x[i*h:(i+1)*h]**2).mean()) for i in range(n)]);p=np.abs(x).max()+1e-9;laut=e>th*p*.55
     I=np.where(laut)[0]

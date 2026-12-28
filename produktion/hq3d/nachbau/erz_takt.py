@@ -5,6 +5,8 @@ from erzaehl_2812b import B
 T.update(B)
 from erzaehl_2812c import C
 T.update(C)
+from erzaehl_2812d import D4
+T.update(D4)
 sys.path.insert(0,H);from straff import lade
 F={'nadel':('nd',{'nd01':.25,'nd02':4.9,'nd03':7.4,'nd04':11.1,'nd05':15.2,'nd06':19.4,'nd07':23.1,'nd08':25.6,'nd09':29.4,'nd10':35.0,'nd11':38.4,'nd12':41.2,'nd13':42.9,'nd14':46.6,'nd15':48.2},51.2),
 'schlange':('sl',{'sl01':.2,'sl02':2.3,'sl03':4.2,'sl04':9.0,'sl05':13.6,'sl06':16.8,'sl07':19.0,'sl08':21.6,'sl09':27.0,'sl10':34.4,'sl11':37.0,'sl12':41.6,'sl13':49.0,'sl14':54.0,'sl15':57.0,'sl16':61.0,'sl17':65.0},68.5),
@@ -21,7 +23,9 @@ F.update({
 'juenger':('ju',{'ju01':.12,'ju02':4.75,'ju03':6.0,'ju04':8.3,'ju05':11.8,'ju06':14.5,'ju07':17.4,'ju08':20.9,'ju09':23.7,'ju10':27.1,'ju11':28.3},29.8),
 'socken':('so',{'so01':.25,'so02':3.5,'so03':6.2,'so04':8.7,'so05':10.6,'so06':14.8,'so07':26.9,'so08':29.2,'so09':30.5},32.6),
 'klein':('kl',{'kl01':.15,'kl02':4.1,'kl03':7.4,'kl04':9.8,'kl05':11.8,'kl06':14.2,'kl07':17.1,'kl08':20.3,'kl09':23.7,'kl10':25.7,'kl11':27.4,'kl12':28.9,'kl13':30.5,'kl14':33.6,'kl15':37.0,'kl16':38.2,'kl17':40.3,'kl18':43.3,'kl19':44.6,'kl20':47.6,'kl21':49.0,'kl22':51.2,'kl23':53.8,'kl24':55.4,'kl25':59.3,'kl26':60.9,'kl27':63.0,'kl28':64.3},67.7)})
-GEM={'angebot','juenger','socken','klein','tueren','seile','tabletten','mord','schneider','gaenge'} # gemeinsamer Satzanfang fuer alle Sprachen -> Bild nur einmal rendern (r3)
+F.update({'zehn':('ze',{'ze01':.15,'ze02':1.6,'ze03':3.35,'ze04':6.4,'ze05':9.2,'ze06':11.3,'ze07':12.7,'ze08':17.5,'ze09':22.1,'ze10':24.9,'ze11':28.1},30.67),
+'milliarde':('mw',{'mw01':.15,'mw02':2.6,'mw03':5.8,'mw04':8.3,'mw05':11.3,'mw06':13.2,'mw07':17.3,'mw08':20.4,'mw09':23.4,'mw10':27.0,'mw11':32.3,'mw12':35.1,'mw13':38.2,'mw14':41.3,'mw15':46.0,'mw16':47.4,'mw17':49.0,'mw18':50.4,'mw19':52.4},57.3)})
+GEM={'zehn','milliarde','angebot','juenger','socken','klein','tueren','seile','tabletten','mord','schneider','gaenge'} # gemeinsamer Satzanfang fuer alle Sprachen -> Bild nur einmal rendern (r3)
 import re
 anz=lambda s:re.sub(r'\b([FO]|P) ([2L]) L\b',r'\1\2L',re.sub(r'2 (?:Komma|vírgula|virgule) 5 1','2,51',re.sub(r'2 (?:point|punto) 5 1','2.51',s)))
 def lae(l,k):
@@ -33,7 +37,7 @@ def takt(f):
     for i,l in enumerate(L): # Takt je Sprache: Satzanfaenge fest, hoechstens .75 s Pause; lange Saetze schieben nach
         t=0
         for n,k in enumerate(K):
-            d=lae(l,k);a=V[k] if not n else max(t,min(V[k],t+.75));q=J['z'][n];q['a'][l]=round(a,3);q['d'][l]=d;q['s'][l]=anz(T[k][i]);t=a+d+.09
+            d=lae(l,k);a=V[k] if not n else max(t,min(V[k],t+.75));q=J['z'][n];q['a'][l]=round(a,3);q['d'][l]=d;q['s'][l]=re.sub(r' ([:?!])','\u00a0\\1',anz(T[k][i]));t=a+d+.09
         J['dur'][l]=round(t+(1.0 if f!='rubik' else .9),2)
     if f in GEM:
         t=0
