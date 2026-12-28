@@ -6,3 +6,9 @@ huepf: haus B3 · schneckeg1 D3 · koffer D2 · robog0 A3 · hut D4 · falter B2
 lampen_1 F7 (18.01.; v2 C4, v3 G9) · klangjagd_1 Figur 8 (26.01.; v2 11) · schachjagd_1 Springer gewinnen 99:0:0 · huepf ball B2, boot D3 · lebt3_robo5 D1
 wandel5_kaeferr innen lila->pink, aussen rot->orange-braun · wandel5_mgruselk R2/3 rosa Monster->apricot · klangjagd Datei-Hinweis: Instinct-Dateien <l>_scNN = e28_jgNN
 huepf mdessert A2 · mkoenig B4 · mchamp B2
+huepf mparty D2 · mbunt B5 · tasseg2 B2 · spuk B5
+huepf mwinter B3 · kuerbis C3 · eisg1 B4 · mgeschenk B4
+huepf schnee A3 · stein D4
+lebt3 tasse4 B5, schnecke5 C4, kaefer1 A3, kuerbis6 B3, kaktus1 C4, falter5 D2 · wandel5_bootk R4/2 creme Boot->rosa · wandel5_pilzr innen lila Sternpilz->pink, aussen gelber Brillenpilz->gruen
+lebt3_falter5 NICHT verwenden: Fluegel durchsichtig (Freisteller falter i5 defekt)
+GitHub: Branches loeschen aus dieser Umgebung nicht moeglich (403) – nicht erneut versuchen

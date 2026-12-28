@@ -3721,11 +3721,11 @@
 "2535383676928150191": {
 "b": "7925556",
 "t": "2027-03-23T07:00",
-"id": 490618163,
-"n": "Welches Land überlebt? 🌍",
-"net": "fity",
+"id": 490686948,
+"n": "seil_d12",
+"net": "fit",
 "draft": false,
-"txt": "Welches Land überlebt? 🌍 Jede Kugel kappt die Seile der anderen, bis nur noch ei",
+"txt": "stm_seil_d12",
 "stimme": 1,
 "yt": 0
 },
@@ -7865,12 +7865,13 @@
 "-2393222211105307627": {
 "b": "7925556",
 "t": "2027-03-30T17:00",
-"id": 486963082,
+"id": 490685184,
 "draft": false,
-"n": "Nur ein Land bleibt übrig 🏆",
-"net": "fity",
-"txt": "Nur ein Land bleibt übrig 🏆 Alle hängen am Seil und am Ende wird es richtig knap",
-"stumm": false
+"n": "seil_d2",
+"net": "fit",
+"txt": "stm_seil_d2",
+"stumm": false,
+"yt": 0
 },
 "3710593232223883167": {
 "b": "7925556",
@@ -8186,11 +8187,11 @@
 "2339376575300583517": {
 "b": "7925556",
 "t": "2027-04-18T17:00",
-"id": 490618278,
+"id": 490687047,
 "draft": false,
-"n": "seil_t1",
-"net": "fity",
-"txt": "Welches Land überlebt? 🌍 Jede Kugel schneidet den anderen die Seile durch, bis n",
+"n": "seil_d3",
+"net": "fit",
+"txt": "stm_seil_d3",
 "stumm": false,
 "yt": 0
 },
@@ -8325,12 +8326,13 @@
 "1112635481269751575": {
 "b": "7925556",
 "t": "2027-05-03T17:00",
-"id": 487154234,
+"id": 490686482,
 "draft": false,
-"n": "Nur ein Land bleibt übrig 🏆",
-"net": "fity",
-"txt": "Nur ein Land bleibt übrig 🏆 Alle hängen am Seil und am Ende wird es richtig knap",
-"stumm": false
+"n": "seil_d4",
+"net": "fit",
+"txt": "stm_seil_d4",
+"stumm": false,
+"yt": 0
 },
 "-4844546227644776179": {
 "b": "7925556",
@@ -8564,12 +8566,13 @@
 "-2587278288509975946": {
 "b": "7925556",
 "t": "2027-05-21T17:00",
-"id": 487192499,
+"id": 490686556,
 "draft": false,
-"n": "Welches Land überlebt? 🌍",
-"net": "fity",
-"txt": "Welches Land überlebt? 🌍 Jede Kugel schneidet den anderen die Seile durch, bis n",
-"stumm": false
+"n": "seil_d5",
+"net": "fit",
+"txt": "stm_seil_d5",
+"stumm": false,
+"yt": 0
 },
 "-7403528880959567018": {
 "b": "7925556",
@@ -8694,12 +8697,13 @@
 "3433377967321665376": {
 "b": "7925556",
 "t": "2027-06-04T17:00",
-"id": 487295512,
+"id": 490686620,
 "draft": false,
-"n": "Nur ein Land bleibt übrig 🏆",
-"net": "fity",
-"txt": "Nur ein Land bleibt übrig 🏆 Alle hängen am Seil und am Ende wird es richtig knap",
-"stumm": false
+"n": "seil_d6",
+"net": "fit",
+"txt": "stm_seil_d6",
+"stumm": false,
+"yt": 0
 },
 "7029966869719042727": {
 "b": "7925556",
@@ -8814,12 +8818,13 @@
 "-3236774023710228336": {
 "b": "7925556",
 "t": "2027-06-17T17:00",
-"id": 487308344,
+"id": 490686680,
 "draft": false,
-"n": "Welches Land überlebt? 🌍",
-"net": "fity",
-"txt": "Welches Land überlebt? 🌍 Jede Kugel schneidet den anderen die Seile durch, bis n",
-"stumm": false
+"n": "seil_d7",
+"net": "fit",
+"txt": "stm_seil_d7",
+"stumm": false,
+"yt": 0
 },
 "-382000452099355397": {
 "b": "7925556",
@@ -9004,12 +9009,13 @@
 "6263964403287347169": {
 "b": "7925556",
 "t": "2027-06-29T17:00",
-"id": 487373137,
+"id": 490686733,
 "draft": false,
-"n": "Nur ein Land bleibt übrig 🏆",
-"net": "fity",
-"txt": "Nur ein Land bleibt übrig 🏆 Alle hängen am Seil und am Ende wird es richtig knap",
-"stumm": false
+"n": "seil_d8",
+"net": "fit",
+"txt": "stm_seil_d8",
+"stumm": false,
+"yt": 0
 },
 "-6931633196327942509": {
 "b": "7925556",
@@ -9114,12 +9120,13 @@
 "-8451292133438043224": {
 "b": "7925556",
 "t": "2027-07-11T17:00",
-"id": 487407062,
+"id": 490686783,
 "draft": false,
-"n": "Welches Land überlebt? 🌍",
-"net": "fity",
-"txt": "Welches Land überlebt? 🌍 Jede Kugel schneidet den anderen die Seile durch, bis n",
-"stumm": false
+"n": "seil_d9",
+"net": "fit",
+"txt": "stm_seil_d9",
+"stumm": false,
+"yt": 0
 },
 "2538045380832546344": {
 "b": "7925556",
@@ -9754,11 +9761,12 @@
 "3203147476503184392": {
 "b": "8100147",
 "t": "2027-03-19T17:00",
-"id": 486127615,
+"id": 490634005,
 "n": "stm_seil_s1",
 "net": "fity",
 "draft": false,
-"txt": "stm_seil_s1"
+"txt": "stm_seil_s1",
+"yt": 0
 },
 "-4717680386575874754": {
 "b": "8100147",
@@ -9854,12 +9862,13 @@
 "5937881833261256607": {
 "b": "8100147",
 "t": "2027-03-30T17:00",
-"id": 486963104,
+"id": 490634197,
 "draft": false,
 "n": "Only one country is left 🏆",
 "net": "fity",
 "txt": "Only one country is left standing 🏆 Everyone hangs by a rope and the ending gets",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "3222374648064591574": {
 "b": "8100147",
@@ -10143,11 +10152,12 @@
 "-5465693732607800348": {
 "b": "8382915",
 "t": "2027-03-19T17:00",
-"id": 486127633,
+"id": 490634055,
 "n": "stm_seil_s1",
 "net": "fity",
 "draft": false,
-"txt": "stm_seil_s1"
+"txt": "stm_seil_s1",
+"yt": 0
 },
 "-7436080207137520661": {
 "b": "8382915",
@@ -10243,12 +10253,13 @@
 "3409321807361953564": {
 "b": "8382915",
 "t": "2027-03-30T17:00",
-"id": 486963129,
+"id": 490634246,
 "draft": false,
 "n": "Solo queda un país 🏆",
 "net": "fity",
 "txt": "Solo queda un país 🏆 Todos cuelgan de una cuerda y el final es muy reñido. ¿Con ",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "8438674470137842333": {
 "b": "8382915",
@@ -10602,11 +10613,12 @@
 "-2487205496007668521": {
 "b": "8441257",
 "t": "2027-03-19T17:00",
-"id": 486127651,
+"id": 490634106,
 "n": "stm_seil_s1",
 "net": "fity",
 "draft": false,
-"txt": "stm_seil_s1"
+"txt": "stm_seil_s1",
+"yt": 0
 },
 "5580454042945801682": {
 "b": "8441257",
@@ -10702,12 +10714,13 @@
 "-4823233113939095841": {
 "b": "8441257",
 "t": "2027-03-30T17:00",
-"id": 486963159,
+"id": 490634281,
 "draft": false,
 "n": "Só resta um país 🏆",
 "net": "fity",
 "txt": "Só resta um país 🏆 Todos estão pendurados numa corda e o final é renhido. Com qu",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "1225831348080036459": {
 "b": "8441257",
@@ -11041,11 +11054,12 @@
 "-4949632270064596076": {
 "b": "8586907",
 "t": "2027-03-19T17:00",
-"id": 486127668,
+"id": 490634158,
 "n": "stm_seil_s1",
 "net": "fity",
 "draft": false,
-"txt": "stm_seil_s1"
+"txt": "stm_seil_s1",
+"yt": 0
 },
 "-8649420198381138823": {
 "b": "8586907",
@@ -11381,12 +11395,13 @@
 "3859633734662441203": {
 "b": "8100147",
 "t": "2027-04-18T17:00",
-"id": 487038306,
+"id": 490634330,
 "draft": false,
 "n": "Which country survives? 🌍",
 "net": "fity",
 "txt": "Which country survives? 🌍 Every ball cuts the ropes of the others until only one",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-7349814881725493618": {
 "b": "8100147",
@@ -11519,12 +11534,13 @@
 "6308787993318082716": {
 "b": "8100147",
 "t": "2027-05-03T17:00",
-"id": 487154260,
+"id": 490634510,
 "draft": false,
 "n": "Only one country is left 🏆",
 "net": "fity",
 "txt": "Only one country is left standing 🏆 Everyone hangs by a rope and the ending gets",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-6932679148810779943": {
 "b": "8100147",
@@ -11688,12 +11704,13 @@
 "-197861550128478041": {
 "b": "8100147",
 "t": "2027-05-21T17:00",
-"id": 487192536,
+"id": 490636862,
 "draft": false,
 "n": "Which country survives? 🌍",
 "net": "fity",
 "txt": "Which country survives? 🌍 Every ball cuts the ropes of the others until only one",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-6823754621349838280": {
 "b": "8100147",
@@ -11778,12 +11795,13 @@
 "8950053439654806710": {
 "b": "8382915",
 "t": "2027-04-18T17:00",
-"id": 487038352,
+"id": 490634375,
 "draft": false,
 "n": "¿Qué país sobrevive? 🌍",
 "net": "fity",
 "txt": "¿Qué país sobrevive? 🌍 Cada bola corta las cuerdas de las demás hasta que solo q",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "258434412276633218": {
 "b": "8382915",
@@ -11916,12 +11934,13 @@
 "4942851561391542197": {
 "b": "8382915",
 "t": "2027-05-03T17:00",
-"id": 487154288,
+"id": 490634548,
 "draft": false,
 "n": "Solo queda un país 🏆",
 "net": "fity",
 "txt": "Solo queda un país 🏆 Todos cuelgan de una cuerda y el final es muy reñido. ¿Con ",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-5077511394912548891": {
 "b": "8382915",
@@ -12085,12 +12104,13 @@
 "118121569064798698": {
 "b": "8382915",
 "t": "2027-05-21T17:00",
-"id": 487192570,
+"id": 490636902,
 "draft": false,
 "n": "¿Qué país sobrevive? 🌍",
 "net": "fity",
 "txt": "¿Qué país sobrevive? 🌍 Cada bola corta las cuerdas de las demás hasta que solo q",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "7065421665946650167": {
 "b": "8382915",
@@ -12185,12 +12205,13 @@
 "-4937214608982785940": {
 "b": "8441257",
 "t": "2027-04-18T17:00",
-"id": 487038382,
+"id": 490634425,
 "draft": false,
 "n": "Que país sobrevive? 🌍",
 "net": "fity",
 "txt": "Que país sobrevive? 🌍 Cada bola corta as cordas das outras até só restar uma. Es",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-1012135355760620540": {
 "b": "8441257",
@@ -12323,12 +12344,13 @@
 "6662820713599353972": {
 "b": "8441257",
 "t": "2027-05-03T17:00",
-"id": 487154316,
+"id": 490634592,
 "draft": false,
 "n": "Só resta um país 🏆",
 "net": "fity",
 "txt": "Só resta um país 🏆 Todos estão pendurados numa corda e o final é renhido. Com qu",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-6099502807672208545": {
 "b": "8441257",
@@ -12492,12 +12514,13 @@
 "3173771592537620896": {
 "b": "8441257",
 "t": "2027-05-21T17:00",
-"id": 487192605,
+"id": 490636947,
 "draft": false,
 "n": "Que país sobrevive? 🌍",
 "net": "fity",
 "txt": "Que país sobrevive? 🌍 Cada bola corta as cordas das outras até só restar uma. Es",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-8258396608599275336": {
 "b": "8441257",
@@ -12582,12 +12605,13 @@
 "-5032289263876158323": {
 "b": "8586907",
 "t": "2027-04-18T17:00",
-"id": 487038403,
+"id": 490634467,
 "draft": false,
 "n": "Quel pays survit ? 🌍",
 "net": "fity",
 "txt": "Quel pays survit ? 🌍 Chaque bille coupe les cordes des autres jusqu’à ce qu’il n",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-5960332974571435827": {
 "b": "8586907",
@@ -12720,12 +12744,13 @@
 "5015407949775521585": {
 "b": "8586907",
 "t": "2027-05-03T17:00",
-"id": 487154351,
+"id": 490634649,
 "draft": false,
 "n": "Il ne reste qu’un pays 🏆",
 "net": "fity",
 "txt": "Il ne reste qu’un pays 🏆 Tous sont suspendus à une corde et la fin est très serr",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-6829726339237263056": {
 "b": "8586907",
@@ -12889,12 +12914,13 @@
 "-3135565375057738502": {
 "b": "8586907",
 "t": "2027-05-21T17:00",
-"id": 487192644,
+"id": 490636984,
 "draft": false,
 "n": "Quel pays survit ? 🌍",
 "net": "fity",
 "txt": "Quel pays survit ? 🌍 Chaque bille coupe les cordes des autres jusqu’à ce qu’il n",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "4211437159937688626": {
 "b": "8586907",
@@ -13069,12 +13095,13 @@
 "2918977936445555811": {
 "b": "8100147",
 "t": "2027-06-04T17:00",
-"id": 487295536,
+"id": 490637031,
 "draft": false,
 "n": "Only one country is left 🏆",
 "net": "fity",
 "txt": "Only one country is left standing 🏆 Everyone hangs by a rope and the ending gets",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-8601410819101799021": {
 "b": "8100147",
@@ -13189,12 +13216,13 @@
 "-502299009901444528": {
 "b": "8100147",
 "t": "2027-06-17T17:00",
-"id": 487308380,
+"id": 490637224,
 "draft": false,
 "n": "Which country survives? 🌍",
 "net": "fity",
 "txt": "Which country survives? 🌍 Every ball cuts the ropes of the others until only one",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "4636263505668948051": {
 "b": "8100147",
@@ -13299,12 +13327,13 @@
 "-5814956233649076511": {
 "b": "8100147",
 "t": "2027-06-29T17:00",
-"id": 487373169,
+"id": 490637446,
 "draft": false,
 "n": "Only one country is left 🏆",
 "net": "fity",
 "txt": "Only one country is left standing 🏆 Everyone hangs by a rope and the ending gets",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "7514760455049792839": {
 "b": "8100147",
@@ -13499,12 +13528,13 @@
 "-5929473647631711399": {
 "b": "8382915",
 "t": "2027-06-04T17:00",
-"id": 487295558,
+"id": 490637079,
 "draft": false,
 "n": "Solo queda un país 🏆",
 "net": "fity",
 "txt": "Solo queda un país 🏆 Todos cuelgan de una cuerda y el final es muy reñido. ¿Con ",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "8770356923064337423": {
 "b": "8382915",
@@ -13619,12 +13649,13 @@
 "-236907769723796495": {
 "b": "8382915",
 "t": "2027-06-17T17:00",
-"id": 487308434,
+"id": 490637276,
 "draft": false,
 "n": "¿Qué país sobrevive? 🌍",
 "net": "fity",
 "txt": "¿Qué país sobrevive? 🌍 Cada bola corta las cuerdas de las demás hasta que solo q",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-3594335787110808580": {
 "b": "8382915",
@@ -13729,12 +13760,13 @@
 "2917358836567002287": {
 "b": "8382915",
 "t": "2027-06-29T17:00",
-"id": 487373197,
+"id": 490637523,
 "draft": false,
 "n": "Solo queda un país 🏆",
 "net": "fity",
 "txt": "Solo queda un país 🏆 Todos cuelgan de una cuerda y el final es muy reñido. ¿Con ",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-6711185868450347196": {
 "b": "8382915",
@@ -13929,12 +13961,13 @@
 "-7581401229610498269": {
 "b": "8441257",
 "t": "2027-06-04T17:30",
-"id": 487295580,
+"id": 490637167,
 "draft": false,
 "n": "Só resta um país 🏆",
 "net": "fity",
 "txt": "Só resta um país 🏆 Todos estão pendurados numa corda e o final é renhido. Com qu",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "8075427899738246236": {
 "b": "8441257",
@@ -14049,12 +14082,13 @@
 "-2865456904199847632": {
 "b": "8441257",
 "t": "2027-06-17T17:30",
-"id": 487308460,
+"id": 490637364,
 "draft": false,
 "n": "Que país sobrevive? 🌍",
 "net": "fity",
 "txt": "Que país sobrevive? 🌍 Cada bola corta as cordas das outras até só restar uma. Es",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-5044660718961930624": {
 "b": "8441257",
@@ -14159,12 +14193,13 @@
 "-6450267513787562108": {
 "b": "8441257",
 "t": "2027-06-29T17:30",
-"id": 487373227,
+"id": 490637690,
 "draft": false,
 "n": "Só resta um país 🏆",
 "net": "fity",
 "txt": "Só resta um país 🏆 Todos estão pendurados numa corda e o final é renhido. Com qu",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "1786089754758824137": {
 "b": "8441257",
@@ -14359,12 +14394,13 @@
 "3054109514378135306": {
 "b": "8586907",
 "t": "2027-06-04T17:00",
-"id": 487295598,
+"id": 490637127,
 "draft": false,
 "n": "Il ne reste qu’un pays 🏆",
 "net": "fity",
 "txt": "Il ne reste qu’un pays 🏆 Tous sont suspendus à une corde et la fin est très serr",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-6689558184341520086": {
 "b": "8586907",
@@ -14479,12 +14515,13 @@
 "5707735615862818691": {
 "b": "8586907",
 "t": "2027-06-17T17:00",
-"id": 487308485,
+"id": 490637317,
 "draft": false,
 "n": "Quel pays survit ? 🌍",
 "net": "fity",
 "txt": "Quel pays survit ? 🌍 Chaque bille coupe les cordes des autres jusqu’à ce qu’il n",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "1178793560534630555": {
 "b": "8586907",
@@ -14589,12 +14626,13 @@
 "-3229534795222986984": {
 "b": "8586907",
 "t": "2027-06-29T17:00",
-"id": 487373246,
+"id": 490637577,
 "draft": false,
 "n": "Il ne reste qu’un pays 🏆",
 "net": "fity",
 "txt": "Il ne reste qu’un pays 🏆 Tous sont suspendus à une corde et la fin est très serr",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "3777008110352220655": {
 "b": "8586907",
@@ -14779,12 +14817,13 @@
 "-181940530747850566": {
 "b": "8100147",
 "t": "2027-07-11T17:00",
-"id": 487407096,
+"id": 490637734,
 "draft": false,
 "n": "Which country survives? 🌍",
 "net": "fity",
 "txt": "Which country survives? 🌍 Every ball cuts the ropes of the others until only one",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "811580976009987606": {
 "b": "8100147",
@@ -15187,12 +15226,13 @@
 "-2799794183058011174": {
 "b": "8382915",
 "t": "2027-07-11T17:00",
-"id": 487407127,
+"id": 490637785,
 "draft": false,
 "n": "¿Qué país sobrevive? 🌍",
 "net": "fity",
 "txt": "¿Qué país sobrevive? 🌍 Cada bola corta las cuerdas de las demás hasta que solo q",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "6423191459295612071": {
 "b": "8382915",
@@ -15595,12 +15635,13 @@
 "-8606030572898467390": {
 "b": "8441257",
 "t": "2027-07-11T17:30",
-"id": 487407162,
+"id": 490637916,
 "draft": false,
 "n": "Que país sobrevive? 🌍",
 "net": "fity",
 "txt": "Que país sobrevive? 🌍 Cada bola corta as cordas das outras até só restar uma. Es",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "-411084899769627896": {
 "b": "8441257",
@@ -16003,12 +16044,13 @@
 "-5151186814039406634": {
 "b": "8586907",
 "t": "2027-07-11T17:00",
-"id": 487407199,
+"id": 490637864,
 "draft": false,
 "n": "Quel pays survit ? 🌍",
 "net": "fity",
 "txt": "Quel pays survit ? 🌍 Chaque bille coupe les cordes des autres jusqu’à ce qu’il n",
-"stumm": false
+"stumm": false,
+"yt": 0
 },
 "282068407324068870": {
 "b": "8586907",
@@ -18408,11 +18450,11 @@
 "-9090657892916965453": {
 "b": "7925556",
 "t": "2027-04-10T20:00",
-"id": 490618252,
-"n": "seil_s2",
-"net": "fity",
+"id": 490686998,
+"n": "seil_d11",
+"net": "fit",
 "draft": false,
-"txt": "blick",
+"txt": "stm_seil_d11",
 "stumm": false,
 "yt": 0
 },
@@ -19229,11 +19271,11 @@
 "-656928852586512199": {
 "b": "7925556",
 "t": "2027-02-04T07:00",
-"id": 490603426,
-"n": "seil_s14",
-"net": "fity",
+"id": 490686837,
+"n": "seil_d14",
+"net": "fit",
 "draft": false,
-"txt": "seil_s14",
+"txt": "stm_seil_d14",
 "stumm": false,
 "yt": 0
 },
@@ -20226,8 +20268,8 @@
 },
 "1705225130357509074": {
 "b": "7925556",
-"t": "2027-02-13T17:00",
-"id": 486046457,
+"t": "2027-06-25T20:00",
+"id": 490741767,
 "n": "murmel_o_krone",
 "net": "fity",
 "draft": false,
@@ -20235,8 +20277,8 @@
 },
 "3878502367222778878": {
 "b": "8100147",
-"t": "2027-02-13T13:00",
-"id": 486046480,
+"t": "2027-06-25T13:00",
+"id": 490741785,
 "n": "murmel_o_krone",
 "net": "fity",
 "draft": false,
@@ -20244,8 +20286,8 @@
 },
 "-1337531528791831233": {
 "b": "8382915",
-"t": "2027-02-13T17:00",
-"id": 486046496,
+"t": "2027-06-25T20:00",
+"id": 490741809,
 "n": "murmel_o_krone",
 "net": "fity",
 "draft": false,
@@ -20253,8 +20295,8 @@
 },
 "5302463787738808621": {
 "b": "8441257",
-"t": "2027-02-13T17:00",
-"id": 486046514,
+"t": "2027-06-25T20:00",
+"id": 490741834,
 "n": "murmel_o_krone",
 "net": "fity",
 "draft": false,
@@ -20262,8 +20304,8 @@
 },
 "-92969462367829902": {
 "b": "8586907",
-"t": "2027-02-13T20:00",
-"id": 486046526,
+"t": "2027-06-25T20:00",
+"id": 490741851,
 "n": "murmel_o_krone",
 "net": "fity",
 "draft": false,
@@ -20578,11 +20620,11 @@
 "-592813528428099495": {
 "b": "7925556",
 "t": "2027-02-17T12:00",
-"id": 490618028,
-"n": "seil_s20",
-"net": "fity",
+"id": 490686881,
+"n": "seil_d20",
+"net": "fit",
 "draft": false,
-"txt": "seil_s20",
+"txt": "stm_seil_d20",
 "yt": 0
 },
 "-2600905603507926823": {
@@ -48938,38 +48980,42 @@
 "7328180699481721367": {
 "b": "8100147",
 "t": "2027-09-11T17:00",
-"id": 490425867,
+"id": 490639924,
 "n": "seil_s10",
 "net": "fity",
 "draft": false,
-"txt": "seil_s10"
+"txt": "seil_s10",
+"yt": 0
 },
 "-6269583559258648879": {
 "b": "8382915",
 "t": "2027-09-11T17:00",
-"id": 490425921,
+"id": 490639967,
 "n": "seil_s10",
 "net": "fity",
 "draft": false,
-"txt": "seil_s10"
+"txt": "seil_s10",
+"yt": 0
 },
 "7804929790505995457": {
 "b": "8586907",
 "t": "2027-09-11T17:00",
-"id": 490425972,
+"id": 490640012,
 "n": "seil_s10",
 "net": "fity",
 "draft": false,
-"txt": "seil_s10"
+"txt": "seil_s10",
+"yt": 0
 },
 "7378714442606594107": {
 "b": "8441257",
 "t": "2027-09-11T17:00",
-"id": 490426006,
+"id": 490640064,
 "n": "seil_s10",
 "net": "fity",
 "draft": false,
-"txt": "seil_s10"
+"txt": "seil_s10",
+"yt": 0
 },
 "-7057146366162614285": {
 "b": "7925556",
@@ -49874,38 +49920,42 @@
 "1219093128429521679": {
 "b": "8100147",
 "t": "2027-09-24T17:00",
-"id": 490464004,
+"id": 490640124,
 "n": "seil_s20",
 "net": "fity",
 "draft": false,
-"txt": "seil_s20"
+"txt": "seil_s20",
+"yt": 0
 },
 "5180386282257467568": {
 "b": "8382915",
 "t": "2027-09-24T17:00",
-"id": 490464078,
+"id": 490640151,
 "n": "seil_s20",
 "net": "fity",
 "draft": false,
-"txt": "seil_s20"
+"txt": "seil_s20",
+"yt": 0
 },
 "-8651153317819035933": {
 "b": "8586907",
 "t": "2027-09-24T17:00",
-"id": 490464146,
+"id": 490640192,
 "n": "seil_s20",
 "net": "fity",
 "draft": false,
-"txt": "seil_s20"
+"txt": "seil_s20",
+"yt": 0
 },
 "-5282203867697429634": {
 "b": "8441257",
 "t": "2027-09-24T17:00",
-"id": 490464204,
+"id": 490640230,
 "n": "seil_s20",
 "net": "fity",
 "draft": false,
-"txt": "seil_s20"
+"txt": "seil_s20",
+"yt": 0
 },
 "2457493240849907849": {
 "b": "7925556",
@@ -50684,38 +50734,42 @@
 "-8797464720429791371": {
 "b": "8100147",
 "t": "2027-10-04T17:00",
-"id": 490490958,
+"id": 490640262,
 "n": "seil_s19",
 "net": "fity",
 "draft": false,
-"txt": "seil_s19"
+"txt": "seil_s19",
+"yt": 0
 },
 "-5102623021992754375": {
 "b": "8382915",
 "t": "2027-10-04T17:00",
-"id": 490491014,
+"id": 490640315,
 "n": "seil_s19",
 "net": "fity",
 "draft": false,
-"txt": "seil_s19"
+"txt": "seil_s19",
+"yt": 0
 },
 "2483466991921022126": {
 "b": "8586907",
 "t": "2027-10-04T17:00",
-"id": 490491054,
+"id": 490640375,
 "n": "seil_s19",
 "net": "fity",
 "draft": false,
-"txt": "seil_s19"
+"txt": "seil_s19",
+"yt": 0
 },
 "-4076996422080053091": {
 "b": "8441257",
 "t": "2027-10-04T17:00",
-"id": 490491107,
+"id": 490640410,
 "n": "seil_s19",
 "net": "fity",
 "draft": false,
-"txt": "seil_s19"
+"txt": "seil_s19",
+"yt": 0
 },
 "-5452143718407649722": {
 "b": "8100147",
@@ -51404,38 +51458,42 @@
 "-6766669359771005067": {
 "b": "8100147",
 "t": "2027-10-13T17:00",
-"id": 490548625,
+"id": 490640445,
 "n": "seil_s18",
 "net": "fity",
 "draft": false,
-"txt": "seil_s18"
+"txt": "seil_s18",
+"yt": 0
 },
 "-421421701890553534": {
 "b": "8382915",
 "t": "2027-10-13T17:00",
-"id": 490548683,
+"id": 490640485,
 "n": "seil_s18",
 "net": "fity",
 "draft": false,
-"txt": "seil_s18"
+"txt": "seil_s18",
+"yt": 0
 },
 "5442946355118405": {
 "b": "8586907",
 "t": "2027-10-13T17:00",
-"id": 490548733,
+"id": 490640538,
 "n": "seil_s18",
 "net": "fity",
 "draft": false,
-"txt": "seil_s18"
+"txt": "seil_s18",
+"yt": 0
 },
 "5169937343794332760": {
 "b": "8441257",
 "t": "2027-10-13T17:00",
-"id": 490548790,
+"id": 490640589,
 "n": "seil_s18",
 "net": "fity",
 "draft": false,
-"txt": "seil_s18"
+"txt": "seil_s18",
+"yt": 0
 },
 "-675971183672275042": {
 "b": "7925556",
@@ -52426,5 +52484,2051 @@
 "net": "fity",
 "draft": false,
 "txt": "huepf_mkoenig"
+},
+"-3791927556736529715": {
+"b": "7925556",
+"t": "2027-10-23T17:00",
+"id": 490643563,
+"n": "tank_btz",
+"net": "fity",
+"draft": false,
+"txt": "tank_btz"
+},
+"-3909199089808488787": {
+"b": "8100147",
+"t": "2027-10-23T17:00",
+"id": 490643609,
+"n": "tank_btz",
+"net": "fity",
+"draft": false,
+"txt": "tank_btz"
+},
+"-3223339653993970221": {
+"b": "8382915",
+"t": "2027-10-23T17:00",
+"id": 490643654,
+"n": "tank_btz",
+"net": "fity",
+"draft": false,
+"txt": "tank_btz"
+},
+"-3389027997799333573": {
+"b": "8586907",
+"t": "2027-10-23T17:00",
+"id": 490643706,
+"n": "tank_btz",
+"net": "fity",
+"draft": false,
+"txt": "tank_btz"
+},
+"8784825475301657904": {
+"b": "8441257",
+"t": "2027-10-23T17:00",
+"id": 490643767,
+"n": "tank_btz",
+"net": "fity",
+"draft": false,
+"txt": "tank_btz"
+},
+"-1155652867827678483": {
+"b": "7925556",
+"t": "2027-10-25T17:00",
+"id": 490643826,
+"n": "murmel_hahn",
+"net": "fity",
+"draft": false,
+"txt": "murmel_hahn"
+},
+"1120521492674396828": {
+"b": "8100147",
+"t": "2027-10-25T17:00",
+"id": 490643876,
+"n": "murmel_hahn",
+"net": "fity",
+"draft": false,
+"txt": "murmel_hahn"
+},
+"3887206597000776069": {
+"b": "8382915",
+"t": "2027-10-25T17:00",
+"id": 490643938,
+"n": "murmel_hahn",
+"net": "fity",
+"draft": false,
+"txt": "murmel_hahn"
+},
+"1848455328383124100": {
+"b": "8586907",
+"t": "2027-10-25T17:00",
+"id": 490643993,
+"n": "murmel_hahn",
+"net": "fity",
+"draft": false,
+"txt": "murmel_hahn"
+},
+"724602792241286970": {
+"b": "8441257",
+"t": "2027-10-25T17:00",
+"id": 490644047,
+"n": "murmel_hahn",
+"net": "fity",
+"draft": false,
+"txt": "murmel_hahn"
+},
+"4913607694794116910": {
+"b": "7925556",
+"t": "2027-10-26T17:00",
+"id": 490644131,
+"n": "turm_m5n9f16",
+"net": "fity",
+"draft": false,
+"txt": "turm_m5n9f16"
+},
+"-3017761949061528256": {
+"b": "8100147",
+"t": "2027-10-26T17:00",
+"id": 490644221,
+"n": "turm_m5n9f16",
+"net": "fity",
+"draft": false,
+"txt": "turm_m5n9f16"
+},
+"-1137296418081585834": {
+"b": "8382915",
+"t": "2027-10-26T17:00",
+"id": 490644301,
+"n": "turm_m5n9f16",
+"net": "fity",
+"draft": false,
+"txt": "turm_m5n9f16"
+},
+"2249672025130156452": {
+"b": "8586907",
+"t": "2027-10-26T17:00",
+"id": 490644411,
+"n": "turm_m5n9f16",
+"net": "fity",
+"draft": false,
+"txt": "turm_m5n9f16"
+},
+"2720512516870325816": {
+"b": "8441257",
+"t": "2027-10-26T17:00",
+"id": 490644507,
+"n": "turm_m5n9f16",
+"net": "fity",
+"draft": false,
+"txt": "turm_m5n9f16"
+},
+"3388841141254047079": {
+"b": "7925556",
+"t": "2027-10-27T17:00",
+"id": 490646546,
+"n": "pick_wikinger",
+"net": "fity",
+"draft": false,
+"txt": "pick_wikinger"
+},
+"-1391184664006539616": {
+"b": "8100147",
+"t": "2027-10-27T17:00",
+"id": 490646596,
+"n": "pick_wikinger",
+"net": "fity",
+"draft": false,
+"txt": "pick_wikinger"
+},
+"6189236845717638697": {
+"b": "8382915",
+"t": "2027-10-27T17:00",
+"id": 490646660,
+"n": "pick_wikinger",
+"net": "fity",
+"draft": false,
+"txt": "pick_wikinger"
+},
+"-3518107301351961616": {
+"b": "8586907",
+"t": "2027-10-27T17:00",
+"id": 490646710,
+"n": "pick_wikinger",
+"net": "fity",
+"draft": false,
+"txt": "pick_wikinger"
+},
+"921229583410938953": {
+"b": "8441257",
+"t": "2027-10-27T17:00",
+"id": 490646763,
+"n": "pick_wikinger",
+"net": "fity",
+"draft": false,
+"txt": "pick_wikinger"
+},
+"-7494029541484771511": {
+"b": "7925556",
+"t": "2027-10-29T17:00",
+"id": 490646844,
+"n": "murmel_koala",
+"net": "fity",
+"draft": false,
+"txt": "murmel_koala"
+},
+"3205143051836344439": {
+"b": "8100147",
+"t": "2027-10-29T17:00",
+"id": 490646912,
+"n": "murmel_koala",
+"net": "fity",
+"draft": false,
+"txt": "murmel_koala"
+},
+"-6419265422256353449": {
+"b": "8382915",
+"t": "2027-10-29T17:00",
+"id": 490646983,
+"n": "murmel_koala",
+"net": "fity",
+"draft": false,
+"txt": "murmel_koala"
+},
+"-3566240997031523616": {
+"b": "8586907",
+"t": "2027-10-29T17:00",
+"id": 490647040,
+"n": "murmel_koala",
+"net": "fity",
+"draft": false,
+"txt": "murmel_koala"
+},
+"-7648312551913798054": {
+"b": "8441257",
+"t": "2027-10-29T17:00",
+"id": 490647090,
+"n": "murmel_koala",
+"net": "fity",
+"draft": false,
+"txt": "murmel_koala"
+},
+"7376080879485210350": {
+"b": "7925556",
+"t": "2027-10-31T17:00",
+"id": 490647138,
+"n": "flaeche_blitzwolke",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_blitzwolke"
+},
+"9040438239373051454": {
+"b": "8100147",
+"t": "2027-10-31T17:00",
+"id": 490647201,
+"n": "flaeche_blitzwolke",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_blitzwolke"
+},
+"-2369121276848356089": {
+"b": "8382915",
+"t": "2027-10-31T17:00",
+"id": 490647262,
+"n": "flaeche_blitzwolke",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_blitzwolke"
+},
+"-2138309298985480840": {
+"b": "8586907",
+"t": "2027-10-31T17:00",
+"id": 490647308,
+"n": "flaeche_blitzwolke",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_blitzwolke"
+},
+"1152058333443608015": {
+"b": "8441257",
+"t": "2027-10-31T17:00",
+"id": 490647366,
+"n": "flaeche_blitzwolke",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_blitzwolke"
+},
+"5451392759642407937": {
+"b": "7925556",
+"t": "2027-11-17T07:00",
+"id": 490650854,
+"n": "huepf_mparty",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mparty"
+},
+"1333127067662696711": {
+"b": "8100147",
+"t": "2027-11-17T02:00",
+"id": 490650894,
+"n": "huepf_mparty",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mparty"
+},
+"-4145389502604686487": {
+"b": "8382915",
+"t": "2027-11-17T03:00",
+"id": 490650934,
+"n": "huepf_mparty",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mparty"
+},
+"7095602284142151259": {
+"b": "8586907",
+"t": "2027-11-17T07:30",
+"id": 490650977,
+"n": "huepf_mparty",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mparty"
+},
+"6107612710386616602": {
+"b": "8441257",
+"t": "2027-11-17T08:00",
+"id": 490651036,
+"n": "huepf_mparty",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mparty"
+},
+"20617616235578400": {
+"b": "7925556",
+"t": "2027-11-22T07:00",
+"id": 490651073,
+"n": "huepf_mbunt",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mbunt"
+},
+"-6611419268029856140": {
+"b": "8100147",
+"t": "2027-11-22T02:00",
+"id": 490651121,
+"n": "huepf_mbunt",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mbunt"
+},
+"-4457956500124382564": {
+"b": "8382915",
+"t": "2027-11-22T03:00",
+"id": 490651162,
+"n": "huepf_mbunt",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mbunt"
+},
+"7684794015154389197": {
+"b": "8586907",
+"t": "2027-11-22T07:30",
+"id": 490651204,
+"n": "huepf_mbunt",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mbunt"
+},
+"4417382041768706886": {
+"b": "8441257",
+"t": "2027-11-22T08:00",
+"id": 490651239,
+"n": "huepf_mbunt",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mbunt"
+},
+"-4191238851311876390": {
+"b": "7925556",
+"t": "2027-10-11T07:00",
+"id": 490653421,
+"n": "wandel5_kaeferr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_kaeferr"
+},
+"123307792766159014": {
+"b": "8100147",
+"t": "2027-10-11T02:00",
+"id": 490653503,
+"n": "wandel5_kaeferr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_kaeferr"
+},
+"6458671454700914360": {
+"b": "8382915",
+"t": "2027-10-11T03:00",
+"id": 490653638,
+"n": "wandel5_kaeferr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_kaeferr"
+},
+"-3801139847835007795": {
+"b": "8586907",
+"t": "2027-10-11T07:30",
+"id": 490653704,
+"n": "wandel5_kaeferr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_kaeferr"
+},
+"7887528029389802632": {
+"b": "8441257",
+"t": "2027-10-11T08:00",
+"id": 490653779,
+"n": "wandel5_kaeferr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_kaeferr"
+},
+"6650957697886210156": {
+"b": "7925556",
+"t": "2027-09-18T20:00",
+"id": 490653829,
+"n": "wandel5_mgruselk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mgruselk"
+},
+"-2432600553059759286": {
+"b": "8100147",
+"t": "2027-09-18T13:00",
+"id": 490653884,
+"n": "wandel5_mgruselk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mgruselk"
+},
+"-7125005855126502360": {
+"b": "8382915",
+"t": "2027-09-18T20:00",
+"id": 490653937,
+"n": "wandel5_mgruselk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mgruselk"
+},
+"957307134708630178": {
+"b": "8586907",
+"t": "2027-09-18T20:00",
+"id": 490653987,
+"n": "wandel5_mgruselk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mgruselk"
+},
+"-8234219578926151697": {
+"b": "8441257",
+"t": "2027-09-18T20:00",
+"id": 490654022,
+"n": "wandel5_mgruselk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_mgruselk"
+},
+"3267863617266993427": {
+"b": "7925556",
+"t": "2027-11-12T12:00",
+"id": 490654064,
+"n": "lebt3_robo5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_robo5"
+},
+"-2373978124461456443": {
+"b": "8100147",
+"t": "2027-11-12T07:00",
+"id": 490654106,
+"n": "lebt3_robo5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_robo5"
+},
+"8534190978493532588": {
+"b": "8382915",
+"t": "2027-11-12T12:00",
+"id": 490654145,
+"n": "lebt3_robo5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_robo5"
+},
+"3657376035041790063": {
+"b": "8586907",
+"t": "2027-11-12T12:00",
+"id": 490654179,
+"n": "lebt3_robo5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_robo5"
+},
+"4580380389282562717": {
+"b": "8441257",
+"t": "2027-11-12T13:00",
+"id": 490654217,
+"n": "lebt3_robo5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_robo5"
+},
+"-4221507347828029400": {
+"b": "7925556",
+"t": "2027-10-28T17:00",
+"id": 490658081,
+"n": "tank_bzh",
+"net": "fity",
+"draft": false,
+"txt": "tank_bzh"
+},
+"3986714095568504306": {
+"b": "8100147",
+"t": "2027-10-28T17:00",
+"id": 490658124,
+"n": "tank_bzh",
+"net": "fity",
+"draft": false,
+"txt": "tank_bzh"
+},
+"8068896823042721213": {
+"b": "8382915",
+"t": "2027-10-28T17:00",
+"id": 490658176,
+"n": "tank_bzh",
+"net": "fity",
+"draft": false,
+"txt": "tank_bzh"
+},
+"-2511568914608865149": {
+"b": "8586907",
+"t": "2027-10-28T17:00",
+"id": 490658219,
+"n": "tank_bzh",
+"net": "fity",
+"draft": false,
+"txt": "tank_bzh"
+},
+"6168138126632439508": {
+"b": "8441257",
+"t": "2027-10-28T17:00",
+"id": 490658263,
+"n": "tank_bzh",
+"net": "fity",
+"draft": false,
+"txt": "tank_bzh"
+},
+"-1850887954527467703": {
+"b": "7925556",
+"t": "2027-11-01T17:00",
+"id": 490658488,
+"n": "pick_clown",
+"net": "fity",
+"draft": false,
+"txt": "pick_clown"
+},
+"4588032715234232530": {
+"b": "8100147",
+"t": "2027-11-01T17:00",
+"id": 490658530,
+"n": "pick_clown",
+"net": "fity",
+"draft": false,
+"txt": "pick_clown"
+},
+"309521270838281948": {
+"b": "8382915",
+"t": "2027-11-01T17:00",
+"id": 490658583,
+"n": "pick_clown",
+"net": "fity",
+"draft": false,
+"txt": "pick_clown"
+},
+"900472112018311544": {
+"b": "8586907",
+"t": "2027-11-01T17:00",
+"id": 490658618,
+"n": "pick_clown",
+"net": "fity",
+"draft": false,
+"txt": "pick_clown"
+},
+"-523473068438173099": {
+"b": "8441257",
+"t": "2027-11-01T17:00",
+"id": 490658687,
+"n": "pick_clown",
+"net": "fity",
+"draft": false,
+"txt": "pick_clown"
+},
+"-7999599770257240292": {
+"b": "8100147",
+"t": "2027-10-30T17:00",
+"id": 490658308,
+"n": "seil_s17",
+"net": "fit",
+"draft": false,
+"txt": "seil_s17",
+"yt": 0
+},
+"-7014421618570804827": {
+"b": "8382915",
+"t": "2027-10-30T17:00",
+"id": 490658346,
+"n": "seil_s17",
+"net": "fit",
+"draft": false,
+"txt": "seil_s17",
+"yt": 0
+},
+"-967494094547499890": {
+"b": "8586907",
+"t": "2027-10-30T17:00",
+"id": 490658390,
+"n": "seil_s17",
+"net": "fit",
+"draft": false,
+"txt": "seil_s17",
+"yt": 0
+},
+"-827715981063141400": {
+"b": "8441257",
+"t": "2027-10-30T17:00",
+"id": 490658445,
+"n": "seil_s17",
+"net": "fit",
+"draft": false,
+"txt": "seil_s17",
+"yt": 0
+},
+"-7507359400532622811": {
+"b": "7925556",
+"t": "2027-11-02T17:00",
+"id": 490660581,
+"n": "murmel_o_ritter",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_ritter"
+},
+"-836167500246071682": {
+"b": "8100147",
+"t": "2027-11-02T17:00",
+"id": 490660612,
+"n": "murmel_o_ritter",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_ritter"
+},
+"5210840191623908514": {
+"b": "8382915",
+"t": "2027-11-02T17:00",
+"id": 490660654,
+"n": "murmel_o_ritter",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_ritter"
+},
+"2440290403736830901": {
+"b": "8586907",
+"t": "2027-11-02T17:00",
+"id": 490660688,
+"n": "murmel_o_ritter",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_ritter"
+},
+"4784796835770090307": {
+"b": "8441257",
+"t": "2027-11-02T17:00",
+"id": 490660726,
+"n": "murmel_o_ritter",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_ritter"
+},
+"5870218959631892727": {
+"b": "7925556",
+"t": "2027-11-03T17:00",
+"id": 490660785,
+"n": "duell_k300x3h01",
+"net": "fity",
+"draft": false,
+"txt": "duell_k300x3h01"
+},
+"634534641733681989": {
+"b": "8100147",
+"t": "2027-11-03T17:00",
+"id": 490660858,
+"n": "duell_k300x3h01",
+"net": "fity",
+"draft": false,
+"txt": "duell_k300x3h01"
+},
+"-6856111010909303633": {
+"b": "8382915",
+"t": "2027-11-03T17:00",
+"id": 490660908,
+"n": "duell_k300x3h01",
+"net": "fity",
+"draft": false,
+"txt": "duell_k300x3h01"
+},
+"4028155247641447845": {
+"b": "8586907",
+"t": "2027-11-03T17:00",
+"id": 490660970,
+"n": "duell_k300x3h01",
+"net": "fity",
+"draft": false,
+"txt": "duell_k300x3h01"
+},
+"-4599984992017167689": {
+"b": "8441257",
+"t": "2027-11-03T17:00",
+"id": 490661038,
+"n": "duell_k300x3h01",
+"net": "fity",
+"draft": false,
+"txt": "duell_k300x3h01"
+},
+"3969411652303079934": {
+"b": "7925556",
+"t": "2027-11-04T17:00",
+"id": 490661093,
+"n": "turm_m10n8f10",
+"net": "fity",
+"draft": false,
+"txt": "turm_m10n8f10"
+},
+"8207723602209685530": {
+"b": "8100147",
+"t": "2027-11-04T17:00",
+"id": 490661160,
+"n": "turm_m10n8f10",
+"net": "fity",
+"draft": false,
+"txt": "turm_m10n8f10"
+},
+"-5184656889318457044": {
+"b": "8382915",
+"t": "2027-11-04T17:00",
+"id": 490661232,
+"n": "turm_m10n8f10",
+"net": "fity",
+"draft": false,
+"txt": "turm_m10n8f10"
+},
+"-1082796538266367108": {
+"b": "8586907",
+"t": "2027-11-04T17:00",
+"id": 490661290,
+"n": "turm_m10n8f10",
+"net": "fity",
+"draft": false,
+"txt": "turm_m10n8f10"
+},
+"62646054928204474": {
+"b": "8441257",
+"t": "2027-11-04T17:00",
+"id": 490661363,
+"n": "turm_m10n8f10",
+"net": "fity",
+"draft": false,
+"txt": "turm_m10n8f10"
+},
+"1257439711699357637": {
+"b": "7925556",
+"t": "2027-11-05T17:00",
+"id": 490663592,
+"n": "kugel_drache",
+"net": "fity",
+"draft": false,
+"txt": "kugel_drache"
+},
+"-8099200945187568775": {
+"b": "8100147",
+"t": "2027-11-05T17:00",
+"id": 490663632,
+"n": "kugel_drache",
+"net": "fity",
+"draft": false,
+"txt": "kugel_drache"
+},
+"2268943929526406277": {
+"b": "8382915",
+"t": "2027-11-05T17:00",
+"id": 490663675,
+"n": "kugel_drache",
+"net": "fity",
+"draft": false,
+"txt": "kugel_drache"
+},
+"-5412811149275215739": {
+"b": "8586907",
+"t": "2027-11-05T17:00",
+"id": 490663723,
+"n": "kugel_drache",
+"net": "fity",
+"draft": false,
+"txt": "kugel_drache"
+},
+"5044056829900901830": {
+"b": "8441257",
+"t": "2027-11-05T17:00",
+"id": 490663769,
+"n": "kugel_drache",
+"net": "fity",
+"draft": false,
+"txt": "kugel_drache"
+},
+"4297831307984718380": {
+"b": "7925556",
+"t": "2027-11-06T17:00",
+"id": 490663814,
+"n": "murmel_hund",
+"net": "fity",
+"draft": false,
+"txt": "murmel_hund"
+},
+"-915465913074037956": {
+"b": "8100147",
+"t": "2027-11-06T17:00",
+"id": 490663852,
+"n": "murmel_hund",
+"net": "fity",
+"draft": false,
+"txt": "murmel_hund"
+},
+"904737941277265426": {
+"b": "8382915",
+"t": "2027-11-06T17:00",
+"id": 490663889,
+"n": "murmel_hund",
+"net": "fity",
+"draft": false,
+"txt": "murmel_hund"
+},
+"-2067837720939773867": {
+"b": "8586907",
+"t": "2027-11-06T17:00",
+"id": 490663925,
+"n": "murmel_hund",
+"net": "fity",
+"draft": false,
+"txt": "murmel_hund"
+},
+"-6839102995832879288": {
+"b": "8441257",
+"t": "2027-11-06T17:00",
+"id": 490663974,
+"n": "murmel_hund",
+"net": "fity",
+"draft": false,
+"txt": "murmel_hund"
+},
+"-7694343449857077959": {
+"b": "7925556",
+"t": "2027-11-07T17:00",
+"id": 490664016,
+"n": "tank_skb",
+"net": "fity",
+"draft": false,
+"txt": "tank_skb"
+},
+"-5063511444765719614": {
+"b": "8100147",
+"t": "2027-11-07T17:00",
+"id": 490664042,
+"n": "tank_skb",
+"net": "fity",
+"draft": false,
+"txt": "tank_skb"
+},
+"2790139031428220399": {
+"b": "8382915",
+"t": "2027-11-07T17:00",
+"id": 490664079,
+"n": "tank_skb",
+"net": "fity",
+"draft": false,
+"txt": "tank_skb"
+},
+"-6001764788209040649": {
+"b": "8586907",
+"t": "2027-11-07T17:00",
+"id": 490664113,
+"n": "tank_skb",
+"net": "fity",
+"draft": false,
+"txt": "tank_skb"
+},
+"-1222481184223835682": {
+"b": "8441257",
+"t": "2027-11-07T17:00",
+"id": 490664147,
+"n": "tank_skb",
+"net": "fity",
+"draft": false,
+"txt": "tank_skb"
+},
+"8471193494881324466": {
+"b": "7925556",
+"t": "2027-11-09T17:00",
+"id": 490666104,
+"n": "flaeche_colalimo",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_colalimo"
+},
+"-3401727313599181542": {
+"b": "8100147",
+"t": "2027-11-09T17:00",
+"id": 490666151,
+"n": "flaeche_colalimo",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_colalimo"
+},
+"-8312750460112582100": {
+"b": "8382915",
+"t": "2027-11-09T17:00",
+"id": 490666200,
+"n": "flaeche_colalimo",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_colalimo"
+},
+"6965827082505569002": {
+"b": "8586907",
+"t": "2027-11-09T17:00",
+"id": 490666250,
+"n": "flaeche_colalimo",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_colalimo"
+},
+"-6682300648268741794": {
+"b": "8441257",
+"t": "2027-11-09T17:00",
+"id": 490666298,
+"n": "flaeche_colalimo",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_colalimo"
+},
+"-1452383981779795684": {
+"b": "7925556",
+"t": "2027-11-11T17:00",
+"id": 490668152,
+"n": "duell_k1000x4h10",
+"net": "fity",
+"draft": false,
+"txt": "duell_k1000x4h10"
+},
+"-3341018248250834159": {
+"b": "8100147",
+"t": "2027-11-11T17:00",
+"id": 490668226,
+"n": "duell_k1000x4h10",
+"net": "fity",
+"draft": false,
+"txt": "duell_k1000x4h10"
+},
+"-1696919661929017611": {
+"b": "8382915",
+"t": "2027-11-11T17:00",
+"id": 490668288,
+"n": "duell_k1000x4h10",
+"net": "fity",
+"draft": false,
+"txt": "duell_k1000x4h10"
+},
+"6871341941921173327": {
+"b": "8586907",
+"t": "2027-11-11T17:00",
+"id": 490668347,
+"n": "duell_k1000x4h10",
+"net": "fity",
+"draft": false,
+"txt": "duell_k1000x4h10"
+},
+"-7324352855067966132": {
+"b": "8441257",
+"t": "2027-11-11T17:00",
+"id": 490668459,
+"n": "duell_k1000x4h10",
+"net": "fity",
+"draft": false,
+"txt": "duell_k1000x4h10"
+},
+"3717585024395855836": {
+"b": "7925556",
+"t": "2027-11-12T17:00",
+"id": 490668549,
+"n": "turm_m3n8f22",
+"net": "fity",
+"draft": false,
+"txt": "turm_m3n8f22"
+},
+"8407610942749884588": {
+"b": "8100147",
+"t": "2027-11-12T17:00",
+"id": 490668618,
+"n": "turm_m3n8f22",
+"net": "fity",
+"draft": false,
+"txt": "turm_m3n8f22"
+},
+"6650194458990824256": {
+"b": "8382915",
+"t": "2027-11-12T17:00",
+"id": 490668695,
+"n": "turm_m3n8f22",
+"net": "fity",
+"draft": false,
+"txt": "turm_m3n8f22"
+},
+"-114667471645095357": {
+"b": "8586907",
+"t": "2027-11-12T17:00",
+"id": 490668759,
+"n": "turm_m3n8f22",
+"net": "fity",
+"draft": false,
+"txt": "turm_m3n8f22"
+},
+"1171623856868967663": {
+"b": "8441257",
+"t": "2027-11-12T17:00",
+"id": 490668837,
+"n": "turm_m3n8f22",
+"net": "fity",
+"draft": false,
+"txt": "turm_m3n8f22"
+},
+"-8636634118159382307": {
+"b": "7925556",
+"t": "2027-11-13T17:00",
+"id": 490668939,
+"n": "kugel_roboter",
+"net": "fity",
+"draft": false,
+"txt": "kugel_roboter"
+},
+"9209368214764408481": {
+"b": "8100147",
+"t": "2027-11-13T17:00",
+"id": 490668982,
+"n": "kugel_roboter",
+"net": "fity",
+"draft": false,
+"txt": "kugel_roboter"
+},
+"3244280975756970219": {
+"b": "8382915",
+"t": "2027-11-13T17:00",
+"id": 490669029,
+"n": "kugel_roboter",
+"net": "fity",
+"draft": false,
+"txt": "kugel_roboter"
+},
+"-5295788927809663819": {
+"b": "8586907",
+"t": "2027-11-13T17:00",
+"id": 490669071,
+"n": "kugel_roboter",
+"net": "fity",
+"draft": false,
+"txt": "kugel_roboter"
+},
+"-4249673428519271023": {
+"b": "8441257",
+"t": "2027-11-13T17:00",
+"id": 490669117,
+"n": "kugel_roboter",
+"net": "fity",
+"draft": false,
+"txt": "kugel_roboter"
+},
+"3791909752642159900": {
+"b": "8100147",
+"t": "2027-11-08T17:00",
+"id": 490672748,
+"n": "seil_s11",
+"net": "fit",
+"draft": false,
+"txt": "seil_s11",
+"yt": 0
+},
+"8955783747366438023": {
+"b": "8382915",
+"t": "2027-11-08T17:00",
+"id": 490672774,
+"n": "seil_s11",
+"net": "fit",
+"draft": false,
+"txt": "seil_s11",
+"yt": 0
+},
+"-5663929034730157351": {
+"b": "8586907",
+"t": "2027-11-08T17:00",
+"id": 490672815,
+"n": "seil_s11",
+"net": "fit",
+"draft": false,
+"txt": "seil_s11",
+"yt": 0
+},
+"-1777955303576091138": {
+"b": "8441257",
+"t": "2027-11-08T17:00",
+"id": 490672868,
+"n": "seil_s11",
+"net": "fit",
+"draft": false,
+"txt": "seil_s11",
+"yt": 0
+},
+"7589189686271820705": {
+"b": "8100147",
+"t": "2027-11-16T17:00",
+"id": 490672911,
+"n": "seil_s16",
+"net": "fit",
+"draft": false,
+"txt": "seil_s16",
+"yt": 0
+},
+"2475656493173066294": {
+"b": "8382915",
+"t": "2027-11-16T17:00",
+"id": 490672943,
+"n": "seil_s16",
+"net": "fit",
+"draft": false,
+"txt": "seil_s16",
+"yt": 0
+},
+"4067395877139794756": {
+"b": "8586907",
+"t": "2027-11-16T17:00",
+"id": 490672985,
+"n": "seil_s16",
+"net": "fit",
+"draft": false,
+"txt": "seil_s16",
+"yt": 0
+},
+"-8822147293259939221": {
+"b": "8441257",
+"t": "2027-11-16T17:00",
+"id": 490673058,
+"n": "seil_s16",
+"net": "fit",
+"draft": false,
+"txt": "seil_s16",
+"yt": 0
+},
+"1508358785723354577": {
+"b": "7925556",
+"t": "2027-11-14T17:00",
+"id": 490670539,
+"n": "murmel_o_kaktus",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_kaktus"
+},
+"-3863629593703985541": {
+"b": "8100147",
+"t": "2027-11-14T17:00",
+"id": 490670622,
+"n": "murmel_o_kaktus",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_kaktus"
+},
+"-5725174161888228980": {
+"b": "8382915",
+"t": "2027-11-14T17:00",
+"id": 490670686,
+"n": "murmel_o_kaktus",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_kaktus"
+},
+"-1387593731005723551": {
+"b": "8586907",
+"t": "2027-11-14T17:00",
+"id": 490670762,
+"n": "murmel_o_kaktus",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_kaktus"
+},
+"7744736854237069443": {
+"b": "8441257",
+"t": "2027-11-14T17:00",
+"id": 490670836,
+"n": "murmel_o_kaktus",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_kaktus"
+},
+"-8215665256015902955": {
+"b": "7925556",
+"t": "2027-11-15T17:00",
+"id": 490670897,
+"n": "tank_fk",
+"net": "fity",
+"draft": false,
+"txt": "tank_fk"
+},
+"-4090537897270949809": {
+"b": "8100147",
+"t": "2027-11-15T17:00",
+"id": 490670963,
+"n": "tank_fk",
+"net": "fity",
+"draft": false,
+"txt": "tank_fk"
+},
+"7092000339591447403": {
+"b": "8382915",
+"t": "2027-11-15T17:00",
+"id": 490671024,
+"n": "tank_fk",
+"net": "fity",
+"draft": false,
+"txt": "tank_fk"
+},
+"18359970957640194": {
+"b": "8586907",
+"t": "2027-11-15T17:00",
+"id": 490671060,
+"n": "tank_fk",
+"net": "fity",
+"draft": false,
+"txt": "tank_fk"
+},
+"1313420562446698325": {
+"b": "8441257",
+"t": "2027-11-15T17:00",
+"id": 490671102,
+"n": "tank_fk",
+"net": "fity",
+"draft": false,
+"txt": "tank_fk"
+},
+"-7024834029813281914": {
+"b": "7925556",
+"t": "2027-11-17T17:00",
+"id": 490673117,
+"n": "flaeche_kirschminz",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_kirschminz"
+},
+"5380729192987378867": {
+"b": "8100147",
+"t": "2027-11-17T17:00",
+"id": 490673170,
+"n": "flaeche_kirschminz",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_kirschminz"
+},
+"7270906296279977116": {
+"b": "8382915",
+"t": "2027-11-17T17:00",
+"id": 490673218,
+"n": "flaeche_kirschminz",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_kirschminz"
+},
+"2905637028808510166": {
+"b": "8586907",
+"t": "2027-11-17T17:00",
+"id": 490673268,
+"n": "flaeche_kirschminz",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_kirschminz"
+},
+"-6941083250038062142": {
+"b": "8441257",
+"t": "2027-11-17T17:00",
+"id": 490673319,
+"n": "flaeche_kirschminz",
+"net": "fity",
+"draft": false,
+"txt": "flaeche_kirschminz"
+},
+"-2201730820500600053": {
+"b": "7925556",
+"t": "2027-11-27T07:00",
+"id": 490689937,
+"n": "huepf_mwinter",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mwinter"
+},
+"-4821855854171305175": {
+"b": "8100147",
+"t": "2027-11-27T02:00",
+"id": 490689992,
+"n": "huepf_mwinter",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mwinter"
+},
+"4838151126307982199": {
+"b": "8382915",
+"t": "2027-11-27T03:00",
+"id": 490690039,
+"n": "huepf_mwinter",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mwinter"
+},
+"1094821168566454048": {
+"b": "8586907",
+"t": "2027-11-27T07:30",
+"id": 490690117,
+"n": "huepf_mwinter",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mwinter"
+},
+"-6635667355046622525": {
+"b": "8441257",
+"t": "2027-11-27T08:00",
+"id": 490690170,
+"n": "huepf_mwinter",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mwinter"
+},
+"2991017230337459229": {
+"b": "7925556",
+"t": "2027-12-02T07:00",
+"id": 490690227,
+"n": "huepf_tasseg2",
+"net": "fity",
+"draft": false,
+"txt": "huepf_tasseg2"
+},
+"-9207898879234585483": {
+"b": "8100147",
+"t": "2027-12-02T02:00",
+"id": 490690314,
+"n": "huepf_tasseg2",
+"net": "fity",
+"draft": false,
+"txt": "huepf_tasseg2"
+},
+"-6569104064744570466": {
+"b": "8382915",
+"t": "2027-12-02T03:00",
+"id": 490690345,
+"n": "huepf_tasseg2",
+"net": "fity",
+"draft": false,
+"txt": "huepf_tasseg2"
+},
+"6729806655970231400": {
+"b": "8586907",
+"t": "2027-12-02T07:30",
+"id": 490690405,
+"n": "huepf_tasseg2",
+"net": "fity",
+"draft": false,
+"txt": "huepf_tasseg2"
+},
+"-8298738105425050314": {
+"b": "8441257",
+"t": "2027-12-02T08:00",
+"id": 490690443,
+"n": "huepf_tasseg2",
+"net": "fity",
+"draft": false,
+"txt": "huepf_tasseg2"
+},
+"4469974534737120291": {
+"b": "7925556",
+"t": "2027-12-07T07:00",
+"id": 490690486,
+"n": "huepf_eisg1",
+"net": "fity",
+"draft": false,
+"txt": "huepf_eisg1"
+},
+"5773484626228757027": {
+"b": "8100147",
+"t": "2027-12-07T02:00",
+"id": 490690534,
+"n": "huepf_eisg1",
+"net": "fity",
+"draft": false,
+"txt": "huepf_eisg1"
+},
+"-3831639700488172845": {
+"b": "8382915",
+"t": "2027-12-07T03:00",
+"id": 490690581,
+"n": "huepf_eisg1",
+"net": "fity",
+"draft": false,
+"txt": "huepf_eisg1"
+},
+"173095782290571547": {
+"b": "8586907",
+"t": "2027-12-07T07:30",
+"id": 490690643,
+"n": "huepf_eisg1",
+"net": "fity",
+"draft": false,
+"txt": "huepf_eisg1"
+},
+"-1573431405930133619": {
+"b": "8441257",
+"t": "2027-12-07T08:00",
+"id": 490690695,
+"n": "huepf_eisg1",
+"net": "fity",
+"draft": false,
+"txt": "huepf_eisg1"
+},
+"1125540642083654680": {
+"b": "7925556",
+"t": "2027-12-12T07:00",
+"id": 490715900,
+"n": "huepf_mgeschenk",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mgeschenk"
+},
+"6467469089940327564": {
+"b": "8100147",
+"t": "2027-12-12T02:00",
+"id": 490715947,
+"n": "huepf_mgeschenk",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mgeschenk"
+},
+"4902553832479476931": {
+"b": "8382915",
+"t": "2027-12-12T03:00",
+"id": 490715995,
+"n": "huepf_mgeschenk",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mgeschenk"
+},
+"-6797041505685256342": {
+"b": "8586907",
+"t": "2027-12-12T07:30",
+"id": 490716029,
+"n": "huepf_mgeschenk",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mgeschenk"
+},
+"2129042747236174698": {
+"b": "8441257",
+"t": "2027-12-12T08:00",
+"id": 490716078,
+"n": "huepf_mgeschenk",
+"net": "fity",
+"draft": false,
+"txt": "huepf_mgeschenk"
+},
+"7030285344131334561": {
+"b": "7925556",
+"t": "2027-12-17T07:00",
+"id": 490716121,
+"n": "huepf_schnee",
+"net": "fity",
+"draft": false,
+"txt": "huepf_schnee"
+},
+"-2129368842231855056": {
+"b": "8100147",
+"t": "2027-12-17T02:00",
+"id": 490716159,
+"n": "huepf_schnee",
+"net": "fity",
+"draft": false,
+"txt": "huepf_schnee"
+},
+"-3739172939069567522": {
+"b": "8382915",
+"t": "2027-12-17T03:00",
+"id": 490716228,
+"n": "huepf_schnee",
+"net": "fity",
+"draft": false,
+"txt": "huepf_schnee"
+},
+"-6767407823032270096": {
+"b": "8586907",
+"t": "2027-12-17T07:30",
+"id": 490716274,
+"n": "huepf_schnee",
+"net": "fity",
+"draft": false,
+"txt": "huepf_schnee"
+},
+"6115075385278678923": {
+"b": "8441257",
+"t": "2027-12-17T08:00",
+"id": 490716307,
+"n": "huepf_schnee",
+"net": "fity",
+"draft": false,
+"txt": "huepf_schnee"
+},
+"-6617337276711747496": {
+"b": "7925556",
+"t": "2027-11-01T07:00",
+"id": 490716350,
+"n": "pruef4_ea",
+"net": "fity",
+"draft": false,
+"txt": "pruef4_ea"
+},
+"5949826350541326621": {
+"b": "8100147",
+"t": "2027-11-01T02:00",
+"id": 490716387,
+"n": "pruef4_ea",
+"net": "fity",
+"draft": false,
+"txt": "pruef4_ea"
+},
+"1076389901843909991": {
+"b": "8382915",
+"t": "2027-11-01T03:00",
+"id": 490716427,
+"n": "pruef4_ea",
+"net": "fity",
+"draft": false,
+"txt": "pruef4_ea"
+},
+"-8808333070459711796": {
+"b": "8586907",
+"t": "2027-11-01T07:30",
+"id": 490716466,
+"n": "pruef4_ea",
+"net": "fity",
+"draft": false,
+"txt": "pruef4_ea"
+},
+"-8651118238308610208": {
+"b": "8441257",
+"t": "2027-11-01T08:00",
+"id": 490716511,
+"n": "pruef4_ea",
+"net": "fity",
+"draft": false,
+"txt": "pruef4_ea"
+},
+"-2376408380487874746": {
+"b": "7925556",
+"t": "2027-02-13T17:00",
+"id": 490739867,
+"n": "schachjagd_1",
+"net": "fity",
+"draft": false,
+"txt": "schachjagd_1"
+},
+"-95627931914452714": {
+"b": "8100147",
+"t": "2027-02-13T13:00",
+"id": 490739910,
+"n": "schachjagd_1",
+"net": "fity",
+"draft": false,
+"txt": "schachjagd_1"
+},
+"-2898785495451678577": {
+"b": "8382915",
+"t": "2027-02-13T17:00",
+"id": 490739953,
+"n": "schachjagd_1",
+"net": "fity",
+"draft": false,
+"txt": "schachjagd_1"
+},
+"4928961590043298000": {
+"b": "8586907",
+"t": "2027-02-13T20:00",
+"id": 490739994,
+"n": "schachjagd_1",
+"net": "fity",
+"draft": false,
+"txt": "schachjagd_1"
+},
+"-3019020922577337293": {
+"b": "8441257",
+"t": "2027-02-13T17:00",
+"id": 490740035,
+"n": "schachjagd_1",
+"net": "fity",
+"draft": false,
+"txt": "schachjagd_1"
+},
+"-1369861643721289845": {
+"b": "7925556",
+"t": "2027-09-23T12:00",
+"id": 490741902,
+"n": "wandel5_bootk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_bootk"
+},
+"-8559549637391727089": {
+"b": "8100147",
+"t": "2027-09-23T07:00",
+"id": 490741966,
+"n": "wandel5_bootk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_bootk"
+},
+"-2016437617457479432": {
+"b": "8382915",
+"t": "2027-09-23T12:00",
+"id": 490742002,
+"n": "wandel5_bootk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_bootk"
+},
+"-132016448936850300": {
+"b": "8586907",
+"t": "2027-09-23T12:00",
+"id": 490742047,
+"n": "wandel5_bootk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_bootk"
+},
+"8099723048534232411": {
+"b": "8441257",
+"t": "2027-09-23T13:00",
+"id": 490742103,
+"n": "wandel5_bootk",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_bootk"
+},
+"-2915635633092279694": {
+"b": "7925556",
+"t": "2027-10-20T07:00",
+"id": 490743445,
+"n": "wandel5_pilzr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_pilzr"
+},
+"-1676299054280456447": {
+"b": "8100147",
+"t": "2027-10-20T02:00",
+"id": 490743508,
+"n": "wandel5_pilzr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_pilzr"
+},
+"8701910724728406176": {
+"b": "8382915",
+"t": "2027-10-20T03:00",
+"id": 490743554,
+"n": "wandel5_pilzr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_pilzr"
+},
+"3412516661246445771": {
+"b": "8586907",
+"t": "2027-10-20T07:30",
+"id": 490743603,
+"n": "wandel5_pilzr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_pilzr"
+},
+"6431923158775646321": {
+"b": "8441257",
+"t": "2027-10-20T08:00",
+"id": 490743663,
+"n": "wandel5_pilzr",
+"net": "fity",
+"draft": false,
+"txt": "wandel5_pilzr"
+},
+"6315842826040789020": {
+"b": "7925556",
+"t": "2027-11-17T12:00",
+"id": 490743702,
+"n": "lebt3_kaefer1",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaefer1"
+},
+"8819447144298139552": {
+"b": "8100147",
+"t": "2027-11-17T07:00",
+"id": 490743749,
+"n": "lebt3_kaefer1",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaefer1"
+},
+"-1946405921033598056": {
+"b": "8382915",
+"t": "2027-11-17T12:00",
+"id": 490743811,
+"n": "lebt3_kaefer1",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaefer1"
+},
+"-8517797680957534219": {
+"b": "8586907",
+"t": "2027-11-17T12:00",
+"id": 490743846,
+"n": "lebt3_kaefer1",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaefer1"
+},
+"-8677928878775385006": {
+"b": "8441257",
+"t": "2027-11-17T13:00",
+"id": 490743900,
+"n": "lebt3_kaefer1",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaefer1"
+},
+"5464496616077937066": {
+"b": "7925556",
+"t": "2027-11-18T17:00",
+"id": 490748258,
+"n": "murmel_o_zauberer",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_zauberer"
+},
+"-671400043632505350": {
+"b": "8100147",
+"t": "2027-11-18T17:00",
+"id": 490748302,
+"n": "murmel_o_zauberer",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_zauberer"
+},
+"-997521729258893448": {
+"b": "8382915",
+"t": "2027-11-18T17:00",
+"id": 490748345,
+"n": "murmel_o_zauberer",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_zauberer"
+},
+"3164290895944240322": {
+"b": "8586907",
+"t": "2027-11-18T17:00",
+"id": 490748433,
+"n": "murmel_o_zauberer",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_zauberer"
+},
+"-1332972293834781313": {
+"b": "8441257",
+"t": "2027-11-18T17:00",
+"id": 490748499,
+"n": "murmel_o_zauberer",
+"net": "fity",
+"draft": false,
+"txt": "murmel_o_zauberer"
+},
+"5947435083238229451": {
+"b": "7925556",
+"t": "2027-11-19T17:00",
+"id": 490748550,
+"n": "duell_k200x4h1",
+"net": "fity",
+"draft": false,
+"txt": "duell_k200x4h1"
+},
+"-386865073818679176": {
+"b": "8100147",
+"t": "2027-11-19T17:00",
+"id": 490748589,
+"n": "duell_k200x4h1",
+"net": "fity",
+"draft": false,
+"txt": "duell_k200x4h1"
+},
+"-3748416196616238715": {
+"b": "8382915",
+"t": "2027-11-19T17:00",
+"id": 490748630,
+"n": "duell_k200x4h1",
+"net": "fity",
+"draft": false,
+"txt": "duell_k200x4h1"
+},
+"8516909740996905874": {
+"b": "8586907",
+"t": "2027-11-19T17:00",
+"id": 490748669,
+"n": "duell_k200x4h1",
+"net": "fity",
+"draft": false,
+"txt": "duell_k200x4h1"
+},
+"-6964085152570392522": {
+"b": "8441257",
+"t": "2027-11-19T17:00",
+"id": 490748719,
+"n": "duell_k200x4h1",
+"net": "fity",
+"draft": false,
+"txt": "duell_k200x4h1"
+},
+"-962320593502453685": {
+"b": "7925556",
+"t": "2027-11-20T17:00",
+"id": 490748775,
+"n": "turm_m2n4f18",
+"net": "fity",
+"draft": false,
+"txt": "turm_m2n4f18"
+},
+"3116194251992746633": {
+"b": "8100147",
+"t": "2027-11-20T17:00",
+"id": 490748808,
+"n": "turm_m2n4f18",
+"net": "fity",
+"draft": false,
+"txt": "turm_m2n4f18"
+},
+"8355517947761541784": {
+"b": "8382915",
+"t": "2027-11-20T17:00",
+"id": 490748863,
+"n": "turm_m2n4f18",
+"net": "fity",
+"draft": false,
+"txt": "turm_m2n4f18"
+},
+"-8683597626926477998": {
+"b": "8586907",
+"t": "2027-11-20T17:00",
+"id": 490748930,
+"n": "turm_m2n4f18",
+"net": "fity",
+"draft": false,
+"txt": "turm_m2n4f18"
+},
+"5197025900995890030": {
+"b": "8441257",
+"t": "2027-11-20T17:00",
+"id": 490748992,
+"n": "turm_m2n4f18",
+"net": "fity",
+"draft": false,
+"txt": "turm_m2n4f18"
+},
+"-1876025614740336751": {
+"b": "7925556",
+"t": "2027-08-31T07:00",
+"id": 490752670,
+"n": "lebt3_tasse4",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_tasse4"
+},
+"-3417720013875164774": {
+"b": "8100147",
+"t": "2027-08-31T02:00",
+"id": 490752717,
+"n": "lebt3_tasse4",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_tasse4"
+},
+"-135891313859279417": {
+"b": "8382915",
+"t": "2027-08-31T03:00",
+"id": 490752768,
+"n": "lebt3_tasse4",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_tasse4"
+},
+"1883136001089357461": {
+"b": "8586907",
+"t": "2027-08-31T07:30",
+"id": 490752846,
+"n": "lebt3_tasse4",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_tasse4"
+},
+"2465397505735542492": {
+"b": "8441257",
+"t": "2027-08-31T08:00",
+"id": 490752904,
+"n": "lebt3_tasse4",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_tasse4"
+},
+"8827037126864422713": {
+"b": "8100147",
+"t": "2027-05-26T13:00",
+"id": 490752956,
+"n": "lebt3_schnecke5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_schnecke5"
+},
+"1270684068366467358": {
+"b": "8382915",
+"t": "2027-05-26T20:00",
+"id": 490753001,
+"n": "lebt3_schnecke5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_schnecke5"
+},
+"-9172688898894641538": {
+"b": "8586907",
+"t": "2027-05-26T20:00",
+"id": 490753064,
+"n": "lebt3_schnecke5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_schnecke5"
+},
+"5641974137766036460": {
+"b": "8441257",
+"t": "2027-05-26T20:00",
+"id": 490753115,
+"n": "lebt3_schnecke5",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_schnecke5"
+},
+"9033816559579974895": {
+"b": "7925556",
+"t": "2027-11-22T12:00",
+"id": 490754750,
+"n": "lebt3_kaktus1",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaktus1"
+},
+"6889508515836479887": {
+"b": "8100147",
+"t": "2027-11-22T07:00",
+"id": 490754835,
+"n": "lebt3_kaktus1",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaktus1"
+},
+"-5369428500572912708": {
+"b": "8382915",
+"t": "2027-11-22T12:00",
+"id": 490754880,
+"n": "lebt3_kaktus1",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaktus1"
+},
+"5481146072801889837": {
+"b": "8586907",
+"t": "2027-11-22T12:00",
+"id": 490754959,
+"n": "lebt3_kaktus1",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaktus1"
+},
+"6489715768297932167": {
+"b": "8441257",
+"t": "2027-11-22T13:00",
+"id": 490755005,
+"n": "lebt3_kaktus1",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaktus1"
+},
+"5793811370484124834": {
+"b": "7925556",
+"t": "2027-11-06T07:00",
+"id": 490755050,
+"n": "pruef4_eb",
+"net": "fity",
+"draft": false,
+"txt": "pruef4_eb"
+},
+"8431945627517406721": {
+"b": "8100147",
+"t": "2027-11-06T02:00",
+"id": 490755106,
+"n": "pruef4_eb",
+"net": "fity",
+"draft": false,
+"txt": "pruef4_eb"
+},
+"-4253599568630299904": {
+"b": "8382915",
+"t": "2027-11-06T03:00",
+"id": 490755156,
+"n": "pruef4_eb",
+"net": "fity",
+"draft": false,
+"txt": "pruef4_eb"
+},
+"-5671294962774031600": {
+"b": "8586907",
+"t": "2027-11-06T07:30",
+"id": 490755191,
+"n": "pruef4_eb",
+"net": "fity",
+"draft": false,
+"txt": "pruef4_eb"
+},
+"3405584849871063408": {
+"b": "8441257",
+"t": "2027-11-06T08:00",
+"id": 490755252,
+"n": "pruef4_eb",
+"net": "fity",
+"draft": false,
+"txt": "pruef4_eb"
 }
 }
