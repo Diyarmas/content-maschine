@@ -3,7 +3,7 @@
 import {g,U,layer,go,rr,el,tx,cl,eo,eio,bk,rnd,shade,N,Y} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';
 const P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)];const S=await (await fetch('/nachbau/seil/'+v+'.json')).json();const nr=+v.slice(1)-1;
 const C={TR:['#ff4252'],NL:['#ff9a2e'],IT:['#2fd07a'],DE:['#ffd23f'],AT:['#ff4252'],CH:['#f4f6ff'],MX:['#2fd07a'],ES:['#ffd23f','#ff4252'],AR:['#7cc8ff'],CO:['#ffd23f','#4a7dff'],PE:['#ff4252','#f4f6ff'],CL:['#4a7dff','#f4f6ff'],CU:['#4a7dff','#ff4252'],VE:['#ffd23f','#ff4252'],GT:['#7cc8ff','#f4f6ff'],EC:['#ffd23f','#ff9a2e'],US:['#4a7dff'],GB:['#ff4252','#f4f6ff'],PH:['#ffd23f'],IN:['#ff9a2e'],AU:['#2fd0a0'],CA:['#ff4252','#f4f6ff'],BR:['#2fd07a'],PT:['#ff4252'],AO:['#ffd23f'],FR:['#4a7dff'],CI:['#ff9a2e'],BE:['#ffd23f'],SN:['#2fd07a'],DZ:['#2fd07a','#f4f6ff']};
-const NM={de:{DE:'DEUTSCHLAND',AT:'ÖSTERREICH',CH:'SCHWEIZ',TR:'TÜRKEI',NL:'NIEDERLANDE',IT:'ITALIEN',GR:'GRIECHENLAND',XK:'KOSOVO',PL:'POLEN',AL:'ALBANIEN',HR:'KROATIEN',PS:'PALÄSTINA',IL:'ISRAEL',KU:'KURDISTAN'},en:{US:'USA',GB:'UK',PH:'PHILIPPINES',IN:'INDIA',AU:'AUSTRALIA',CA:'CANADA'},es:{MX:'MÉXICO',ES:'ESPAÑA',AR:'ARGENTINA',CO:'COLOMBIA',PE:'PERÚ',CL:'CHILE',CU:'CUBA',VE:'VENEZUELA',GT:'GUATEMALA',EC:'ECUADOR'},pt:{BR:'BRASIL',PT:'PORTUGAL',AO:'ANGOLA',AR:'ARGENTINA'},fr:{FR:'FRANCE',CI:'CÔTE D’IVOIRE',BE:'BELGIQUE',SN:'SÉNÉGAL',CA:'CANADA',DZ:'ALGÉRIE',MA:'MAROC',TN:'TUNISIE'}}[l];
+const NM={de:{DE:'DEUTSCHLAND',AT:'ÖSTERREICH',CH:'SCHWEIZ',TR:'TÜRKEI',NL:'NIEDERLANDE',IT:'ITALIEN',GR:'GRIECHENLAND',XK:'KOSOVO',PL:'POLEN',AL:'ALBANIEN',HR:'KROATIEN',PS:'PALÄSTINA',IL:'ISRAEL',KU:'KURDISTAN',RO:'RUMÄNIEN',BG:'BULGARIEN',MA:'MAROKKO',TN:'TUNESIEN',BA:'BOSNIEN',PT:'PORTUGAL',ES:'SPANIEN',RS:'SERBIEN'},en:{US:'USA',GB:'UK',PH:'PHILIPPINES',IN:'INDIA',AU:'AUSTRALIA',CA:'CANADA'},es:{MX:'MÉXICO',ES:'ESPAÑA',AR:'ARGENTINA',CO:'COLOMBIA',PE:'PERÚ',CL:'CHILE',CU:'CUBA',VE:'VENEZUELA',GT:'GUATEMALA',EC:'ECUADOR'},pt:{BR:'BRASIL',PT:'PORTUGAL',AO:'ANGOLA',AR:'ARGENTINA'},fr:{FR:'FRANCE',CI:'CÔTE D’IVOIRE',BE:'BELGIQUE',SN:'SÉNÉGAL',CA:'CANADA',DZ:'ALGÉRIE',MA:'MAROC',TN:'TUNISIE'}}[l];
 const ART={de:'',es:'',en:'',pt:{BR:'O ',PT:'',AO:'',AR:'A '},fr:{FR:'LA ',CI:'LA ',BE:'LA ',SN:'LE ',CA:'LE ',DZ:'L’',MA:'LE ',TN:'LA '}}[l]||{};
 const TR={de:[['DE','AT','CH']],en:[['US','GB','PH'],['US','IN','AU'],['GB','US','IN'],['PH','AU','US'],['CA','US','GB']],es:[['MX','ES','AR'],['MX','CO','AR'],['ES','MX','PE'],['CL','AR','MX'],['CO','VE','EC'],['CU','MX','GT'],['AR','ES','CO']],pt:[['BR','PT','AO']],fr:[['FR','CI','BE'],['FR','SN','BE'],['CI','FR','SN'],['FR','CA','DZ']]}[l];
 const LV=S.liebe,FR5=LV?LV.t5:0,FR6=LV?LV.t6:0;
@@ -12,7 +12,20 @@ t4:{de:[['XK','GR','TR'],['#ffd23f','#6db7ff','#ff4252']],es:[['CO','MX','AR'],[
 t2:{de:[['PL','TR','IT'],['#f4f6ff','#ff4252','#2fd07a']],es:[['ES','MX','AR'],['#ffd23f','#2fd07a','#7cc8ff']],pt:[['AR','PT','BR'],['#7cc8ff','#ff4252','#ffd23f']],fr:[['TN','FR','DZ'],['#ff4252','#6db7ff','#2fd07a']]},
 t3:{de:[['AL','HR','TR'],['#ff9a2e','#f4f6ff','#ff4252']]},
 // t5/t6 (Diyar 27.12.): niemand fliegt raus, am Ende kommen alle drei zusammen; Reihenfolge = Kugeln im Lauf, Tuerkei fuehrt
-t5:{de:FR5},t6:{de:FR6}}[v];if(FX&&!FX[l])throw new Error('keine Laender fuer '+v+' '+l);const FEST=FX&&FX[l][0];const t0=TR[nr%TR.length],ro=(nr+Math.floor(nr/3))%3,T=FEST||[0,1,2].map(i=>t0[(i+ro)%3]);const col=[];T.forEach(c=>col.push((C[c]||[]).find(x=>!col.includes(x))||['#c48aff','#ff9a2e','#2fd0a0'].find(x=>!col.includes(x))));
+t5:{de:FR5},t6:{de:FR6},
+// d…: gleiche Laeufe wie s…, aber DE mit Laendern vieler Familien hier (Diyar 27.12.: kein Oesterreich, Tuerkei verliert im letzten Moment)
+d14:{de:[["TR", "RO", "PL"], ["#ff4252", "#4a7dff", "#f4f6ff"]]},
+d20:{de:[["ES", "IT", "TR"], ["#ffd23f", "#2fd07a", "#ff4252"]]},
+d12:{de:[["RS", "TR", "RO"], ["#ffffff", "#ff4252", "#ffd23f"]]},
+d2:{de:[["TR", "AL", "IT"], ["#ff4252", "#ff9a2e", "#2fd07a"]]},
+d11:{de:[["PT", "HR", "TR"], ["#2fd07a", "#f4f6ff", "#ff4252"]]},
+d3:{de:[["DE", "TR", "PT"], ["#ffd23f", "#ff4252", "#2fd07a"]]},
+d4:{de:[["MA", "TN", "TR"], ["#2fd07a", "#f4f6ff", "#ff4252"]]},
+d5:{de:[["RO", "TR", "PL"], ["#4a7dff", "#ff4252", "#f4f6ff"]]},
+d6:{de:[["BG", "GR", "TR"], ["#2fd07a", "#6db7ff", "#ff4252"]]},
+d7:{de:[["TR", "AL", "BA"], ["#ff4252", "#ff9a2e", "#ffd23f"]]},
+d8:{de:[["TR", "PL", "PT"], ["#ff4252", "#f4f6ff", "#2fd07a"]]},
+d9:{de:[["DE", "IT", "TR"], ["#ffd23f", "#2fd07a", "#ff4252"]]}}[v];if(FX&&!FX[l])throw new Error('keine Laender fuer '+v+' '+l);const FEST=FX&&FX[l][0];const t0=TR[nr%TR.length],ro=(nr+Math.floor(nr/3))%3,T=FEST||[0,1,2].map(i=>t0[(i+ro)%3]);const col=[];T.forEach(c=>col.push((C[c]||[]).find(x=>!col.includes(x))||['#c48aff','#ff9a2e','#2fd0a0'].find(x=>!col.includes(x))));
 if(FX)FX[l][1].forEach((c,i)=>col[i]=c);
 const FL=await Promise.all(T.map(async c=>{const i=new Image();i.src='/flag/'+c.toLowerCase()+'.png';await i.decode();return i;}));
 const WI=S.win,D=S.F/30+(LV?5.2:3.1),TF=S.F/30;window.LOES={laender:T,sieger:LV?'alle drei':T[WI],raus:S.out.map(i=>T[i]),dauer:D};

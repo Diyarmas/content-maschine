@@ -1,0 +1,29 @@
+<!DOCTYPE html><html><body><style>@font-face{font-family:IN;font-weight:300 900;src:url(/nachbau/schrift/Fredoka.ttf)}</style><script>window.TON=[.6,.06]</script><script type="module">
+// Wessen Schlaeger hoerst du? 12 Figuren tippen je einen Ball auf dem Schlaeger, jede in eigenem Takt; der Ton gehoert zu genau einer (20 s, kein Sprecher). ?v=1 Figur 8 (Takte am Vorbild gemessen)
+import {grund,g,U,go,cl,layer} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';
+const S5=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)],V=+v||1,D=20,PI=Math.PI;await Promise.all(['800 60px IN','600 30px IN'].map(f=>document.fonts.load(f)));
+const J=await(await fetch('/w/klangjagd_'+V+'.json')).json();window.LOES={figur:J.loes};
+const F=['#d784ea','#5d93ff','#ffad42','#46c6dc','#ff6f5c','#7fce6a'],DU=['#9a48b2','#2c59c4','#cc7414','#1b8399','#c43a2a','#449034'],PW=300,PH=268,PX=i=>76+i*314,PY=j=>420+j*284;
+const feld=k=>layer(x=>{const c=F[k%6],d=DU[k%6];x.fillStyle='rgba(8,18,46,.45)';x.beginPath();x.roundRect(4,10,PW-4,PH-6,30);x.fill();let q=x.createLinearGradient(0,0,0,PH);q.addColorStop(0,'#2b4f8e');q.addColorStop(1,'#1c3768');x.fillStyle=q;x.beginPath();x.roundRect(0,0,PW-6,PH-8,28);x.fill();x.strokeStyle='rgba(150,185,255,.35)';x.lineWidth=3;x.stroke();
+ q=x.createRadialGradient(118,238,4,118,238,86);q.addColorStop(0,'rgba(6,14,38,.55)');q.addColorStop(1,'rgba(6,14,38,0)');x.save();x.translate(0,238);x.scale(1,.2);x.translate(0,-238);x.fillStyle=q;x.fillRect(20,100,200,280);x.restore();
+ // Beine
+ x.lineCap='round';x.lineWidth=25;for(const [a,b] of[[-1,96],[1,140]]){x.strokeStyle='#eef3ff';x.beginPath();x.moveTo(118+a*8,186);x.lineTo(b,226);x.stroke();x.fillStyle='#17244a';x.beginPath();x.ellipse(b+6,236,19,9,0,0,7);x.fill();}
+ // Rumpf
+ q=x.createLinearGradient(86,0,152,0);q.addColorStop(0,c);q.addColorStop(.55,c);q.addColorStop(1,d);x.fillStyle=q;x.beginPath();x.roundRect(87,112,62,84,24);x.fill();x.fillStyle='rgba(255,255,255,.28)';x.beginPath();x.roundRect(94,120,10,56,5);x.fill();
+ // Kopf + Kappe
+ q=x.createRadialGradient(108,72,4,118,80,36);q.addColorStop(0,'#ffe0bd');q.addColorStop(1,'#e2a877');x.fillStyle=q;x.beginPath();x.arc(118,82,32,0,7);x.fill();q=x.createLinearGradient(86,40,150,84);q.addColorStop(0,c);q.addColorStop(1,d);x.fillStyle=q;x.beginPath();x.arc(118,78,34,PI,0);x.closePath();x.fill();x.beginPath();x.roundRect(118,70,54,11,6);x.fill();x.fillStyle='rgba(255,255,255,.35)';x.beginPath();x.ellipse(104,60,9,5,-.6,0,7);x.fill();
+ x.strokeStyle='#8a4b2c';x.lineWidth=4;x.beginPath();x.arc(131,94,9,.25,2.2);x.stroke();
+ x.fillStyle='#fff';x.font='800 44px IN';x.textAlign='right';x.textBaseline='middle';x.fillText(k+1,PW-20,36);},PW,PH);
+const FE=[...Array(12)].map((_,k)=>feld(k)),BG=layer(x=>grund(0,x));
+const NK=S5('Knobelzeit','Riddle Time','Hora de Acertijos','Hora da Charada','L’Heure des Énigmes');
+await go(D,`klangjagd_${V}_${l}`,[0,.195,.6,3,8,14,19.9],t=>{g.drawImage(BG,0,0);
+ U.satz(S5('KLANGJAGD','SOUND HUNT','CAZA DEL SONIDO','CAÇA AO SOM','CHASSE AU SON'),540,216,124,{mx:900});U.satz(S5('Wessen Schläger hörst du?','Whose bat are you hearing?','¿El bate de quién estás oyendo?','De quem é o taco que ouves?','Tu entends la batte de qui ?'),540,338,60,{f:'#ffd23f',mx:900,w:700});
+ for(let k=0;k<12;k++){const [T,p]=J.takt[k],u=((t-p)/T%1+1)%1,dt=Math.min(u,1-u)*T,h=1-(1-2*u)**2,x0=PX(k%3),y0=PY(k/3|0);g.save();g.translate(x0,y0);g.drawImage(FE[k],0,0);
+  const w=.055*Math.exp(-((dt/.045)**2));g.save();g.translate(122,134);g.rotate(w);g.lineCap='round';
+  // Schlaeger
+  const q=g.createLinearGradient(0,14,0,40);q.addColorStop(0,'#ffd996');q.addColorStop(1,'#b97a34');g.fillStyle=q;g.beginPath();g.moveTo(44,22);g.lineTo(76,20);g.quadraticCurveTo(82,16,92,16);g.lineTo(146,19);g.quadraticCurveTo(154,29,146,40);g.lineTo(92,37);g.quadraticCurveTo(82,36,76,32);g.lineTo(44,31);g.closePath();g.fill();g.strokeStyle='rgba(110,64,20,.55)';g.lineWidth=2;g.stroke();
+  g.strokeStyle='#e2a877';g.lineWidth=16;g.beginPath();g.moveTo(2,4);g.lineTo(46,27);g.stroke();g.fillStyle='#ffe0bd';g.beginPath();g.arc(48,27,11,0,7);g.fill();g.restore();
+  // Ball
+  const by=133-106*h,sq=1-.2*Math.exp(-((dt/.03)**2));g.fillStyle=`rgba(6,14,38,${.35*(1-h*.8)})`;g.beginPath();g.ellipse(212,152,15*(1-.4*h),3.5,0,0,7);g.fill();g.save();g.translate(212,by+(1-sq)*15);g.scale(1/Math.sqrt(sq),sq);const b=g.createRadialGradient(-5,-6,2,0,0,17);b.addColorStop(0,'#ff9a86');b.addColorStop(.45,'#ff4d45');b.addColorStop(1,'#b81d22');g.fillStyle=b;g.beginPath();g.arc(0,0,16,0,7);g.fill();g.strokeStyle='rgba(255,255,255,.75)';g.lineWidth=2.2;g.beginPath();g.arc(-19,0,13,-.7,.7);g.stroke();g.beginPath();g.arc(19,0,13,PI-.7,PI+.7);g.stroke();g.restore();g.restore();}
+ g.fillStyle='#ffd23f';g.beginPath();g.roundRect(130,1584,820,112,56);g.fill();U.satz(S5('Ton AN! Schreib 1–12!','Sound ON! Comment 1–12!','¡Sonido ON! Escribe 1–12','Som LIGADO! Escreve 1–12','Son ACTIVÉ ! Écris 1–12'),540,1643,56,{f:'#142749',mx:740});U.satz(S5('Folge ','Follow ','Sigue a ','Segue a ','Suis ')+NK,540,1738,40,{f:'#dfe9ff',w:600,mx:700});});
+</script></body></html>

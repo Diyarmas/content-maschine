@@ -2,3 +2,7 @@ lebt3_schnecke0 A3 · lebt3_pilz2 D4 · wandel5_ballk R3/1 Smiley gelb→orange 
 wandel5_spukk R2/2 rosa Geist→apricot · lebt3_kuerbis1 A1 (nur 15.09.–03.11.)
 wandel5_mschatzk R1/2 brauner Koffer→oliv | lebt3_spuk0 D3 | lebt3_kaefer5 B1
 huepf: haus B3 · schneckeg1 D3 · koffer D2 · robog0 A3 · hut D4 · falter B2 · donutg0 A2 · kaeferg0 D2 · mreise A2 · lebt3_kaktus8 B2 · lebt3_donut5 B4 · wandel5_mkoenigr aussen roter Drache→pink, innen gelber Kaktus→rosa · wandel5_mleckerk R3/3 rote Punktetasse→pink
+
+lampen_1 F7 (18.01.; v2 C4, v3 G9) · klangjagd_1 Figur 8 (26.01.; v2 11) · schachjagd_1 Springer gewinnen 99:0:0 · huepf ball B2, boot D3 · lebt3_robo5 D1
+wandel5_kaeferr innen lila->pink, aussen rot->orange-braun · wandel5_mgruselk R2/3 rosa Monster->apricot · klangjagd Datei-Hinweis: Instinct-Dateien <l>_scNN = e28_jgNN
+huepf mdessert A2 · mkoenig B4 · mchamp B2
