@@ -15,7 +15,7 @@ d('gold',k=1.75,ton='[.45,.10]',braun=('#7a5c40','#65493a','#584234','#4a382e','
 d('knast',fest={'#ffab2e':'#ffd23f'},ers=[IMP,("const q=g.createLinearGradient(0,0,0,1920);q.addColorStop(0,'#0c0f22');q.addColorStop(1,'#04050c');g.fillStyle=q;g.fillRect(0,0,1080,1920);","grund(t);")])
 d('nadel',fest={'#f08a3c':'#3f86e6','#ffd9a0':'#c9e0fc','#f29a45':'#3f86e6','#ffe2ae':'#c9e0fc','#f08a4a':'#3f86e6','#ffd7a0':'#c9e0fc','#ffdca8':'#fff2d8','#5a0f18':'#1f4075','#1c0408':'#142749'})
 d('rubik',fest={'#1b1410':'#142749','#4a3526':'#2c559e'})
-d('seile',ers=[("kf:'#ffd98a'","kf:'#ffd23f'")],fest={'#4d3d63':'#2f569c','#5c4a70':'#3a66b4','#1f1830':'#142749','#57456b':'#335da6','#665377':'#3f6dbe','#231b34':'#162b54','#8a5a52':'#3f6ab6','#9a675a':'#4a78c8','#3a2430':'#1b3462'})
+d('seile',ers=[("kf:'#ffd98a'","kf:'#ffd23f'")],fest={'#4a2f6e':'#1f4075','#f0a35a':'#ffd57a','#c0607c':'#5b8fdc','#ffd2b0':'#dfe9ff','#ffd09a':'#ffe9c0','#e08a3c':'#e8b54e','#c96f32':'#d39a3a','#7a4038':'#2c4f90','#8f4e42':'#355da6','#66342f':'#234077','#a3604c':'#4470bd','#c98a66':'#6f97dc','#f0b070':'#ffd98a','#4d3d63':'#2f569c','#5c4a70':'#3a66b4','#1f1830':'#142749','#57456b':'#335da6','#665377':'#3f6dbe','#231b34':'#162b54','#8a5a52':'#3f6ab6','#9a675a':'#4a78c8','#3a2430':'#1b3462'})
 d('ssp',ers=[('rgba(3,6,14,0)','rgba(12,26,58,0)'),('rgba(3,6,14,${.66*z})','rgba(12,26,58,${.66*z})')])
 d('buero',ers=[IMP,("const q=g.createLinearGradient(0,0,0,1920);q.addColorStop(0,'#1c1e42');q.addColorStop(1,'#14152f');g.fillStyle=q;g.fillRect(0,0,1080,1920);","grund(t);")] )
 
