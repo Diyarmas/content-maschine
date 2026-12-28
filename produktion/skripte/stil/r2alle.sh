@@ -1,0 +1,3 @@
+# r2alle.sh <seite> <v>… : je Sprache einzeln rendern (Seiten mit eigenem Schriftbild)
+cd /home/claude/content-maschine/produktion/hq3d; O=/home/claude/voice/out; S=$1; shift
+for v in "$@"; do for l in de en es pt fr; do [ -f $O/stm_${S}_${v}_$l.mp4 ] && continue; node r2.mjs "nachbau/$S.html?v=$v&l=$l" video $O/teil_${S}_${v}_$l.mp4 | tail -1 && ffmpeg -nostdin -v error -y -i $O/teil_${S}_${v}_$l.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100" -c:a aac -b:a 160k -movflags +faststart $O/teil2_${S}_$v$l.mp4 && mv $O/teil2_${S}_$v$l.mp4 $O/stm_${S}_${v}_$l.mp4; rm -f $O/teil_${S}_${v}_$l.mp4; done; echo "$S $v fertig $(date +%H:%M)"; done

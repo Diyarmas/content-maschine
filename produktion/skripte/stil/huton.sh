@@ -1,0 +1,2 @@
+# huton.sh : huepf-Ton (wav) laufend nach b16/ton als m4a, wav weg, dann Zeile in stilq2.txt
+cd /home/claude/hq/w; for w in "$@"; do while [ ! -f huepf_${w}_fr.wav ]; do sleep 5; done; sleep 3; for l in de en es pt fr; do ffmpeg -nostdin -v error -y -i huepf_${w}_$l.wav -c:a aac -b:a 192k /home/claude/b16/ton/huepf_${w}_$l.m4a && rm huepf_${w}_$l.wav; done; echo "huepf $w" >> /home/claude/b16/stilq2.txt; done

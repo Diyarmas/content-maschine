@@ -1,0 +1,2 @@
+# 3D-Seiten mit multi: drei.sh <seite> …  -> out/neu_<seite>_x_<l>.mp4
+exec < /dev/null; cd /home/claude/content-maschine/produktion/hq3d; for s in "$@"; do [ -s /home/claude/b16/out/neu_${s}_x_de.mp4 ] && continue; CRF=20 node r3.mjs "nachbau/$s.html" /home/claude/b16/d3_$s 2>&1 | grep -v 404; for l in de en es pt fr; do ffprobe -v error /home/claude/b16/d3_${s}_$l.mp4 && mv /home/claude/b16/d3_${s}_$l.mp4 /home/claude/b16/out/neu_${s}_x_$l.mp4; done; done; echo FERTIG

@@ -1,0 +1,14 @@
+ea: Wort 4 · Rot · anders 4 (pilz)
+eb: gold 8 · Becher 2 · Wuerfel 18
+ec: weg kaktus · rot 7 · Rot
+ed: gold 11 · Wort 3 · anders 3 (donut)
+ee: Blau · Becher 3 · Wuerfel 15
+ef: rot 9 · weg pilz · Wuerfel 15
+eg: Wuerfel 13 · weg kaktus · gold 7
+eh: anders 6 (tasse) · Wort 4 · rot 10
+ei: rot 9 · Becher 2 · anders 7 (donut)
+ej: gold 12 · weg tasse · Becher 2
+ek: Wort 3 · Gruen · weg kerze
+el: weg kerze · anders 3 (pilz) · Becher 3
+em: Blau · Wuerfel 15 · Wort 6
+en: Wuerfel 12 · gold 13 · Gelb

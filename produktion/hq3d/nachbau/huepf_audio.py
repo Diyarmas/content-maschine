@@ -17,6 +17,7 @@ for v in A[1].split(','):
     for k in range(3): T['cd'].append(r2(t));t+=max(.66,max(len(ST[z]['c'][k]) for z in LG)/SR+.05)
     T['sol']=r2(t);T['zoom']=r2(t+.35);T['nie']=r2(t+MX['s']+.15);T['tap']=r2(T['nie']+MX['n']+.12);T['dur']=round((T['tap']+MX['e']+MX['d']+.55)*30)/30
     z=int(R.choice([5,6,9,10,13,14,4,7,8,11,12,15,17,18]));bi=[*range(10)]*2;R.shuffle(bi);F=[]
+    import re as _re;gl=_re.match(r'.+g(\d)$',v);bi=[int(gl[1])]*20 if gl else bi  # „…g3“: alle 20 dieselbe Figur (Nr. 3 der Welt)
     for i in range(20):
         J=[]
         if i!=z:

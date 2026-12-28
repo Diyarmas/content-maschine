@@ -1,12 +1,13 @@
 # cover_27.py <von> <bis> : Titelbilder fuer die fertig vorbereiteten 17-Uhr-Posts aus posts27/ (Clips „neu_…“) -> /home/claude/cov/v27/tb_<clip>_<l>.jpg + Boegen
 import sys,json,re,os,glob,subprocess as sp
 V,B2=sys.argv[1:3];sys.argv=['x'];exec(open('/home/claude/content-maschine/produktion/hq3d/cover_bau.py').read().split('J=[]')[0])
-Z27=dict(kugel=.013,pick=.10,schnitt=.27,murmel=.30,sort=.45,schulte=.08,ringe=.05,flaeche=.22,duell=.25,seil=.30,turm=.25,tank=.35,pixel=.15,spender=.45)
+Z27=dict(kugel=.013,pick=.10,schnitt=.27,murmel=.30,sort=.45,schulte=.08,ringe=.05,flaeche=.22,duell=.25,seil=.08,turm=.25,tank=.35,pixel=.15,spender=.45)
 O27='/home/claude/cov/v27/';os.makedirs(O27,exist_ok=True)
+COVJ=json.load(open('/home/claude/hq/jahr/cov.json'))
 from concurrent.futures import ThreadPoolExecutor as TP
 def bau(p):
     q=json.load(open(p));u=q['media'][0];m=re.match(r'neu_(.*)_(\w\w)\.mp4',u.split('/')[-1]);c,l=m[1],m[2];o=O27+f'tb_{c}_{l}.jpg'
-    if os.path.exists(o): return None
+    if os.path.exists(o) or f'tb_{c}_{l}.jpg' in COVJ: return None
     f=c.split('_')[0];k,pp=next(((k,x) for r,k,x in R if re.match('('+r+')',c)),DK);b=W+f'v27_{c}_{l}.jpg'
     inf=json.loads(sp.run(['ffprobe','-v','error','-show_entries','format=duration:format_tags=comment','-of','json',u],capture_output=True,text=True).stdout or '{}').get('format',{})
     if not inf: print('FEHLT',c,l);return None

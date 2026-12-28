@@ -919,3 +919,32 @@ XV['erbe_1']=dict(
  es=('El abuelo te deja 100 mil millones, pero… 💰','¿Gastar mil millones en 30 días o tomar 5 millones ya? 💰 El testamento del abuelo tiene reglas duras. Escribe A o B 👇','¿A o B, y en qué lo gastarías? 💰',['aob','historia']),
  pt=('O avô deixa-te 100 mil milhões, mas… 💰','Gastar mil milhões em 30 dias ou ficar já com 5 milhões? 💰 O testamento do avô tem regras duras. Escreve A ou B 👇','A ou B, e em que gastavas o dinheiro? 💰',['aoub','historia']),
  fr=('Papi te laisse 100 milliards, mais… 💰','Dépenser 1 milliard en 30 jours ou prendre 5 millions tout de suite ? 💰 Le testament a des règles dures. Écris A ou B 👇','A ou B, et tu dépenserais ça comment ? 💰',['aoub','histoire']))
+
+# 28.12. abends: neue Welten und „…g3“ (alle 20 gleich) fuer huepf, zwei weitere Textfassungen
+_HT2=_HT+[
+[("20 Stück, und einer springt nie {e}","Such dir nicht den Lautesten, sondern den Ruhigsten {e} Einer bleibt von Anfang bis Ende am Boden. Buchstabe und Zahl bitte 👇","Hast du ihn vor dem Countdown gefunden? 👀"),
+("20 of them, and one never jumps {e}","Don’t look for the wildest one, look for the calmest {e} One stays on the ground from start to finish. Letter and number, please 👇","Did you find it before the countdown? 👀"),
+("Son 20 y uno nunca salta {e}","No busques al más inquieto, busca al más tranquilo {e} Uno se queda abajo de principio a fin. Letra y número, por favor 👇","¿Lo encontraste antes de la cuenta atrás? 👀"),
+("São 20 e um nunca salta {e}","Não procures o mais agitado, procura o mais calmo {e} Um fica no chão do princípio ao fim. Letra e número, por favor 👇","Encontraste-o antes da contagem? 👀"),
+("Ils sont 20, et un ne saute jamais {e}","Ne cherche pas le plus agité, cherche le plus calme {e} L’un d’eux reste au sol du début à la fin. Lettre et chiffre, s’il te plaît 👇","Tu l’as trouvé avant le compte à rebours ? 👀")],
+[("Wer macht hier nicht mit? {e}","Beim ersten Mal übersieht man ihn leicht {e} Alle springen durcheinander, einer wartet nur ab. Findest du ihn in einem Durchlauf? 👇","Erster oder zweiter Durchlauf? Sei ehrlich 😄"),
+("Who is not joining in? {e}","It is easy to miss the first time {e} Everyone is jumping around, one just waits. Can you find it in a single run? 👇","First or second try? Be honest 😄"),
+("¿Quién no participa aquí? {e}","Es fácil no verlo a la primera {e} Todos saltan sin orden y uno solo espera. ¿Lo encuentras en una sola vuelta? 👇","¿A la primera o a la segunda? Sé sincero 😄"),
+("Quem não está a participar? {e}","É fácil não o ver à primeira {e} Todos saltam ao acaso e um só espera. Encontras à primeira volta? 👇","À primeira ou à segunda? Sê sincero 😄"),
+("Qui ne participe pas ? {e}","On le rate facilement la première fois {e} Tout le monde saute, un seul attend. Tu le trouves en un seul passage ? 👇","Du premier coup ou du deuxième ? Sois honnête 😄")]]
+_HE2=dict(planet='🪐',katerg0='🐱',trank='🧪',dinog0='🦖',auto='🚗',monsterg3='👾',herz='❤️',euleg6='🦉',haus='🏠',schneckeg1='🐌',koffer='🧳',robog0='🤖',hut='🎩',pilzg0='🍄',falter='🦋',kaktusg0='🌵',rakete='🚀',donutg0='🍩',mspiel='🎲',kaeferg0='🐞',msommer='☀️',mreise='✈️',mschatz='💎')
+for _i,(_w,_e) in enumerate(_HE2.items()): XV['huepf_'+_w]={l:(*[x.replace('{e}',_e) for x in _HT2[(3,4,0,1,2)[_i%5]][i]],dict(de=['suchspiel','sehtest'],en=['attentiontest','focustest'],es=['retovisual','acertijos'],pt=['desafiovisual','charada'],fr=['testvisuel','énigme'])[l]) for i,l in enumerate(('de','en','es','pt','fr'))}
+# dritte Reihe huepf (28.12. 18:35)
+_HT3=_HT2+[
+[("Einer schummelt beim Hüpfen {e}","19 heben richtig ab, einer wippt nur mit {e} Lass dich vom Durcheinander nicht ablenken. Welches Feld ist es? 👇","Wo hast du zuerst hingeschaut? 👀"),
+("One of them is cheating {e}","19 really take off, one only bounces along {e} Don’t let the chaos distract you. Which square is it? 👇","Where did you look first? 👀"),
+("Uno hace trampa al saltar {e}","19 despegan de verdad y uno solo se balancea {e} No dejes que el caos te distraiga. ¿Qué casilla es? 👇","¿Dónde miraste primero? 👀"),
+("Um deles faz batota a saltar {e}","19 levantam mesmo voo e um só balança {e} Não te deixes distrair pela confusão. Que casa é? 👇","Para onde olhaste primeiro? 👀"),
+("L’un d’eux triche en sautant {e}","19 décollent vraiment, un seul se balance {e} Ne te laisse pas distraire par le désordre. C’est quelle case ? 👇","Tu as regardé où en premier ? 👀")],
+[("Hat hier einer keine Lust? {e}","Überall wird gesprungen, nur auf einem Feld nicht {e} Geh Reihe für Reihe durch und schreib deine Antwort, bevor die Lösung kommt 👇","Reihe für Reihe oder alles auf einmal? 😏"),
+("Is one of them not in the mood? {e}","There is jumping everywhere except on one square {e} Go row by row and comment your answer before the solution comes 👇","Row by row or all at once? 😏"),
+("¿Hay uno sin ganas? {e}","Todos saltan, menos en una casilla {e} Ve fila por fila y escribe tu respuesta antes de que salga la solución 👇","¿Fila por fila o todo a la vez? 😏"),
+("Há um sem vontade? {e}","Todos saltam, menos numa casa {e} Vai fila a fila e escreve a tua resposta antes de aparecer a solução 👇","Fila a fila ou tudo ao mesmo tempo? 😏"),
+("Y en a-t-il un qui n’a pas envie ? {e}","Ça saute partout, sauf sur une case {e} Va rangée par rangée et écris ta réponse avant la solution 👇","Rangée par rangée ou tout d’un coup ? 😏")]]
+_HE3=dict(ball='⚽',boot='⛵',mchamp='🏆',mdessert='🧁',mkoenig='👑',mparty='🎉',mbunt='🌈',tasseg2='☕',spuk='👻',kuerbis='🎃',eisg1='🍦',mwinter='❄️',mgeschenk='🎁',schnee='⛄',stein='💎',eig3='🥚')
+for _i,(_w,_e) in enumerate(_HE3.items()): XV['huepf_'+_w]={l:(*[x.replace('{e}',_e) for x in _HT3[(5,6,3,0,4,1,2)[_i%7]][i]],dict(de=['suchspiel','sehtest'],en=['attentiontest','focustest'],es=['retovisual','acertijos'],pt=['desafiovisual','charada'],fr=['testvisuel','énigme'])[l]) for i,l in enumerate(('de','en','es','pt','fr'))}

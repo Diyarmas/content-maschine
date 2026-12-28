@@ -1,0 +1,4 @@
+# Waehle-dein-Tier mit neuen Saetzen: Ton + Bild, 4 Sprachen
+exec < /dev/null; cd /home/claude/content-maschine/produktion/hq3d; exec 9>/home/claude/b16/pick.lk; flock -n 9 || exit; mkdir -p /home/claude/b16/pick
+for v in hase geist krake pinguin alien hund donut koala drache sushi affe riff roboter; do for l in de en pt fr; do O=/home/claude/b16/pick/stm_pick_${v}_$l.mp4; [ -s $O ] && continue; python3 nachbau/pick_audio.py $v $l; CRF=21 node r2.mjs "nachbau/pick.html?l=$l&v=$v" video /home/claude/b16/pick/teil_${v}_$l.mp4 2>&1 | grep -v 404; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /home/claude/b16/pick/teil_${v}_$l.mp4); python3 -c "
+import json,sys;j=json.load(open('/home/claude/hq/w/pick_${v}_$l.json'))['dur'];sys.exit(0 if abs(j-float('${d:-0}'))<.2 else 1)" && mv /home/claude/b16/pick/teil_${v}_$l.mp4 $O; echo $v $l $d; done; done; echo PICK_FERTIG

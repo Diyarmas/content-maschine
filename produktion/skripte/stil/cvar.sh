@@ -1,0 +1,2 @@
+cd /home/claude/content-maschine/produktion/hq3d
+for c in memo_c flaggen_c handy_c leser_c memo_d; do x=${c%_*}; v=${c##*_}; [ -f /home/claude/b16/c_ok_$c ] || { flock /tmp/r3.lock timeout 900 node r3.mjs "nachbau/$x.html?v=$v" "/home/claude/voice/out/stm_${c}_{l}.mp4" de,en,es,pt,fr 2>&1 | grep -v 404; [ -s /home/claude/voice/out/stm_${c}_fr.mp4 ] && touch /home/claude/b16/c_ok_$c; }; echo "$c fertig $(date +%H:%M)"; done
