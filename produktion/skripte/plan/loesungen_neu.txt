@@ -30,3 +30,5 @@ wandel5_mwinterr aussen lila Geist->blau, innen rote Tasse->pink
 wandel5_mgruselr aussen rotes Monster->orange, innen oranger Sonnenbrillen-Dino->pink
 lebt3_tasse5 C5
 pick3w_x30 (Loesung im Video, Nummern nicht notiert)
+errate_1 (02.02.2027) Brasilien, 2.400 Kugeln | errate_2 (15.01.2027) Mexiko, 5.000 Kugeln
+zimmer_1 (noch ohne Stimme): 1 Tuergriff links->rechts, 2 Katzenschwanz gestreift->glatt, 3 Segelboot gespiegelt, 4 V-Kragen->rund, 5 vorderes rechtes Tischbein fehlt

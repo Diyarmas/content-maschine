@@ -425,6 +425,29 @@ def film(f,l):
         sch(Z(24)-.15);[add(thud(58,.28),Z(24)+.2+i*.62+j*.2,1.1-.3*j) for i in range(int((Z(26)-Z(24)-.4)/.62)) for j in (0,1)];add(whoosh(.5,700),Z(25)-.2,.3)
         for k,c in ((26,(659,831,988)),(27,(587,740,880))): add(whoosh(.45,900),Z(k)-.3,.35);add(thud(75,.3),Z(k)+.02,1.3);[add(bell(q,.6),Z(k)+.03+i*.05,.13) for i,q in enumerate(c)]
         pap(Z(28),.2);pap(Z(28)+.5,.18);pap(Z(29),.2);[add(bell(q,1.),D-1.15+i*.08,.12) for i,q in enumerate((587,740,880,1175))]
+    if f=='zimmer': # ruhig, Stimme fuehrt; leises Bett, viele kleine Szenengeraeusche
+        Z=lambda i:A['zi%02d'%i] if i<21 else D
+        pad(0,Z(6)-.1,(110,164.8,220),.03);pad(Z(6)-.1,Z(11),(98,146.8,207.7),.035);pad(Z(11)-.2,Z(16),(92.5,138.6,185),.04);pad(Z(16)-.1,Z(17),(110,164.8,220),.02);pad(Z(17)-.1,D-.2,(87.3,130.8,174.6,220),.04)
+        for k,t in enumerate(np.arange(.5,Z(6)-.3,.9)): add(pluck((330,440,392,494)[k%4],.7),t,.06,mu)
+        for k,t in enumerate(np.arange(Z(18),D-.6,.9)): add(pluck((262,349,330,440)[k%4],.7),t,.06,mu)
+        add(whoosh(.4,900),0,.25);[add(thud(120,.06),t,.25) for t in (.35,1.1,1.8)];add(whoosh(.35,500),Z(3)-.55,.25)
+        T0=Z(3)-.28
+        for i in range(9): add(nz(.1,1800,7000)*np.sin(np.pi*tt(.1)/.1),T0+i*.115,.13)
+        for t in (Z(4)-.02,Z(4)+(Z(5)-Z(4))*.36,Z(4)+(Z(5)-Z(4))*.68): add(thud(190,.1),t+.05,.55);add(bell(880,.12),t+.05,.05)
+        y=tt(.5);add(nz(.5,500,2600)*np.sin(np.pi*y/.5)*(.6+.4*np.sin(6.283*14*y)),Z(5)+.55,.07);add(bell(2300,.15),Z(6)-.05,.06)
+        for j,(q,d) in enumerate(((784,0),(622,.42))): add(bell(q,1.1),Z(6)+d,.3);add(bell(q*2,.7),Z(6)+d,.09)
+        y=tt(.42);add(np.tanh(2.4*np.sin(6.283*np.cumsum(620+420*np.sin(np.pi*y/.42))/SR))*np.sin(np.pi*y/.42),Z(7)-.02,.09);add(whoosh(.5,800),Z(7)-.05,.3);add(thud(90,.18),Z(7)+.72,.8)
+        for i in range(5): add(thud(105,.09),Z(8)-.3+i*.27,.55)
+        o=Z(8)+(Z(9)-Z(8))*.52;y=tt(.8);add(np.sign(np.sin(6.283*np.cumsum(150+90*y+30*np.sin(6.283*9*y))/SR))*nz(.8,300,2600)*np.sin(np.pi*y/.8),o-.25,.12);add(thud(140,.08),o-.28,.6)
+        add(nz(1.6,120,700)*np.sin(np.pi*tt(1.6)/1.6),Z(9)-.1,.1);add(nz(.16,1500,8000)*np.exp(-20*tt(.16)),Z(10)+.3,.25);sch(Z(11)-.12,.22)
+        for i in range(4): add(nz(.12,1800,9000)*np.exp(-16*tt(.12)),Z(11)+.05+i*.12,.12)
+        for t in np.arange(Z(12)+.05,Z(13)-.35,.085): add(nz(.05,2500,8000)*np.exp(-50*tt(.05)),t,.07)
+        add(thud(52,.5),Z(12),.8);add(whoosh(.35,1100),Z(13)-.2,.4);add(thud(70,.35),Z(13)+.02,1.)
+        for t in (Z(14)-.1,Z(15)-.05): add(whoosh(.3,900),t-.1,.16)
+        y=tt(.5);add(np.tanh(1.6*np.sin(6.283*np.cumsum(520+260*np.sin(np.pi*y/.5))/SR))*np.sin(np.pi*y/.5),Z(15)+(Z(16)-Z(15))*.8,.05)
+        add(bell(1047,.6),Z(16)+1.1,.08);add(thud(48,.8),Z(17)-.04,1.6);add(np.sin(6.283*np.cumsum(220*np.exp(-.8*tt(.7)))/SR)*np.exp(-3*tt(.7)),Z(17)-.02,.16)
+        for i in range(5): add(thud(105,.09),Z(17)+.6+i*.26,.45)
+        pap(Z(20)+.05,.16);[add(bell(q,.9),Z(20)+.05+i*.07,.1) for i,q in enumerate((698,880,1047))]
     # Musik/Geraeusche unter der Stimme absenken
     en=np.convolve(np.abs(st),np.ones(4410)/4410,'same');du=1-.5*np.clip(en/.05,0,1);du=np.convolve(du,np.ones(4410)/4410,'same');mu*=du;fx*=(.55+.45*du);mu*=np.clip((D-X)/(.8 if f!='klein' else .03),0,1)
     finish(f'{f}_1_{l}',st,mu*.62+fx*.6,D)

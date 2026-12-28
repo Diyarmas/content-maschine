@@ -1,0 +1,23 @@
+# Sprechertexte: zi=zimmer (fuenf Dinge aendern sich, 35,4 s). Ruhig und erzaehlend. EN/ES/PT/FR Milo (Instinct), DE Christian. Takt je Sprache.
+G7={
+'zi01':("Ich ändere fünf Dinge vor deinen Augen.","I'll change five things right in front of you.","Voy a cambiar cinco cosas ante tus ojos.","Vou mudar cinco coisas à tua frente.","Je change cinq choses sous tes yeux."),
+'zi02':("Du siehst es nicht.","You won't see it.","No lo vas a ver.","Não vais ver.","Tu ne verras rien."),
+'zi03':("Zeichnen wir ein Zimmer.","Let's draw a room.","Dibujemos un cuarto.","Vamos desenhar uma sala.","Dessinons une pièce."),
+'zi04':("Ein Tisch, ein Mann, eine Katze.","A table, a man, a cat.","Una mesa, un hombre, un gato.","Uma mesa, um homem, um gato.","Une table, un homme, un chat."),
+'zi05':("Der Mann trinkt Tee.","The man drinks his tea.","El hombre toma té.","O homem bebe chá.","L'homme boit son thé."),
+'zi06':("Es klingelt.","The doorbell rings.","Suena el timbre.","Tocam à porta.","On sonne."),
+'zi07':("Die Katze springt.","The cat jumps.","El gato salta.","O gato salta.","Le chat bondit."),
+'zi08':("Er öffnet die Tür.","He opens the door.","Él abre la puerta.","Ele abre a porta.","Il ouvre la porte."),
+'zi09':("Niemand da.","Nobody there.","No hay nadie.","Não está ninguém.","Personne."),
+'zi10':("Am Boden liegt ein Umschlag.","There's an envelope on the floor.","En el piso hay un sobre.","No chão está um envelope.","Par terre, une enveloppe."),
+'zi11':("Darin nur ein Satz:","Inside, one sentence:","Adentro, una sola frase:","Lá dentro, uma só frase:","Dedans, une seule phrase :"),
+'zi12':("„Hinter dir ist etwas anders.“","“Something behind you changed.”","“Algo cambió detrás de ti.”","“Algo mudou atrás de ti.”","« Ça a changé derrière toi. »"),
+'zi13':("Er dreht sich sofort um.","He turns around at once.","Se da vuelta enseguida.","Ele vira-se logo.","Il se retourne aussitôt."),
+'zi14':("Er schaut zum Tisch. Zur Wand.","He checks the table. The wall.","Mira la mesa. La pared.","Olha para a mesa. A parede.","Il regarde la table. Le mur."),
+'zi15':("Zur Katze. Sie schaut zurück.","The cat. It looks back.","El gato. El gato lo mira.","O gato. O gato olha para ele.","Le chat. Le chat le regarde."),
+'zi16':("„Alles an seinem Platz.“","“Everything's in place.”","“Todo en su lugar.”","“Tudo no lugar.”","« Tout est à sa place. »"),
+'zi17':("Falsch.","Wrong.","Falso.","Errado.","Faux."),
+'zi18':("Während er zur Tür sah, haben sich fünf Dinge geändert.","While he watched the door, five things changed.","Mientras miraba la puerta, cambiaron cinco cosas.","Enquanto olhava para a porta, mudaram cinco coisas.","Pendant qu'il fixait la porte, cinq choses ont changé."),
+'zi19':("Und du hast auch zur Tür gesehen.","And you watched the door too.","Y tú también mirabas la puerta.","E tu também olhavas para a porta.","Et toi aussi, tu fixais la porte."),
+'zi20':("Alle fünf gefunden? Schreib sie in die Kommentare.","Found all five? Write them in the comments.","¿Encontraste las cinco? Escríbelas en los comentarios.","Encontraste as cinco? Escreve nos comentários.","Tu as trouvé les cinq ? Écris-les en commentaire."),
+}
