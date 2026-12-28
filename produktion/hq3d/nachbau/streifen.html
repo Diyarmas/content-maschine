@@ -1,10 +1,10 @@
-<!DOCTYPE html><html><body><style>@font-face{font-family:IN;font-weight:800;src:url(/nachbau/schrift/InterDisplay-ExtraBold.otf)}@font-face{font-family:IN;font-weight:600;src:url(/nachbau/schrift/Inter-SemiBold.otf)}</style><script type="module">
+<!DOCTYPE html><html><body><style>@font-face{font-family:IN;font-weight:300 900;src:url(/nachbau/schrift/Fredoka.ttf)}</style><script>window.TON=[0,0]</script><script type="module">
 // White-Taeuschung „Welches Quadrat ist dunkler?“ –  (10,0 s, Schleife). ?v=1 violett | 2 tuerkis
-import {g,U,go,cl,eo,eio,bk} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';
-const L5=['de','en','es','pt','fr'].indexOf(l),S5=(...a)=>a[L5],V=+v||1,D=10,F=V===2?'#2f8f8a':'#7d5f96',HL='#f6f2ea';window.LOES={farbe:F};await Promise.all(['800 60px IN','600 30px IN'].map(f=>document.fonts.load(f)));
+import {grund,g,U,go,cl,eo,eio,bk} from '/nachbau/nb.js';import {l,v} from '/nachbau/t.js';
+const L5=['de','en','es','pt','fr'].indexOf(l),S5=(...a)=>a[L5],V=+v||1,D=10,F=V===2?'#d9a02e':'#4c7fd0',HL='#f6f2ea';window.LOES={farbe:F};await Promise.all(['800 60px IN','600 30px IN'].map(f=>document.fonts.load(f)));
 const X0=112,Y0=566,W=856,N=29,P=29,B=15,Q=280,QX=[182,618],RY=[10,20]; // Streifen: Periode 29 px, weiss 15 px; Quadrat links ersetzt weisse Streifen (umgeben von Schwarz=wirkt …), rechts die schwarzen
-const karte=(z1,z2,y,a,o={})=>{if(a<=0)return;g.save();g.globalAlpha=a;const w=o.w||690,h=o.h||172;g.translate(540,y);const k=.94+.06*a;g.scale(k,k);g.fillStyle='#fff';g.beginPath();g.roundRect(-w/2,-h/2,w,h,26);g.fill();U.satz(z1,0,-26,o.m||58,{f:'#111',mx:w-60,a});U.satz(z2,0,40,34,{w:600,f:'#444',mx:w-60,a});g.restore();};
-await go(D,`streifen_${V}_${l}`,[.2,2.5,4,4.9,6.3,7.5,9.5],t=>{g.fillStyle='#0a0a0b';g.fillRect(0,0,1080,1920);
+const karte=(z1,z2,y,a,o={})=>{if(a<=0)return;g.save();g.globalAlpha=a;const w=o.w||690,h=o.h||172;g.translate(540,y);const k=.94+.06*a;g.scale(k,k);g.fillStyle='#fff';g.beginPath();g.roundRect(-w/2,-h/2,w,h,26);g.fill();U.satz(z1,0,-26,o.m||58,{f:'#151a3d',mx:w-60,a});U.satz(z2,0,40,34,{w:600,f:'#46527a',mx:w-60,a});g.restore();};
+await go(D,`streifen_${V}_${l}`,[.2,2.5,4,4.9,6.3,7.5,9.5],t=>{g.fillStyle='#000815';grund(t);g.fillStyle='#0c1734';g.beginPath();g.roundRect(X0-26,Y0-26,W+52,N*P+38,34);g.fill();
  const zur=cl((t-9.0)/.9),st=Math.max(1-eio(cl((t-3.0)/1.5)),eio(zur)),fu=eio(cl((t-4.7)/.9))*(1-eio(cl((t-9.0)/.35))),zu=eio(cl((t-6.0)/.9))*(1-eio(cl((t-8.95)/.5)));
  // weisse Streifen
  g.globalAlpha=st;g.fillStyle=HL;for(let i=0;i<N;i++)g.fillRect(X0,Y0+i*P,W,B);g.globalAlpha=1;
@@ -12,7 +12,7 @@ await go(D,`streifen_${V}_${l}`,[.2,2.5,4,4.9,6.3,7.5,9.5],t=>{g.fillStyle='#0a0
  const ya=Y0+RY[0]*P,n=10,mx=[QX[0]+(540-Q-QX[0])*zu,QX[1]+(540-QX[1])*zu];const hv=B,hs=P-B;
  for(let i=0;i<n;i++){const y1=ya+i*P,y2=ya+i*P+B;g.fillStyle=F;g.fillRect(mx[0],y1,Q+zu*1,hv+(P-hv+.6)*fu);const h=hs+(P-hs+.6)*fu;g.fillRect(mx[1],y2-(P-hs)*fu,Q,h);}
  const f1=t<6.9?1:t>9.0?zur:0,f2=t>=6.9&&t<9.0?Math.min(cl((t-6.9)/.2),cl((9.0-t)/.15)):0;karte(S5('Welches Quadrat ist dunkler?','Which square is darker?','¿Qué cuadrado es más oscuro?','Que quadrado é mais escuro?','Quel carré est le plus foncé ?'),S5('Links oder rechts?','Left or right?','¿Izquierda o derecha?','Esquerda ou direita?','Gauche ou droite ?'),400,t>9.0?zur:t<6.9?1-cl((t-6.75)/.15):0,{w:760});
- karte(S5('Nächste: Illusion #5','Next: Illusion #5','Próxima: ilusión #5','A seguir: ilusão #5','Prochaine : illusion #5'),S5('Folge, damit du sie nicht verpasst','Follow so you don’t miss it','Síguenos para no perdértela','Segue para não a perderes','Abonne-toi pour ne pas la rater'),400,f2,{w:760});
+ karte(S5('Glaubst du nicht?','Don’t believe it?','¿No te lo crees?','Não acreditas?','Tu n’y crois pas ?'),S5('Dann schau noch mal genau hin','Then take another close look','Pues míralo otra vez con calma','Então olha outra vez com atenção','Alors regarde encore une fois'),400,f2,{w:760});
  if(t<3){g.fillStyle='#fff';g.fillRect(540-300,506,600*(1-t/3),5);}
  karte(S5('Gleiche Farbe','Same color','El mismo color','A mesma cor','Même couleur'),S5('Beide haben exakt denselben Farbton','Both are exactly the same shade','Los dos tienen exactamente el mismo tono','Os dois têm exatamente o mesmo tom','Les deux ont exactement la même teinte'),1530,Math.min(cl((t-5.7)/.2),cl((9.1-t)/.2)),{w:620,h:160,m:54});
 });

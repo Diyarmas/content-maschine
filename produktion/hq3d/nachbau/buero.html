@@ -1,6 +1,6 @@
-<!DOCTYPE html><html><body><style>@font-face{font-family:IN;font-weight:800;src:url(/nachbau/schrift/InterDisplay-ExtraBold.otf)}@font-face{font-family:IN;font-weight:600;src:url(/nachbau/schrift/Inter-SemiBold.otf)}</style><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js"}}</script><script type="module">
+<!DOCTYPE html><html><body><style>@font-face{font-family:IN;font-weight:300 900;src:url(/nachbau/schrift/Fredoka.ttf)}</style><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js"}}</script><script type="module">
 // „Warum Schnelle langsamer werden“ –  (12,6 s, laeuft als Schleife), eigene 3D-Figuren und Raeume, eigener Ton. ?v=1&l=
-import * as T from 'three';import {g,U,go,cl,eo,eio,bk} from '/nachbau/nb.js';import {l} from '/nachbau/t.js';import {mann,M,me,schein} from '/nachbau/mann.js';
+import * as T from 'three';import {grund,g,U,go,cl,eo,eio,bk} from '/nachbau/nb.js';import {l} from '/nachbau/t.js';import {mann,M,me,schein} from '/nachbau/mann.js';
 const P=(...a)=>a[['de','en','es','pt','fr'].indexOf(l)],PI=Math.PI,D=12.6;
 const TI=P(['WARUM SCHNELLE','LANGSAMER WERDEN'],['WHY FAST WORKERS','SLOW DOWN'],['POR QUÉ LOS RÁPIDOS','BAJAN EL RITMO'],['PORQUE OS RÁPIDOS','ABRANDAM'],['POURQUOI LES RAPIDES','RALENTISSENT']);
 const SF=P('SCHNELL','FAST','RÁPIDO','RÁPIDO','RAPIDE'),SL=P('LANGSAM','SLOW','LENTO','LENTO','LENT'),GG=P('GLEICHES GEHALT','SAME PAY','MISMO SUELDO','MESMO SALÁRIO','MÊME SALAIRE');
@@ -8,7 +8,7 @@ await Promise.all(['800 60px IN','600 30px IN'].map(f=>document.fonts.load(f)));
 const PW=992,PH=482,HV=2.36,WV=HV*PW/PH,r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(1);r.setSize(1240,Math.round(1240*PH/PW));r.toneMapping=T.NeutralToneMapping;r.toneMappingExposure=1.05;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;
 const cam=new T.PerspectiveCamera(16,PW/PH,.1,80),DI=HV/2/Math.tan(8*PI/180);cam.position.set(0,1.42,DI+.6);cam.lookAt(0,1.07,0);
 // ---- Raum
-const raum=(wand,boden)=>{const S=new T.Scene();S.background=new T.Color(wand);S.add(new T.HemisphereLight('#ffffff','#5a4a60',1.15));const sp=new T.SpotLight('#ffe2a6',60,0,.62,.75,1.5);sp.position.set(0,4.6,2.6);sp.target.position.set(0,.2,0);sp.castShadow=true;sp.shadow.mapSize.set(1024,1024);sp.shadow.bias=-.0006;S.add(sp,sp.target);const di=new T.DirectionalLight('#dfe6ff',.7);di.position.set(-3,4,6);S.add(di);
+const raum=(wand,boden)=>{const S=new T.Scene();S.background=new T.Color(wand);S.add(new T.HemisphereLight('#ffffff','#4a5260',1.15));const sp=new T.SpotLight('#ffe2a6',60,0,.62,.75,1.5);sp.position.set(0,4.6,2.6);sp.target.position.set(0,.2,0);sp.castShadow=true;sp.shadow.mapSize.set(1024,1024);sp.shadow.bias=-.0006;S.add(sp,sp.target);const di=new T.DirectionalLight('#dfe6ff',.7);di.position.set(-3,4,6);S.add(di);
  const w=me(new T.PlaneGeometry(9,5),M(wand,{roughness:.95}),S,0,1.8,-1.25);w.castShadow=false;const b=me(new T.BoxGeometry(9,.3,5),M(boden,{roughness:.6}),S,0,-.15,.6);b.castShadow=false;me(new T.BoxGeometry(9,.12,.05),M('#e9d9b0'),S,0,.06,-1.2);
  const la=me(new T.SphereGeometry(.16,24,12),new T.MeshBasicMaterial({color:'#fff0b8'}),S,0,2.44,-.3,0);const h=schein('#ffd98a',2.6,.55);h.position.set(0,2.3,-.5);S.add(h);
  // Fenster und Bild an der Wand, Paletten
@@ -23,9 +23,9 @@ const PM=M('#f6f3ea',{roughness:.9}),PK=M('#d8d2c2',{roughness:.9});const stapel
 const AL=stapel(A,-2.05),AR=stapel(A,2.02),BL=stapel(B,-2.05),BR=stapel(B,2.02),FL=stapel(A,0),FB=stapel(B,-2.05);
 // ---- Figuren
 const haar=(m,f)=>f(m.kopf);
-const fast=mann({c:'#ff9d2e',haut:'#c98a5e',hose:'#2c3554',schuh:'#f4f4f4',leucht:.04,id:1});haar(fast,k=>{const h=M('#2b1a14',{roughness:.9});const c=me(new T.SphereGeometry(.285,28,18,0,2*PI,0,PI*.47),h,k,0,.075,-.025);me(new T.SphereGeometry(.13,20,14),h,k,0,.36,-.1);for(let i=0;i<5;i++)me(new T.SphereGeometry(.075,12,10),h,k,-.16+i*.08,.245+.02*(i%2),.17);const b=me(new T.TorusGeometry(.274,.028,10,36),M('#33d6c0'),k,0,.165,-.005);b.rotation.x=PI/2-.1;});
-const slow=mann({c:'#8a6be8',haut:'#ffd9bd',hose:'#46506e',schuh:'#5a3a2a',leucht:.04,id:2});haar(slow,k=>{const h=M('#e7b04a',{roughness:.85});me(new T.SphereGeometry(.285,28,18,0,2*PI,0,PI*.44),h,k,0,.085,-.03);for(let i=0;i<4;i++){const q=me(new T.SphereGeometry(.085,12,10),h,k,-.15+i*.085,.25,.15);q.scale.set(1.2,.7,.8);}for(const s of[-1,1]){const q=me(new T.TorusGeometry(.088,.014,8,28),M('#1c1a2a'),k,s*.105,.09,.262);}me(new T.BoxGeometry(.05,.014,.014),M('#1c1a2a'),k,0,.1,.27);});
-const chef=mann({c:'#2b2f45',haut:'#f2c3a0',hose:'#22253a',schuh:'#14121c',leucht:.03,id:3});haar(chef,k=>{const h=M('#d9dde6',{roughness:.9});for(const s of[-1,1]){const q=me(new T.SphereGeometry(.1,14,12),h,k,s*.235,.07,-.03);q.scale.set(.6,1.3,1.2);me(new T.CapsuleGeometry(.028,.09,6,10),h,k,s*.065,-.005,.262).rotation.z=PI/2+s*.3;}});me(new T.BoxGeometry(.13,.3,.03),M('#fff'),chef.rumpf,0,.36,.165);{const t=me(new T.ConeGeometry(.045,.3,4),M('#e23b4a'),chef.rumpf,0,.34,.19);t.rotation.x=PI;t.rotation.y=PI/4;}
+const fast=mann({c:'#ff9d2e',haut:'#c98a5e',hose:'#2c3554',schuh:'#f4f4f4',leucht:.04,id:1});haar(fast,k=>{const h=M('#2b1a14',{roughness:.9});const c=me(new T.SphereGeometry(.285,28,18,0,2*PI,0,PI*.47),h,k,0,.075,-.025);me(new T.SphereGeometry(.13,20,14),h,k,0,.36,-.1);for(let i=0;i<5;i++)me(new T.SphereGeometry(.075,12,10),h,k,-.16+i*.08,.245+.02*(i%2),.17);const b=me(new T.TorusGeometry(.274,.028,10,36),M('#338dd6'),k,0,.165,-.005);b.rotation.x=PI/2-.1;});
+const slow=mann({c:'#6ba1e8',haut:'#ffd9bd',hose:'#46506e',schuh:'#5a3a2a',leucht:.04,id:2});haar(slow,k=>{const h=M('#e7c24a',{roughness:.85});me(new T.SphereGeometry(.285,28,18,0,2*PI,0,PI*.44),h,k,0,.085,-.03);for(let i=0;i<4;i++){const q=me(new T.SphereGeometry(.085,12,10),h,k,-.15+i*.085,.25,.15);q.scale.set(1.2,.7,.8);}for(const s of[-1,1]){const q=me(new T.TorusGeometry(.088,.014,8,28),M('#121e32'),k,s*.105,.09,.262);}me(new T.BoxGeometry(.05,.014,.014),M('#121e32'),k,0,.1,.27);});
+const chef=mann({c:'#2b2f45',haut:'#f2c3a0',hose:'#22253a',schuh:'#081326',leucht:.03,id:3});haar(chef,k=>{const h=M('#cfdbf0',{roughness:.9});for(const s of[-1,1]){const q=me(new T.SphereGeometry(.1,14,12),h,k,s*.235,.07,-.03);q.scale.set(.6,1.3,1.2);me(new T.CapsuleGeometry(.028,.09,6,10),h,k,s*.065,-.005,.262).rotation.z=PI/2+s*.3;}});me(new T.BoxGeometry(.13,.3,.03),M('#fff'),chef.rumpf,0,.36,.165);{const t=me(new T.ConeGeometry(.045,.3,4),M('#e23b4a'),chef.rumpf,0,.34,.19);t.rotation.x=PI;t.rotation.y=PI/4;}
 A.add(fast.G,chef.G);B.add(slow.G);const chefB=chef;
 // Requisiten: Papierbuendel, Blatt, Becher
 const buendel=n=>{const G=new T.Group();for(let i=0;i<n;i++)me(new T.BoxGeometry(.36,.03,.28),i%2?PK:PM,G,0,i*.034,0);return G;};
@@ -39,7 +39,7 @@ const sack=S=>{const G=new T.Group(),m=M('#e8c06a',{roughness:.8});S.add(G);cons
  const c=document.createElement('canvas');c.width=c.height=128;const q=c.getContext('2d');q.fillStyle='#5a3a16';q.font='800 112px IN';q.textAlign='center';q.textBaseline='middle';q.fillText(P('€','$','$','€','€'),64,70);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;const z=me(new T.PlaneGeometry(.3,.3),new T.MeshBasicMaterial({map:t,transparent:true}),G,0,.21,.335,0);z.rotation.x=-.05;return G;};
 const gA=sack(A),gB=sack(B);
 // Schweiss, Zzz
-const tropf=(k,X)=>{const q=me(new T.SphereGeometry(.036,12,10),M('#7fd4ff',{emissive:'#4ab0ff',emissiveIntensity:.5,roughness:.1}),k,X,.2,.23,0);q.scale.y=1.6;return q;};const sw=[tropf(fast.kopf,-.24),tropf(fast.kopf,.25)],swC=[tropf(chef.kopf,-.24),tropf(chef.kopf,.25)];
+const tropf=(k,X)=>{const q=me(new T.SphereGeometry(.036,12,10),M('#8cbdf2',{emissive:'#4ab0ff',emissiveIntensity:.5,roughness:.1}),k,X,.2,.23,0);q.scale.y=1.6;return q;};const sw=[tropf(fast.kopf,-.24),tropf(fast.kopf,.25)],swC=[tropf(chef.kopf,-.24),tropf(chef.kopf,.25)];
 const seite=(m,s)=>{m.G.rotation.y=s*PI/2*.72;};
 const hand=(m,o,dx,y)=>{o.visible=true;o.position.set(m.G.position.x+dx,y,m.G.position.z+.1);};
 const lb=t=>{// Bueroszene A
@@ -72,7 +72,7 @@ const sl=t=>{// Raum B
 };
 const BA=[44,478],BB=[44,1042],rr=(X,Y,w,h,q,f)=>{g.beginPath();g.roundRect(X,Y,w,h,q);g.fillStyle=f;g.fill();};
 await go(D,`buero_1_${l}`,[.1,.9,2.1,3.3,4.05,4.5,5.4,6.6,7.3,7.9,8.8,9.9,11.4],t=>{
- const q=g.createLinearGradient(0,0,0,1920);q.addColorStop(0,'#1c1e42');q.addColorStop(1,'#14152f');g.fillStyle=q;g.fillRect(0,0,1080,1920);
+ grund(t);
  // Zoom 8,2–9,45
  const z=1+.44*eio(cl((t-8.05)/.55))*(1-eio(cl((t-9.38)/.24)));const fx=530,fy=735;g.save();g.translate(fx,fy);g.scale(z,z);g.translate(-fx,-fy);
  {const h=g.createRadialGradient(540,420,30,540,420,560);h.addColorStop(0,'rgba(255,214,120,.26)');h.addColorStop(1,'rgba(255,214,120,0)');g.fillStyle=h;g.fillRect(0,0,1080,1100);}
@@ -84,10 +84,10 @@ await go(D,`buero_1_${l}`,[.1,.9,2.1,3.3,4.05,4.5,5.4,6.6,7.3,7.9,8.8,9.9,11.4],
  // Schilder
  rr(70,504,P(214,128,176,176,176),58,12,'#2fa860');rr(70,1068,P(236,136,154,154,132),58,12,'#d8453f');
  U.satz(SF,70+P(214,128,176,176,176)/2,533,32,{sp:1,mx:200});U.satz(SL,70+P(236,136,154,154,132)/2,1097,32,{sp:1,mx:220});
- if(t>10.35){const u=bk(cl((t-10.35)/.22));g.save();g.translate(850,560);g.scale(u,u);g.rotate(.06*Math.sin(t*5));g.font='800 84px IN';g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.lineWidth=14;g.strokeStyle='#1c1e42';g.strokeText('?!',0,0);g.fillStyle='#ffc93c';g.fillText('?!',0,0);g.restore();}
- if(t>7.42&&t<9.62){const u=bk(cl((t-7.42)/.22)),b=P(700,560,640,680,660);g.save();g.translate(540,1002);g.rotate(-.045);g.scale(u,u);g.shadowColor='rgba(0,0,0,.45)';g.shadowBlur=22;g.shadowOffsetY=9;rr(-b/2,-62,b,124,20,'#ffd04a');g.shadowColor='transparent';U.satz(GG,0,3,72,{f:'#17152b',mx:b-60});g.restore();}
+ if(t>10.35){const u=bk(cl((t-10.35)/.22));g.save();g.translate(850,560);g.scale(u,u);g.rotate(.06*Math.sin(t*5));g.font='800 84px IN';g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.lineWidth=14;g.strokeStyle='#1c2e42';g.strokeText('?!',0,0);g.fillStyle='#ffd23c';g.fillText('?!',0,0);g.restore();}
+ if(t>7.42&&t<9.62){const u=bk(cl((t-7.42)/.22)),b=P(700,560,640,680,660);g.save();g.translate(540,1002);g.rotate(-.045);g.scale(u,u);g.shadowColor='rgba(0,0,0,.45)';g.shadowBlur=22;g.shadowOffsetY=9;rr(-b/2,-62,b,124,20,'#ffd54a');g.shadowColor='transparent';U.satz(GG,0,3,72,{f:'#151f2b',mx:b-60});g.restore();}
  g.restore();
- const ta=1-cl((t-8.05)/.3)*(1-cl((t-9.4)/.2));if(ta>0){U.satz(TI[0],540,282,84,{a:ta,mx:980,glow:'rgba(0,0,0,.6)',gb:10});U.satz(TI[1],540,374,84,{a:ta,mx:980,f:'#ffcf4a',glow:'rgba(0,0,0,.6)',gb:10});}
+ const ta=1-cl((t-8.05)/.3)*(1-cl((t-9.4)/.2));if(ta>0){U.satz(TI[0],540,282,84,{a:ta,mx:980,glow:'rgba(0,0,0,.6)',gb:10});U.satz(TI[1],540,374,84,{a:ta,mx:980,f:'#ffd54a',glow:'rgba(0,0,0,.6)',gb:10});}
  const bz=t>9.56?Math.exp(-(t-9.62)*9)*(t<9.62?0:1):0,b2=t>9.52&&t<9.62?(t-9.52)/.1:0;const w=Math.max(bz,b2);if(w>.01){g.fillStyle=`rgba(255,255,255,${.88*w})`;g.fillRect(0,0,1080,1920);}
 });
 </script></body></html>

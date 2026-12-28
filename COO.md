@@ -7,3 +7,6 @@
 - Getauscht: Zehn Millionen 12.01. (statt Fingertrick a), Socken 16.01. (statt Waschbecken), Immer kleiner 18.01. (statt Kaffee/Ballon), Jünger 24.01. (statt Flaschen), Schlange 28.01. (statt Plus), Zauberwürfel 31.01. (statt Zählen). Die sechs ersetzten Videos kommen in die Lücken im Mai.
 
 - 28.12. frueh: ab Februar Abendplatz 20:00 statt 21:00 (DE/ES/PT/FR), PT 17:30 -> 17:00 an Tagen mit Abendpost. klein_1 18.01., rubik_1 31.01. eingetauscht. Sechs getauschte Clips im Mai (03., 09., 17., 22., 25., 28.), knast_4 06.05., ampel_3/huepf_kaktus 13.05., huepf_schnecke 18.05.
+
+## Kanal-Look (28.12.2026, von Diyar freigegeben: „Perfekt so, bitte immer so fuer kuenftige Produktion“)
+Jedes neue Video, auch 1:1-Vorlagen: Hintergrund Kanalblau (`grund()` in nb.js, #1f4075 -> #142749, blasse Kreise), Schatten laufen ins Blau (`ton()`), Schrift Fredoka, Betonung nur Gelb #ffd23f, dazu Rot/Gruen und warmes Holz, Waende/Stein blau, Logo unten links (marke_pos.json [40,1796,96]). Umfaerben: `skripte/stil_farbe.py` (Lila/Tuerkis/Grau -> Blau, Braun gezielt). Neue Seiten in nb.js bei STIL eintragen. Nie fremde Serienlabels oder Folgennummern uebernehmen.
