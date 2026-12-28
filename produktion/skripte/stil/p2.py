@@ -19,7 +19,7 @@ d('seile',ers=[("kf:'#ffd98a'","kf:'#ffd23f'")],fest={'#4a2f6e':'#1f4075','#f0a3
 d('ssp',ers=[('rgba(3,6,14,0)','rgba(12,26,58,0)'),('rgba(3,6,14,${.66*z})','rgba(12,26,58,${.66*z})')])
 d('buero',ers=[IMP,("const q=g.createLinearGradient(0,0,0,1920);q.addColorStop(0,'#1c1e42');q.addColorStop(1,'#14152f');g.fillStyle=q;g.fillRect(0,0,1080,1920);","grund(t);")] )
 
-d('schlaf');d('schneider');d('tennis');d('tueren');d('gaenge',ers=[("kf:'#ff6a58'","kf:'#ffd23f'")])
+d('schlaf');d('schneider');d('tennis',fest={'#12603a':'#16366e','#1f9a5e':'#2d62b8','#7dffb8':'#a9d0ff','#2f7a86':'#24508f'});d('tueren');d('gaenge',ers=[("kf:'#ff6a58'","kf:'#ffd23f'")])
 d('angebot',ton='[.65,.10]',ers=[IMP,("kf:'#ff5a48'","kf:'#ffd23f'"),("if(k<=0)return;U.satz(S5('LETZTE ENTSCHEIDUNG · FOLGE 01','FINAL DECISION · EPISODE 01','ÚLTIMA DECISIÓN · EPISODIO 01','ÚLTIMA DECISÃO · EPISÓDIO 01','DERNIÈRE DÉCISION · ÉPISODE 01'),540,170,28,{w:600,sp:7,f:rot?'rgba(214,74,60,.9)':'rgba(226,214,208,.86)',a:k,mx:760});","if(k<=0)return;")])
 d('ampel',fest={'#07070c':'#142749'},ers=[IMP,("g.fillRect(0,0,1080,1920);g.globalAlpha=1-b;g.drawImage(NR","grund(t);g.globalAlpha=.6*(1-b);g.drawImage(NR"),("g.globalAlpha=b;g.drawImage(NB","g.globalAlpha=.6*b;g.drawImage(NB"),('rgba(6,6,10,.94)','rgba(9,18,42,.94)')])
 d('haken',ton='[0,0]',ers=[IMP,("FA=V===2?'#ffd23f':'#fff'","FA='#ffd23f'"),("t=>{g.fillStyle=BG;"+F,"t=>{grund(t);")])
