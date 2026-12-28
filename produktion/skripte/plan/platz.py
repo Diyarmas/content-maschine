@@ -2,7 +2,7 @@
 import json,sys,datetime as D
 from collections import defaultdict
 L=json.load(open('ledger.json'));B=dict(de='7925556',en='8100147',es='8382915',pt='8441257',fr='8586907')
-R=dict(M=('07:00','02:00','03:00','08:00','07:30'),N=('12:00','07:00','12:00','13:00','12:00'),A=('17:00','19:00','17:00','17:30','17:00'),E=('21:00','13:00','21:00','21:00','21:00'))
+R=dict(M=('07:00','02:00','03:00','08:00','07:30'),N=('12:00','07:00','12:00','13:00','12:00'),A=('17:00','19:00','17:00','17:00','17:00'),E=('20:00','13:00','20:00','20:00','20:00'))
 F=lambda s:D.datetime.fromisoformat(s[:16])
 P={l:[F(v['t']) for v in L.values() if v['b']==b and not v.get('draft')] for l,b in B.items()}
 N={l:defaultdict(set) for l in B}
