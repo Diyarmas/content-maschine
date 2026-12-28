@@ -1685,3 +1685,13 @@ Regel (Diyar 27.12. 14:48): "5 Pruefungen" beginnt nie mit Bechern/Kugel verfolg
 - HOOK-KREUZTEST fertig eingeplant: herz3 12.02./16.03., pick3w_herz 14.02./20.03., kater0 23.02./25.03., donutk 18.01./24.02. (Ledger-Felder hook, lauf). Verdrängt: lebt3_monster1 → 28.12.2027, lebt3_kater2 → 07.12.2027, pick3w_ball → 28.12.2027.
 - 28.12. 23:58 REELS 20–22: errate.html (v1 Globus mit Maul/Brasilien 02.02.2027, v2 drei Erdscheiben/Mexiko 15.01.2027; Kugel-Simulation, Flagge entsteht aus den Kugeln, neue Laender = Farbregel in flagge() + Plaetze, Ton n32_audio.py) und zimmer.html (fuenf Veraenderungen, Bild fertig, Stimme fehlt: EN/ES/PT/FR ueber Instinct zi01–20, DE ab 25.01. vertonen; dann erz_takt.py zimmer, erz_audio.py zimmer, je Sprache einzeln rendern, Texte XV zimmer_1). Getauscht: murmel_tiger → 29.12.2027, turm_m3n5f14 → 30.12.2027.
 - Hochladen (auf.sh) immer mit eigenem Zweig je Clip; keine Zweige ueberschreiben, um Platz auf GitHub zu schaffen (Loeschen ist dort gesperrt, nicht umgehen).
+
+## 29.12.2026 nachts: neue Serien fuer Juli bis Dezember 2027
+- Engpass ist nicht die Zahl der Clips, sondern der Abstand je Serie: Veraenderung/Such dir einen aus/5 Pruefungen/Nur einer lebt sind Juli bis November voll. Deshalb andere Serien bauen. Rest der alten Schlange liegt in b16/liste_m_spaeter.txt.
+- `nachbau/vier.html` (neu): „Stopp, wenn alle 4 passen“ im Kanal-Look mit 3D-Figuren. v1–16, Bewegungsart wechselt: s Schiene, d drehen, g groesser/kleiner, h auf und ab. Treffer immer Bild 98–100/242–244/386–388 (vierz.mjs prueft das), Ton `vier_audio.py`, Texte _VT. Render: b16/vier.sh.
+- `errate.html` ab ?v=3: jedes Land ueber die Flaggen-PNG (Liste LD), ungerade = Globus mit Mund, gerade = drei Erdstuecke; Ton `n32_audio.py errate_<v>` (eigene Tonart). Render: b16/errate.sh.
+- wandelflagge d7–d14 und memoflagge g–l (neue Laenderpaare, Loesungen in loesungen_neu.txt), ohne Fortschrittsbalken. Render: b16/fl.sh <seite> <v…>.
+- raus: 13 weitere Welten ohne Zusatzcode (raus_audio.py <welt>), Render b16/rs.sh.
+- marke_pos.json: neue Seiten IMMER eintragen, sonst fehlt das Logo (errate/vier waren zuerst ohne).
+- platz.py kennt jetzt Jahreszeiten (Ostereier nur Maerz/April, Kuerbis/Geister Mitte September bis Anfang November, Geschenke 01.–24.12., Schnee nicht Maerz bis Mitte November).
+- fr_te09 neu aufgenommen, im franzoesischen Tempo-Film ersetzt (nur Tonspur getauscht, Takt gleich).

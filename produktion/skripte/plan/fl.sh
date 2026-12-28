@@ -1,0 +1,4 @@
+# fl.sh <seite> <v> … : beliebige nachbau-Seite rendern (r3), pruefen, Titelbild, hochladen. COV = Titelbild-Angabe, SEK = Blattsekunde, PG=1: Spitzen begrenzen
+O=/home/claude/voice/out; S=$1; shift
+for v in "$@"; do c=${S}_$v; cd /home/claude/content-maschine/produktion/hq3d; [ -f /home/claude/b16/ohne_rand_$S ] && export OHNE_RAND=1 || unset OHNE_RAND; AF=${AFX:-anull} flock /tmp/r3.lock node r3.mjs "nachbau/$S.html?v=$v" "$O/stm_${c}_{l}.mp4" > /tmp/hx/fl_$c.txt 2>&1
+cd /home/claude/hq/jahr; bash schau.sh $c ${SEK:-3} $COV > /tmp/hx/schau_$c.txt 2>&1; for k in 1 2; do ( cd /home/claude/laden; bash auf.sh s-$(echo $c|tr _ -) $O "stm_${c}_{l}.mp4" ) >> /tmp/hx/schau_$c.txt 2>&1; tail -1 /tmp/hx/schau_$c.txt | grep -q "5 von 5" && break; sleep 20; done; echo "FERTIG $c $(date +%H:%M)"; done; echo FLENDE $S

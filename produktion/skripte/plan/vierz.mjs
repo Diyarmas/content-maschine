@@ -1,0 +1,2 @@
+import fs from 'fs';import {start,open} from '/home/claude/content-maschine/produktion/hq3d/srv.mjs';const [s,p]=await start();
+for(const v of process.argv.slice(2)){const [b,g]=await open(`http://localhost:${p}/nachbau/vier.html?v=${v}&l=de`);const r=await g.evaluate(()=>{const a=[];let n3=0;for(let f=0;f<432;f++){const k=st(f).filter(Boolean).length;if(k===4)a.push(f);if(k===3)n3++;}return {z:Z,a,n3};});fs.writeFileSync(`/home/claude/hq/w/vier_${v}.json`,JSON.stringify(r));console.log(v,r.a.join(),'knapp',r.n3);await b.close();}process.exit(0);

@@ -991,3 +991,75 @@ _D={2:('Türkei, Italien oder Albanien?','italien'),14:('Türkei, Polen oder Rum
 _X=['Drei Länder, drei Kugeln, ein Kreis 🔥 Wer kein Seil mehr hat, fliegt raus. Schreib dein Land, bevor die letzten Sekunden laufen 👇','Vorne liegen reicht hier nicht 😳 Ein einziger Treffer kappt dein Seil, und plötzlich ist alles offen. Für wen bist du? 👇','Wand berührt gibt ein neues Seil, fremdes Seil berührt schneidet es ab 🏆 Wer hält am längsten durch? Leg dich fest 👇','Schau auf die Zahlen oben, nicht nur auf die Kugeln 👀 Bei der letzten Zahl ist Schluss. Welches Land bleibt übrig? 👇']
 _K=['Hand aufs Herz: Für wen warst du? 🏆','In welcher Sekunde war es für dich entschieden? 😅','Welche Länder sollen mal gegeneinander? 🌍','Bleibt lieb zueinander 🙏 Wer war dein Favorit?']
 for _i,(_n,(_t,_h)) in enumerate(_D.items()): XV[f'seil_d{_n}']=dict(de=(_t+' 🔥',_X[_i%4],_K[(_i+1)%4],['türkei',_h]))
+
+# errate_3+ : weitere Laender. Texte wechseln durch, das Land wird nie genannt.
+_ET=[dict(
+ de=('Welches Land steckt in diesen Kugeln? 🌍','Erst eine Kugel, dann 2.400: Welche Flagge entsteht hier? 🌍 Schreib die Zahl, bei der es bei dir Klick gemacht hat 👇','Hattest du zuerst ein anderes Land im Kopf? 😄',['länderraten','flaggen']),
+ en=('Which country is hiding in these balls? 🌍','First one ball, then 2,400: which flag is forming here? 🌍 Comment the number where it clicked for you 👇','Did you have a different country in mind first? 😄',['guessthecountry','flags']),
+ es=('¿Qué país se esconde en estas bolitas? 🌍','Primero una bolita, después 2400: ¿qué bandera se forma aquí? 🌍 Escribe el número en el que te diste cuenta 👇','¿Pensaste primero en otro país? 😄',['adivinaelpais','banderas']),
+ pt=('Que país se esconde nestas bolinhas? 🌍','Primeiro uma bolinha, depois 2400: que bandeira se forma aqui? 🌍 Escreve o número em que fez clique 👇','Pensaste primeiro noutro país? 😄',['adivinhaopais','bandeiras']),
+ fr=('Quel pays se cache dans ces billes ? 🌍','D’abord une bille, puis 2 400 : quel drapeau se forme ici ? 🌍 Écris le nombre auquel tu as eu le déclic 👇','Tu pensais d’abord à un autre pays ? 😄',['devinelepays','drapeaux'])),
+dict(
+ de=('Erkennst du das Land, bevor es voll wird? 🌎','Es wird immer enger, und die Flagge immer klarer 🌎 Welches Land ist es, und bei welcher Zahl war es dir klar? 👇','Unter 1.000 oder erst ganz am Ende? Ehrlich 👀',['länderraten','geografie']),
+ en=('Can you name the country before it is full? 🌎','It keeps getting tighter, and the flag keeps getting clearer 🌎 Which country is it, and at what number did you know? 👇','Under 1,000 or only at the very end? Be honest 👀',['guessthecountry','geography']),
+ es=('¿Reconoces el país antes de que se llene? 🌎','Cada vez hay menos espacio y la bandera se ve más clara 🌎 ¿Qué país es y en qué número lo supiste? 👇','¿Antes de 1000 o justo al final? Sé sincero 👀',['adivinaelpais','geografia']),
+ pt=('Reconheces o país antes de ficar cheio? 🌎','Há cada vez menos espaço e a bandeira fica mais clara 🌎 Que país é, e em que número percebeste? 👇','Antes dos 1000 ou só mesmo no fim? Sê sincero 👀',['adivinhaopais','geografia']),
+ fr=('Tu reconnais le pays avant que ce soit plein ? 🌎','Il y a de moins en moins de place, et le drapeau devient plus clair 🌎 C’est quel pays, et à quel nombre l’as-tu su ? 👇','Avant 1 000 ou seulement à la fin ? Sois honnête 👀',['devinelepays','geographie'])),
+dict(
+ de=('Der Globus hat Hunger. Welches Land wird es? 🌍','Kugel für Kugel füllt sich der Kreis mit einer Flagge 🌍 Wie früh hast du sie erkannt? Zahl in die Kommentare 👇','Welches Land soll als Nächstes in den Globus? 🌍',['länderraten','satisfying']),
+ en=('The globe is hungry. Which country is it? 🌍','Ball by ball, the circle fills up with a flag 🌍 How early did you recognize it? Drop the number in the comments 👇','Which country should the globe eat next? 🌍',['guessthecountry','satisfying']),
+ es=('El globo tiene hambre. ¿Qué país será? 🌍','Bolita a bolita, el círculo se llena con una bandera 🌍 ¿En qué momento la reconociste? Deja el número en los comentarios 👇','¿Qué país debería comerse el globo la próxima vez? 🌍',['adivinaelpais','satisfying']),
+ pt=('O globo tem fome. Que país será? 🌍','Bolinha a bolinha, o círculo enche-se com uma bandeira 🌍 Quando a reconheceste? Deixa o número nos comentários 👇','Que país devia o globo comer a seguir? 🌍',['adivinhaopais','satisfying']),
+ fr=('Le globe a faim. Ce sera quel pays ? 🌍','Bille après bille, le cercle se remplit d’un drapeau 🌍 Tu l’as reconnu à quel moment ? Mets le nombre en commentaire 👇','Quel pays le globe devrait-il manger ensuite ? 🌍',['devinelepays','satisfying'])),
+dict(
+ de=('Drei Erdstücke, ein geheimes Land 🌎','Am Anfang hüpft nur eine Kugel, am Ende ist kein Platz mehr 🌎 Wann wusstest du, welches Land das wird? 👇','Dein erster Tipp zählt: Welches Land war es? 👀',['länderraten','satisfying']),
+ en=('Three slices of Earth, one secret country 🌎','It starts with a single bouncing ball and ends with no space left 🌎 When did you know which country it would be? 👇','Your first guess counts: which country was it? 👀',['guessthecountry','satisfying']),
+ es=('Tres trozos de Tierra y un país secreto 🌎','Al principio salta una sola bolita y al final ya no queda espacio 🌎 ¿Cuándo supiste qué país iba a ser? 👇','Tu primera idea es la que cuenta: ¿qué país fue? 👀',['adivinaelpais','satisfying']),
+ pt=('Três fatias da Terra e um país secreto 🌎','No início salta uma só bolinha e no fim já não há espaço 🌎 Quando soubeste que país ia ser? 👇','O teu primeiro palpite é que conta: que país foi? 👀',['adivinhaopais','satisfying']),
+ fr=('Trois morceaux de Terre, un pays secret 🌎','Au début, une seule bille rebondit, et à la fin il n’y a plus de place 🌎 Quand as-tu su quel pays ce serait ? 👇','Ta première idée compte : c’était quel pays ? 👀',['devinelepays','satisfying']))]
+for _n in range(3,19): XV['errate_%d'%_n]=_ET[(_n-3)%4]
+
+# vier_N : „Stopp, wenn alle 4 passen“ mit 3D-Figuren (vier.html)
+_VT=[dict(
+ de=('Stoppe, wenn alle 4 passen! 🎯','Leicht, Mittel, Schwer, Inferno 🎯 Halte das Video genau dann an, wenn alle 4 grün sind. Wie viele Versuche hast du gebraucht? 👇','Welche Stufe macht dich wahnsinnig? 😅',['stoppdasvideo','challenge']),
+ en=('Pause when all 4 fit! 🎯','Easy, medium, hard, inferno 🎯 Pause the video exactly when all 4 turn green. How many tries did it take you? 👇','Which level drives you crazy? 😅',['pausethevideo','challenge']),
+ es=('¡Pausa cuando encajen las 4! 🎯','Fácil, medio, difícil e infierno 🎯 Para el video justo cuando las 4 estén en verde. ¿Cuántos intentos necesitaste? 👇','¿Qué nivel te vuelve loco? 😅',['pausaelvideo','reto']),
+ pt=('Pára quando as 4 acertarem! 🎯','Fácil, médio, difícil e inferno 🎯 Pára o vídeo mesmo quando as 4 ficarem verdes. De quantas tentativas precisaste? 👇','Que nível te põe maluco? 😅',['paraovideo','desafio']),
+ fr=('Mets pause quand les 4 sont bons ! 🎯','Facile, moyen, dur, enfer 🎯 Arrête la vidéo pile quand les 4 sont verts. Il t’a fallu combien d’essais ? 👇','Quel niveau te rend fou ? 😅',['metspause','defi'])),
+dict(
+ de=('Triffst du den perfekten Moment? ⏸️','Vier Figuren, vier Tempos, ein perfekter Moment ⏸️ Drück auf Pause und schick den Beweis an jemanden, der es nie schafft 😏','Ehrlich: Beim wievielten Mal hat es geklappt? 👀',['reaktionstest','challenge']),
+ en=('Can you hit the perfect moment? ⏸️','Four characters, four speeds, one perfect moment ⏸️ Hit pause and send the proof to someone who would never make it 😏','Be honest: which try finally worked? 👀',['reactiontest','challenge']),
+ es=('¿Aciertas el momento perfecto? ⏸️','Cuatro figuras, cuatro velocidades, un momento perfecto ⏸️ Dale a pausa y manda la prueba a alguien que nunca lo lograría 😏','Sé sincero: ¿en qué intento lo lograste? 👀',['pruebadereflejos','reto']),
+ pt=('Acertas no momento perfeito? ⏸️','Quatro figuras, quatro velocidades, um momento perfeito ⏸️ Carrega na pausa e manda a prova a quem nunca ia conseguir 😏','Sê sincero: em que tentativa conseguiste? 👀',['testedereflexos','desafio']),
+ fr=('Tu trouves le moment parfait ? ⏸️','Quatre personnages, quatre vitesses, un moment parfait ⏸️ Mets pause et envoie la preuve à quelqu’un qui n’y arriverait jamais 😏','Sois honnête : tu as réussi à quel essai ? 👀',['testdereflexes','defi'])),
+dict(
+ de=('3 von 4 schafft man schnell. Und 4? 😈','Drei gehen fast von allein, aber Inferno macht nicht mit 😈 Stoppe, wenn wirklich alle 4 grün leuchten. Dein Ergebnis? 👇','2, 3 oder alle 4: Was steht auf deinem Screenshot? 📸',['stoppchallenge','reaktion']),
+ en=('3 out of 4 is quick. But all 4? 😈','Three almost happen by themselves, but Inferno won’t play along 😈 Pause when all 4 really glow green. Your result? 👇','2, 3 or all 4: what does your screenshot show? 📸',['pausechallenge','reaction']),
+ es=('3 de 4 salen rápido. ¿Y las 4? 😈','Tres salen casi solas, pero el infierno no colabora 😈 Para cuando las 4 brillen en verde de verdad. ¿Tu resultado? 👇','2, 3 o las 4: ¿qué sale en tu captura? 📸',['retodepausa','reflejos']),
+ pt=('3 em 4 é rápido. E as 4? 😈','Três saem quase sozinhas, mas o inferno não colabora 😈 Pára quando as 4 brilharem mesmo a verde. O teu resultado? 👇','2, 3 ou as 4: o que mostra a tua captura? 📸',['desafiodapausa','reflexos']),
+ fr=('3 sur 4, c’est rapide. Et les 4 ? 😈','Trois tombent presque tout seuls, mais l’enfer ne se laisse pas faire 😈 Arrête quand les 4 brillent en vert. Ton résultat ? 👇','2, 3 ou les 4 : ta capture montre quoi ? 📸',['defipause','reflexes'])),
+dict(
+ de=('Wie schnell ist dein Daumen? 👍','Alle 4 gleichzeitig im grünen Bereich, nur für einen Wimpernschlag 👍 Stoppst du rechtzeitig? Schreib deine Anzahl Versuche 👇','Unter 5 Versuchen? Dann Respekt 🫡',['daumentest','challenge']),
+ en=('How fast is your thumb? 👍','All 4 in the green zone at once, just for the blink of an eye 👍 Can you pause in time? Comment your number of tries 👇','Under 5 tries? Respect 🫡',['thumbtest','challenge']),
+ es=('¿Qué tan rápido es tu pulgar? 👍','Las 4 en la zona verde a la vez, solo por un parpadeo 👍 ¿Paras a tiempo? Escribe cuántos intentos necesitaste 👇','¿Menos de 5 intentos? Respeto 🫡',['retodelpulgar','reto']),
+ pt=('Quão rápido é o teu polegar? 👍','As 4 na zona verde ao mesmo tempo, só por um piscar de olhos 👍 Paras a tempo? Escreve quantas tentativas fizeste 👇','Menos de 5 tentativas? Respeito 🫡',['testedopolegar','desafio']),
+ fr=('Ton pouce est rapide ? 👍','Les 4 dans la zone verte en même temps, juste un clin d’œil 👍 Tu arrêtes à temps ? Écris ton nombre d’essais 👇','Moins de 5 essais ? Respect 🫡',['testdupouce','defi']))]
+for _n in range(1,33): XV['vier_%d'%_n]=_VT[(_n-1)%4]
+_F('d14',("Pass auf jede einzelne Flagge auf 🏳️","30 Länder, und eins davon ist am Ende plötzlich ein anderes 🏳️ Es passiert so langsam, dass man es gern übersieht. Reihe und Platz? 👇","Oben, Mitte oder unten: Wo hast du gesucht? 🔎",['flaggen','suchspiel']),
+("Watch every single flag 🏳️","30 countries, and in the end one of them is suddenly another 🏳️ It happens so slowly that it’s easy to miss. Row and place? 👇","Top, middle or bottom: where did you look? 🔎",['flags','attentiontest']),
+("Vigila cada una de las banderas 🏳️","30 países, y al final uno de ellos ya es otro 🏳️ Pasa tan despacio que es fácil no darse cuenta. ¿Fila y lugar? 👇","Arriba, en medio o abajo: ¿dónde buscaste? 🔎",['banderas','acertijos']),
+("Vigia cada uma das bandeiras 🏳️","30 países, e no fim um deles já é outro 🏳️ Acontece tão devagar que é fácil não reparar. Fila e lugar? 👇","Em cima, no meio ou em baixo: onde procuraste? 🔎",['bandeiras','charada']),
+("Surveille chaque drapeau 🏳️","30 pays, et à la fin l’un d’eux est devenu un autre 🏳️ C’est si lent qu’on passe facilement à côté. Rangée et place ? 👇","En haut, au milieu ou en bas : tu as cherché où ? 🔎",['drapeaux','énigme']))
+_M('j',("3 Runden Flaggen: Wie weit kommst du? 🧠","Merken, umdrehen, Fehler finden 🧠 Jedes Mal schmuggelt sich ein anderes Land ins Bild. Schreib deine Punkte in die Kommentare 👇","Alle 3? Dann fordere jemanden heraus 😏",['flaggen','gedächtnistest']),
+("3 rounds of flags: how far do you get? 🧠","Memorize, flip, find the mistake 🧠 Every time, a different country sneaks into the picture. Comment your score 👇","All 3? Then challenge someone 😏",['flags','memorytest']),
+("3 rondas de banderas: ¿hasta dónde llegas? 🧠","Memoriza, se voltean, encuentra el error 🧠 Cada vez se cuela otro país en la imagen. Escribe tus puntos en los comentarios 👇","¿Las 3? Entonces reta a alguien 😏",['banderas','memoria']),
+("3 rondas de bandeiras: até onde chegas? 🧠","Memoriza, viram-se, encontra o erro 🧠 De cada vez, outro país infiltra-se na imagem. Escreve os teus pontos nos comentários 👇","As 3? Então desafia alguém 😏",['bandeiras','memoria']),
+("3 manches de drapeaux : tu vas jusqu’où ? 🧠","Mémorise, on retourne, trouve l’erreur 🧠 À chaque fois, un autre pays se glisse dans l’image. Écris ton score en commentaire 👇","Les 3 ? Alors défie quelqu’un 😏",['drapeaux','memoire']))
+_M('l',("Welches Land hat sich reingeschlichen? 🕵️","Eben war hier noch eine andere Flagge 🕵️ Du hast nur ein paar Sekunden, um den Tausch zu bemerken. Welche Runde war am schwersten? 👇","Runde 1, 2 oder 3: Wo hat es dich erwischt? 😅",['flaggen','konzentration']),
+("Which country sneaked in? 🕵️","A moment ago there was a different flag here 🕵️ You only have a few seconds to notice the swap. Which round was the hardest? 👇","Round 1, 2 or 3: where did it get you? 😅",['flags','focustest']),
+("¿Qué país se coló? 🕵️","Hace un momento aquí había otra bandera 🕵️ Solo tienes unos segundos para notar el cambio. ¿Qué ronda fue la más difícil? 👇","Ronda 1, 2 o 3: ¿dónde caíste? 😅",['banderas','concentracion']),
+("Que país se infiltrou? 🕵️","Há um momento estava aqui outra bandeira 🕵️ Só tens alguns segundos para notar a troca. Que ronda foi a mais difícil? 👇","Ronda 1, 2 ou 3: onde é que caíste? 😅",['bandeiras','concentracao']),
+("Quel pays s’est glissé ici ? 🕵️","Il y a un instant, il y avait un autre drapeau ici 🕵️ Tu n’as que quelques secondes pour voir l’échange. Quelle manche était la plus dure ? 👇","Manche 1, 2 ou 3 : tu as craqué où ? 😅",['drapeaux','concentration']))
+for _a,_b in dict(d7='d1',d8='d2',d9='d4',d10='b2',d11='d6',d12='b1',d13='d5').items(): XV['wandelflagge_'+_a]=XV['wandelflagge_'+_b]
+for _a,_b in dict(g='a',h='b',i='d',k='a').items(): XV['memoflagge_'+_a]=XV['memoflagge_'+_b]
+for _i,(_w,_e) in enumerate(dict(kaktus='🌵',rakete='🚀',falter='🦋',koffer='🧳',mspiel='🎳',hut='🎩',boot='⛵',haus='🏡',mparty='🎉',herz='💛',auto='🏎️',mschatz='💎',mwinter='❄️').items()): XV['raus_'+_w]={l:(*[x.replace('{e}',_e) for x in _RT[(_i+1)%3][i]],_RG[l]) for i,l in enumerate(('de','en','es','pt','fr'))}
