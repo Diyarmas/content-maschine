@@ -28,7 +28,7 @@ def quelle(c,l):
 CR={('balken',True):[66,428,948],('pruef4',True):[90,575,900],('pruef4',False):[45,520,990],('finger',True):[80,560,920],('reich',True):[66,560,948],('gipfel',True):[66,560,948],('lebt3',True):[66,500,948]}
 J=[]
 for a in sys.argv[1:]:
-    m=re.match(r'(\w+)(?:@([\d.]+))?(?::([\d,]+))?$',a);c=m[1];q=XV.get(c) or XR.get(c) or X.get(c)
+    m=re.match(r'(\w+)(?:@([\d.]+))?(?::([\d,]+))?$',a);c=m[1];q=XV.get(c) or XR.get(c) or X.get(c) or json.load(open('cov_extra.json')).get(c)
     if not q: print('KEIN TEXT',c);continue
     k,p=next(((k,p) for r,k,p in R if re.match(r'(stm_)?('+r+')',c)),DK)
     for i,l in enumerate(L):

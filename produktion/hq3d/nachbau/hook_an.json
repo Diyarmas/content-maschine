@@ -1,0 +1,44 @@
+{
+ "text": {
+  "weiter": [
+   "BEVOR DU|WEITERWISCHST:",
+   "BEFORE YOU|SCROLL ON:",
+   "ANTES DE|SEGUIR BAJANDO:",
+   "ANTES DE|CONTINUARES:",
+   "AVANT DE|SCROLLER :"
+  ],
+  "nie": [
+   "TU DAS NIE:|BLINZELN!",
+   "NEVER DO THIS:|BLINK!",
+   "NO HAGAS ESTO:|¡PARPADEAR!",
+   "NÃO FAÇAS ISTO:|PISCAR OS OLHOS!",
+   "NE FAIS PAS ÇA :|CLIGNER DES YEUX !"
+  ],
+  "findest": [
+   "WETTEN, DU|FINDEST IHN NICHT?",
+   "BET YOU|CAN’T FIND IT!",
+   "¿A QUE NO|LO ENCUENTRAS?",
+   "APOSTO QUE|NÃO O ENCONTRAS!",
+   "JE PARIE QUE TU|NE LE TROUVES PAS !"
+  ],
+  "verlierst": [
+   "WETTEN, DASS DU|IHN VERLIERST?",
+   "BET YOU’LL|LOSE IT!",
+   "¿A QUE LO|PIERDES DE VISTA?",
+   "APOSTO QUE|O PERDES DE VISTA!",
+   "JE PARIE QUE|TU LE PERDS !"
+  ]
+ },
+ "an": {
+  "lebt3": {
+   "herz3": "weiter",
+   "kater0": "findest"
+  },
+  "wandel5": {
+   "donutk": "nie"
+  },
+  "pick3w": {
+   "herz": "verlierst"
+  }
+ }
+}
