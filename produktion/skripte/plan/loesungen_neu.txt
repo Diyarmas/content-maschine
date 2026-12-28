@@ -12,3 +12,8 @@ huepf schnee A3 · stein D4
 lebt3 tasse4 B5, schnecke5 C4, kaefer1 A3, kuerbis6 B3, kaktus1 C4, falter5 D2 · wandel5_bootk R4/2 creme Boot->rosa · wandel5_pilzr innen lila Sternpilz->pink, aussen gelber Brillenpilz->gruen
 lebt3_falter5 NICHT verwenden: Fluegel durchsichtig (Freisteller falter i5 defekt)
 GitHub: Branches loeschen aus dieser Umgebung nicht moeglich (403) – nicht erneut versuchen
+wandel5_mspielk R3/2 gruener Schmetterling->hellbraun | eulek lila Uhu gestreift->pink | mschatzr innen roter Edelstein->orange, aussen gruener Kleetrank->tuerkis
+lebt3_schnee2 D4 (Winter, noch kein Platz)
+lebt3_robo2 A1
+wandel5_mpartyr außen rot gestreiftes Auto→orange, innen Eis (Kirsche rot→braun)
+wandel5_steink R1/3 grüner Stein→türkisgrün
