@@ -1,0 +1,4 @@
+# schau.sh <clip> <sek> : QC + Titelbild + EIN Blatt (5 Sprachen Bild oben, Titelbild unten) -> /tmp/hx/ss_<clip>.jpg
+exec 6>/tmp/schau.lock; flock 6; c=$1; t=${2:-2.8}; cd /home/claude/hq/jahr; bash qk.sh $c 2>&1 | grep -v "kein Plan"; cd /home/claude/content-maschine/produktion/hq3d; rm -f /home/claude/cov/b/*; python3 cover_bau.py $c${3:-}; cp /home/claude/cov/bogen.jpg /home/claude/cov/bg_$c.jpg; cd /tmp/hx
+for l in de en es pt fr; do ffmpeg -nostdin -v error -y -ss $t -i /home/claude/voice/out/stm_${c}_$l.mp4 -frames:v 1 -vf scale=300:-1 s_$l.png; done; ffmpeg -v error -y -i s_de.png -i s_en.png -i s_es.png -i s_pt.png -i s_fr.png -filter_complex hstack=5 a.png; ffmpeg -v error -y -i a.png -i /home/claude/cov/bg_$c.jpg -i qc_$c.jpg -filter_complex "[1]scale=1500:-1[b];[2]scale=1500:-1[q];[0][b][q]vstack=3" ss_$c.jpg
+cat o_$c.txt | cut -c1-400; bash /home/claude/laden/cov.sh $c

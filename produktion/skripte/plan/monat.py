@@ -4,10 +4,10 @@ from frei import frei,L,S
 v,b=sys.argv[1:3];H='/home/claude/content-maschine/produktion/hq3d/';LB={'7925556':'de','8100147':'en','8382915':'es','8441257':'pt','8586907':'fr'}
 G={}
 for f in glob.glob(H+'posts27/2027*_de.json'):
-    m=re.search(r'(?:/|neu_|stm_)([a-z]+\d?_\w+)_de\.mp4',open(f).read());G[f[-18:-8]]=m.group(1) if m else ''
+    m=re.search(r'(?:/|neu_|stm_)([a-z]+\d?_\w+)_de\.mp4',open(f).read());G[f[-18:-8]]=re.sub('^(neu|stm)_','',m.group(1)) if m else ''
 FAM=lambda n:{'murmel':'murmel','schnitt':'schnitt','flaeche':'flaeche','streu':'zahl','schulte':'zahl','ringe':'zahl','turm':'dopp','spender':'dopp','duell':'dopp','seil':'seil','pixel':'pixel','robo':'robo','sort':'sort','haus':'haus','farbe':'farbe','pick':'pick','tank':'tank','springt':'springt','pingu':'pingu','zaehl':'zaehl','kugel':'kugel'}.get(n.split('_')[0],'3d' if n.endswith('3') else n.split('_')[0])
 AB=dict(murmel=5,schnitt=5,flaeche=5,zahl=5,dopp=5,seil=6,pixel=5,robo=5,sort=6,haus=6,farbe=6,pick=3,tank=6,springt=7,pingu=7,zaehl=7,**{'3d':2},kugel=6)
-bel=collections.defaultdict(list)
+bel=collections.defaultdict(list);bel['kugel']+=[D.date(2027,2,5),D.date(2027,2,12)]
 for y in L.values():
     if y['b']=='7925556':
         t=y['t'][:10];n=re.sub('^stm_','',y['n']);k=G.get(t,'') if y['t'][11:]=='17:00' and t in G and t>='2027-02-16' else n;bel[FAM(k) if re.match('[a-z]+\\d?_|\\w+3$',k) else 'x'].append(D.date.fromisoformat(t))

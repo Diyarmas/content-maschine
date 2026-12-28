@@ -1,0 +1,2 @@
+# kb.sh <name> <n> <out> : Kontaktbogen aus /tmp/hx/<name>_i.jpg
+cd /tmp/hx; N=$2; ffmpeg -v error -y $(for i in $(seq 0 $((N-1))); do echo -i $1_$i.jpg; done) -filter_complex "$(for i in $(seq 0 $((N-1))); do printf "[$i]scale=270:-1[a$i];"; done)$(for i in $(seq 0 $((N-1))); do printf "[a$i]"; done)xstack=inputs=$N:layout=$(python3 -c "print('|'.join(f'{(i%8)*272}_{(i//8)*482}' for i in range($N)))")" $3

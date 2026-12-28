@@ -1,7 +1,7 @@
 # eigene Musik + Geraeusche: roehren (22,83 s), springerei (48,0 s), penny (62,0 s). Aufruf: n30_audio.py [name …]
 import sys,os;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));A=sys.argv[1:];sys.argv=[sys.argv[0],'keins'];exec(open(os.path.dirname(os.path.abspath(__file__))+'/n29_audio.py').read().split("if 'fremd' in ZIEL:")[0]);ZIEL=A or ['roehren','springerei','penny']
 klack=lambda f=900:np.concatenate([bell(f,.05)*.5+np.pad(nz(.015,1500,9000)*np.exp(-300*tt(.015)),(0,len(bell(f,.05))-int(.015*SR)))*.8])
-for VR in [x for x in ZIEL if x in('roehren','roehren_2')]:
+for VR in [x for x in ZIEL if x in('roehren','roehren_2','roehren_3','roehren_4','roehren_5')]:
     D=22.83;s=Spur(D);B=60/112;LW=[(1.9,2.9),(5.25,6.3),(8.7,9.65),(12.2,13.02),(15.5,16.4),(18.95,19.95)];CH=[(55,(220,262,330)),(43.65,(175,220,262)),(49,(196,247,294)),(41.2,(165,196,247))]
     for k in range(int(D/B)+1):
         t=k*B;f,a=CH[(k//8)%4]
@@ -11,7 +11,7 @@ for VR in [x for x in ZIEL if x in('roehren','roehren_2')]:
         for j in range(4): s.add(pluck(a[(k+j)%3]*(2 if j%2 else 1),.26),t+j*B/4,.06);s.add(nz(.03,7000,15000)*np.exp(-90*tt(.03)),t+j*B/4,.035)
         if k%8==0:
             for q in a: s.add(feld(q,B*8+.1),t,.024)
-    ST=[lambda k:199*k,lambda k:k**4 if k else 0,lambda k:680+83*k] if VR=='roehren' else [lambda k:15*2**k,lambda k:55*k*(k+1)//2,lambda k:1000+34*k]
+    ST=[lambda k:199*k,lambda k:k**4 if k else 0,lambda k:680+83*k] if VR=='roehren' else {'2':[lambda k:15*2**k,lambda k:55*k*(k+1)//2,lambda k:1000+34*k],'3':[lambda k:201*k,lambda k:5*k**3,lambda k:600+98*k],'4':[lambda k:19*2**k,lambda k:196*k,lambda k:900+48*k],'5':[lambda k:18*2**k,lambda k:34*k*k,lambda k:199*k]}[VR[-1]]
     for q,(a,b) in enumerate(LW):
         s.add(whoosh(.8,900),a-.75,.12+.03*q)
         for j in range(3):
