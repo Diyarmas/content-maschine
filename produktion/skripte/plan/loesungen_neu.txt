@@ -106,3 +106,5 @@ fangfeld_1 (06.01.): alle landen auf Feld 8 · fangfeld_2: alle landen auf Feld 
 zaehltrick_1: alle landen auf der blauen Streifentasse (3 Felder links vom Eingang), zaehltrick_2: Krone (4 rechts). Trick: Man geht genau so viele Felder zurueck wie hin, minus Stiel - die Stiellaenge entscheidet, nicht die Zahl.
 wegtrick_1/2: es verschwindet nie der gewaehlte, sondern ALLE Figuren werden getauscht (im Video aufgeloest).
 mixstopp_1 (Kopf/Bauch/Fuesse): passt bei 3,5 s Pilz, 8,1 s Dino, 12,7 s blaue Eule · mixstopp_2: 3,5 s roter Roboter, 8,1 s lila Eule, 12,7 s Fliegenpilz
+blase_17 C3 · balken_17 B6 · lampen_8 D6 · klangjagd_6 Nr. 10 · echo_27 A D A C · goldjagd_17 Zyklop Nr. 36 · kinder_j 6 (Löcher zählen) · folge_x39 Nummer 2 = C · fangfeld_3 alle enden auf Feld 7 · land_italien Turm von Pisa · land_aegypten Pyramiden
+blase_18 D1 · balken_18 A7 · lampen_9 B7 · klangjagd_7 Nr. 3 · echo_28 A B C B · goldjagd_18 Kaktus Nr. 14 · springerl_17 e1

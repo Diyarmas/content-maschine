@@ -1729,3 +1729,9 @@ Drei neue eigene Formate, alle in fünf Sprachen, ohne Stimme:
 - **Denk dir eine Zahl, ich weiß, wo du landest** (zaehltrick): Weg und Kreis aus Holzplatten, hin und zurück zählen, alle landen auf demselben Feld. Fassung 1 am 12.02., Fassung 2 Reserve.
 - Dazu fangfeld Fassung 2 am 22.02.; finger_a vom 08. auf den 16.01. (Abstand zwischen den Tricks).
 - Alte flache Clips dafür in den August geschoben: Flut 05.08., Tanks 10. und 20.08., Monatsrennen 27.08.
+
+### 29.12.2026, 23:20 Uhr
+**August 2027 ist voll: 5 Videos am Tag in allen fünf Sprachen bis 31.08.** (Facebook weiter 4.) Neu gebaut und eingeplant (5. Platz):
+02. wegtrick_2 · 03. blase_17 · 04. balken_17 · 06. goldjagd_17 (goldener Zyklop) · 08. land_italien (neues Motiv Pisa) · 09. lampen_8 · 12. zaehltrick_2 · 13. klangjagd_6 · 14. land_aegypten (neues Motiv Pyramiden) · 15. kinder_j · 17. folge_x39 · 19. echo_27 · 21. fangfeld_3 · 22. blase_18 · 23. balken_18 · 25. goldjagd_18 (goldener Kaktus) · 26. DE und 28. EN springerl_17 · 28. echo_28 · 30. lampen_9 · 31. klangjagd_7.
+Gelernt: goldjagd braucht bei neuer Welt einen Namen in NA (n: in PL), Ziel nicht in oberster Reihe und nicht in Spalte 1. springerl braucht je Nummer einen Eintrag in H. Portugiesisch: "De quantos cortes precisas" (land_portugal korrigiert).
+Erste Lücke im 5. Platz: 01.09.

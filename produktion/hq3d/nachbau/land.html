@@ -12,7 +12,9 @@ const T1=P(['WELCHES LAND','IST DAS?'],['CAN YOU GUESS','THE COUNTRY?'],['¿QUÉ
  peru:[['PERU!','MACHU PICCHU'],['PERU!','MACHU PICCHU'],['¡PERÚ!','MACHU PICCHU'],['PERU!','MACHU PICCHU'],['LE PÉROU !','MACHU PICCHU']],
  indien:[['INDIEN!','TAJ MAHAL'],['INDIA!','TAJ MAHAL'],['¡INDIA!','TAJ MAHAL'],['ÍNDIA!','TAJ MAHAL'],['L’INDE !','TAJ MAHAL']],
  portugal:[['PORTUGAL!','LISSABON'],['PORTUGAL!','LISBON'],['¡PORTUGAL!','LISBOA'],['PORTUGAL!','LISBOA'],['LE PORTUGAL !','LISBONNE']],
- marokko:[['MAROKKO!','MEDINA'],['MOROCCO!','MEDINA'],['¡MARRUECOS!','MEDINA'],['MARROCOS!','MEDINA'],['LE MAROC !','LA MÉDINA']]}[LA]),CS=P('SCHNITTE','CUTS','CORTES','CORTES','COUPES'),CP=P('PIXEL','PIXELS','PÍXELES','PÍXEIS','PIXELS'),FR=P('Bei welchem Schnitt hast du es erkannt?','At which cut did you get it?','¿En qué corte lo reconociste?','Em que corte é que percebeste?','À quelle coupe tu l\'as reconnu ?');
+ marokko:[['MAROKKO!','MEDINA'],['MOROCCO!','MEDINA'],['¡MARRUECOS!','MEDINA'],['MARROCOS!','MEDINA'],['LE MAROC !','LA MÉDINA']],
+ aegypten:[['ÄGYPTEN!','PYRAMIDEN'],['EGYPT!','THE PYRAMIDS'],['¡EGIPTO!','LAS PIRÁMIDES'],['EGITO!','AS PIRÂMIDES'],['L’ÉGYPTE !','LES PYRAMIDES']],
+ italien:[['ITALIEN!','TURM VON PISA'],['ITALY!','TOWER OF PISA'],['¡ITALIA!','TORRE DE PISA'],['ITÁLIA!','TORRE DE PISA'],['L’ITALIE !','TOUR DE PISE']]}[LA]),CS=P('SCHNITTE','CUTS','CORTES','CORTES','COUPES'),CP=P('PIXEL','PIXELS','PÍXELES','PÍXEIS','PIXELS'),FR=P('Bei welchem Schnitt hast du es erkannt?','At which cut did you get it?','¿En qué corte lo reconociste?','Em que corte é que percebeste?','À quelle coupe tu l\'as reconnu ?');
 const zahl=n=>{const s=String(n);return l==='en'?s.replace(/\B(?=(\d{3})+$)/g,','):l==='fr'?s.replace(/\B(?=(\d{3})+$)/g,' '):s.replace(/\B(?=(\d{3})+$)/g,'.');};
 const bg=new Image();bg.src='/nachbau/press/tisch17.jpg';await bg.decode();const M=await motiv('/nachbau/press/'+LA+'.jpg');
 // neue Laender: Brett freigestellt auf Kanalblau

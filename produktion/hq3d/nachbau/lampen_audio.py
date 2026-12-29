@@ -3,7 +3,7 @@ import sys,os,json;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))+
 import random
 def nz(d,lo,hi):
     n=int(d*SR);f=np.fft.rfft(rg.standard_normal(n));q=np.fft.rfftfreq(n,1/SR);f[(q<lo)|(q>hi)]=0;y=np.fft.irfft(f,n);return y/np.abs(y).max()
-for v,fx in ((1,(5,6)),(2,(2,3)),(3,(6,8)),(4,(4,5)),(5,(1,3)),(6,(5,2)),(7,(2,7))):
+for v,fx in ((1,(5,6)),(2,(2,3)),(3,(6,8)),(4,(4,5)),(5,(1,3)),(6,(5,2)),(7,(2,7)),(8,(3,5)),(9,(1,6))):
     R=random.Random(80+v);M=[];fest=fx[1]*8+fx[0]
     for k in range(80):
         if k==fest: M.append([1]*450);continue

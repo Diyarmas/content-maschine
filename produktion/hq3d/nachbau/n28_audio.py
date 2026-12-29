@@ -208,7 +208,7 @@ def kinder(l):  # „Kinder loesen das in 5 Sekunden“ – Loecher zaehlen (kin
         for k in range(n): x=tt(.09);h=SOL+Z0+k*ZD;f=440*2**(([0,2,4,5,7,9,11][k%7]+12*(k//7))/12);add(fx,np.sin(6.283*np.cumsum(f*(1+.5*x/.09))/SR)*np.exp(-22*x),h,.3);add(fx,bell(f*2,.5),h,.12)
         for i,q in enumerate((523,659,784,1047)): add(fx,bell(q,1.1),SOL+Z0+n*ZD+.1+i*.06,.18)
         finish(f'kinder_{v}_{l}',vo,fx,D)
-KI=dict(a=(196,6),b=(174.6,5),c=(207.7,7),d=(185,13),e=(220,14),f=(174.6,8),g=(196,14),h=(207.7,12),i=(185,5))
+KI=dict(a=(196,6),b=(174.6,5),c=(207.7,7),d=(185,13),e=(220,14),f=(174.6,8),g=(196,14),h=(207.7,12),i=(185,5),j=(196,6))
 def zahn(l):  # Zahnraeder (zahn.html, zahn_plan.py), nur vorhandene Stimmen a_gear_0/1/3/4
     setlang(l);dl=lev(trim(load(dict(de='die_losung',en='the_answer',es='la_solucion',pt='a_solucao',fr='la_solution')[l])))
     for v in os.environ.get('V','1,2,3,4,5,6,7,8,9,10,11,12').split(','):

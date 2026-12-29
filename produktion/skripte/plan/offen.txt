@@ -37,3 +37,7 @@ IDEE Ostern: altkueken_x (07.08.) auf Ostersamstag 27.03.2027 vorziehen (Tausch 
 29.12. 21:52 wegtrick_1 am 31.01. eingeplant. OFFEN: zaehltrick_1 am 12.02.
 29.12. 22:03 zaehltrick_1 am 12.02. eingeplant, alle Luecken dieser Runde zu. Reserve: wegtrick_2 (MP4 e64c76e9a878194748e3b4179ef0ff8d80d50d66 TB 653b5c1c8dd55c5f6e50e99e51a07d403788adb7), zaehltrick_2 rendert.
 29.12. 22:12 mixstopp_1 (Klappbuch-Stopp, neu) am 11.01., Monatsrennen Torte vom 11.01. auf 27.08. Reserve: mixstopp_2 (TB 66a9f23a75f244345914094db525f64c307b1738).
+29.12. mixstopp_2 MP4 fac338c28870a29cee1fe7f6fa32c821ae72bad7; zaehltrick_2: b111117eed2a1872f7ebf2a7dd2797e8e7d24a98 Titelbild neu hochgeladen (cov.json)
+29.12. 22:20 wegtrick_2 am 02.08., zaehltrick_2 am 12.08. (5. Platz; laufen die ersten Fassungen gut, nach vorne ziehen).
+29.12. 22:36 5. Platz August: blase_17 03., balken_17 04., lampen_8 09., klangjagd_6 13., echo_27 19. geplant; im Bau goldjagd_17 (06.), land_italien (08.), land_aegypten (14.), kinder_j (15.), folge_x39 (17.), fangfeld_3 (21.).
+29.12. 23:20 August voll; 5. Platz ab 01.09. offen.
