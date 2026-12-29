@@ -1,6 +1,7 @@
 # platz5.py <von> <bis> [--ab MM-TT] <clip[:lang,..]> … : 5. Platz am Tag (ohne Facebook) je Sprache fuellen; alle Abstandsregeln aus platz.py. Schreibt /tmp/platz5.json [(clip,{l:zeit})]
 import re
 _k=open('platz.py').read().split("\nS=[];d=V0")[0];exec(_k)
+if __import__('os').environ.get('REL'): MIN.update(stoppwas=8,eins=7,oder=8,blind=8,kiste=8,pick=2,echo=7,goldjagd=9,lampen=8,klangjagd=8,mix=7)  # REL=1: etwas engere Abstaende (ab Juli, 5 am Tag)
 OPT=dict(de=('14:30','10:00','12:00','17:00','09:30','15:00'),en=('10:00','16:00','15:30','04:30','13:00','17:00'),es=('07:30','14:30','06:30','09:00','15:00','17:00'),pt=('10:30','15:00','05:30','15:30','17:00','13:00'),fr=('14:30','10:00','12:00','17:00','10:30','15:00'))
 T5=[];d=V0
 while d<=V1: T5.append(d);d+=D.timedelta(1)

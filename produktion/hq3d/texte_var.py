@@ -1019,7 +1019,7 @@ es=('Abre los oídos: ¿qué número oyes? 🔊','Doce jugadores y un solo sonid
 pt=('Ouvidos bem abertos: que número ouves? 🔊','Doze jogadores e um único som 🔊 Abre bem os olhos e ainda mais os ouvidos. Que número bate certo? 👇','Com ou sem auscultadores? 🎧',['testeauditivo','concentração']),
 fr=('Tends l’oreille : tu entends quel numéro ? 🔊','Douze joueurs, un seul bruit 🔊 Ouvre grand les yeux, et encore plus les oreilles. Quel numéro correspond ? 👇','Avec ou sans casque ? 🎧',['testauditif','concentration']))
 XV['lampen_5']=XV['lampen_1']
-XV['klangjagd_3']=dict(de=('Hör hin: Wer macht das Geräusch? 👂','Ton an 🔊 Zwölf schlagen den Ball, aber nur zu EINEM passt der Klang. Schreib ihre Nummer 👇','Beim ersten Hören erkannt? 👂',['hörtest','konzentration']),
+XV['klangjagd_3']=dict(de=('Hör hin: Wer macht das Geräusch? 👂','Ton an 🔊 Zwölf schlagen den Ball, aber nur zu EINEM passt der Klang. Schreib seine Nummer 👇','Beim ersten Hören erkannt? 👂',['hörtest','konzentration']),
 en=('Listen: who is making the sound? 👂','Sound on 🔊 Twelve players hit the ball, but the sound matches only ONE. Comment its number 👇','Got it on the first listen? 👂',['listeningtest','focustest']),
 es=('Escucha: ¿quién hace el sonido? 👂','Activa el sonido 🔊 Doce golpean la pelota, pero el ruido solo encaja con UNO. Escribe su número 👇','¿Lo reconociste a la primera? 👂',['pruebadeoido','concentracion']),
 pt=('Ouve bem: quem faz o som? 👂','Liga o som 🔊 Doze batem na bola, mas o som só bate certo com UM. Escreve o número dele 👇','Reconheceste à primeira? 👂',['testeauditivo','concentração']),
@@ -1525,3 +1525,44 @@ _wdh('alttoy_x',[('Welches Spielzeug verändert sich? 🧸','20 Spielsachen, und
 ('Que brinquedo muda? 🧸','20 brinquedos, e um deles não fica como está 🧸 Muito devagar, durante 15 segundos. Qual é? 👇','Em que segundo reparaste? ⏱️'),
 ('Quel jouet change ? 🧸','20 jouets, et l’un d’eux ne reste pas comme il est 🧸 Très lentement, pendant 15 secondes. Lequel ? 👇','Tu l’as remarqué à quelle seconde ? ⏱️')],
 [['suchspiel','sehtest'],['spotthechange','eyetest'],['encuentraelcambio','retovisual'],['desafiovisual','charada'],['testvisuel','énigme']])
+
+_wdh('altfisch_x',[('Merk dir schnell einen Fisch! 🐟','Zwölf Fische, dann kommt die Tinte 🐙 Danach sehen alle gleich aus und schwimmen los. Unter welcher Nummer steckt deiner? 👇','Beim wievielten Tausch war er weg? 😅'),
+('Quick, remember one fish! 🐟','Twelve fish, then comes the ink 🐙 After that they all look the same and start swimming. Which number is yours? 👇','At which swap did you lose it? 😅'),
+('¡Memoriza rápido un pez! 🐟','Doce peces y de pronto llega la tinta 🐙 Después todos se ven iguales y empiezan a nadar. ¿Qué número es el tuyo? 👇','¿En qué cambio lo perdiste? 😅'),
+('Memoriza depressa um peixe! 🐟','Doze peixes e depois vem a tinta 🐙 A seguir ficam todos iguais e começam a nadar. Que número é o teu? 👇','Em que troca o perdeste? 😅'),
+('Retiens vite un poisson ! 🐟','Douze poissons, puis l’encre arrive 🐙 Ensuite, ils se ressemblent tous et se mettent à nager. Le tien a quel numéro ? 👇','Tu l’as perdu à quel échange ? 😅')],
+[['konzentration','merkspiel'],['focustest','keepyoureyeonit'],['concentracion','retomental'],['concentração','desafio'],['concentration','défi']])
+_wdh('altkueken_x',[('Merk dir schnell ein Küken! 🐣','Der Fuchs kommt, und alle verschwinden in gleichen Eiern 🦊 Lass deins nicht aus den Augen. In welchem Ei steckt es? 👇','Hat der Fuchs dich abgelenkt? 🦊'),
+('Quick, remember one chick! 🐣','The fox is coming, and they all hide in identical eggs 🦊 Don’t take your eyes off yours. Which egg is it in? 👇','Did the fox distract you? 🦊'),
+('¡Memoriza rápido un pollito! 🐣','Llega el zorro y todos se esconden en huevos iguales 🦊 No le quites los ojos de encima al tuyo. ¿En qué huevo está? 👇','¿Te distrajo el zorro? 🦊'),
+('Memoriza depressa um pintinho! 🐣','A raposa vem aí e todos se escondem em ovos iguais 🦊 Não tires os olhos do teu. Em que ovo está? 👇','A raposa distraiu-te? 🦊'),
+('Retiens vite un poussin ! 🐣','Le renard arrive, et tous se cachent dans des œufs identiques 🦊 Ne quitte pas le tien des yeux. Il est dans quel œuf ? 👇','Le renard t’a distrait ? 🦊')],
+[['konzentration','merkspiel'],['focustest','keepyoureyeonit'],['concentracion','retomental'],['concentração','desafio'],['concentration','défi']])
+# springerl-Texte abwechseln (Juli liegen drei dicht beieinander)
+_SG=dict(de=['schach','suchspiel'],en=['chess','spotthemistake'],es=['ajedrez','retovisual'],pt=['xadrez','desafiovisual'],fr=['echecs','testdattention'])
+def _sp(c,**k):
+    XV[c]={l:(a,b,d,_SG[l]) for l,(a,b,d) in k.items()}
+_sp('springerl_16',
+ de=('29 ziehen richtig, einer nicht ♞','Behalte das ganze Brett im Blick ♟️ 29 Springer ziehen sauber, einer zieht anders. Auf welchem Feld steht er? 👇','Welche Ecke hast du zuerst abgesucht? 🤔'),
+ en=('29 move right, one does not ♞','Keep your eyes on the whole board ♟️ 29 knights move correctly, one moves differently. Which square is it on? 👇','Which corner did you check first? 🤔'),
+ es=('29 se mueven bien, uno no ♞','No pierdas de vista el tablero ♟️ 29 caballos se mueven bien y uno lo hace distinto. ¿En qué casilla está? 👇','¿Qué esquina revisaste primero? 🤔'),
+ pt=('29 movem-se bem, um não ♞','Não percas o tabuleiro de vista ♟️ 29 cavalos movem-se bem e um move-se de outra forma. Em que casa está? 👇','Que canto viste primeiro? 🤔'),
+ fr=('29 jouent juste, un seul se trompe ♞','Garde tout l’échiquier à l’œil ♟️ 29 cavaliers bougent bien, un seul fait autrement. Il est sur quelle case ? 👇','Quel coin as-tu regardé en premier ? 🤔'))
+_sp('springerl_9',
+ de=('Dieser Springer kennt die Regel nicht 🐴','Du musst kein Schach können 🐴 Schau nur auf die Punkte: Ein Springer landet falsch. Schreib Buchstabe und Zahl 👇','Spielst du Schach oder nur mit den Augen? 😄'),
+ en=('This knight forgot the rule 🐴','You do not need to play chess 🐴 Just watch the dots: one knight lands wrong. Comment the letter and number 👇','Do you play chess or just trust your eyes? 😄'),
+ es=('Este caballo olvidó la regla 🐴','No hace falta saber ajedrez 🐴 Solo mira los puntos: un caballo cae donde no debe. Escribe letra y número 👇','¿Juegas ajedrez o solo confías en tus ojos? 😄'),
+ pt=('Este cavalo esqueceu-se da regra 🐴','Não precisas de saber xadrez 🐴 Olha só para os pontos: um cavalo pousa no sítio errado. Escreve letra e número 👇','Jogas xadrez ou só confias nos olhos? 😄'),
+ fr=('Ce cavalier a oublié la règle 🐴','Pas besoin de savoir jouer aux échecs 🐴 Regarde les points : un cavalier atterrit mal. Écris la lettre et le chiffre 👇','Tu joues aux échecs ou tu te fies à tes yeux ? 😄'))
+_sp('springerl_10',
+ de=('30 springen, wer tanzt aus der Reihe? ♟️','Dreißig springen gleichzeitig ♟️ Alle machen ein L, nur einer nicht. Geh Reihe für Reihe durch und schreib das Feld 👇','Reihe für Reihe oder kreuz und quer gesucht? 👀'),
+ en=('30 are jumping, who is out of line? ♟️','Thirty jump at the same time ♟️ They all draw an L, except one. Go through it row by row and comment the square 👇','Row by row or all over the place? 👀'),
+ es=('30 saltan, ¿quién se sale de la regla? ♟️','Treinta saltan al mismo tiempo ♟️ Todos hacen una L, menos uno. Revisa fila por fila y escribe la casilla 👇','¿Fila por fila o mirando por todos lados? 👀'),
+ pt=('30 saltam, quem foge à regra? ♟️','Trinta saltam ao mesmo tempo ♟️ Todos fazem um L, menos um. Vê linha a linha e escreve a casa 👇','Linha a linha ou a olhar para todo o lado? 👀'),
+ fr=('30 sautent, qui sort du rang ? ♟️','Trente sautent en même temps ♟️ Tous font un L, sauf un. Vérifie rangée par rangée et écris la case 👇','Rangée par rangée ou un peu partout ? 👀'))
+_wdh('altkizi_x',[('In diesem Kinderzimmer tut sich was 🧸','Schau dich in Ruhe um 🧸 Eine einzige Sache verändert sich, und zwar ganz langsam. Welche ist es? 👇','Hattest du zuerst das Regal im Verdacht? 😄'),
+('Something shifts in this kids’ room 🧸','Take a slow look around 🧸 Just one thing changes, and it does so very slowly. Which one is it? 👇','Did you suspect the shelf first? 😄'),
+('Algo cambia en este cuarto infantil 🧸','Mira todo con calma 🧸 Solo una cosa cambia, y lo hace muy despacio. ¿Cuál es? 👇','¿Primero sospechaste del estante? 😄'),
+('Algo muda neste quarto de criança 🧸','Olha com calma para tudo 🧸 Só uma coisa muda, e muda muito devagar. Qual é? 👇','Desconfiaste primeiro da prateleira? 😄'),
+('Ça bouge dans cette chambre d’enfant 🧸','Regarde partout, tranquillement 🧸 Une seule chose change, et très lentement. Laquelle ? 👇','Tu as d’abord soupçonné l’étagère ? 😄')],
+[['suchspiel','veränderung'],['spotthechange','observation'],['observacion','retovisual'],['observação','desafiovisual'],['observation','testvisuel']])
