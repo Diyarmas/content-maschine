@@ -1076,3 +1076,33 @@ XV['kolosseum_1']=dict(
  es=('¿Cuántas personas rodean el Coliseo? 🏛️','Calcula en voz alta, olvida la fórmula y sigue igual 🏛️ ¿Cuántas personas hacen falta para rodear el Coliseo? Escribe tu número 👇','¿Tu respuesta? ¿Y cuál es la fórmula correcta? 🤓',['adivina','matematicas']),
  pt=('Quantas pessoas à volta do Coliseu? 🏛️','Faz as contas em voz alta, esquece a fórmula e continua na mesma 🏛️ Quantas pessoas para dar a volta ao Coliseu? Escreve o teu número 👇','O teu palpite? E qual é a fórmula certa? 🤓',['adivinha','matematica']),
  fr=('Combien de personnes autour du Colisée ? 🏛️','Il calcule à voix haute, oublie la formule et continue quand même 🏛️ Combien de personnes pour entourer le Colisée ? Écris ton nombre 👇','Ton estimation ? Et c’est quoi, la bonne formule ? 🤓',['estimation','maths']))
+
+# mix: „Stopp! Was hast du gebaut?“ (Figur in drei Streifen, Pause druecken)
+_MT=[dict(
+ de=('Was hast du gebaut? {e}','Drück Pause und schau, wer dabei rauskommt {e} Chaos, fast oder perfekt? Schreib dein Ergebnis vom ersten Versuch 👇','Ehrlich: Was kam beim ersten Stopp raus? 👀'),
+ en=('What did you build? {e}','Hit pause and see who you end up with {e} Chaos, so close or perfect? Comment what you got on your first try 👇','Be honest: what did your first pause give you? 👀'),
+ es=('¿Qué armaste? {e}','Pon pausa y mira qué te sale {e} ¿Caos, casi o perfecto? Escribe tu resultado del primer intento 👇','Sé sincero: ¿qué salió en tu primera pausa? 👀'),
+ pt=('O que montaste? {e}','Carrega na pausa e vê o que te sai {e} Caos, quase ou perfeito? Escreve o teu resultado da primeira tentativa 👇','Sê sincero: o que saiu na primeira pausa? 👀'),
+ fr=('Tu as créé quoi ? {e}','Mets pause et regarde ce qui sort {e} Chaos, presque ou parfait ? Écris ton résultat du premier essai 👇','Sois honnête : ta première pause a donné quoi ? 👀')),
+ dict(
+ de=('Schaffst du es perfekt? {e}','Drei Teile, drei Geschwindigkeiten {e} Stoppe genau dann, wenn alles zusammenpasst. Wie viele Versuche hast du gebraucht? 👇','Perfekt getroffen? Dann schreib, beim wievielten Mal 🎯'),
+ en=('Can you get it perfect? {e}','Three parts, three speeds {e} Pause at the exact moment everything matches. How many tries did it take you? 👇','Got the perfect one? Tell us on which try 🎯'),
+ es=('¿Te sale perfecto? {e}','Tres partes, tres velocidades {e} Pon pausa justo cuando todo encaje. ¿Cuántos intentos necesitaste? 👇','¿Te salió perfecto? Di en qué intento 🎯'),
+ pt=('Consegues acertar em cheio? {e}','Três partes, três velocidades {e} Carrega na pausa quando tudo encaixar. De quantas tentativas precisaste? 👇','Acertaste em cheio? Diz em que tentativa 🎯'),
+ fr=('Tu le fais parfait ? {e}','Trois parties, trois vitesses {e} Mets pause pile quand tout correspond. Il t’a fallu combien d’essais ? 👇','Parfait ? Dis-nous au bout de combien d’essais 🎯')),
+ dict(
+ de=('Stoppen und staunen {e}','Jeder stoppt woanders, also hat jeder etwas anderes {e} Beschreib deins: oben, Mitte, unten. Hat jemand dasselbe wie du? 👇','Oben, Mitte, unten: Was hast du? {e}'),
+ en=('Pause it and see {e}','Everyone pauses at a different moment, so everyone gets something else {e} Describe yours: top, middle, bottom. Does anyone match you? 👇','Top, middle, bottom: what did you get? {e}'),
+ es=('Pausa y sorpresa {e}','Cada quien pausa en otro momento, así que a cada quien le sale algo distinto {e} Describe el tuyo: arriba, medio, abajo 👇','Arriba, medio, abajo: ¿qué te salió? {e}'),
+ pt=('Pausa e surpresa {e}','Cada um para num momento diferente, por isso sai sempre outra coisa {e} Descreve o teu: cima, meio, baixo 👇','Cima, meio, baixo: o que te saiu? {e}'),
+ fr=('Pause et surprise {e}','Chacun s’arrête à un autre moment, donc chacun a autre chose {e} Décris le tien : haut, milieu, bas 👇','Haut, milieu, bas : tu as eu quoi ? {e}'))]
+_MG=dict(de=['stopp','challenge'],en=['pausechallenge','reaction'],es=['retodepausa','reto'],pt=['desafiodapausa','desafio'],fr=['defipause','defi'])
+for _i,(_w,_e) in enumerate(dict(monster='👾',robo='🤖',kater='🐱',dino='🦖',tasse='☕',spuk='👻',schnee='⛄',eule='🦉',kaktus='🌵',eis='🍦',rakete='🚀',kuerbis='🎃').items()): XV['mix_'+_w]={l:(*[x.replace('{e}',_e) for x in _MT[_i%3][l]],_MG[l]) for l in ('de','en','es','pt','fr')}
+
+# zaehlweise: Fakten-Folge (kein Gewinner, Zaehlweise kippt)
+XV['zaehlweise_1']=dict(
+ de=('Türen oder Räder: Was gibt es häufiger? 🚪','Erst liegen die Türen vorn, dann die Räder, dann wieder die Türen 🚪🛞 Alles eine Frage der Zählweise. Was zählst du mit? 👇','Team Tür oder Team Rad? Und was fehlt in der Rechnung? 🚪🛞',['fakten','diskussion']),
+ en=('Doors or wheels: what are there more of? 🚪','Doors lead, then wheels, then doors again 🚪🛞 It all depends on what you count. What would you include? 👇','Team Door or Team Wheel? And what did we forget to count? 🚪🛞',['facts','debate']),
+ es=('¿De qué hay más: puertas o ruedas? 🚪','Primero ganan las puertas, luego las ruedas y otra vez las puertas 🚪🛞 Todo depende de cómo cuentes. ¿Qué incluirías tú? 👇','¿Equipo puerta o equipo rueda? ¿Y qué falta en la cuenta? 🚪🛞',['curiosidades','debate']),
+ pt=('O que há mais: portas ou rodas? 🚪','Primeiro ganham as portas, depois as rodas e outra vez as portas 🚪🛞 Tudo depende de como contas. O que incluías tu? 👇','Equipa porta ou equipa roda? E o que falta na conta? 🚪🛞',['curiosidades','debate']),
+ fr=('Plus de portes ou de roues ? 🚪','D’abord les portes, puis les roues, puis encore les portes 🚪🛞 Tout dépend de la façon de compter. Tu inclurais quoi ? 👇','Team porte ou team roue ? Et il manque quoi dans le calcul ? 🚪🛞',['faits','debat']))

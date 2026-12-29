@@ -19,12 +19,12 @@ def fam(n,x=''):
     if n.startswith('pick3w') or any(k in s for k in('wähle einen','pick one','elige uno','escolhe um','choisis-en','aber wo ist dein','but where is your','dónde está','onde está o t','où est le t')): return 'pick'
     if n.startswith('zahn') or '⚙' in s: return 'zahn'
     return n.split('_')[0]
-MIN=dict(vier=6,errate=10,wandel=2,lebt=2,pick=3,bahn=12,balken=10,blase=10,springer=10,handy=10,leser=10,spirale=10,gemaelde=12,taucht=9,starr=9,kinder=20,zahn=11,raus=8,huepf=5,pruef4=5,flagge=8,seil=8)
+MIN=dict(mix=9,vier=6,errate=10,wandel=2,lebt=2,pick=3,bahn=12,balken=10,blase=10,springer=10,handy=10,leser=10,spirale=10,gemaelde=12,taucht=9,starr=9,kinder=20,zahn=11,raus=8,huepf=5,pruef4=5,flagge=8,seil=8)
 V0,V1=map(D.date.fromisoformat,sys.argv[1:3]);C=[a.split(':')[0] for a in sys.argv[3:]];NUR={a.split(':')[0]:a.split(':')[1].split(',') for a in sys.argv[3:] if ':' in a}
 import os as _os
 _WE=set(_os.listdir('/home/claude/content-maschine/produktion/hq3d/nachbau/p3'))
-WS=lambda x:x[:-1] if x[:-1] in _WE and x[-1] in 'krws' else x
-W=lambda n:WS(''.join(c for c in n.split('_')[-1] if c.isalpha())) if fam(n) in('wandel','lebt','taucht','starr') else None
+WS=lambda x:x if x in _WE and x!='eis' or x=='eis' and x in _WE else x[:-1] if x[:-1] in _WE and x[-1] in 'krws' else x
+W=lambda n:WS(''.join(c for c in n.split('_')[-1] if c.isalpha())) if fam(n) in('wandel','lebt','taucht','starr','mix') else None
 # Jahreszeiten: Welt -> erlaubte Zeit (MM-TT)
 SAISON=dict(kuerbis=('09-15','11-03'),spuk=('09-15','11-03'),mgrusel=('09-15','11-03'),mgeschenk=('12-01','12-24'),ei=('03-01','04-20'))
 def ok(l,c,t):
@@ -42,7 +42,7 @@ def ok(l,c,t):
             if {fam(n,x),f}=={'wandel','lebt'} and k==0: return False
             if {fam(n,x),f}=={'raus','pick'} and k==0: return False
             if c.startswith('pruef4') and k==0 and n.startswith('runde'): return False
-            if W(c) and len(W(c))>=3 and abs(k)<6 and W(c)[:5] in n: return False
+            if W(c) and len(W(c))>=3 and abs(k)<6 and (W(c) if W(c).startswith('schne') else W(c)[:5]) in n: return False
     return True
 S=[];d=V0
 while d<=V1:

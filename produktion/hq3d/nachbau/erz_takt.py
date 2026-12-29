@@ -52,7 +52,7 @@ def takt(f):
     for i,l in enumerate(L): # Takt je Sprache: Satzanfaenge fest, hoechstens .75 s Pause; lange Saetze schieben nach
         t=0
         for n,k in enumerate(K):
-            d=lae(l,k);a=V[k] if not n else max(t,min(V[k],t+(5.4 if k=='ks22' else 1.2 if f=='kolosseum' else .75)));q=J['z'][n];q['a'][l]=round(a,3);q['d'][l]=d;q['s'][l]=re.sub(r' ([:?!])','\u00a0\\1',anz((D9.get(k) or T[k])[i]));t=a+d+.09
+            d=lae(l,k);a=V[k] if not n else max(t,min(V[k],t+(5.4 if k=='ks22' else 1.2 if f=='kolosseum' else .75)));q=J['z'][n];q['a'][l]=round(a,3);q['d'][l]=d;q['s'][l]=re.sub(r' ([:?!])','\u00a0\\1',anz((D9.get(k) or T[k])[i])).replace('« ','«\u00a0').replace(' »','\u00a0»');t=a+d+.09
         J['dur'][l]=round(t+(.12 if f=='kolosseum' else 1.0 if f!='rubik' else .9),2)
     if f in GEM:
         t=0

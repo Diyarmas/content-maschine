@@ -41,3 +41,5 @@ wandelflagge d7 R4/4 Australien→Neuseeland | d8 R3/2 Honduras→Nicaragua | d9
 memoflagge g 1 Italien→Irland, 4 Island→Norwegen, 1 Ecuador→Kolumbien | h 2 Senegal→Mali, 3 Kuba→Puerto Rico, 7 Tunesien→Türkei | i 2 Kroatien→Paraguay, 4 Honduras→Nicaragua, 4 Mexiko→Italien | j 3 Rumänien→Moldau, 4 Australien→Neuseeland, 8 Guinea→Mali | k 2 Irland→Elfenbeinküste, 5 Katar→Bahrain, 3 Slowakei→Slowenien | l 2 Indonesien→Polen, 5 Indien→Niger, 3 Norwegen→Island
 errate: 3 Japan | 4 Kanada | 5 Südkorea | 6 Jamaika | 7 Argentinien | 8 Schweden | 9 Indien | 10 Griechenland | 11 Tunesien | 12 Kolumbien | 13 Vietnam | 14 Südafrika | 15 Ghana | 16 Schweiz | 17 Nordmazedonien | 18 Türkei
 vier: Bild 98–100, 242–244, 386–388 (3,3 s / 8,1 s / 12,9 s)
+mix_<welt>: keine Loesung, jeder bekommt etwas anderes. PERFEKT-Momente (Sek.) stehen in hq/w/mix_<welt>.json Feld p
+zaehlweise_1 (Tueren oder Raeder): KEIN Gewinner; je nach Zaehlweise 18:10, 18:42, 46:42, 46:47, 37:47, 55:47 Mrd., grobe Schaetzung
