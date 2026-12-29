@@ -38,7 +38,7 @@ F.update({'tempo':('te',{'te01':.12,'te02':4.75,'te03':8.2,'te04':13.75,'te05':1
 F.update({'zimmer':('zi',{'zi01':.25,'zi02':2.4,'zi03':4.45,'zi04':5.7,'zi05':8.2,'zi06':9.6,'zi07':10.55,'zi08':11.75,'zi09':13.45,'zi10':14.25,'zi11':15.7,'zi12':17.2,'zi13':18.9,'zi14':20.3,'zi15':22.5,'zi16':25.0,'zi17':26.65,'zi18':27.3,'zi19':29.85,'zi20':31.6},35.4)})
 F.update({'raeder':('td',{'td01':.25,'td02':5.05,'td03':6.05,'td04':6.85,'td05':8.1,'td06':9.0,'td07':10.0,'td08':11.25,'td09':12.6,'td10':13.85,'td11':14.6,'td12':15.55,'td13':17.0,'td14':18.95,'td15':19.9,'td16':21.45},22.3)}) # Auftrag 23, Schnittzeiten am Original gemessen
 F['kolosseum']=('ks',{**T9,'ks01':.08},57.3) # Auftrag 24, Zeiten am Original gemessen; jede Sprache eigener Takt
-GEM={'raeder','tempo','erbe','zehn','milliarde','angebot','juenger','socken','klein','tueren','seile','tabletten','mord','schneider','gaenge'} # gemeinsamer Satzanfang fuer alle Sprachen -> Bild nur einmal rendern (r3)
+GEM={'tempo','erbe','zehn','milliarde','angebot','juenger','socken','klein','tueren','seile','tabletten','mord','schneider','gaenge'} # gemeinsamer Satzanfang fuer alle Sprachen -> Bild nur einmal rendern (r3)
 import re
 anz=lambda s:re.sub(r'\b([FO]|P) ([2L]) L\b',r'\1\2L',re.sub(r'2 (?:Komma|vírgula|virgule) 5 1','2,51',re.sub(r'2 (?:point|punto) 5 1','2.51',s)))
 def lae(l,k):
@@ -49,6 +49,12 @@ def lae(l,k):
     print('GESCHAETZT',l,k);return round(len(T[k][L.index(l)])/15,3)
 def takt(f):
     p,V,D=F[f];K=list(V);J=dict(z=[dict(k=k,a={},d={},s={}) for k in K],dur={},orig=D)
+    if f=='raeder': # jede Sprache lueckenlos wie im Original, Restzeit gleichmaessig als Pausen, Ziel 22,3 s
+        for i,l in enumerate(L):
+            d=[lae(l,k) for k in K];gp=max(-.03,min(.3,(D-.37-sum(d))/(len(K)-1)));t=.25
+            for n,k in enumerate(K): q=J['z'][n];q['a'][l]=round(t,3);q['d'][l]=d[n];q['s'][l]=re.sub(r' ([:?!])','\u00a0\\1',(D9.get(k) or T[k])[i]).replace('« ','«\u00a0').replace(' »','\u00a0»');t+=d[n]+gp
+            J['dur'][l]=round(t-gp+.12,2)
+        json.dump(J,open(f'/home/claude/hq/w/erz_{f}.json','w'),ensure_ascii=False);return J
     for i,l in enumerate(L): # Takt je Sprache: Satzanfaenge fest, hoechstens .75 s Pause; lange Saetze schieben nach
         t=0
         for n,k in enumerate(K):

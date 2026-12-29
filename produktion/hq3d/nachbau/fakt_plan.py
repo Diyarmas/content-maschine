@@ -2,7 +2,10 @@
 # Quellen: baum 3,04 Bio. (Crowther, Nature 2015) / 100-400 Mrd. Sterne (NASA) · huhn 27,7 Mrd. (FAO 2024) / 8,2 Mrd. · insel Schweden 267.570 / Indonesien rund 17.500 · wueste Antarktis 14,2 / Sahara 9,2 Mio. km2
 #  venus Drehung 243 / Umlauf 225 Erdtage (NASA) · pyra Sudan rund 230 (Guinness 2025) / Aegypten rund 118 · knochen Baby rund 300 / Erwachsene 206
 import json,sys,numpy as np,soundfile as sf
-SR=44100;D=15.0;K=dict(baum=(60,8,0),huhn=(55,16,0),insel=(4,54,1),wueste=(37,57,1),venus=(49,45,0),pyra=(24,46,1),knochen=(60,41,0))
+SR=44100;D=15.0;K=dict(baum=(60,8,0),huhn=(55,16,0),insel=(4,54,1),wueste=(37,57,1),venus=(49,45,0),pyra=(24,46,1),knochen=(60,41,0),
+ # zweiter Satz: Blitz 30.000/Sonne 5.500 Grad (NOAA/NASA) · Grossraum Tokio 37 (Zensus 2025) / Australien 28 Mio. · Faultier wild 9,6 h (Rattenborg 2008) / Katze 12-16 h · Haie ~450 / Baeume ~385 Mio. Jahre (NHM) · Mauna Kea 10.211 (USGS) / Everest 8.849 m
+ # Schildkroete Jonathan rund 190 / Groenlandhai mind. 272 Jahre (Nielsen, Science 2016) · Schnecke bis 14.000 / Weisser Hai rund 300 Zaehne
+ blitz=(60,11,0),tokio=(56,42,0),schlaf=(38,52,1),hai=(45,38,0),berg=(44,51,1),alt=(38,54,1),zaehne=(56,2,0))
 tt=lambda d:np.arange(int(d*SR))/SR
 for k in sys.argv[1:] or K:
     a,b,w=K[k];n=[a,b];lo=1-w;EV=[]

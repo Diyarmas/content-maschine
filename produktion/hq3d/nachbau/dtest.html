@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><body style="margin:0"><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script><script type="module">
+import * as T from 'three';import {RoundedBoxGeometry as RB} from 'three/addons/geometries/RoundedBoxGeometry.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';import {dinge2} from '/nachbau/dinge2.js';
+import {g,go,grund} from '/nachbau/nb.js';import {bild} from '/nachbau/ding_bild.js';
+const F=dinge2(T,RB),B=bild(T,RB,RoomEnvironment,F,Object.keys(F),420);window.LOES='-';
+go(1,'stoppwas_jahr_1',[0],t=>{grund(0);Object.keys(F).forEach((n,i)=>{const x=10+(i%5)*212,y=40+(i/5|0)*300;g.fillStyle=['#22a8a0','#3f8cff','#7a4df0','#2f9a58','#e8902a'][(i*3)%5];g.fillRect(x,y,206,260);g.drawImage(B[n],x-7,y+10,220,220);g.fillStyle='#fff';g.font='24px Fredoka';g.textAlign='left';g.fillText(n,x+8,y+252);});});
+</script></body></html>

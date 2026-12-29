@@ -1,5 +1,17 @@
-# umzug.py <uuid> <id> <YYYY-MM-DDTHH:MM> … : verschobene Posts im Ledger nachtragen
+# umzug.py <uuid>=<YYYY-MM-DDTHH:MM> … : fertige updateScheduledPost-Zeilen zum Verschieben (Text/Medien aus kal.json, blaues Titelbild aus sha.json)
 import json,sys
-p='/home/claude/hq/jahr/ledger.json';L=json.load(open(p));a=sys.argv[1:]
-for u,i,t in zip(a[::3],a[1::3],a[2::3]): L[u]['id']=int(i);L[u]['t']=t
-json.dump(L,open(p,'w'),ensure_ascii=False);print(len(a)//3,'verschoben')
+M=json.load(open('/home/claude/cov/kal/kal.json'));S=json.load(open('/home/claude/cov/kal/sha.json'));L=json.load(open('ledger.json'))
+for a in sys.argv[1:]:
+    u,t=a.split('=')
+    if u not in M: print('NICHT IM KALENDERSPEICHER',u,L.get(u));continue
+    i=dict(M[u]['info'])
+    for k in('autoPublish','draft'): i.pop(k,None)
+    i['publicationDate']={'dateTime':t+':00','timezone':'Europe/Berlin'}
+    i['providers']=[{'network':q['network']} for q in i['providers']]
+    for w in [q['network'] for q in i['providers']]:
+        if i.get(w+'Data'): i[w+'Data']={a:c for a,c in i[w+'Data'].items() if a not in('autoPublish','isPaidPartnership','photoCoverIndex','showReelOnFeed','privacyOption','privacy')}
+    if u in S: i['videoThumbnailUrl']=f'https://raw.githubusercontent.com/Diyarmas/content-maschine/{S[u]}/tb_{u}.jpg'
+    s=json.dumps(i,ensure_ascii=False,separators=(',',':'))
+    if M[u]['l']=='fr':
+        import re;s=re.sub(r'(?<!l)heuredesenigmes','lheuredesenigmes',s)
+    print(L[u]['b'],L[u]['id'],u);print(s)

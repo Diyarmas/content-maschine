@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><body><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script><script type="module">
+// „Eins muss fuer immer weg!“ ?v=<satz>&l= (29.12., eigenes Format, 11 s): vier 3D-Dinge, eins nach dem anderen faellt probeweise durch die Klappe („Nie wieder Pizza?“), am Ende entscheidet der Zuschauer. Plan/Ton: eins_plan.py
+import * as T from 'three';import {RoundedBoxGeometry as RB} from 'three/addons/geometries/RoundedBoxGeometry.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {g,U,js,go,grund,N,Y,cl,eo,eio,bk} from '/nachbau/nb.js';import {l,v as V} from '/nachbau/t.js';import {dinge} from '/nachbau/dinge.js';import {dinge2} from '/nachbau/dinge2.js';import {bild} from '/nachbau/ding_bild.js';import {ND,bilder,setze} from '/nachbau/namen.js';
+const I=['de','en','es','pt','fr'].indexOf(l),P=(...a)=>a[I],J=await js('eins_'+V),PI=Math.PI,TX=new URLSearchParams(location.search).get('ebene')==='text',MK=new Image();MK.src=`/marke/${l}_96.png`;await MK.decode();
+const A=J.d,BI=TX?{}:await bilder(A,T,RB,RoomEnvironment,bild,dinge(T,RB),dinge2(T,RB)),NA=A.map(n=>ND[n][1][I]);
+const Q=n=>P(`NIE WIEDER ${n}?`,`NO MORE ${n}?`,`¿NUNCA MÁS ${n}?`,`NUNCA MAIS ${n}?`,`UNE VIE SANS ${n} ?`),TI=P(['EINS MUSS','FÜR IMMER WEG!'],['ONE HAS TO GO','FOREVER!'],['UNO SE VA','¡PARA SIEMPRE!'],['UM TEM DE IR','EMBORA DE VEZ!'],['UN SEUL DISPARAÎT','POUR TOUJOURS !']),
+C1=P('Was muss weg? 👇','What has to go? 👇','¿Cuál se va? 👇','Qual vai embora? 👇','Lequel disparaît ? 👇'),C2=P('Schreib 1, 2, 3 oder 4!','Comment 1, 2, 3 or 4!','¡Escribe 1, 2, 3 o 4!','Escreve 1, 2, 3 ou 4!','Écris 1, 2, 3 ou 4 !'),WG=P('WEG!','GONE!','¡FUERA!','FORA!','PARTI !');
+const W=456,X=[62,562,62,562],YY=[404,404,918,918],S0=J.s0,D=J.d1,E0=S0+4*D;
+const feld=(i,t)=>{const x=X[i],y=YY[i],c=ND[A[i]][0],u=t-S0-i*D,akt=u>=0&&u<D,alle=t>=E0,irg=t>=S0&&t<E0,dim=irg&&!akt?1:0,za=akt?1+.045*eo(cl(u/.18))*(1-eo(cl((u-D+.2)/.2))):alle?1+.022*Math.max(0,Math.sin((t-E0)*PI*2/.8-i*PI/2)):1;
+ g.save();g.translate(x+W/2,y+W/2);g.scale(za,za);if(akt&&u>.22&&u<.62)g.rotate(Math.sin(u*62)*.016);
+ g.save();g.shadowColor='rgba(4,10,30,.55)';g.shadowBlur=36;g.shadowOffsetY=16;g.fillStyle='#e8a72a';g.beginPath();g.roundRect(-W/2-12,-W/2-12,W+24,W+24,60);g.fill();g.restore();{const q=g.createLinearGradient(0,-W/2,0,W/2);q.addColorStop(0,'#ffe07a');q.addColorStop(1,'#c97c12');g.fillStyle=akt?'#ff4d5e':q;g.beginPath();g.roundRect(-W/2-12,-W/2-12,W+24,W+24,60);g.fill();}
+ g.beginPath();g.roundRect(-W/2,-W/2,W,W,48);g.save();g.clip();const q=g.createRadialGradient(0,-20,30,0,0,330);q.addColorStop(0,c);q.addColorStop(1,'#1f418c');g.fillStyle=q;g.fillRect(-W/2,-W/2,W,W);
+ const fa=akt?cl((u-.68)/.5):0,b=BI[A[i]];
+ {const off=akt?eo(cl((u-.60)/.16))*(1-eo(cl((u-1.42)/.2))):0;if(off>0){g.save();g.translate(0,W/2-96);g.fillStyle='#0b1430';g.beginPath();g.ellipse(0,0,176*off,46*off,0,0,7);g.fill();g.lineWidth=7;g.strokeStyle='rgba(255,255,255,.35)';g.stroke();g.restore();}else{g.save();g.fillStyle='rgba(8,18,48,.32)';g.filter='blur(12px)';g.beginPath();g.ellipse(6,W/2-96,130,18,0,0,7);g.fill();g.restore();}
+ if(b){const rk=akt&&u>1.5?bk(cl((u-1.5)/.3)):1,dn=fa*fa*W*.95;if(akt&&u>=.68&&u<1.5){g.save();g.beginPath();g.rect(-W/2,-W,W,W*1.5-96);g.ellipse(0,W/2-96,176,46,0,0,PI);g.clip();if(fa<1)setze(g,b,0,-46+dn-60*Math.sin(cl(u-.68)*0),300*(1-fa*.25),{r:fa*.5});g.restore();}else setze(g,b,0,-46+7*Math.sin(t*2.4+i*1.7)*(akt?0:1),300*Math.max(.01,rk),{});}}
+ g.restore();if(dim){g.fillStyle='rgba(10,20,52,.58)';g.beginPath();g.roundRect(-W/2,-W/2,W,W,48);g.fill();}
+ if(akt&&u>.42&&u<1.45){const k=bk(cl((u-.42)/.16)),a=1-cl((u-1.3)/.15);g.save();g.globalAlpha=a;g.lineCap='round';for(const [lw,cc] of[[58,N],[38,'#ff3348']]){g.strokeStyle=cc;g.lineWidth=lw;g.beginPath();const r=118*k;g.moveTo(-r,-r-40);g.lineTo(r,r-40);g.moveTo(r,-r-40);g.lineTo(-r,r-40);g.stroke();}g.restore();}
+ g.restore();
+ const nm=NA[i],gr=Math.min(56,640/nm.length),yy=y+W/2+(W/2-38)*za;g.save();if(dim)g.globalAlpha=.5;U.pill(akt&&u>.95&&u<1.45?WG:nm,x+W/2,yy,akt&&u>.95&&u<1.45?56:gr,za,akt&&u>.95&&u<1.45?'#ff4d5e':'#fff',akt&&u>.95&&u<1.45?'#fff':N);g.restore();
+ g.save();if(dim)g.globalAlpha=.5;const r=40*(alle?1.12+.1*Math.max(0,Math.sin((t-E0)*PI*2/.8-i*PI/2)):1);g.fillStyle=Y;g.strokeStyle=N;g.lineWidth=8;g.beginPath();g.arc(x+34,y+34,r,0,7);g.fill();g.stroke();g.fillStyle=N;g.font='700 52px Fredoka';g.textAlign='center';g.textBaseline='middle';g.fillText(i+1,x+34,y+38);g.restore();};
+const draw=t=>{if(!TX)grund(t);const k=Math.floor((t-S0)/D),akt=t>=S0&&t<E0?k:-1;U.title(TI,1,232,88,960);for(let i=0;i<4;i++)if(i!==akt)feld(i,t);if(akt>=0)feld(akt,t);
+ if(akt>=0){const u=t-S0-akt*D,s=Q(NA[akt]);U.pill(s,540,1500,Math.min(72,1560/s.length),bk(cl(u/.2)),'#ff4d5e','#fff');}else if(t>=E0){const u=t-E0;U.pill(C1,540,1490,72,bk(cl(u/.25)),'#fff',N);U.pill(C2,540,1618,62,bk(cl((u-.25)/.25)),Y,N);}else U.pill(C1,540,1500,72,1,'#fff',N);
+ g.drawImage(MK,40,1796);};
+window.LOES='keine Loesung, jeder entscheidet selbst';go(J.n/30,`eins_${V}_1`,[.1,S0+.5,S0+.9,S0+D+1.1,S0+2*D+1.6,E0+1],draw);
+</script></body></html>
