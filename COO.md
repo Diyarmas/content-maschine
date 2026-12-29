@@ -10,3 +10,11 @@
 
 ## Kanal-Look (28.12.2026, von Diyar freigegeben: „Perfekt so, bitte immer so fuer kuenftige Produktion“)
 Jedes neue Video, auch 1:1-Vorlagen: Hintergrund Kanalblau (`grund()` in nb.js, #1f4075 -> #142749, blasse Kreise), Schatten laufen ins Blau (`ton()`), Schrift Fredoka, Betonung nur Gelb #ffd23f, dazu Rot/Gruen und warmes Holz, Waende/Stein blau, Logo unten links (marke_pos.json [40,1796,96]). Umfaerben: `skripte/stil_farbe.py` (Lila/Tuerkis/Grau -> Blau, Braun gezielt). Neue Seiten in nb.js bei STIL eintragen. Nie fremde Serienlabels oder Folgennummern uebernehmen.
+
+### 29.12. Vormittag
+- **2027 mit 4 Posts am Tag je Sprache durchgeplant** (`skripte/plan/luecken.py` zaehlt fehlende Plaetze). Danach: 5. Platz erst nach der Auswertung Ende Januar.
+- Trendregel angewendet: „Stopp, wenn alle 4 passen“ (vier_N) kommt oefter (vier_1–17), Zimmer-Trick DE vorgezogen, schwache Murmelrennen und Zahnraeder in Sommer/Herbst.
+- Neue eigene Formate im Kanal-Look: `goldjagd` („Verlier den goldenen … nicht!“: 40 gleiche Figuren, eine leuchtet kurz golden, wird immer schneller, am Ende Nummer nennen; Stimme nur aus der Bibliothek) · `echo` („Merk dir die Reihenfolge! Leicht, Mittel, Schwer, Inferno“: vier Figuren leuchten 3/5/7/9-mal auf, jedes Mal eine Frage, am Ende eigene Stufe nennen) · `stoppwas` mit „Deine Bestie“, „Dein Urlaub“, „2028“ · `blind_vorsatz`, `eins_traum`.
+- Bekannte Formate jetzt auch im Kanal-Look: blase 9–11, balken 9–11, springer 8–10.
+- Doppelt belegte Uhrzeiten: vor jeder Buchung `planwacht.py` (vorher ledger.json sichern, danach zuruecksetzen).
+- Rendern: `skripte/bau/nb.sh <spur 1|2> <clip>=<bogen-sek>@<titelbild-sek[:x,y,w]> …`, hoechstens zwei Spuren.

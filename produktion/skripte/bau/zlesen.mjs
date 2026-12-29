@@ -1,0 +1,2 @@
+// node zlesen.mjs "<seite>" <ziel.json> <js-ausdruck> : Wert aus einer Seite lesen (z. B. ({z:Z}) fuer vier_audio.py)
+import fs from 'fs';const {start,open}=await import('/home/claude/content-maschine/produktion/hq3d/srv.mjs');const [u,out,ex]=process.argv.slice(2);const [s,p]=await start();const [b,g]=await open(`http://localhost:${p}/${u}`);fs.writeFileSync(out,JSON.stringify(await g.evaluate(ex)));await b.close();process.exit(0);

@@ -1,0 +1,29 @@
+<!DOCTYPE html><html><body><script type="module">
+// „Merk dir die Reihenfolge! Leicht, Mittel, Schwer, Inferno“ ?v=1–8&l= (29.12., eigenes Format, ~26 s): vier 3D-Figuren leuchten nacheinander auf, jede Stufe laenger und schneller, danach „Wer war Nummer k?“. Plan/Ton: echo_plan.py
+import {g,U,js,go,grund,N,Y,cl,eo,eio,bk} from '/nachbau/nb.js';import {l,v as V} from '/nachbau/t.js';
+const I=['de','en','es','pt','fr'].indexOf(l),P=(...a)=>a[I],J=await js('echo_'+V),TX=new URLSearchParams(location.search).get('ebene')==='text';await document.fonts.load('700 80px Fredoka');const MK=new Image();MK.src=`/marke/${l}_96.png`;await MK.decode();
+const im=async n=>{const i=new Image();i.src=n;await i.decode();return i;},IT=TX?[]:await Promise.all(J.i.map(n=>im(`/nachbau/p3/${J.w}/i${n}.png`)));
+const ST=P(['LEICHT','MITTEL','SCHWER','INFERNO'],['EASY','MEDIUM','HARD','INFERNO'],['FÁCIL','MEDIO','DIFÍCIL','INFIERNO'],['FÁCIL','MÉDIO','DIFÍCIL','INFERNO'],['FACILE','MOYEN','DUR','ENFER']),SF=['#37c46a','#ffb52e','#ff7a3d','#f0364e'],SK=['#fff',N,'#fff','#fff'];
+const T1=P(['MERK DIR DIE','REIHENFOLGE!'],['REMEMBER','THE ORDER!'],['¡MEMORIZA','EL ORDEN!'],['MEMORIZA','A ORDEM!'],['RETIENS','L’ORDRE !']),T2=k=>P(['WER WAR',`NUMMER ${k}?`],['WHO WAS',`NUMBER ${k}?`],['¿QUIÉN FUE',`EL NÚMERO ${k}?`],['QUEM FOI',`O NÚMERO ${k}?`],['QUI ÉTAIT',`LE NUMÉRO ${k} ?`]);
+const TZ=P(['WIE WEIT BIST','DU GEKOMMEN?'],['HOW FAR','DID YOU GET?'],['¿HASTA DÓNDE','LLEGASTE?'],['ATÉ ONDE','CHEGASTE?'],['TU ES ALLÉ','JUSQU’OÙ ?']),CZ=P('Schreib deine Stufe 👇','Comment your level 👇','Escribe tu nivel 👇','Escreve o teu nível 👇','Écris ton niveau 👇');
+const HK=P('4 Stufen. Schaffst du alle?','4 levels. Can you beat them all?','4 niveles. ¿Los superas todos?','4 níveis. Consegues todos?','4 niveaux. Tu les réussis tous ?');
+const PX=[294,786],PY=[800,1262],S4=430,AF=['#ffd23f','#ff8fb8','#5fe08f','#7ecbff'];
+const karte=(k,hell,gr,ri,dim)=>{const x=PX[k%2],y=PY[k>>1],z=1+.07*hell+(ri?.05:0);g.save();g.translate(x,y);g.scale(z*gr,z*gr);g.globalAlpha=dim;const R=S4/2;
+ g.save();g.shadowColor=hell>.05||ri?`rgba(255,226,120,${ri?.9:.95*hell})`:'rgba(4,10,30,.5)';g.shadowBlur=ri?90:30+80*hell;g.shadowOffsetY=hell>.05||ri?0:14;g.fillStyle=ri?'#2fc46b':'#e8a72a';g.beginPath();g.roundRect(-R,-R,S4,S4,56);g.fill();g.restore();
+ const q=g.createRadialGradient(0,-20,20,0,0,310);q.addColorStop(0,'#3d6fc8');q.addColorStop(1,'#1b3a7c');g.fillStyle=q;g.beginPath();g.roundRect(-R+14,-R+14,S4-28,S4-28,46);g.fill();
+ if(hell>0){const h=g.createRadialGradient(0,0,20,0,0,300);h.addColorStop(0,'#fff8d8');h.addColorStop(1,AF[k]);g.save();g.globalAlpha=dim*hell;g.fillStyle=h;g.beginPath();g.roundRect(-R+14,-R+14,S4-28,S4-28,46);g.fill();g.restore();}
+ const b=IT[k],s=340*(1+.08*hell),hb=s*b.height/b.width;g.imageSmoothingQuality='high';g.drawImage(b,-s/2,-hb/2-10*hell,s,hb);
+ g.fillStyle=Y;g.strokeStyle=N;g.lineWidth=9;g.beginPath();g.arc(-R+32,-R+32,46,0,7);g.fill();g.stroke();g.fillStyle=N;g.font='700 62px Fredoka';g.textAlign='center';g.textBaseline='middle';g.fillText('ABCD'[k],-R+32,-R+37);g.restore();};
+const zahl=(n,x,y,r,f)=>{g.save();g.translate(x,y);const z=1+.4*(1-eo(cl(f/.3)));g.scale(z,z);g.fillStyle=Y;g.strokeStyle=N;g.lineWidth=11;g.beginPath();g.arc(0,0,r,0,7);g.fill();g.stroke();g.fillStyle=N;g.font=`700 ${r*1.38}px Fredoka`;g.textAlign='center';g.textBaseline='middle';g.fillText(n,0,r*.09);g.restore();};
+const draw=t=>{if(!TX)grund(t);const zu=t>=J.z;let i=0;while(i<3&&t>=J.s[i].e)i++;const s=J.s[i];
+ if(zu){const u=t-J.z;U.title(TZ,bk(cl(u/.3)),232,104,980);for(let k=0;k<4;k++)U.pill(`${k+1}  ${ST[k]}`,540,560+k*230,112,bk(cl((u-.12-k*.1)/.28)),SF[k],SK[k]);U.pill(CZ,540,1560,66,bk(cl((u-.6)/.3)),'#fff',N);g.drawImage(MK,40,1796);return;}
+ const fr=t>=s.fr,so=t>=s.sol,ant=s.q[s.k-1];
+ if(!TX)for(let k=0;k<4;k++){let h=0;s.f.forEach((f,j)=>{if(s.q[j]===k&&t>=f&&t<f+s.st*.82)h=Math.max(h,Math.min(1,(t-f)/.05)*(1-eio(cl((t-f-s.st*.5)/(s.st*.32)))));});karte(k,h,1,so&&k===ant,so&&k!==ant?.38:1);}
+ if(!fr){U.title(T1,1,222,104,980);if(i===0)U.satz(HK,540,1708,50,{fo:'Fredoka',w:600,f:'#fff',o:13,oc:N,mx:960});
+  if(!TX){const n=s.q.length,D=Math.min(92,880/n),r=Math.min(30,D*.36);for(let j=0;j<n;j++){const an=t>=s.f[j],x=540+(j-(n-1)/2)*D;g.fillStyle=an?Y:'rgba(255,255,255,.16)';g.strokeStyle=an?N:'rgba(255,255,255,.55)';g.lineWidth=6;g.beginPath();g.arc(x,1600,r*(an?1+.35*(1-eo(cl((t-s.f[j])/.2))):1),0,7);g.fill();g.stroke();if(an){g.fillStyle=N;g.font=`700 ${r*1.25}px Fredoka`;g.textAlign='center';g.textBaseline='middle';g.fillText(j+1,x,1602);}}}}
+ else{U.title(T2(s.k),bk(cl((t-s.fr)/.25)),222,112,980);if(!so){const c=t-s.cd;if(c>=0&&!TX){const n=3-Math.floor(c/.5);if(n>0)zahl(n,540,1610,84,(c%.5)/.5);}}else U.pill('ABCD'[ant]+'!',540,1540,116,bk(cl((t-s.sol)/.22)),'#2fc46b','#fff');}
+ const u=t-s.t;U.pill(ST[i],540,452,74,i===0&&t<.3?1:bk(cl(u/.28)),SF[i],SK[i]);
+ g.drawImage(MK,40,1796);};
+window.LOES=`echo_${V}: `+J.s.map(s=>'ABCD'[s.q[s.k-1]]).join(' · ');const a=J.s;
+go(J.n/30,`echo_${V}_1`,[.4,a[0].f[1]+.1,a[0].sol+.4,a[1].f[2]+.1,a[1].cd+.2,a[2].f[4]+.1,a[2].sol+.4,a[3].f[6]+.1,a[3].cd+.7,a[3].sol+.5,J.z+1.2],draw);
+</script></body></html>

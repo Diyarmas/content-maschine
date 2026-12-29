@@ -24,9 +24,9 @@ def jahr27(l):
         for k in range(14): wadd(fx,rg.standard_normal(260)*np.exp(-np.arange(260)/60),h+.15+rg.random()*.55,.10,D)
     finish('jahr27_'+l,v,fx,D)
 def gitter(l,art):
-    for v in os.environ.get('V','1234'):
+    for v in (os.environ['V'].split(',') if ',' in os.environ.get('V','') else os.environ.get('V','1234')):
         J=json.load(open(W+f'{art}_{v}.json'));D=453/30;vo=np.zeros(int(D*SR));fx=vo.copy();add(vo,st(l,'v35_0' if art=='blase' else 'v38_0'),.12)
-        R0=[196,220,174.6,233,207.7,185,246.9,164.8][int(v)-1];sc=[1,9/8,5/4,3/2,5/3,2,9/4,5/2,3];B=D/32
+        R0=[196,220,174.6,233,207.7,185,246.9,164.8][(int(v)-1)%8];sc=[1,9/8,5/4,3/2,5/3,2,9/4,5/2,3];B=D/32
         for i in range(32): c=R0*[1,.75,.8409,.667][(i//4)%4];wadd(fx,pluck(c/2,.6),i*B,.26,D);wadd(fx,pluck(c*[1,1.5,2,1.5][i%4],.3),i*B+B/2,.09,D);wadd(fx,thud(60,.14),i*B,.22,D)
         for p,c in J['pops']:
             f=R0*2*sc[c%9]
@@ -35,9 +35,9 @@ def gitter(l,art):
         finish(f'{art}_{v}_{l}',vo,fx,D)
 blase=lambda l:gitter(l,'blase');balken=lambda l:gitter(l,'balken')
 def springer(l):
-    for v in os.environ.get('V','123'):
+    for v in (os.environ['V'].split(',') if ',' in os.environ.get('V','') else os.environ.get('V','123')):
         J=json.load(open(W+f'springer_{v}.json'));D=8.;vo=np.zeros(int(D*SR));fx=vo.copy();add(vo,st(l,'v32_0'),.12)
-        R0=[146.8,164.8,130.8,155.6,138.6,174.6,123.5][int(v)-1];B=.5
+        R0=[146.8,164.8,130.8,155.6,138.6,174.6,123.5][(int(v)-1)%7];B=.5
         for i in range(16): c=R0*[1,1.189,.8909,.75][i//4];wadd(fx,pluck(c,.6),i*B,.3,D);wadd(fx,pluck(c*[2,3,2.378,3][i%4],.3),i*B+B/2,.12,D);wadd(fx,thud(62,.16),i*B,.32,D)
         for z in J['z']:
             for k in range(8):

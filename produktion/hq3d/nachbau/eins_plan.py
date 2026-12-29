@@ -1,7 +1,7 @@
 # eins_plan.py <satz> … : „Eins muss fuer immer weg!“ (29.12., eigenes Format): vier Dinge, Klappe, Zuschauer entscheidet. Plan + Ton
 import sys,json
 from klang import Spur
-SA=dict(fast='pizza burger pommes nudeln',suess='schoko eis/0 donut/0 keks',geraet='handy fernseher kopfhoerer controller',jahreszeit='sonne schneeflocke blatt blume',tier='hund katz hase fisch',morgen='kaffee spiegelei croissant kaese',abend='pommes brezel schoko kaese',welt='sushi taco pizza burger',kuchen='torte donut/0 croissant eis/0',frei='schlaf reise kopfhoerer controller',imbiss='hotdog burger taco pommes')
+SA=dict(fast='pizza burger pommes nudeln',suess='schoko eis/0 donut/0 keks',geraet='handy fernseher kopfhoerer controller',jahreszeit='sonne schneeflocke blatt blume',tier='hund katz hase fisch',morgen='kaffee spiegelei croissant kaese',abend='pommes brezel schoko kaese',welt='sushi taco pizza burger',kuchen='torte donut/0 croissant eis/0',frei='schlaf reise kopfhoerer controller',imbiss='hotdog burger taco pommes',traum='reise geld liebe erfolg')
 S0,D,N=.9,1.9,330
 for w in sys.argv[1:] or SA:
     json.dump(dict(d=SA[w].split(),s0=S0,d1=D,n=N),open(f'/home/claude/hq/w/eins_{w}.json','w'))

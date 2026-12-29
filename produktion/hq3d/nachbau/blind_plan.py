@@ -1,7 +1,7 @@
 # blind_plan.py <satz> … : „Blindes Ranking“ (29.12., eigenes Format). (Ding, unser Platz) in der Reihenfolge des Auftritts; das Beliebteste landet bewusst nicht vorn. Plan + Ton
 import sys,json
 from klang import Spur
-SA=dict(essen=[('burger',2),('sushi',4),('nudeln',1),('pizza',5),('taco',3)],suess=[('donut/0',3),('eis/0',4),('schoko',5),('torte',1),('keks',2)],tier=[('hase',2),('hund',4),('fisch',3),('katz',1),('hai',5)],kraft=[('fluegel',4),('geist',2),('kraft',5),('uhr',1),('idee',3)],alltag=[('kaffee',3),('handy',5),('kopfhoerer',2),('schlaf',1),('pizza',4)],morgen=[('spiegelei',3),('croissant',4),('kaffee',5),('kaese',1),('donut/0',2)],wunsch=[('erfolg',4),('geld',5),('reise',2),('liebe',3),('schlaf',1)],snack=[('brezel',1),('pommes',4),('keks',3),('schoko',5),('kaese',2)])
+SA=dict(essen=[('burger',2),('sushi',4),('nudeln',1),('pizza',5),('taco',3)],suess=[('donut/0',3),('eis/0',4),('schoko',5),('torte',1),('keks',2)],tier=[('hase',2),('hund',4),('fisch',3),('katz',1),('hai',5)],kraft=[('fluegel',4),('geist',2),('kraft',5),('uhr',1),('idee',3)],alltag=[('kaffee',3),('handy',5),('kopfhoerer',2),('schlaf',1),('pizza',4)],morgen=[('spiegelei',3),('croissant',4),('kaffee',5),('kaese',1),('donut/0',2)],wunsch=[('erfolg',4),('geld',5),('reise',2),('liebe',3),('schlaf',1)],snack=[('brezel',1),('pommes',4),('keks',3),('schoko',5),('kaese',2)],vorsatz=[('kraft',4),('handy',2),('schlaf',5),('buch',3),('geld',1)])
 D=3.0;N=540
 for w in sys.argv[1:] or SA:
     assert sorted(p for _,p in SA[w])==[1,2,3,4,5]
