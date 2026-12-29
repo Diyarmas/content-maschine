@@ -20,12 +20,12 @@ def fam(n,x=''):
     if n.startswith('zahn') or '⚙' in s: return 'zahn'
     if n.startswith('zaehlweise'): return 'fakt'
     return n.split('_')[0]
-MIN=dict(fakt=10,stoppwas=12,eins=10,regen=6,zweimal=6,blind=12,mix=9,vier=6,errate=10,wandel=2,lebt=2,pick=3,bahn=12,balken=10,blase=10,springer=10,handy=10,leser=10,spirale=10,gemaelde=12,taucht=9,starr=9,kinder=20,zahn=11,raus=8,huepf=5,pruef4=5,flagge=8,seil=8)
+MIN=dict(leben=10,kiste=12,oder=12,fehlt=8,folge=8,fakt=10,stoppwas=12,eins=10,regen=6,zweimal=6,blind=12,mix=9,vier=6,errate=10,wandel=2,lebt=2,pick=3,bahn=12,balken=10,blase=10,springer=10,handy=10,leser=10,spirale=10,gemaelde=12,taucht=9,starr=9,kinder=20,zahn=11,raus=8,huepf=5,pruef4=5,flagge=8,seil=8)
 V0,V1=map(D.date.fromisoformat,sys.argv[1:3]);C=[a.split(':')[0] for a in sys.argv[3:]];NUR={a.split(':')[0]:a.split(':')[1].split(',') for a in sys.argv[3:] if ':' in a}
 import os as _os
 _WE=set(_os.listdir('/home/claude/content-maschine/produktion/hq3d/nachbau/p3'))
 WS=lambda x:x if x in _WE and x!='eis' or x=='eis' and x in _WE else x[:-1] if x[:-1] in _WE and x[-1] in 'krws' else x
-W=lambda n:WS(''.join(c for c in n.split('_')[-1] if c.isalpha())) if fam(n) in('wandel','lebt','taucht','starr','mix','zweimal','regen') else None
+W=lambda n:WS(''.join(c for c in n.split('_')[-1] if c.isalpha())) if fam(n) in('wandel','lebt','taucht','starr','mix','zweimal','regen','fehlt','folge') else None
 # Jahreszeiten: Welt -> erlaubte Zeit (MM-TT)
 SAISON=dict(kuerbis=('09-15','11-03'),spuk=('09-15','11-03'),mgrusel=('09-15','11-03'),mgeschenk=('12-01','12-24'),ei=('03-01','04-20'))
 def ok(l,c,t):

@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><body><script type="module">
+// „Wer ist weg?“ ?v=<welt>&l= (29.12., eigenes Format, 11,8 s): neun Figuren merken, Rollladen, eine fehlt und alle haben die Plaetze getauscht. Plan/Ton: fehlt_plan.py
+import {g,U,js,go,grund,N,Y,cl,eo,eio,bk} from '/nachbau/nb.js';import {l,v as V} from '/nachbau/t.js';
+const I=['de','en','es','pt','fr'].indexOf(l),P=(...a)=>a[I],J=await js('fehlt_'+V),PI=Math.PI,TX=new URLSearchParams(location.search).get('ebene')==='text',MK=new Image();MK.src=`/marke/${l}_96.png`;await MK.decode();
+const im=async n=>{const i=new Image();i.src=n;await i.decode();return i;},IT=TX?[]:await Promise.all(J.b.map(n=>im('/nachbau/p3/'+n.replace('/','/i')+'.png')));
+const T1=P(['GLEICH IST','EINER WEG!'],['ONE WILL','DISAPPEAR!'],['UNO VA A','DESAPARECER'],['UM VAI','DESAPARECER'],['L’UN D’EUX VA','DISPARAÎTRE !']),T2=P(['WER','FEHLT?'],['WHO IS','MISSING?'],['¿QUIÉN','FALTA?'],['QUEM','FALTA?'],['QUI','MANQUE ?']),C1=P('Merk dir alle 9! 👀','Remember all 9! 👀','¡Memoriza los 9! 👀','Memoriza os 9! 👀','Retiens les 9 ! 👀'),C2=P('Schreib, wer weg ist! 👇','Comment who is gone! 👇','¡Escribe quién falta! 👇','Escreve quem falta! 👇','Écris qui a disparu ! 👇'),C3=P('Hier bin ich!','Here I am!','¡Aquí estoy!','Estou aqui!','Me voilà !'),C4=P('Hattest du es? Ja oder nein?','Did you get it? Yes or no?','¿Lo tenías? ¿Sí o no?','Acertaste? Sim ou não?','Tu l’avais ? Oui ou non ?');
+const X=[220,540,860],YY=[610,960,1310],BB=[372,1508];
+const brett=y=>{const q=g.createLinearGradient(0,y,0,y+38);q.addColorStop(0,'#e0a35c');q.addColorStop(1,'#a8682f');g.fillStyle=q;g.beginPath();g.roundRect(62,y,956,38,12);g.fill();g.strokeStyle='#6f4119';g.lineWidth=5;g.stroke();};
+const fig=(i,x,y,s,o={})=>{const b=IT[i];g.save();g.translate(x,y);if(o.r)g.rotate(o.r);g.scale(o.sx||1,o.sy||1);if(o.a!=null)g.globalAlpha=o.a;g.imageSmoothingQuality='high';g.drawImage(b,-s/2,-s*b.height/b.width/2,s,s*b.height/b.width);g.restore();};
+const draw=t=>{const vor=t<(J.zu+J.auf)/2+.1,so=t>=J.sol,u=t-J.sol,laden=t<J.auf?eio(cl((t-J.zu)/.38)):1-eio(cl((t-J.auf)/.42));if(!TX){grund(t);
+ g.save();g.shadowColor='rgba(4,10,30,.55)';g.shadowBlur=40;g.shadowOffsetY=18;g.fillStyle='#8a5526';g.beginPath();g.roundRect(26,BB[0]-26,1028,BB[1]-BB[0]+52,56);g.fill();g.restore();{const q=g.createLinearGradient(0,BB[0],0,BB[1]);q.addColorStop(0,'#d99a55');q.addColorStop(1,'#a8682f');g.fillStyle=q;g.beginPath();g.roundRect(32,BB[0]-20,1016,BB[1]-BB[0]+40,50);g.fill();}
+ g.save();g.beginPath();g.roundRect(58,BB[0],964,BB[1]-BB[0],34);g.clip();{const q=g.createLinearGradient(0,BB[0],0,BB[1]);q.addColorStop(0,'#2b4f9a');q.addColorStop(1,'#1b356f');g.fillStyle=q;g.fillRect(58,BB[0],964,BB[1]-BB[0]);}
+ for(const y of YY){g.fillStyle='rgba(6,14,36,.3)';g.fillRect(58,y+176,964,16);brett(y+142);}
+ for(let i=0;i<9;i++){const p=vor?i:J.q[i],x=X[p%3],y=YY[p/3|0];if(!vor&&i===J.z&&!so){continue;}
+  let yy=y,z=1,r=0;const h=Math.abs(Math.sin(t*3.2+i*1.1))*5;if(i===J.z&&so){const f=cl(u/.22);yy=y-900*(1-f*f);z=1+.06*Math.sin(Math.max(0,u-.22)*8)*(u>.22?1:0);
+   if(u>.16){g.save();g.translate(x,y);g.rotate(t*.7);const q=g.createRadialGradient(0,0,20,0,0,190);q.addColorStop(0,'rgba(255,210,63,.85)');q.addColorStop(1,'rgba(255,210,63,0)');g.fillStyle=q;for(let k=0;k<12;k++){g.rotate(PI/6);g.beginPath();g.moveTo(0,0);g.lineTo(-30,-195);g.lineTo(30,-195);g.fill();}g.restore();}}
+  else if(so)g.globalAlpha=.4;
+  g.fillStyle='rgba(6,14,36,.38)';g.beginPath();g.ellipse(x,y+138,92,10,0,0,7);g.fill();fig(i,x,yy-h-10,372*z,{r});g.globalAlpha=1;}
+ if(laden>0){const H=(BB[1]-BB[0])*laden,y0=BB[0]+H;g.save();g.beginPath();g.rect(58,BB[0],964,H);g.clip();g.fillStyle='#7a5210';g.fillRect(58,BB[0],964,H);for(let k=0;k<14;k++){const y=y0-(k+1)*84;const q=g.createLinearGradient(0,y,0,y+84);q.addColorStop(0,'#ffe07a');q.addColorStop(.5,'#f5b731');q.addColorStop(1,'#c98a14');g.fillStyle=q;g.fillRect(58,y,964,80);}g.fillStyle='#8a5526';g.fillRect(58,y0-22,964,22);
+  g.save();g.translate(540,y0-(BB[1]-BB[0])/2);g.font='700 420px Fredoka';g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.lineWidth=44;g.strokeStyle=N;g.strokeText('?',0,20);g.fillStyle='#fff';g.fillText('?',0,20);g.restore();g.restore();g.fillStyle='rgba(6,14,36,.35)';g.fillRect(58,y0,964,14);}
+ g.restore();}
+ U.title(vor?T1:T2,1,206,vor?96:112,960);
+ if(vor)U.pill(C1,540,1630,70,1,'#fff',N);else if(!so){const w=t-J.cd;U.pill(C2,w>=0?460:540,1630,w>=0?56:66,bk(cl((t-J.auf-.2)/.25)),'#fff',N);const n=3-Math.floor(w/.75),f=(w%.75)/.75;if(w>=0&&n>0&&!TX){g.save();g.translate(946,1630);const z=1+.4*(1-eo(cl(f/.3)));g.scale(z,z);g.fillStyle=Y;g.strokeStyle=N;g.lineWidth=11;g.beginPath();g.arc(0,0,76,0,7);g.fill();g.stroke();g.fillStyle=N;g.font='700 106px Fredoka';g.textAlign='center';g.textBaseline='middle';g.fillText(n,0,8);g.restore();}}
+ else{const p=J.q[J.z];U.pill(C3,X[p%3],YY[p/3|0]+160,48,bk(cl((u-.25)/.2)),'#2fc46b','#fff');U.pill(C4,540,1630,Math.min(62,1640/C4.length),bk(cl((u-.5)/.25)),'#fff',N);}
+ g.drawImage(MK,40,1796);};
+window.LOES=`fehlt_${V}: ${J.b[J.z]}`;go(J.n/30,`fehlt_${V}_1`,[.1,J.zu+.2,J.auf+.6,J.cd+.4,J.sol+.8],draw);
+</script></body></html>
