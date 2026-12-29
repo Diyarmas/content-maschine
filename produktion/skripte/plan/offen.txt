@@ -28,3 +28,4 @@ errate 8 und 5 (Schweden, Suedkorea) nicht noetig (kein Publikumsland).
 Feb Woche 2 (08.-14.02.): Titelbilder liegen fertig in cov/kal, Hochladen erst nach Wochencheck 03.01. (flache alte Clips wie Tank/Schokolava/Ente evtl. vorher gegen Gewinner tauschen).
 29.12. 21:03 Glas DreiFallen vom 06.01. auf 31.07. (5. Platz) verschoben, dafuer fangfeld_1 am 06.01. (neue Variante zum Versteck-Treffer ES 27.12.; Ende immer Feld 8). 31.07. damit voll, Juli-Luecke nur noch 17.07. EN/ES/PT/FR.
 29.12. 21:20 17.07. und 12.03. (DE/ES) gefuellt: 5 am Tag jetzt lueckenlos bis 01.08.
+29.12. 21:30 fangfeld_2 (Koenige, Ende Feld 3) fertig: MP4 2d0e35ab2f6fb034d2032225d378c90051a663c1 TB 529a56674e9db8fce39505474392a77f847bbaf1, Reserve; einplanen, wenn fangfeld_1 am 06.01. zieht (Abstand 25 Tage).
