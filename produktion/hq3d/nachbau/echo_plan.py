@@ -1,7 +1,7 @@
 # echo_plan.py <nr …> : „Leicht, Mittel, Schwer, Inferno: Merk dir die Reihenfolge!“ (29.12., eigenes Format, ~26 s). Vier Figuren leuchten nacheinander auf (3, 5, 7, 9 Mal, immer schneller), nach jeder Stufe „Wer war Nummer k?“, 3-2-1, Aufloesung. Plan + Ton
 import sys,json,numpy as np
 from klang import Spur,SR,t_
-W={1:('donut',(0,2,5,8)),2:('eule',(1,3,6,8)),3:('kater',(0,3,6,9)),4:('robo',(0,2,6,9)),5:('eis',(1,4,6,8)),6:('pilz',(0,2,5,7)),7:('monster',(1,4,6,9)),8:('kaktus',(0,4,6,8)),9:('schnecke',(1,2,5,9)),10:('auto',(0,2,3,8)),11:('dino',(0,1,2,3)),12:('ball',(0,1,2,4)),13:('tasse',(0,1,2,4)),14:('falter',(0,1,5,7)),15:('haus',(0,1,2,9)),16:('koffer',(0,1,2,3)),17:('herz',(0,2,3,6)),18:('planet',(1,3,5,6)),19:('trank',(0,1,2,3)),20:('hut',(0,3,7,8))}
+W={1:('donut',(0,2,5,8)),2:('eule',(1,3,6,8)),3:('kater',(0,3,6,9)),4:('robo',(0,2,6,9)),5:('eis',(1,4,6,8)),6:('pilz',(0,2,5,7)),7:('monster',(1,4,6,9)),8:('kaktus',(0,4,6,8)),9:('schnecke',(1,2,5,9)),10:('auto',(0,2,3,8)),11:('dino',(0,1,2,3)),12:('ball',(0,1,2,4)),13:('tasse',(0,1,2,4)),14:('falter',(0,1,5,7)),15:('haus',(0,1,2,9)),16:('koffer',(0,1,2,3)),17:('herz',(0,2,3,6)),18:('planet',(1,3,5,6)),19:('trank',(0,1,2,3)),20:('hut',(0,3,7,8)),21:('rakete',(0,2,5,8)),22:('kaefer',(1,3,6,8)),23:('x02',(0,2,5,8)),24:('x07',(1,3,6,8)),25:('x14',(0,3,6,9)),26:('x20',(1,4,6,9))}
 LN=(3,5,7,9);ST=(.62,.52,.45,.39);NO=(392,494,587,784)
 for v in map(int,sys.argv[1:]):
     rg=np.random.default_rng(9100+v*17);w,ix=W[v];t=.3;S=[]

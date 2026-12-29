@@ -1,6 +1,6 @@
 # stoppwas_plan.py <satz> … : „Stopp! Was bekommst du?“ (29.12., eigenes Format): Dinge laufen durch ein Fenster, 5 Bilder je Ding. Wer pausiert, bekommt seins. Zwei Jackpots. Plan + Ton -> hq/w/stoppwas_<satz>.json/_1.wav
 import sys,json,numpy as np,soundfile as sf
-SR=44100;ST=5;KN=78;SA=dict(jahr=12,jahr28=12,bestie=10,urlaub=10,kraft=12,katze=9,trank=10,talent=10,morgen=9,gehirn=10,zehn=12,woche=10,essen=10,name=10,beruf=10,laune=10);JP=(19,58)
+SR=44100;ST=5;KN=78;SA=dict(jahr=12,jahr28=12,bestie=10,urlaub=10,kraft=12,katze=9,trank=10,talent=10,morgen=9,gehirn=10,zehn=12,woche=10,essen=10,name=10,beruf=10,laune=10,film=10,sommer=10,party=10,montag=10,monster=10);JP=(19,58)
 def plan(w,z=0):
     rg=np.random.default_rng(900+z+sum(map(ord,w)));q=[]
     while len(q)<KN:

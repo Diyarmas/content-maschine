@@ -11,6 +11,7 @@ for v in L.values():
     for l,b in B.items():
         if v['b']==b:N[l][v['t'][:10]].add((str(v['n']),str(v.get('txt',''))[:60]))
 def fam(n,x=''):
+    n=n.replace('springerl_','springer_').replace('pingul_','pingu_').replace('altkueche','wandel').replace('altpick','pick3w')
     s=(n+' '+x).lower()
     if 'flagge' in n: return 'flagge'
     if n.startswith('raus'): return 'raus'

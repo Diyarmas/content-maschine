@@ -32,6 +32,11 @@ def gitter(l,art):
             f=R0*2*sc[c%9]
             if art=='blase': x=tt(.09);wadd(fx,np.sin(6.283*np.cumsum(f*(1+1.6*x/.09))/SR)*np.exp(-28*x)+.3*rg.standard_normal(len(x))*np.exp(-160*x),p/30,.24,D)
             else: wadd(fx,bell(f*2,.35),p/30,.085,D)
+        if int(v)>12 and v!='14': # 3-2-1 ab 13 s, Aufloesung ab 15,1 s (Seite: RL)
+            DU=19.1;n=int(DU*SR);k=int(13*SR);r0=int(15.1*SR);q=np.concatenate([fx,fx])[:n];q[k:r0]*=.6;q[r0:]*=.3;vo=np.concatenate([vo,np.zeros(n)])[:n];fx=q;D=DU
+            for i in range(3): add(fx,pluck((440,554,659)[i],.25),13+i*.7,.5)
+            add(fx,whoosh(.6,700),14.95,.4);add(fx,thud(60,.4),15.1,.8)
+            for i,f in enumerate((523,659,784,1047)): add(fx,bell(f,1.2),15.1+i*.06,.28)
         finish(f'{art}_{v}_{l}',vo,fx,D)
 blase=lambda l:gitter(l,'blase');balken=lambda l:gitter(l,'balken')
 def springer(l):

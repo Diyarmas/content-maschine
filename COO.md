@@ -50,3 +50,10 @@ Nur der Hashtag, nicht das Video. Regel: #gehirntest nie wieder verwenden, Ersat
 - TikTok hat springer_1 (DE, 8 s, durchgehend dasselbe Brett) aus „Für dich“ genommen: „Nicht originale Inhalte, Inhalte niedriger Qualität“. Die Meldung nennt ausdrücklich sehr kurze Videos, statische Bilder, GIFs.
 - Regel ab jetzt: Auf TikTok nichts unter etwa 12 s und nichts, bei dem sich das Bild kaum verändert. Suchvideos bekommen 3-2-1 und Auflösung im selben Video (Muster: nachbau/springerl.html, 17 s). Stopp-Spiele laufen zweimal durch (x2…).
 - Erledigt: stoppvier2 (29.12./02.01.) und jahr27 (31.12.) auf doppelte Länge. Offen vor TikTok: pingu_* (6,4 s, ab 09.01.), streifen_1 19.01., krondieb 23.01., ampel_1 25.01., nt_stecker 08.02., pixel_*/haus_* (6 s, ab 18.02.), nt_glocke 26.02., springer_* ab 06.02. → springerl_*.
+
+## 29.12. 14:50 – Suchformate mit Aufloesung, Juni auf 5 am Tag
+- Lampen (ab v2), Klangjagd (ab v2), Blase und Balken (ab v13, ausser 14) haben jetzt im selben Video 3-2-1 und Aufloesung (18,6 / 21 / 19,1 s). Springer = springerl (lange Fassung), Suchbild-Gruppen = pingul (17 s mit Aufloesung), alle alten Termine getauscht (Springer 3, 9, 10 offen).
+- Dauer aller geplanten Clips: dauer.py -> dauer.json. Unter 9 s auf TikTok gibt es nur noch doppelt (b16/x2.py, x2info.py); Januar getauscht, Februar beim Titelbild-Durchgang.
+- Titelbild bei „Einer kommt zweimal“: nie die Loesungsfigur zeigen (Zeitpunkt aus dem Plan waehlen, Liste in offen.txt).
+- Januar-/Februar-Posts koennen in Metricool eine andere id haben als im Ledger (Titelbild-Durchgang, Umzug): bei 404 per getScheduledPosts holen.
+
