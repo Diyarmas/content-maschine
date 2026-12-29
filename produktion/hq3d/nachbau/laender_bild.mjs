@@ -1,0 +1,2 @@
+// laender_bild.mjs <land> … : Motiv aus laender3d.html -> press/<land>.jpg
+import fs from 'fs';const {start,open}=await import('../srv.mjs');const [s,p]=await start();for(const v of process.argv.slice(2)){const [b,g]=await open(`http://localhost:${p}/nachbau/laender3d.html?v=${v}`);fs.writeFileSync(new URL(`press/${v}.jpg`,import.meta.url),Buffer.from(await g.evaluate(()=>window.jpg()),'base64'));await b.close();}process.exit(0);

@@ -20,3 +20,4 @@ Schach flach -> gekippt, spaeter: 25.11. springer_9 -> springerl_3 (Text springe
 FR YouTube 06.-12.01.: erst im Wochencheck 03.01. entscheiden (Wirkung EN-Test ansehen), dann fr_ohneyt.py
 wandel3_leine (Waescheleine: R1 gruenes T-Shirt->tuerkisgruen, R2 rosa Socke->pfirsich): ES/PT 15.01.; DE/EN/FR noch frei -> Sommer
 Lehre: Render ueberleben Pausen >2 min nach Antwortende NICHT (17:18 abgebrochen) -> innerhalb des Zugs warten oder q3.sh/q4.sh neu starten (ueberspringen Fertiges).
+land_peru neu (Machu Picchu), Motive bauen: node nachbau/laender_bild.mjs <land> (aus hq3d)

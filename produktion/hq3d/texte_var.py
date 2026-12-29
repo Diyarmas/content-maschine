@@ -1566,3 +1566,4 @@ _wdh('altkizi_x',[('In diesem Kinderzimmer tut sich was 🧸','Schau dich in Ruh
 ('Algo muda neste quarto de criança 🧸','Olha com calma para tudo 🧸 Só uma coisa muda, e muda muito devagar. Qual é? 👇','Desconfiaste primeiro da prateleira? 😄'),
 ('Ça bouge dans cette chambre d’enfant 🧸','Regarde partout, tranquillement 🧸 Une seule chose change, et très lentement. Laquelle ? 👇','Tu as d’abord soupçonné l’étagère ? 😄')],
 [['suchspiel','veränderung'],['spotthechange','observation'],['observacion','retovisual'],['observação','desafiovisual'],['observation','testvisuel']])
+XV['land_peru']={l:_LT[1][k] for k,l in enumerate(('de','en','es','pt','fr'))}

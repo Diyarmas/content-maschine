@@ -1711,3 +1711,8 @@ Regel (Diyar 27.12. 14:48): "5 Pruefungen" beginnt nie mit Bechern/Kugel verfolg
 - 15.01. Spanisch und Portugiesisch: altes Schlafzimmer-Video mit auffälligem Lampenwechsel gegen die Wäscheleine getauscht (3D, zwei Runden, sehr langsamer Farbwechsel, noch nie veröffentlicht).
 - Länderraten 02.02.: Deutsch Serbien, Spanisch Peru, Französisch Senegal.
 - 04.11. Schach auf die gekippte Fassung getauscht.
+
+### 29.12.2026, 18:45 Uhr
+- Messer-Video mit Ländern: Griechenland, Indien, Portugal, Marokko und neu Peru (Machu Picchu mit Lamas) gerendert, eingeplant am 07.07., je Sprache ein passendes Land.
+- Länderraten: alle Länder von 19 bis 37 fertig gerendert und angesehen.
+- Kommentarrunde 18:40 in allen fünf Sprachen beantwortet.

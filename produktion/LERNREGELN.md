@@ -39,3 +39,4 @@ Fällt eine Antwort schwach aus: umbauen oder tauschen, nicht einplanen.
 - 5 gegen 4 Videos am Tag: gleich viele Aufrufe je Video? (Ende Januar)
 - Farbwechsel: schwer gegen leicht; alter Stil gegen 3D.
 - Welche neuen Formate vom Januar ziehen in mindestens 3 Sprachen? (14.01. Zwischenstand, 31.01. Entscheidung)
+- Beobachtung 29.12.: Bei „Nur einer lebt“ mit Katzenköpfen lasen zwei französische Zuschauer „die anderen sind tot“ und fanden es unheimlich. Bei Tieren deshalb testen: „Nur einer ist echt“ statt „Nur einer lebt“, dazu ganze Figuren statt nur Köpfe.
