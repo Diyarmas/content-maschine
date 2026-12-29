@@ -1705,3 +1705,9 @@ Regel (Diyar 27.12. 14:48): "5 Pruefungen" beginnt nie mit Bechern/Kugel verfolg
 - Länderraten passt jetzt je Kanal zum Publikum (Januar und 2. Februar): Kroatien, Haiti, Indien, UK, Portugal, Brasilien, Mexiko, Tunesien.
 - Schachbretter vom 19.03. und 14.06. auf die gekippte Ansicht getauscht. Schachtexte abwechslungsreicher.
 - Kommentarrunde 17 Uhr in allen fünf Sprachen beantwortet.
+
+### 29.12.2026, 18:05 Uhr
+- Fünfter Platz Juli bis auf drei Tage voll (7., 17., 31.), August zusätzlich 24. und 26.
+- 15.01. Spanisch und Portugiesisch: altes Schlafzimmer-Video mit auffälligem Lampenwechsel gegen die Wäscheleine getauscht (3D, zwei Runden, sehr langsamer Farbwechsel, noch nie veröffentlicht).
+- Länderraten 02.02.: Deutsch Serbien, Spanisch Peru, Französisch Senegal.
+- 04.11. Schach auf die gekippte Fassung getauscht.

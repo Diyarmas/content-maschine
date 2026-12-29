@@ -16,3 +16,7 @@ Offene Schleifen ohne Aufloesung im Video (bahn_1, balken_1, gemaelde_1, Schatte
 altkizi_x (Kinderzimmer, Schnee im Fenster) -> Ende Nov 2027 einplanen, Cover neu ohne orange Pille oben
 29.12. 17:15 Laenderraten je Zuschauerland fuer die spaeteren Termine (Clips errate_NN): 18.07. DE21 EN37 ES32 FR25 PT7 | 29.07. DE10 EN6 ES12 FR26 PT1 | 08.08. DE19 EN9 ES31 FR27 PT29 | 30.08. DE22 EN36 ES33 FR28 PT2 | 10.09. DE20 EN6 ES34 FR23 PT30 | 29.09. DE18 EN35 ES7 FR24 PT7 ; 02.02. DE19 ES31 FR25 statt Brasilien. Philippinen/Albanien/Ecuador/DR Kongo erst bauen, wenn Januar-Test (09./15./25.01.) laeuft.
 Sept-Dez 5. Platz: erst Januar-Zahlen, dann Wiederholungen/Varianten der Gewinner statt blind fuellen. Einmalige Januar-Clips sind ab Sept. wiederholbar.
+Schach flach -> gekippt, spaeter: 25.11. springer_9 -> springerl_3 (Text springerl_3), 29.12.2027 springer_10 -> springerl_5
+FR YouTube 06.-12.01.: erst im Wochencheck 03.01. entscheiden (Wirkung EN-Test ansehen), dann fr_ohneyt.py
+wandel3_leine (Waescheleine: R1 gruenes T-Shirt->tuerkisgruen, R2 rosa Socke->pfirsich): ES/PT 15.01.; DE/EN/FR noch frei -> Sommer
+Lehre: Render ueberleben Pausen >2 min nach Antwortende NICHT (17:18 abgebrochen) -> innerhalb des Zugs warten oder q3.sh/q4.sh neu starten (ueberspringen Fertiges).
