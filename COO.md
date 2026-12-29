@@ -32,3 +32,16 @@ Jedes neue Video, auch 1:1-Vorlagen: Hintergrund Kanalblau (`grund()` in nb.js, 
 
 ### 29.12. 12:10 – Februar auf 5 Videos am Tag
 Fünfter Platz (Instagram, TikTok, YouTube) für 01.–28.02. in allen fünf Sprachen angelegt, Restlücken DE 25.02., FR 08.02. und 20.02. folgen direkt. Neue Folgen: balken 12/13, springer 11/12, vier 21/22, zweimal x01/x05/x10, folge x01/x08, fehlt x02/x06, eins_sofa. Merker: April/Mai haben bei „schnitt“ und „25 Zahlen“ wiederholte Beschreibungen im Abstand von 8–11 Tagen, beim Titelbild-Durchgang neu texten.
+
+### 29.12. 12:26 – TikTok hat den Hashtag #gehirntest entfernt
+Nur der Hashtag, nicht das Video. Regel: #gehirntest nie wieder verwenden, Ersatz #denksport. Vorlagen (texte_var, texte_reihe) geändert, Januar in Metricool getauscht; Februar bis Dezember (rund 97 deutsche Posts, vor allem „5 Prüfungen“ und „3 Runden“) folgen mit gtag.py. Andere Sprachen beobachten (#braintest, #testcerveau, #testecerebral, #retomental): bisher keine Meldung.
+
+## 29.12. 12:40 – Facebook-Challenge Hora de Acertijos (bis 18.01.)
+- Ziel: Aufrufe auf neuen Posts bis 18.01.; Videos auf Facebook brauchen ~72 h, also zaehlt vor allem alles bis ~10.01.
+- Regel: Von den 5 ES-Posts am Tag bekommen die 4 mit den auf Facebook starken Formaten den Facebook-Kanal (Such dir einen aus, Veraenderung, Nur einer lebt, Zahnrad, Alibi). 5 Pruefungen, Split Brain, Pause, Zahlen/Statistik eher nur ity.
+- 31.12.-03.01. getauscht (fbtausch.py). Bei der naechsten 3-Tage-Auswertung (30.12., 02.01.) fuer 04.-10.01. genauso pruefen.
+
+## 29.12. 12:45 – zwei Fallen
+- folge_* mit Frage "Nummer 2" (mwg, schnecke, spuk, x03, x07, x10, x12, x15, x19): Titelbild IMMER bei @0.4 (erste Figur), nie @1.0 (zeigt die Loesung). Neue Bilder: Commit 47ef57f6… (x07: 458820e8…). Februar umgestellt; OFFEN in den Monatsrunden: x10/x15/x19 Mai-Juli, mwg 20.11., schnecke 20.12. (Werkzeug cov1.py).
+- blind_*: neues Thema braucht Eintrag in TH in blind.html, sonst steht "undefined" im Titel (abend/fastfood neu gerendert).
+- #gehirntest Februar: 4 geaendert, die 8 ohne Titelbild (03., 07., 09., 12., 15., 17., 21., 27.02.) zusammen mit der Titelbild-Runde.
