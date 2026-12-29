@@ -29,3 +29,6 @@ Jedes neue Video, auch 1:1-Vorlagen: Hintergrund Kanalblau (`grund()` in nb.js, 
 - 5. Platz ab 01.02.: Instagram, TikTok, YouTube; Facebook bleibt bei 4. Verteilen mit `platz5.py <von> <bis> <clips>`, Zeilen mit `neu5.py`. Februar: 01.–10.02. angelegt (41 Posts), Rest der Liste `platz5_feb1.json` ab Zeile 41, danach Lücken mit neuen Folgen (balken, springer, vier, regen, blase) füllen. Ab etwa April/Mai Wiederholungen der Dezember-Gewinner.
 - Gleiche Folge-Nummer in kurzem Abstand: eigene Texte schreiben (folge_x30 EN/PT gemacht).
 - CSV-Sammelimport von Metricool geprüft: keine KI-Kennzeichnung für TikTok und YouTube, deshalb nicht nutzbar.
+
+### 29.12. 12:10 – Februar auf 5 Videos am Tag
+Fünfter Platz (Instagram, TikTok, YouTube) für 01.–28.02. in allen fünf Sprachen angelegt, Restlücken DE 25.02., FR 08.02. und 20.02. folgen direkt. Neue Folgen: balken 12/13, springer 11/12, vier 21/22, zweimal x01/x05/x10, folge x01/x08, fehlt x02/x06, eins_sofa. Merker: April/Mai haben bei „schnitt“ und „25 Zahlen“ wiederholte Beschreibungen im Abstand von 8–11 Tagen, beim Titelbild-Durchgang neu texten.

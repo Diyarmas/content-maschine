@@ -6,7 +6,7 @@ kraft='fluegel geist|uhr idee|kraft glueck|erfolg geld|liebe reise|schlaf contro
 naschen='schoko keks|eis/0 torte|donut/0 croissant|cola kaffee|brezel kaese|pizza pommes',freizeit='controller buch|fernseher kopfhoerer|reise geld|ball/0 boot/1|sonne schlaf|kaffee handy',
 reise='boot/1 rakete/0|sonne schneeflocke|koffer/3 schlaf|auto/0 boot/5|pizza sushi|planet/0 haus/0',morgen='kaffee cola|spiegelei croissant|kaese schoko|schlaf handy|brezel keks|sonne kopfhoerer',
 wild='hai dino/1|monster/5 spuk/3|robo/0 kater/5|rakete/1 fluegel|geist uhr|kaktus/3 pilz/3',herz='liebe geld|glueck erfolg|hund liebe|torte blume|schlaf reise|schoko pizza',
-imbiss='hotdog burger|taco pizza|pommes brezel|cola eis/0|brokkoli spiegelei|nudeln sushi',herbst='blatt blume|kaffee schoko|buch fernseher|croissant torte|schlaf reise|eule/3 kater/3')
+imbiss='hotdog burger|taco pizza|pommes brezel|cola eis/0|brokkoli spiegelei|nudeln sushi',date='liebe schoko|torte sushi|reise schlaf|fernseher kopfhoerer|kaffee cola|buch controller',party='pizza taco|cola torte|kopfhoerer controller|ball/0 schlaf|dino/3 robo/2|geld glueck',traum='fluegel uhr|rakete/0 boot/1|liebe erfolg|haus/0 reise|kraft geist|sonne schneeflocke',herbst='blatt blume|kaffee schoko|buch fernseher|croissant torte|schlaf reise|eule/3 kater/3')
 D0,D,N=1.75,1.72,None
 if __name__=='__main__':
     for w in sys.argv[1:] or SA:
