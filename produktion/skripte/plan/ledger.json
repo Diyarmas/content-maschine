@@ -58386,5 +58386,95 @@
 "net": "fity",
 "draft": false,
 "txt": "memoflagge_g"
+},
+"6499209495270408275": {
+"b": "7925556",
+"t": "2027-08-23T12:00",
+"id": 491106306,
+"n": "raus_kaktus",
+"net": "fity",
+"draft": false,
+"txt": "raus_kaktus"
+},
+"-7236154266178795036": {
+"b": "8100147",
+"t": "2027-08-23T07:00",
+"id": 491106334,
+"n": "raus_kaktus",
+"net": "fity",
+"draft": false,
+"txt": "raus_kaktus"
+},
+"8421621615719369532": {
+"b": "8382915",
+"t": "2027-08-23T12:00",
+"id": 491106369,
+"n": "raus_kaktus",
+"net": "fity",
+"draft": false,
+"txt": "raus_kaktus"
+},
+"-7569769437125786166": {
+"b": "8586907",
+"t": "2027-08-23T12:00",
+"id": 491106468,
+"n": "raus_kaktus",
+"net": "fity",
+"draft": false,
+"txt": "raus_kaktus"
+},
+"-8969167842871586820": {
+"b": "8441257",
+"t": "2027-08-23T13:00",
+"id": 491106410,
+"n": "raus_kaktus",
+"net": "fity",
+"draft": false,
+"txt": "raus_kaktus"
+},
+"-3818449742047656129": {
+"b": "7925556",
+"t": "2027-12-04T07:00",
+"id": 491106494,
+"n": "lebt3_kaefer8",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaefer8"
+},
+"4152570154867903335": {
+"b": "8100147",
+"t": "2027-12-04T02:00",
+"id": 491106535,
+"n": "lebt3_kaefer8",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaefer8"
+},
+"-8901866136974700615": {
+"b": "8382915",
+"t": "2027-12-04T03:00",
+"id": 491106579,
+"n": "lebt3_kaefer8",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaefer8"
+},
+"782595874623668416": {
+"b": "8586907",
+"t": "2027-12-04T07:30",
+"id": 491106711,
+"n": "lebt3_kaefer8",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaefer8"
+},
+"1584384849101017030": {
+"b": "8441257",
+"t": "2027-12-04T08:00",
+"id": 491106635,
+"n": "lebt3_kaefer8",
+"net": "fity",
+"draft": false,
+"txt": "lebt3_kaefer8"
 }
 }
