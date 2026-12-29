@@ -15,7 +15,7 @@ for v in L.values():
         if v['b']==b: _DA[l].add(str(v['n']).replace('stm_',''))
 if __name__=='__main__':
     for c in C:
-        LS=[l for l in NUR.get(c,B) if c not in _DA[l]]
+        LS=[l for l in NUR.get(c,B) if __import__('os').environ.get('WDH') or c not in _DA[l]] # WDH=1: Wiederholung eigener alter Clips erlaubt
         if not LS: print('SCHON',c);continue
         best=None
         for d in T5:
