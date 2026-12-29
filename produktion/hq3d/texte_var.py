@@ -1063,3 +1063,9 @@ _M('l',("Welches Land hat sich reingeschlichen? 🕵️","Eben war hier noch ein
 for _a,_b in dict(d7='d1',d8='d2',d9='d4',d10='b2',d11='d6',d12='b1',d13='d5').items(): XV['wandelflagge_'+_a]=XV['wandelflagge_'+_b]
 for _a,_b in dict(g='a',h='b',i='d',k='a').items(): XV['memoflagge_'+_a]=XV['memoflagge_'+_b]
 for _i,(_w,_e) in enumerate(dict(kaktus='🌵',rakete='🚀',falter='🦋',koffer='🧳',mspiel='🎳',hut='🎩',boot='⛵',haus='🏡',mparty='🎉',herz='💛',auto='🏎️',mschatz='💎',mwinter='❄️').items()): XV['raus_'+_w]={l:(*[x.replace('{e}',_e) for x in _RT[(_i+1)%3][i]],_RG[l]) for i,l in enumerate(('de','en','es','pt','fr'))}
+XV['raeder_1']=dict(
+ de=('Mehr Türen oder mehr Räder auf der Welt? 🚪','Eine Frage, und der Schlaf ist vorbei 🚪 Hotels, Häuser, Bürostühle, Autos: Was gibt es öfter? Schreib Türen oder Räder 👇','Türen oder Räder? Und was hast du noch auf deiner Liste? 🤔',['türenoderräder','gedanken']),
+ en=('More doors or more wheels in the world? 🚪','One question, and there goes your sleep 🚪 Hotels, houses, office chairs, cars: which are there more of? Comment doors or wheels 👇','Doors or wheels? And what else is on your list? 🤔',['doorsorwheels','latenightthoughts']),
+ es=('¿Más puertas o más ruedas en el mundo? 🚪','Una pregunta y adiós al sueño 🚪 Hoteles, casas, sillas de oficina, autos: ¿de qué hay más? Escribe puertas o ruedas 👇','¿Puertas o ruedas? ¿Y qué más hay en tu lista? 🤔',['puertasoruedas','pensamientos']),
+ pt=('Mais portas ou mais rodas no mundo? 🚪','Uma pergunta e lá se vai o sono 🚪 Hotéis, casas, cadeiras de escritório, carros: do que é que há mais? Escreve portas ou rodas 👇','Portas ou rodas? E que mais tens na tua lista? 🤔',['portasourodas','pensamentos']),
+ fr=('Plus de portes ou plus de roues au monde ? 🚪','Une question, et adieu le sommeil 🚪 Hôtels, maisons, chaises de bureau, voitures : il y a plus de quoi ? Écris portes ou roues 👇','Portes ou roues ? Et tu ajoutes quoi à la liste ? 🤔',['portesouroues','pensees']))

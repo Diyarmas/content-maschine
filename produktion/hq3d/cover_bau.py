@@ -25,7 +25,7 @@ def titel(s):
 def quelle(c,l):
     f=f'stm_{c}_{l}.mp4'
     return O+f if os.path.exists(O+f) else f'https://raw.githubusercontent.com/Diyarmas/content-maschine/{S.get(f,0)}/{f}'
-CR={('balken',True):[66,428,948],('pruef4',True):[90,575,900],('pruef4',False):[45,520,990],('finger',True):[80,560,920],('reich',True):[66,560,948],('gipfel',True):[66,560,948],('lebt3',True):[66,500,948]}
+CR={('raus',False):[66,505,948],('balken',True):[66,428,948],('pruef4',True):[90,575,900],('pruef4',False):[45,520,990],('finger',True):[80,560,920],('reich',True):[66,560,948],('gipfel',True):[66,560,948],('lebt3',True):[66,500,948]}
 J=[]
 for a in sys.argv[1:]:
     m=re.match(r'(\w+)(?:@([\d.]+))?(?::([\d,]+))?$',a);c=m[1];q=XV.get(c) or XR.get(c) or X.get(c) or json.load(open('cov_extra.json')).get(c)
