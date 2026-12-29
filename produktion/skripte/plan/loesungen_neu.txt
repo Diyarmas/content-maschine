@@ -43,3 +43,4 @@ errate: 3 Japan | 4 Kanada | 5 Südkorea | 6 Jamaika | 7 Argentinien | 8 Schwede
 vier: Bild 98–100, 242–244, 386–388 (3,3 s / 8,1 s / 12,9 s)
 mix_<welt>: keine Loesung, jeder bekommt etwas anderes. PERFEKT-Momente (Sek.) stehen in hq/w/mix_<welt>.json Feld p
 zaehlweise_1 (Tueren oder Raeder): KEIN Gewinner; je nach Zaehlweise 18:10, 18:42, 46:42, 46:47, 37:47, 55:47 Mrd., grobe Schaetzung
+29.12. FAKTEN-DUELL fakt_*: huhn=Huehner 27,7:8,2 Mrd. (FAO 2024) | baum=Baeume 3.000:max.400 Mrd. (Nature 2015/NASA) | insel=Schweden 267.570:~17.500 | wueste=Antarktis 14,2:9,2 Mio km2 | venus=Drehung 243:225 Tage | pyra=Sudan ~230:~118 | knochen=Baby ~300:206
