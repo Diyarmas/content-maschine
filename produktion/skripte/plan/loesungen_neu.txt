@@ -97,3 +97,5 @@ echo_9: D · A · D · B
 echo_10: B · D · A · B
 blase_12: E4
 29.12. mittags: balken_12 C4 · balken_13 D8 · balken_14 A6 · blase_13 B2 · blase_14 E5 · springer_11 d2 · springer_12 c6 · springer_13 d3 · springer_14 c5 · zweimal x01 Nr2 · x05 Nr5 · x10 Nr2 · x02 Nr3 · x04 Nr2 · x06 Nr5 · x08 Nr2 · folge x01 4=A · x08 3=A · x03 2=B · x07 2=B · x12 2=B · x16 5=C · fehlt x02/7 gruener Donut · x06/2 Schnecke Schachmuster · x09/8 · x13/9 · x19/1 · x26/6 · echo_11 A D A B · 12 B A C A · 13 B C D C · 14 A B C A · goldjagd_10 Donut 12 · 11 Hut 25 · 12 Uhu 16 · Glaeser RohrNachOben 6 (Rohr zu 2 zu hoch; in Glas 3 sitzt Abfluss zur 6 tiefer als zur 5)
+29.12. 12:56: echo_14 A B C A · 15 C B A D · 16 B C D C · 17 C D B A · 18 D A C A · 19 C D A B · 20 D A D C · zweimal x11 Nr5 · x13 Nr4 · x15 Nr2 · x17 Nr4 · folge x12 2=B · x16 5=C · x20 3=D · x25 3=A · x28 5=B · fehlt x26/6 · x30/8 · x33/3 · lampen_2 C4 · kiste_zeit Hauptgewinn Kiste 3
+29.12. Nachmittag: lampen_2 C4 · klangjagd_2 11 · lampen_3 G9 · regen_spuk 13 · regen_herz 12 · regen_boot 11 · goldjagd_13 Roboter 5 · goldjagd_14 Dino 29 · kiste-Hauptgewinne: fahrt 5, mut 1, ausrede 2, nachbar 1, date 5
