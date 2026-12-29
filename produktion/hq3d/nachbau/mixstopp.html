@@ -1,0 +1,21 @@
+<!DOCTYPE html><html><body><script type="module">
+// „Stopp, wenn die Figur passt!“ ?v=<nr>&l= (29.12., eigenes Format, 15,6 s): Kopf, Bauch und Fuesse wechseln einzeln wie bei einem Klappbuch, dreimal passt alles kurz. Plan/Ton: mixstopp_plan.py, Bilder p3hi
+import {g,U,js,go,grund,N,Y,cl,eo,eio,bk} from '/nachbau/nb.js';import {l,v as V} from '/nachbau/t.js';
+const I=['de','en','es','pt','fr'].indexOf(l),P=(...a)=>a[I],J=await js('mixstopp_'+V),PI=Math.PI,TX=new URLSearchParams(location.search).get('ebene')==='text',MK=new Image();MK.src=`/marke/${l}_96.png`;await MK.decode();
+const BX=120,BY=452,BW=840,ZH=318,BH=ZH*3;const SL=[];// SL[f][r] = Streifen
+if(!TX)for(const n of J.f){const i=new Image();i.src=`/nachbau/p3hi/${n}.png`;await i.decode();const c=new OffscreenCanvas(i.width,i.height),q=c.getContext('2d');q.drawImage(i,0,0);const A=q.getImageData(0,0,c.width,c.height).data;let a=1e4,b=0,d=1e4,e=0;for(let y=0;y<c.height;y+=2)for(let x=0;x<c.width;x+=2)if(A[(y*c.width+x)*4+3]>40){a=Math.min(a,x);b=Math.max(b,x);d=Math.min(d,y);e=Math.max(e,y);}
+ const w=b-a+2,h=e-d+2,z=Math.min((BH-40)/h,(BW-50)/w),zy=(BH-40)/h,K=new OffscreenCanvas(BW,BH),k=K.getContext('2d');k.imageSmoothingQuality='high';const W=w*z,H=h*Math.min(zy,z*1.16);k.drawImage(c,a,d,w,h,(BW-W)/2,20+(BH-40-H)/2,W,H);SL.push(K);}
+const FA=['#2a63b8','#2f6fca','#2a63b8'];
+const zustand=(L,t)=>{let i=0;while(i+1<L.length&&L[i+1][0]<=t+.07)i++;const u=i?cl((t+.07-L[i][0])/.09):1;return [L[i][1],i?L[i-1][1]:L[i][1],u,i];};
+const reihe=(r,t)=>{const [f,vor,u,i]=zustand(J.r[r],t),y=BY+r*ZH,ri=(i+r)%2?1:-1,e=eo(u);g.save();g.beginPath();g.rect(BX,y,BW,ZH);g.clip();const q=g.createLinearGradient(0,y,0,y+ZH);q.addColorStop(0,FA[r]);q.addColorStop(1,r===1?'#2560b0':'#23569f');g.fillStyle=q;g.fillRect(BX,y,BW,ZH);g.fillStyle='rgba(255,255,255,.05)';for(let k=0;k<6;k++){g.beginPath();g.arc(BX+90+k*140,y+(k%2?80:230),44,0,7);g.fill();}
+ const zeig=(n,dx,a)=>{g.globalAlpha=a;g.drawImage(SL[n],0,r*ZH,BW,ZH,BX+dx,y,BW,ZH);};if(u<1)zeig(vor,ri*BW*e,1);zeig(f,-ri*BW*(1-e),1);g.restore();};
+const kasten=()=>{g.save();g.shadowColor='rgba(4,10,30,.6)';g.shadowBlur=40;g.shadowOffsetY=20;const q=g.createLinearGradient(0,BY-40,0,BY+BH+40);q.addColorStop(0,'#eab266');q.addColorStop(.5,'#cf8f49');q.addColorStop(1,'#a8682f');g.fillStyle=q;g.beginPath();g.roundRect(BX-38,BY-38,BW+76,BH+76,44);g.fill();g.restore();g.lineWidth=6;g.strokeStyle='#6f4119';g.beginPath();g.roundRect(BX-38,BY-38,BW+76,BH+76,44);g.stroke();g.strokeStyle='rgba(255,236,190,.45)';g.lineWidth=5;g.beginPath();g.roundRect(BX-29,BY-29,BW+58,BH+58,36);g.stroke();for(const x of[BX-19,BX+BW+19])for(const y of[BY-19,BY+BH+19,BY+ZH,BY+2*ZH]){g.fillStyle='#ffd23f';g.strokeStyle='#6f4119';g.lineWidth=3;g.beginPath();g.arc(x,y,9,0,7);g.fill();g.stroke();}};
+const T1=P(['STOPP, WENN','ALLES PASST!'],['STOP WHEN','EVERYTHING FITS!'],['¡PARA CUANDO','TODO ENCAJE!'],['PÁRA QUANDO','TUDO ENCAIXAR!'],['ARRÊTE QUAND','TOUT COLLE !']);
+const P1=P('Kopf, Bauch, Füße: alles von einer Figur','Head, belly, feet: all from one character','Cabeza, panza y pies del mismo personaje','Cabeça, barriga e pés da mesma figura','Tête, ventre, pieds : un seul personnage'),P2=P('Was hast du gebaut? 👇','What did you build? 👇','¿Qué armaste? 👇','O que montaste? 👇','Tu as fabriqué quoi ? 👇'),P3=P('Screenshot = Beweis 📸','Screenshot = proof 📸','Captura = prueba 📸','Captura = prova 📸','Capture = preuve 📸');
+const draw=t=>{if(!TX){grund(t);kasten();for(let r=0;r<3;r++)reihe(r,t);g.fillStyle='rgba(20,30,70,.55)';for(const k of[1,2])g.fillRect(BX,BY+k*ZH-3,BW,6);g.lineWidth=7;g.strokeStyle='#6f4119';g.strokeRect(BX,BY,BW,BH);}
+ U.title(T1,Math.max(.001,cl((t+.3)/.22)),232,Math.min(106,1660/Math.max(...T1.map(s=>s.length))+10),980);
+ const a=t<4.6?1-cl((t-4.3)/.3):0;if(a>0)U.pill(P1,540,1545,Math.min(58,1900/P1.length),a,'#fff',N);else{U.pill(P2,540,1545,66,bk(cl((t-4.6)/.3)),Y,N);U.pill(P3,540,1665,54,bk(cl((t-5.1)/.3)),'#fff',N);}
+ g.drawImage(MK,40,1796);};
+window.LOES='Treffer bei '+J.tr.map((x,k)=>x[0]+' s '+J.f[J.z[k]]).join(', ');
+window.pruef=t=>J.r.map(L=>zustand(L,t)[0]);go(J.n/30,`mixstopp_${V}_1`,[.2,1.5,3.6,3.75,5.2,8.2,10,12.8,14],draw);
+</script></body></html>

@@ -29,3 +29,11 @@ Feb Woche 2 (08.-14.02.): Titelbilder liegen fertig in cov/kal, Hochladen erst n
 29.12. 21:03 Glas DreiFallen vom 06.01. auf 31.07. (5. Platz) verschoben, dafuer fangfeld_1 am 06.01. (neue Variante zum Versteck-Treffer ES 27.12.; Ende immer Feld 8). 31.07. damit voll, Juli-Luecke nur noch 17.07. EN/ES/PT/FR.
 29.12. 21:20 17.07. und 12.03. (DE/ES) gefuellt: 5 am Tag jetzt lueckenlos bis 01.08.
 29.12. 21:30 fangfeld_2 (Koenige, Ende Feld 3) fertig: MP4 2d0e35ab2f6fb034d2032225d378c90051a663c1 TB 529a56674e9db8fce39505474392a77f847bbaf1, Reserve; einplanen, wenn fangfeld_1 am 06.01. zieht (Abstand 25 Tage).
+29.12. 21:40 finger_a (08.01.) mit pfeil_1 (16.01.) getauscht: Tricks jetzt 06.01. fangfeld_1, 16.01. finger_a, 22.01. finger_b, 12.02. zaehltrick_1.
+29.12. 21:45 tank_tg vom 12.02. auf 10.08. verschoben. ACHTUNG: 12.02. (DE/ES/FR 12:00, EN 07:00, PT 13:00) muss mit zaehltrick_1 gefuellt werden! Titelbilder Woche 08.-14.02. hochgeladen: c1df55cb7c861c81c7a621ff5c476dc779d92ff4/tb_<uuid>.jpg
+29.12. 21:50 ACHTUNG Tausch laeuft: 31.01. 20:00 alle fuenf (Flut -> 05.08.) wird wegtrick_1; 22.02. 17:00 alle fuenf (tank_sp -> 20.08.) wird fangfeld_2.
+29.12. 21:52 erledigt: Flut 05.08., tank_sp 20.08., fangfeld_2 am 22.02. OFFEN noch: wegtrick_1 am 31.01. 20:00 (alle fuenf), zaehltrick_1 am 12.02.
+IDEE Ostern: altkueken_x (07.08.) auf Ostersamstag 27.03.2027 vorziehen (Tausch mit stm_dez_punkt), im Wochencheck Mitte Maerz erledigen.
+29.12. 21:52 wegtrick_1 am 31.01. eingeplant. OFFEN: zaehltrick_1 am 12.02.
+29.12. 22:03 zaehltrick_1 am 12.02. eingeplant, alle Luecken dieser Runde zu. Reserve: wegtrick_2 (MP4 e64c76e9a878194748e3b4179ef0ff8d80d50d66 TB 653b5c1c8dd55c5f6e50e99e51a07d403788adb7), zaehltrick_2 rendert.
+29.12. 22:12 mixstopp_1 (Klappbuch-Stopp, neu) am 11.01., Monatsrennen Torte vom 11.01. auf 27.08. Reserve: mixstopp_2 (TB 66a9f23a75f244345914094db525f64c307b1738).

@@ -103,3 +103,6 @@ blase_12: E4
 wandel3_leine (Waescheleine: R1 gruenes T-Shirt->tuerkisgruen, R2 rosa Socke->pfirsich): ES/PT 15.01.; DE/EN/FR noch frei -> Sommer
 land_peru = Machu Picchu; errate 38+ noch keine
 fangfeld_1 (06.01.): alle landen auf Feld 8 · fangfeld_2: alle landen auf Feld 3. Trick fuer Antworten: Wer auf einer ungeraden Zahl startet, geht ungerade viele Schritte, gerade Zahlen gerade viele - danach stehen ALLE auf einem geraden Feld (Schachbrett-Muster), deshalb fallen immer nur leere Platten.
+zaehltrick_1: alle landen auf der blauen Streifentasse (3 Felder links vom Eingang), zaehltrick_2: Krone (4 rechts). Trick: Man geht genau so viele Felder zurueck wie hin, minus Stiel - die Stiellaenge entscheidet, nicht die Zahl.
+wegtrick_1/2: es verschwindet nie der gewaehlte, sondern ALLE Figuren werden getauscht (im Video aufgeloest).
+mixstopp_1 (Kopf/Bauch/Fuesse): passt bei 3,5 s Pilz, 8,1 s Dino, 12,7 s blaue Eule · mixstopp_2: 3,5 s roter Roboter, 8,1 s lila Eule, 12,7 s Fliegenpilz

@@ -1721,3 +1721,11 @@ Regel (Diyar 27.12. 14:48): "5 Pruefungen" beginnt nie mit Bechern/Kugel verfolg
 - Neues eigenes Format „Wähl ein Feld, ich finde dich“ (fangfeld): neun Holzplatten mit Figuren, der Zuschauer sucht sich heimlich eine Zahl aus und geht so viele Schritte. Platten fallen, am Ende steht jeder auf demselben Feld. Ohne Stimme, wie das Vorbild aus dem eigenen Kanal (Versteck-Trick). Fassung 1 am 06.01. in allen fünf Sprachen, dafür Glas-Rätsel „Drei Fallen“ auf den 31.07. verschoben. Fassung 2 (Könige) als Reserve.
 - Lücken 12.03., 17.07. und 31.07. gefüllt: fünf Videos am Tag ohne Lücke bis 01.08.
 - Kommentarrunden 20:35 und 21:05 in allen fünf Sprachen.
+
+### 29.12.2026, 22:15 Uhr
+Drei neue eigene Formate, alle in fünf Sprachen, ohne Stimme:
+- **Stopp, wenn die Figur passt** (mixstopp): Kopf, Bauch und Füße wechseln einzeln wie in einem Klappbuch, dreimal passt alles kurz zusammen. Fassung 1 am 11.01., Fassung 2 Reserve.
+- **Merk dir einen Dino, gleich ist er weg** (wegtrick): fünf Figuren, eine merken, mischen, „deine“ verschwindet; Auflösung im selben Video. Fassung 1 am 31.01., Fassung 2 (Roboter) Reserve.
+- **Denk dir eine Zahl, ich weiß, wo du landest** (zaehltrick): Weg und Kreis aus Holzplatten, hin und zurück zählen, alle landen auf demselben Feld. Fassung 1 am 12.02., Fassung 2 Reserve.
+- Dazu fangfeld Fassung 2 am 22.02.; finger_a vom 08. auf den 16.01. (Abstand zwischen den Tricks).
+- Alte flache Clips dafür in den August geschoben: Flut 05.08., Tanks 10. und 20.08., Monatsrennen 27.08.

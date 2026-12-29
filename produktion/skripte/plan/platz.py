@@ -11,7 +11,7 @@ for v in L.values():
     for l,b in B.items():
         if v['b']==b:N[l][v['t'][:10]].add((str(v['n']),str(v.get('txt',''))[:60]))
 def fam(n,x=''):
-    n=n.replace('springerl_','springer_').replace('pingul_','pingu_').replace('altkueche','wandel').replace('altpick','pick3w').replace('altfisch','pick3w').replace('altkueken','pick3w').replace('altkizi','wandel').replace('fangfeld','versteck')
+    n=n.replace('springerl_','springer_').replace('pingul_','pingu_').replace('altkueche','wandel').replace('altpick','pick3w').replace('altfisch','pick3w').replace('altkueken','pick3w').replace('altkizi','wandel').replace('fangfeld','versteck').replace('zaehltrick','versteck').replace('wegtrick','versteck').replace('mixstopp','vier').replace('finger_','versteck_')
     s=(n+' '+x).lower()
     if 'flagge' in n: return 'flagge'
     if n.startswith('raus'): return 'raus'
@@ -21,7 +21,7 @@ def fam(n,x=''):
     if n.startswith('zahn') or '⚙' in s: return 'zahn'
     if n.startswith('zaehlweise'): return 'fakt'
     return n.split('_')[0]
-MIN=dict(versteck=25,echo=9,leben=10,kiste=12,oder=12,fehlt=8,folge=8,fakt=10,stoppwas=12,eins=10,regen=6,zweimal=6,blind=12,mix=9,vier=6,goldjagd=14,errate=10,wandel=2,lebt=2,pick=3,bahn=12,balken=10,blase=10,springer=10,handy=10,leser=10,spirale=10,gemaelde=12,taucht=9,starr=9,kinder=20,zahn=11,raus=8,huepf=5,pruef4=5,flagge=8,seil=8)
+MIN=dict(versteck=8,echo=9,leben=10,kiste=12,oder=12,fehlt=8,folge=8,fakt=10,stoppwas=12,eins=10,regen=6,zweimal=6,blind=12,mix=9,vier=6,goldjagd=14,errate=10,wandel=2,lebt=2,pick=3,bahn=12,balken=10,blase=10,springer=10,handy=10,leser=10,spirale=10,gemaelde=12,taucht=9,starr=9,kinder=20,zahn=11,raus=8,huepf=5,pruef4=5,flagge=8,seil=8)
 V0,V1=map(D.date.fromisoformat,sys.argv[1:3]);C=[a.split(':')[0] for a in sys.argv[3:]];NUR={a.split(':')[0]:a.split(':')[1].split(',') for a in sys.argv[3:] if ':' in a}
 import os as _os
 _WE=set(_os.listdir('/home/claude/content-maschine/produktion/hq3d/nachbau/p3'))
