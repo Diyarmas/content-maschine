@@ -57,3 +57,10 @@ Nur der Hashtag, nicht das Video. Regel: #gehirntest nie wieder verwenden, Ersat
 - Titelbild bei „Einer kommt zweimal“: nie die Loesungsfigur zeigen (Zeitpunkt aus dem Plan waehlen, Liste in offen.txt).
 - Januar-/Februar-Posts koennen in Metricool eine andere id haben als im Ledger (Titelbild-Durchgang, Umzug): bei 404 per getScheduledPosts holen.
 
+
+## 29.12. 15:40 – Telefonat mit Diyar: Kugel-Flaggen, Schach, Messer-Laender
+- Laender IMMER passend zum Publikum je Sprache (Liste in plan/offen.txt): DE Tuerkei/Griechenland/Serbien/Kroatien/Kosovo/Deutschland, FR Frankreich + frankophones Afrika, PT Portugal/Brasilien/Argentinien, ES spanischsprachige, EN Indien/Haiti/UK/Jamaika/USA. errate.html v19-37 neu.
+- springerl.html: Brett schraeg mit Schwenk (Diyar: flach von oben sieht es fuer TikTok wie ein QR-Code aus), Hintergrund Kanalblau. Logo bleibt.
+- land.html?v=<land>: Messer schneidet Laenderbild, neue Motive aus laender3d.html (Three.js, press/<land>.jpg), Kanalblau statt Beige.
+- 5 am Tag bis 30.06. voll (alle fuenf Marken).
+- Lange YouTube-Folgen fuer Knobelzeit mit Instinct, sobald 2027 voll ist.

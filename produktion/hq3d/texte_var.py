@@ -1056,7 +1056,7 @@ dict(
  es=('Tres trozos de Tierra y un país secreto 🌎','Al principio salta una sola bolita y al final ya no queda espacio 🌎 ¿Cuándo supiste qué país iba a ser? 👇','Tu primera idea es la que cuenta: ¿qué país fue? 👀',['adivinaelpais','satisfying']),
  pt=('Três fatias da Terra e um país secreto 🌎','No início salta uma só bolinha e no fim já não há espaço 🌎 Quando soubeste que país ia ser? 👇','O teu primeiro palpite é que conta: que país foi? 👀',['adivinhaopais','satisfying']),
  fr=('Trois morceaux de Terre, un pays secret 🌎','Au début, une seule bille rebondit, et à la fin il n’y a plus de place 🌎 Quand as-tu su quel pays ce serait ? 👇','Ta première idée compte : c’était quel pays ? 👀',['devinelepays','satisfying']))]
-for _n in range(3,19): XV['errate_%d'%_n]=_ET[(_n-3)%4]
+for _n in range(3,38): XV['errate_%d'%_n]=_ET[(_n-3)%4]
 
 # vier_N : „Stopp, wenn alle 4 passen“ mit 3D-Figuren (vier.html)
 _VT=[dict(
@@ -1441,3 +1441,74 @@ pt=('Pausa! O que vive debaixo da tua cama? 👾','Um monstro, o gato ou só pó
 fr=('Pause ! Qu’est-ce qui vit sous ton lit ? 👾','Un monstre, le chat ou juste de la poussière ? 👾 Appuie sur pause et regarde. Tu oses encore aller au lit ? 👇','Qui a trouvé le trésor ? 🌟',['monstre','defipause']))
 for _a,_b in (('klangjagd_5','klangjagd_3'),('lampen_6','lampen_4'),('lampen_7','lampen_5'),('balken_16','balken_4'),('blase_16','blase_3')): XV[_a]=XV[_b]
 XV['springerl_16']=_slang('springer_15')
+# Wiederholungen eigener Dezember-Clips ab Juli 2027 (Diyar 29.12.: mit Abstand nochmal posten), neue Titel und Texte
+_W1=[['zaubertrick','rätsel'],['magictrick','mindreader'],['truco','magia'],['truque','magia'],['tourdemagie','énigme']]
+def _wdh(k,T,G): XV[k]={l:(*T[i],G[i]) for i,l in enumerate(('de','en','es','pt','fr'))}
+_wdh('versteck_x',[('Ich weiß, in welchem Zimmer du bist 🔦','Versteck dich in einem der neun Zimmer und geh die Schritte mit 🔦 Am Ende leuchte ich genau dorthin, wo du stehst. Lag ich richtig? 👇','Erwischt oder verlaufen? Sei ehrlich 😏'),
+('I know which room you are in 🔦','Hide in one of the nine rooms and follow the steps 🔦 At the end I shine my light right where you are. Was I right? 👇','Caught or lost? Be honest 😏'),
+('Sé en qué habitación estás 🔦','Escóndete en una de las nueve habitaciones y sigue los pasos 🔦 Al final ilumino justo donde estás. ¿Acerté? 👇','¿Te atrapé o te perdiste? Di la verdad 😏'),
+('Eu sei em que quarto estás 🔦','Esconde-te num dos nove quartos e segue os passos 🔦 No fim ilumino mesmo o sítio onde estás. Acertei? 👇','Apanhei-te ou perdeste-te? Sê sincero 😏'),
+('Je sais dans quelle pièce tu es 🔦','Cache-toi dans l’une des neuf pièces et suis les pas 🔦 À la fin, j’éclaire pile là où tu es. J’avais raison ? 👇','Attrapé ou perdu en route ? Sois honnête 😏')],_W1)
+_wdh('goldfisch_x',[('Wo schwimmt der goldene Fisch hin? 🐠','Kurz leuchtet er golden, dann sieht er aus wie alle anderen 🐠 Bleib an ihm dran, bis alle stillstehen. Welche Nummer hat er? 👇','Bei welcher Tiefe hast du ihn verloren? 🌊'),
+('Where does the golden fish end up? 🐠','He glows gold for a moment, then he looks like all the others 🐠 Stay on him until everyone stops. Which number is he? 👇','At which depth did you lose him? 🌊'),
+('¿Dónde termina el pez dorado? 🐠','Brilla un momento y luego es igual a todos los demás 🐠 No le quites los ojos de encima hasta que todos paren. ¿Qué número es? 👇','¿A qué profundidad lo perdiste? 🌊'),
+('Onde vai parar o peixe dourado? 🐠','Brilha por um instante e depois fica igual a todos os outros 🐠 Não o largues até todos pararem. Que número é? 👇','A que profundidade o perdeste? 🌊'),
+('Où finit le poisson doré ? 🐠','Il brille un instant, puis il ressemble à tous les autres 🐠 Ne le lâche pas jusqu’à ce que tout s’arrête. C’est quel numéro ? 👇','À quelle profondeur tu l’as perdu ? 🌊')],[['konzentration','gedächtnis'],['focustest','attentiontest'],['concentracion','retovisual'],['concentração','desafiovisual'],['concentration','testvisuel']])
+_wdh('kinder_h',[('Rechnen hilft dir hier nicht: 66 = ? 🤯','12 ist 7, 74 ist 7, und beides stimmt 🤯 Der Taschenrechner bleibt heute zu. Was ist 66? 👇','Wie lange hast du gerechnet, bevor du geschaut hast? 😅'),
+('Math won’t help you here: 66 = ? 🤯','12 is 7, 74 is 7, and both are right 🤯 Leave the calculator in the drawer today. What is 66? 👇','How long did you calculate before you looked? 😅'),
+('Aquí no sirve calcular: 66 = ? 🤯','12 es 7, 74 es 7 y las dos son correctas 🤯 Hoy la calculadora se queda guardada. ¿Cuánto es 66? 👇','¿Cuánto tiempo calculaste antes de mirar bien? 😅'),
+('Fazer contas não ajuda: 66 = ? 🤯','12 é 7, 74 é 7 e as duas estão certas 🤯 Hoje a calculadora fica na gaveta. Quanto é 66? 👇','Quanto tempo fizeste contas antes de olhar bem? 😅'),
+('Calculer ne sert à rien : 66 = ? 🤯','12 fait 7, 74 fait 7, et les deux sont justes 🤯 La calculatrice reste au tiroir aujourd’hui. Combien fait 66 ? 👇','Tu as calculé combien de temps avant de regarder ? 😅')],[['rätsel','kopfnuss'],['riddle','brainteaser'],['acertijo','retomental'],['charada','desafio'],['énigme','cassetête']])
+_wdh('pruef4_a',[('Schaffst du alle 5 Prüfungen? 🏁','Fünf kurze Prüfungen, jede anders, keine Pause dazwischen 🏁 Wie viele schaffst du am Stück? Schreib 0 bis 5 👇','An welcher bist du gescheitert? 🏁'),
+('Can you pass all 5 tests? 🏁','Five quick tests, all different, no break in between 🏁 How many can you do in a row? Comment 0 to 5 👇','Which one got you? 🏁'),
+('¿Superas las 5 pruebas? 🏁','Cinco pruebas cortas, todas distintas y sin descanso 🏁 ¿Cuántas superas seguidas? Escribe de 0 a 5 👇','¿En cuál fallaste? 🏁'),
+('Passas nos 5 testes? 🏁','Cinco testes rápidos, todos diferentes e sem pausa 🏁 Quantos consegues seguidos? Escreve de 0 a 5 👇','Em qual falhaste? 🏁'),
+('Tu réussis les 5 épreuves ? 🏁','Cinq épreuves rapides, toutes différentes, sans pause 🏁 Tu en réussis combien d’affilée ? Écris de 0 à 5 👇','Laquelle t’a eu ? 🏁')],[['denksport','challenge'],['braintest','challenge'],['prueba','retomental'],['teste','desafio'],['epreuves','defi']])
+_wdh('lebt3_kater1',[('20 Katzen, aber nur eine lebt 🐱','Schau einer Katze in die Augen und warte ab 🐱 19 bleiben für immer so. Welche bewegt sich? Buchstabe und Zahl 👇','Hast du oben oder unten angefangen? 🐱'),
+('20 cats, but only one is alive 🐱','Look a cat in the eye and wait 🐱 19 of them will stay like this forever. Which one moves? Letter and number 👇','Did you start at the top or at the bottom? 🐱'),
+('20 gatos y solo uno está vivo 🐱','Mira a un gato a los ojos y espera 🐱 19 se quedan así para siempre. ¿Cuál se mueve? Letra y número 👇','¿Empezaste por arriba o por abajo? 🐱'),
+('20 gatos e só um está vivo 🐱','Olha um gato nos olhos e espera 🐱 19 ficam assim para sempre. Qual se mexe? Letra e número 👇','Começaste por cima ou por baixo? 🐱'),
+('20 chats, un seul est vivant 🐱','Regarde un chat dans les yeux et attends 🐱 19 restent comme ça pour toujours. Lequel bouge ? Lettre et chiffre 👇','Tu as commencé en haut ou en bas ? 🐱')],[['suchspiel','sehtest'],['eyetest','attentiontest'],['retovisual','acertijos'],['desafiovisual','charada'],['testvisuel','énigme']])
+_wdh('gipfel',[('Vier klettern, zwei kommen an 🏔️','Motivation, Abkürzung, Disziplin, Kontakte 🏔️ Zwei schaffen es nach oben, zwei nicht. Auf wen setzt du? 👇','Und was hat dich bisher am weitesten gebracht? 🏆'),
+('Four climb, two make it 🏔️','Motivation, shortcut, discipline, connections 🏔️ Two reach the top, two do not. Who is your bet? 👇','And what took you the furthest so far? 🏆'),
+('Cuatro suben, dos llegan 🏔️','Motivación, atajo, disciplina, contactos 🏔️ Dos llegan a la cima y dos no. ¿Por quién apuestas? 👇','¿Y a ti qué te ha llevado más lejos? 🏆'),
+('Quatro sobem, dois chegam 🏔️','Motivação, atalho, disciplina, contactos 🏔️ Dois chegam ao topo e dois não. Em quem apostas? 👇','E a ti, o que te levou mais longe até hoje? 🏆'),
+('Quatre grimpent, deux arrivent 🏔️','Motivation, raccourci, discipline, contacts 🏔️ Deux arrivent au sommet, deux non. Tu mises sur qui ? 👇','Et toi, qu’est-ce qui t’a mené le plus loin ? 🏆')],[['simulation','werwinnt'],['simulation','whowins'],['simulacion','quiengana'],['simulação','quemganha'],['simulation','quigagne']])
+_KO=[['sehtest','konzentrationstest'],['eyetest','attentiontest'],['retovisual','concentracion'],['desafiovisual','concentração'],['testvisuel','concentration']]
+_wdh('altobst_x',[('An diesem Obststand stimmt etwas nicht 🍉','Eine einzige Sache ändert sich, und zwar ganz langsam 🍉 Wohin schaust du zuerst? Schreib, was anders ist 👇','In welcher Reihe hast du gesucht? 🍉'),
+('Something is off at this fruit stand 🍉','Just one thing changes, and it does so very slowly 🍉 Where do you look first? Comment what changed 👇','Which row did you search? 🍉'),
+('Algo no cuadra en esta frutería 🍉','Solo cambia una cosa, y lo hace muy despacio 🍉 ¿Dónde miras primero? Escribe qué cambió 👇','¿En qué fila buscaste? 🍉'),
+('Algo não bate certo nesta banca 🍉','Só uma coisa muda, e muda muito devagar 🍉 Para onde olhas primeiro? Escreve o que mudou 👇','Em que fila procuraste? 🍉'),
+('Quelque chose cloche sur ce stand 🍉','Une seule chose change, et très lentement 🍉 Tu regardes où en premier ? Écris ce qui a changé 👇','Tu as cherché dans quelle rangée ? 🍉')],_KO)
+_wdh('altaqua_x',[('Was ist in diesem Aquarium anders? 🐠','15 Sekunden, ein Aquarium, eine Veränderung 🐠 Sie passiert vor deinen Augen. Was ist es? 👇','Wohin hast du die ganze Zeit geschaut? 🌊'),
+('What is different in this aquarium? 🐠','15 seconds, one aquarium, one change 🐠 It happens right in front of you. What is it? 👇','Where were you looking the whole time? 🌊'),
+('¿Qué cambia en este acuario? 🐠','15 segundos, un acuario, un solo cambio 🐠 Pasa delante de tus ojos. ¿Qué es? 👇','¿Dónde estuviste mirando todo el tiempo? 🌊'),
+('O que muda neste aquário? 🐠','15 segundos, um aquário, uma só mudança 🐠 Acontece à frente dos teus olhos. O que é? 👇','Para onde estiveste sempre a olhar? 🌊'),
+('Qu’est-ce qui change dans cet aquarium ? 🐠','15 secondes, un aquarium, un seul changement 🐠 Il se passe sous tes yeux. C’est quoi ? 👇','Tu regardais où pendant tout ce temps ? 🌊')],_KO)
+_wdh('altfrosch_x',[('Ein Frosch hat heute keine Lust 🐸','Alle hüpfen, nur einer bleibt einfach sitzen 🐸 Findest du ihn, bevor die Zeit um ist? Buchstabe und Zahl 👇','Wie viele Sekunden hast du gebraucht? 🐸'),
+('One frog is not in the mood today 🐸','They all hop, only one just sits there 🐸 Can you find it before time runs out? Letter and number 👇','How many seconds did it take you? 🐸'),
+('Una rana hoy no tiene ganas 🐸','Todas saltan y solo una se queda quieta 🐸 ¿La encuentras antes de que acabe el tiempo? Letra y número 👇','¿Cuántos segundos tardaste? 🐸'),
+('Há uma rã sem vontade nenhuma 🐸','Todas saltam e só uma fica parada 🐸 Consegues encontrá-la antes de o tempo acabar? Letra e número 👇','Quantos segundos demoraste? 🐸'),
+('Une grenouille n’a pas envie 🐸','Elles sautent toutes, une seule reste assise 🐸 Tu la trouves avant la fin du temps ? Lettre et chiffre 👇','Il t’a fallu combien de secondes ? 🐸')],_KO)
+_wdh('altstopp_x',[('Parkst du das Auto perfekt? 🚗','Drück auf Pause, wenn das Auto genau im Umriss steht 🚗 Drei Level, jedes schneller. Welches schaffst du? 👇','Wie viele Versuche für Level 3? 😅'),
+('Can you park the car perfectly? 🚗','Hit pause when the car sits exactly in the outline 🚗 Three levels, each one faster. Which one can you beat? 👇','How many tries for level 3? 😅'),
+('¿Estacionas el auto perfecto? 🚗','Pon pausa cuando el auto quede justo en la silueta 🚗 Tres niveles, cada uno más rápido. ¿Cuál superas? 👇','¿Cuántos intentos para el nivel 3? 😅'),
+('Estacionas o carro na perfeição? 🚗','Carrega na pausa quando o carro ficar mesmo na silhueta 🚗 Três níveis, cada um mais rápido. Qual consegues? 👇','Quantas tentativas para o nível 3? 😅'),
+('Tu gares la voiture parfaitement ? 🚗','Mets pause quand la voiture est pile dans la silhouette 🚗 Trois niveaux, de plus en plus rapides. Tu réussis lequel ? 👇','Combien d’essais pour le niveau 3 ? 😅')],[['stoppchallenge','reaktionstest'],['pausechallenge','reactiontest'],['retopausa','reflejos'],['desafiopausa','reflexos'],['defipause','reflexes']])
+_wdh('altweg_x',[('Eine Sache verschwindet. Welche? 🍌','Hier wird gerade ganz langsam etwas weggezaubert 🍌 Schau nicht weg, sonst ist es weg! Was fehlt am Ende? 👇','Gesehen oder erst bei der Auflösung? 🍌'),
+('One thing disappears. Which one? 🍌','Something is slowly fading away here 🍌 Look away and it is gone! What is missing at the end? 👇','Did you see it or only at the reveal? 🍌'),
+('Algo desaparece. ¿Qué es? 🍌','Aquí algo se va borrando muy despacio 🍌 ¡Si miras a otro lado, ya no está! ¿Qué falta al final? 👇','¿Lo viste o fue hasta la respuesta? 🍌'),
+('Uma coisa desaparece. Qual? 🍌','Aqui há algo a desaparecer muito devagar 🍌 Se olhares para o lado, já não está! O que falta no fim? 👇','Viste ou só na resposta? 🍌'),
+('Une chose disparaît. Laquelle ? 🍌','Ici, quelque chose s’efface tout doucement 🍌 Si tu détournes les yeux, c’est fini ! Il manque quoi à la fin ? 👇','Tu l’as vu, ou seulement à la réponse ? 🍌')],_KO)
+# Messer schneidet, welches Land? Neue Laender je Sprache (29.12., Diyar: Laender passend zum Publikum)
+_LT=[[('Welches Land versteckt sich hier? 🔪','Das Messer schneidet, das Bild wird immer klarer 🔪 Bei welchem Schnitt hast du das Land erkannt? Schreib die Zahl 👇','Unter 30 Schnitten? Dann warst du bestimmt schon mal da 😄',['länderraten','welchesland']),
+('Which country is hiding here? 🔪','The knife cuts, the picture gets clearer and clearer 🔪 At which cut did you recognize the country? Comment the number 👇','Under 30 cuts? Then you have probably been there 😄',['guessthecountry','geography']),
+('¿Qué país se esconde aquí? 🔪','El cuchillo corta y la imagen se ve cada vez más clara 🔪 ¿En qué corte reconociste el país? Escribe el número 👇','¿Menos de 30 cortes? Entonces seguro que ya estuviste ahí 😄',['adivinaelpais','geografia']),
+('Que país se esconde aqui? 🔪','A faca corta e a imagem fica cada vez mais clara 🔪 Em que corte reconheceste o país? Escreve o número 👇','Menos de 30 cortes? Então já lá estiveste de certeza 😄',['adivinhaopais','geografia']),
+('Quel pays se cache ici ? 🔪','Le couteau coupe et l’image devient de plus en plus nette 🔪 À quelle coupe as-tu reconnu le pays ? Écris le nombre 👇','Moins de 30 coupes ? Alors tu y es sûrement déjà allé 😄',['devinelepays','quelpays'])],
+[('Wie viele Schnitte brauchst du für dieses Land? 🌍','Am Anfang nur ein paar Farben, am Ende ein ganzes Land 🌍 Tipp so früh wie möglich und bleib dabei! Dein Land? 👇','Was war dein allererster Tipp? 👀',['länderraten','geografie']),
+('How many cuts do you need for this country? 🌍','Just a few colors at first, a whole country at the end 🌍 Guess as early as you can and stick with it! Your country? 👇','What was your very first guess? 👀',['guessthecountry','travelquiz']),
+('¿Cuántos cortes necesitas para este país? 🌍','Al principio solo unos colores, al final un país entero 🌍 ¡Apuesta lo antes posible y no cambies! ¿Tu país? 👇','¿Cuál fue tu primera apuesta? 👀',['adivinaelpais','geografia']),
+('Quantos cortes precisas para este país? 🌍','No início só umas cores, no fim um país inteiro 🌍 Aposta o mais cedo possível e não mudes! O teu país? 👇','Qual foi a tua primeira aposta? 👀',['adivinhaopais','geografia']),
+('Il te faut combien de coupes pour ce pays ? 🌍','Au début quelques couleurs, à la fin tout un pays 🌍 Parie le plus tôt possible et ne change plus ! Ton pays ? 👇','C’était quoi ta toute première idée ? 👀',['devinelepays','géographie'])]]
+for _i,_n in enumerate('tuerkei mexiko frankreich brasilien uk griechenland indien portugal marokko'.split()): XV['land_'+_n]={l:_LT[_i//5][k] for k,l in enumerate(('de','en','es','pt','fr'))}
