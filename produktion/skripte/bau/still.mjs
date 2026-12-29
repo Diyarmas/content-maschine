@@ -1,0 +1,2 @@
+// still.mjs <seite?query> <out> t1 t2 … : Standbilder zu beliebigen Zeiten
+import fs from 'fs';const {start,open}=await import('/home/claude/content-maschine/produktion/hq3d/srv.mjs');const [u,out,...ts]=process.argv.slice(2);const [s,p]=await start();const [b,g]=await open(`http://localhost:${p}/${u}`);let i=0;for(const t of ts)fs.writeFileSync(`${out}_${i++}.jpg`,Buffer.from(await g.evaluate(t=>jpg(t,.9),+t),'base64'));await b.close();process.exit(0);

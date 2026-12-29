@@ -44,3 +44,9 @@ vier: Bild 98–100, 242–244, 386–388 (3,3 s / 8,1 s / 12,9 s)
 mix_<welt>: keine Loesung, jeder bekommt etwas anderes. PERFEKT-Momente (Sek.) stehen in hq/w/mix_<welt>.json Feld p
 zaehlweise_1 (Tueren oder Raeder): KEIN Gewinner; je nach Zaehlweise 18:10, 18:42, 46:42, 46:47, 37:47, 55:47 Mrd., grobe Schaetzung
 29.12. FAKTEN-DUELL fakt_*: huhn=Huehner 27,7:8,2 Mrd. (FAO 2024) | baum=Baeume 3.000:max.400 Mrd. (Nature 2015/NASA) | insel=Schweden 267.570:~17.500 | wueste=Antarktis 14,2:9,2 Mio km2 | venus=Drehung 243:225 Tage | pyra=Sudan ~230:~118 | knochen=Baby ~300:206
+# 29.12. neue Formate
+stoppwas_*: keine Loesung, jeder etwas anderes; Jackpots 3,2 s und 9,7 s
+eins_*: keine Loesung (Meinung) · blind_*: unser Ranking = Meinung, kein Fakt (Platz 1..5 siehe blind_plan.py)
+zweimal (Nummer): kater 6 (rosa Krone) · x07 3 · eule 4 · x12 5 · robo 3 · x20 4 · dino 6 · x31 2 · monster 2 · x03 3 · schnecke 3 · x16 4 · pilz 2 · x25 6 · tasse 2 · x35 4 · donut 6 · x09 3 · hut 3 · x28 4 · koffer 5 · x14 2 · rakete 2 · x38 6 · kaktus 3 · x22 4
+regen (Anzahl): donut 13 · kater 9 · rakete 13 · tasse 14 · dino 14 · pilz 12 · robo 13 · eis 11 · monster 9 · falter 13 · koffer 14 · eule 11 · planet 14 · kaktus 9 · schnecke 12 · ball 12 · hut 10 · haus 15 · auto 13 · trank 11
+fakt 2: blitz ~30.000:~5.500 °C · tokio ~37:~28 Mio · schlaf Katze 12-16:~9,6 h · hai ~450:~385 Mio J · berg Mauna Kea ~10.200:8.849 m · alt Groenlandhai 272+:~190 J · zaehne Schnecke bis 14.000:~300
