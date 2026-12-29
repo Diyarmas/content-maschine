@@ -1359,3 +1359,4 @@ XV['blase_12']=dict(
 
 for _a,_b in (('balken_12','balken_4'),('balken_13','balken_3'),('balken_14','balken_6'),('springer_11','springer_5'),('springer_12','springer_4'),('springer_13','springer_6'),('springer_14','springer_7'),('blase_13','blase_9'),('blase_14','blase_3')): XV[_a]=XV[_b]
 XV['springer_13']={_l:(_t,)+tuple(XV['springer_6'][_l][1:]) for _l,_t in dict(de='29 springen richtig, 1 schummelt ♞',en='29 jump right, 1 cheats ♞',es='29 saltan bien y 1 hace trampa ♞',pt='29 saltam bem e 1 faz batota ♞',fr='29 sautent bien, 1 triche ♞').items()}  # Brett ist braun, nicht gold
+for _k in [k for k in XV if k.startswith('springer_')]: XV['springerl_'+_k[9:]]=XV[_k]

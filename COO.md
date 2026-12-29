@@ -45,3 +45,8 @@ Nur der Hashtag, nicht das Video. Regel: #gehirntest nie wieder verwenden, Ersat
 - folge_* mit Frage "Nummer 2" (mwg, schnecke, spuk, x03, x07, x10, x12, x15, x19): Titelbild IMMER bei @0.4 (erste Figur), nie @1.0 (zeigt die Loesung). Neue Bilder: Commit 47ef57f6… (x07: 458820e8…). Februar umgestellt; OFFEN in den Monatsrunden: x10/x15/x19 Mai-Juli, mwg 20.11., schnecke 20.12. (Werkzeug cov1.py).
 - blind_*: neues Thema braucht Eintrag in TH in blind.html, sonst steht "undefined" im Titel (abend/fastfood neu gerendert).
 - #gehirntest Februar: 4 geaendert, die 8 ohne Titelbild (03., 07., 09., 12., 15., 17., 21., 27.02.) zusammen mit der Titelbild-Runde.
+
+## TikTok sperrt sehr kurze Schleifen (29.12.2026, 13:27)
+- TikTok hat springer_1 (DE, 8 s, durchgehend dasselbe Brett) aus „Für dich“ genommen: „Nicht originale Inhalte, Inhalte niedriger Qualität“. Die Meldung nennt ausdrücklich sehr kurze Videos, statische Bilder, GIFs.
+- Regel ab jetzt: Auf TikTok nichts unter etwa 12 s und nichts, bei dem sich das Bild kaum verändert. Suchvideos bekommen 3-2-1 und Auflösung im selben Video (Muster: nachbau/springerl.html, 17 s). Stopp-Spiele laufen zweimal durch (x2…).
+- Erledigt: stoppvier2 (29.12./02.01.) und jahr27 (31.12.) auf doppelte Länge. Offen vor TikTok: pingu_* (6,4 s, ab 09.01.), streifen_1 19.01., krondieb 23.01., ampel_1 25.01., nt_stecker 08.02., pixel_*/haus_* (6 s, ab 18.02.), nt_glocke 26.02., springer_* ab 06.02. → springerl_*.
