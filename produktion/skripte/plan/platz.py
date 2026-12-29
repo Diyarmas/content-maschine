@@ -49,7 +49,9 @@ while d<=V1:
     for r in 'MNAE': S.append((d,r))
     d+=D.timedelta(1)
 O=[]
+_DA={str(v['n']).replace('stm_','') for v in L.values()}
 for c in C:
+    if c.replace('stm_','') in _DA: print('SCHON GEPLANT',c);continue
     best=None
     for d,r in S:
         ls=[l for i,l in enumerate(B) if l in NUR.get(c,B) and len([x for x in P[l] if x.date()==d])<4 and ok(l,c,D.datetime.combine(d,D.time.fromisoformat(R[r][i])))]

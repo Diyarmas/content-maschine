@@ -1,70 +1,87 @@
 {
- "lebt3_herz3": {
-  "fr": [
-   "20 cœurs, mais un seul bat 💛"
-  ],
-  "en": [
-   "20 hearts, but only one is beating 💛"
-  ],
-  "pt": [
-   "20 corações, mas só um bate 💛"
-  ],
-  "es": [
-   "20 corazones, pero solo uno late 💛"
-  ],
-  "de": [
-   "20 Herzen, aber nur eines schlägt 💛"
-  ]
- },
- "pick3w_herz": {
-  "fr": [
-   "Choisis ton cœur ! 💘 Tu le retrouves ?"
-  ],
-  "en": [
-   "Pick your heart! 💘 Can you find it again?"
-  ],
-  "pt": [
-   "Escolhe o teu coração! 💘 Voltas a encontrá-lo?"
-  ],
-  "es": [
-   "¡Elige tu corazón! 💘 ¿Lo encuentras después?"
-  ],
-  "de": [
-   "Welches Herz nimmst du? 💘 Findest du es wieder?"
-  ]
- },
- "tempo_1": {
-  "de": [
-   "Wie viel Zeit spart schneller fahren?"
-  ],
-  "en": [
-   "How much time does speeding save?"
-  ],
-  "es": [
-   "¿Cuánto tiempo ahorra ir más rápido?"
-  ],
-  "pt": [
-   "Quanto tempo poupa ir mais depressa?"
-  ],
-  "fr": [
-   "Combien de temps gagne-t-on en roulant vite ?"
-  ]
- },
- "erbe_1": {
-  "de": [
-   "1 Milliarde oder 5 Millionen?"
-  ],
-  "en": [
-   "1 billion or 5 million?"
-  ],
-  "es": [
-   "¿Mil millones o 5 millones?"
-  ],
-  "pt": [
-   "Mil milhões ou 5 milhões?"
-  ],
-  "fr": [
-   "1 milliard ou 5 millions ?"
-  ]
- }
+"lebt3_herz3": {
+"fr": [
+"20 cœurs, mais un seul bat 💛"
+],
+"en": [
+"20 hearts, but only one is beating 💛"
+],
+"pt": [
+"20 corações, mas só um bate 💛"
+],
+"es": [
+"20 corazones, pero solo uno late 💛"
+],
+"de": [
+"20 Herzen, aber nur eines schlägt 💛"
+]
+},
+"pick3w_herz": {
+"fr": [
+"Choisis ton cœur ! 💘 Tu le retrouves ?"
+],
+"en": [
+"Pick your heart! 💘 Can you find it again?"
+],
+"pt": [
+"Escolhe o teu coração! 💘 Voltas a encontrá-lo?"
+],
+"es": [
+"¡Elige tu corazón! 💘 ¿Lo encuentras después?"
+],
+"de": [
+"Welches Herz nimmst du? 💘 Findest du es wieder?"
+]
+},
+"tempo_1": {
+"de": [
+"Wie viel Zeit spart schneller fahren?"
+],
+"en": [
+"How much time does speeding save?"
+],
+"es": [
+"¿Cuánto tiempo ahorra ir más rápido?"
+],
+"pt": [
+"Quanto tempo poupa ir mais depressa?"
+],
+"fr": [
+"Combien de temps gagne-t-on en roulant vite ?"
+]
+},
+"erbe_1": {
+"de": [
+"1 Milliarde oder 5 Millionen?"
+],
+"en": [
+"1 billion or 5 million?"
+],
+"es": [
+"¿Mil millones o 5 millones?"
+],
+"pt": [
+"Mil milhões ou 5 milhões?"
+],
+"fr": [
+"1 milliard ou 5 millions ?"
+]
+},
+"tank_wg": {
+"de": [
+"Welcher Tank ist zuerst leer?"
+],
+"en": [
+"Which tank empties first?"
+],
+"es": [
+"¿Qué tanque se vacía primero?"
+],
+"pt": [
+"Que tanque esvazia primeiro?"
+],
+"fr": [
+"Quel réservoir se vide en premier ?"
+]
+}
 }
