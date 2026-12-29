@@ -11,6 +11,8 @@ from erzaehl_2812e import E5
 T.update(E5)
 from erzaehl_2812g import G7
 T.update(G7)
+from erzaehl_2912h import H8,MAX as M8
+T.update(H8)
 sys.path.insert(0,H);from straff import lade
 F={'nadel':('nd',{'nd01':.25,'nd02':4.9,'nd03':7.4,'nd04':11.1,'nd05':15.2,'nd06':19.4,'nd07':23.1,'nd08':25.6,'nd09':29.4,'nd10':35.0,'nd11':38.4,'nd12':41.2,'nd13':42.9,'nd14':46.6,'nd15':48.2},51.2),
 'schlange':('sl',{'sl01':.2,'sl02':2.3,'sl03':4.2,'sl04':9.0,'sl05':13.6,'sl06':16.8,'sl07':19.0,'sl08':21.6,'sl09':27.0,'sl10':34.4,'sl11':37.0,'sl12':41.6,'sl13':49.0,'sl14':54.0,'sl15':57.0,'sl16':61.0,'sl17':65.0},68.5),
@@ -32,13 +34,15 @@ F.update({'zehn':('ze',{'ze01':.15,'ze02':1.6,'ze03':3.35,'ze04':6.4,'ze05':9.2,
 F.update({'tempo':('te',{'te01':.12,'te02':4.75,'te03':8.2,'te04':13.75,'te05':18.85,'te06':20.45,'te07':22.9,'te08':26.65,'te09':31.9,'te10':34.25,'te11':36.6,'te12':38.6,'te13':40.2,'te14':43.2,'te15':45.35,'te16':48.7,'te17':51.2,'te18':54.0,'te19':58.0},60.6),
 'erbe':('er',{'er01':.12,'er02':2.6,'er03':6.0,'er04':7.5,'er05':11.2,'er06':13.6,'er07':15.4,'er08':19.4,'er09':23.0,'er10':25.3,'er11':27.5,'er12':31.3,'er13':32.6,'er14':35.6,'er15':39.8,'er16':41.3,'er17':45.2,'er18':47.0,'er19':49.8,'er20':52.6,'er21':55.2,'er22':57.3,'er23':60.0,'er24':62.8,'er25':65.0,'er26':67.0,'er27':70.0,'er28':72.4,'er29':74.2},76.1)})
 F.update({'zimmer':('zi',{'zi01':.25,'zi02':2.4,'zi03':4.45,'zi04':5.7,'zi05':8.2,'zi06':9.6,'zi07':10.55,'zi08':11.75,'zi09':13.45,'zi10':14.25,'zi11':15.7,'zi12':17.2,'zi13':18.9,'zi14':20.3,'zi15':22.5,'zi16':25.0,'zi17':26.65,'zi18':27.3,'zi19':29.85,'zi20':31.6},35.4)})
-GEM={'tempo','erbe','zehn','milliarde','angebot','juenger','socken','klein','tueren','seile','tabletten','mord','schneider','gaenge'} # gemeinsamer Satzanfang fuer alle Sprachen -> Bild nur einmal rendern (r3)
+F.update({'raeder':('td',{'td01':.25,'td02':5.05,'td03':6.05,'td04':6.85,'td05':8.1,'td06':9.0,'td07':10.0,'td08':11.25,'td09':12.6,'td10':13.85,'td11':14.6,'td12':15.55,'td13':17.0,'td14':18.95,'td15':19.9,'td16':21.45},22.3)}) # Auftrag 23, Schnittzeiten am Original gemessen
+GEM={'raeder','tempo','erbe','zehn','milliarde','angebot','juenger','socken','klein','tueren','seile','tabletten','mord','schneider','gaenge'} # gemeinsamer Satzanfang fuer alle Sprachen -> Bild nur einmal rendern (r3)
 import re
 anz=lambda s:re.sub(r'\b([FO]|P) ([2L]) L\b',r'\1\2L',re.sub(r'2 (?:Komma|vírgula|virgule) 5 1','2,51',re.sub(r'2 (?:point|punto) 5 1','2.51',s)))
 def lae(l,k):
     p=f'{H}/../../stimmen_bib/{l}/serie/e28_{k}.flac'
     if os.path.exists(p): x,q=lade(p,k);return round(len(x)/q,3)
     if l!='de' and k[:2] in('te','er'): return lae('de',k) # DE zuerst vertont, andere Sprachen folgen
+    if k in M8: return M8[k]*.8
     print('GESCHAETZT',l,k);return round(len(T[k][L.index(l)])/15,3)
 def takt(f):
     p,V,D=F[f];K=list(V);J=dict(z=[dict(k=k,a={},d={},s={}) for k in K],dur={},orig=D)
@@ -52,8 +56,8 @@ def takt(f):
         for n,k in enumerate(K):
             q=J['z'][n];m=max(d for l,d in q['d'].items() if l!='de' or not os.environ.get('OHNE_DE'));q['dm']=m;a=V[k] if not n else max(t,min(V[k],t+(10.6 if k=='so07' else 9 if f=='tempo' else .7)));
             for l in L: q['a'][l]=round(a,3)
-            t=a+m+(.02 if f in ('klein','juenger','erbe','zimmer') else .07)
-        for l in L: J['dur'][l]=round(t+{'tueren':3.2,'angebot':1.9,'klein':.12,'juenger':.55,'socken':1.1,'erbe':.6,'tempo':.85,'zimmer':1.0}.get(f,.9),2)
+            t=a+m+(.02 if f in ('klein','juenger','erbe','zimmer','raeder') else .07)
+        for l in L: J['dur'][l]=round(t+{'tueren':3.2,'angebot':1.9,'klein':.12,'juenger':.55,'socken':1.1,'erbe':.6,'tempo':.85,'zimmer':1.0,'raeder':.12}.get(f,.9),2)
     json.dump(J,open(f'/home/claude/hq/w/erz_{f}.json','w'),ensure_ascii=False);return J
 if __name__=='__main__':
     for f in sys.argv[1:]: J=takt(f);print(f,J['dur'],'Ziel',J['orig'])

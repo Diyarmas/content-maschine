@@ -425,6 +425,9 @@ def film(f,l):
         sch(Z(24)-.15);[add(thud(58,.28),Z(24)+.2+i*.62+j*.2,1.1-.3*j) for i in range(int((Z(26)-Z(24)-.4)/.62)) for j in (0,1)];add(whoosh(.5,700),Z(25)-.2,.3)
         for k,c in ((26,(659,831,988)),(27,(587,740,880))): add(whoosh(.45,900),Z(k)-.3,.35);add(thud(75,.3),Z(k)+.02,1.3);[add(bell(q,.6),Z(k)+.03+i*.05,.13) for i,q in enumerate(c)]
         pap(Z(28),.2);pap(Z(28)+.5,.18);pap(Z(29),.2);[add(bell(q,1.),D-1.15+i*.08,.12) for i,q in enumerate((587,740,880,1175))]
+    if f=='raeder': # nur Stimme wie ins Handy gesprochen: leises Zimmerrauschen, Bettzeug, kurzer Klick bei den Einspielern, Finger beendet die Aufnahme
+        add(nz(D-.02,60,900)*np.minimum(1,tt(D-.02)*4),0,.012);[add(nz(.5,300,2600)*np.sin(np.pi*tt(.5)/.5)*(.6+.4*np.sin(6.283*9*tt(.5))),t,g) for t,g in ((A['td02']-1.2,.05),(A['td08']-.4,.035),(A['td12']-.2,.045),(A['td16']-.15,.09))]
+        add(nz(.3,150,1500)*np.exp(-9*tt(.3)),D-.42,.3);add(thud(95,.12),D-.2,.9)
     if f=='zimmer': # ruhig, Stimme fuehrt; leises Bett, viele kleine Szenengeraeusche
         Z=lambda i:A['zi%02d'%i] if i<21 else D
         pad(0,Z(6)-.1,(110,164.8,220),.03);pad(Z(6)-.1,Z(11),(98,146.8,207.7),.035);pad(Z(11)-.2,Z(16),(92.5,138.6,185),.04);pad(Z(16)-.1,Z(17),(110,164.8,220),.02);pad(Z(17)-.1,D-.2,(87.3,130.8,174.6,220),.04)

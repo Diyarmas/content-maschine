@@ -6,7 +6,7 @@ K='/home/claude/cov/kal/';KJ=K+'kal.json';M=json.load(open(KJ)) if os.path.exist
 LG={7925556:'de',8100147:'en',8382915:'es',8441257:'pt',8586907:'fr'};LED=json.load(open('/home/claude/hq/jahr/ledger.json'))
 F=[('denk',r'Becher|Which cup|gobelet|Em que copo cai|qué vaso cae',.045),('pick',r'dein Alien|your alien|tu alien|teu alien|ton alien',.1),('pruef',r'^5 |5 Prüf|5 tests|5 pruebas|5 testes',.12),('wandel',r'verändert|changing|What.s changing|chang|cambia|muda|change',.12),('luege',r'Wahrheit|truth|verdad|verdade|vérité',.08),('lebt',r'\blebt|alive|vivo|viva|vivant',.09),('pick',r'^(Such dir|Wähle|Pick|Choose|Elige|Escolhe|Choisis)',.1),
 ('stopp',r'Stopp|Stop|Pause|Pausa|Para |Arrête',.18),('zahn',r'hoch oder runter|up or down|sube|sobe|monte',.3),('glas',r'Glas |glass|vaso|copo|verre',.25),('wer',r'gewinnt|wins|win\b|gana|ganha|gagne|überlebt|surviv|sobreviv|survit|entkommt|escape|escapa|échappe',.25)]
-PL={'pruef':0,'wandel':1,'wer':2,'pick':3,'finde':5,'lebt':5}
+_ix=lambda a:next(i for i,r in enumerate(R) if a in r[0].split('|'));PL={'pruef':_ix('pruef4'),'wandel':_ix('wandel'),'wer':_ix('duell'),'pick':_ix('pick'),'finde':_ix('lebt3'),'lebt':_ix('lebt3')}
 XP={'stopp':('Stopp-Challenge','Stop challenge','Reto de pausa','Desafio da pausa','Défi stop'),'zahn':('Hoch oder runter?','Up or down?','¿Sube o baja?','Sobe ou desce?','Ça monte ou descend ?'),'glas':('Welches Glas?','Which glass?','¿Qué vaso?','Que copo?','Quel verre ?')}
 def bau(u,t=None,c=None,z=None):
     m=M[u];l=m['l'];i=L.index(l);b=W+f'kal_{u}.jpg';v=m['v']
