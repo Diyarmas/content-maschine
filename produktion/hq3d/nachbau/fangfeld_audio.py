@@ -1,7 +1,7 @@
 # Ton fuer fangfeld.html (ohne Stimme, wie der Versteck-Treffer): leise schleichende Musik, Schrittuhr, Plattenfall, Aufloesung
 import sys;L=sys.argv[1:] or ['1'];sys.argv=['x','none'];exec(open(__file__.replace('fangfeld_audio','nb_audio')).read().split("if w=='1':")[0])
 for v in L:
- D=51.4;o=buf(D);S1,S2,S3,LA,RE=25,33.4,{'1':39.6,'2':38.2,'3':38.2}[v],44.4,48;LE={'1':41.4,'2':40.2,'3':40.2}[v]
+ D=51.4;o=buf(D);S1,S2,S3,LA,RE=25,33.4,{'1':39.6,'2':38.2,'3':38.2,'4':39.6}[v],44.4,48;LE={'1':41.4,'2':40.2,'3':40.2,'4':41.4}[v]
  for t in(0,4.6,8.2,17,28,35.6,LE,RE): add(o,whoosh(.35,1300),max(0,t-.05),.4);add(o,bell(523,.7),t+.05,.22)
  for k in range(9): add(o,pluck(330*2**([0,2,4,5,7,9,11,12,14][k]/12),.2),.25+k/2.6,.32)
  for t,f in((9.4,523),(10.9,659),(12.2,784)): add(o,pluck(f,.3),t,.5)

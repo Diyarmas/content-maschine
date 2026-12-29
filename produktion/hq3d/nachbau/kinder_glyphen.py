@@ -3,8 +3,8 @@ import json,os
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.recordingPen import DecomposingRecordingPen
-f=instantiateVariableFont(TTFont(os.path.expanduser('~/.fonts/Fredoka.ttf')),{'wght':600,'wdth':100});from fontTools.ttLib.removeOverlaps import removeOverlaps;removeOverlaps(f,[f.getBestCmap()[ord(c)] for c in '0123456789ABCDEIKLOPRTXWZ=?']);gs=f.getGlyphSet();cm=f.getBestCmap();U=f['head'].unitsPerEm;o={}
-for ch in '0123456789ABCDEIKLOPRTXWZ=?':
+f=instantiateVariableFont(TTFont(os.path.expanduser('~/.fonts/Fredoka.ttf')),{'wght':600,'wdth':100});from fontTools.ttLib.removeOverlaps import removeOverlaps;removeOverlaps(f,[f.getBestCmap()[ord(c)] for c in '0123456789ABCDEIKLOPRTXWZ=?SMNG']);gs=f.getGlyphSet();cm=f.getBestCmap();U=f['head'].unitsPerEm;o={}
+for ch in '0123456789ABCDEIKLOPRTXWZ=?SMNG':
     p=DecomposingRecordingPen(gs);gs[cm[ord(ch)]].draw(p);C=[];c=[]
     for op,a in p.value:
         if op=='moveTo': c=[a[0]]

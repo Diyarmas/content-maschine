@@ -41,3 +41,14 @@ IDEE Ostern: altkueken_x (07.08.) auf Ostersamstag 27.03.2027 vorziehen (Tausch 
 29.12. 22:20 wegtrick_2 am 02.08., zaehltrick_2 am 12.08. (5. Platz; laufen die ersten Fassungen gut, nach vorne ziehen).
 29.12. 22:36 5. Platz August: blase_17 03., balken_17 04., lampen_8 09., klangjagd_6 13., echo_27 19. geplant; im Bau goldjagd_17 (06.), land_italien (08.), land_aegypten (14.), kinder_j (15.), folge_x39 (17.), fangfeld_3 (21.).
 29.12. 23:20 August voll; 5. Platz ab 01.09. offen.
+29.12. 23:58 September begonnen: mixstopp_2 07.09., stoppwas_monster 16.09. (FR fehlt dort); im Bau 01.–11.09. (/tmp/p5.json: fangfeld_4 blase_19 balken_19 lampen_10 klangjagd_8 land_usa goldjagd_19 wegtrick_3 springerl_18 kinder_k). stoppwas_montag nur an So/Mo.
+30.12. 00:12 STOPP Vorratsbau: Diyar will den September frei halten und erst sehen, was im Januar zieht. Schon eingeplant bleiben 02., 03., 04., 07., 16.09. (5. Platz). Reserve fertig: klangjagd_8, springerl_18 (Commits in /tmp/hx/schau_*.txt); angefangen, nicht gerendert: fangfeld_4, goldjagd_19, wegtrick_3, land_usa, kinder_k.
+30.12. Lange YouTube-Folgen: Ziel zwei pro Woche, Herr Brandt darf ab Folge 2 anders klingen. Sprecher-Auftrag 4 (39 Sätze, de_f2_<key>.mp3) an Instinct -> als sh2_<key>.flac nach stimmen_bib/de/serie, dann f2_audio.py, rendern, Diyar zeigen, erst dann einplanen.
+Stopp-Challenge höchstens 1–2 Mal pro Woche, jedes Mal anderer Look.
+==> /tmp/hx/schau_klangjagd_8.txt <==
+d20f599b9e7730baed0202d9a1e07a7aeb0635cd
+stm_klangjagd_8_{l}.mp4 5 von 5 ok
+
+==> /tmp/hx/schau_springerl_18.txt <==
+9bcc3d68b52d157898e712a75952dc3707d70f3f
+stm_springerl_18_{l}.mp4 5 von 5 ok

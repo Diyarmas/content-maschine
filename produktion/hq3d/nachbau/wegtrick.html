@@ -3,7 +3,7 @@
 import * as T3 from 'three';import {RoundedBoxGeometry as RB} from 'three/addons/geometries/RoundedBoxGeometry.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 import {g,U,go,grund,N,Y,cl,eo,eio,bk} from '/nachbau/nb.js';import {l,v as V} from '/nachbau/t.js';import {bild} from '/nachbau/ding_bild.js';import {bilder,setze} from '/nachbau/namen.js';
 const I=['de','en','es','pt','fr'].indexOf(l),P=(...a)=>a[I],PI=Math.PI,TX=new URLSearchParams(location.search).get('ebene')==='text',MK=new Image();MK.src=`/marke/${l}_96.png`;await MK.decode();
-const VA={1:{w:'dino',a:[0,1,3,8,7],b:[6,2,4,5],n:['DINO','DINO','DINO','DINO','DINO']},2:{w:'robo',a:[0,2,3,5,8],b:[1,6,7,4],n:['ROBOTER','ROBOT','ROBOT','ROBÔ','ROBOT']}}[V];VA.f=[...VA.a,...VA.b].map(i=>VA.w+'/'+i);
+const VA={1:{w:'dino',a:[0,1,3,8,7],b:[6,2,4,5],n:['DINO','DINO','DINO','DINO','DINO']},2:{w:'robo',a:[0,2,3,5,8],b:[1,6,7,4],n:['ROBOTER','ROBOT','ROBOT','ROBÔ','ROBOT']},3:{w:'kater',a:[0,1,3,6,8],b:[5,2,4,9],n:['KATER','CAT','GATO','GATO','CHAT']}}[V];VA.f=[...VA.a,...VA.b].map(i=>VA.w+'/'+i);
 if(VA.a.some(i=>VA.b.includes(i))||new Set(VA.a).size!==5||new Set(VA.b).size!==4)throw new Error('Figuren doppelt');window.LOES='alle vier danach sind neu';
 const T={wahl:0,blick:3.2,dreh:5.9,misch:6.5,weg:8.7,auf:10.3,ist:11.3,trick:15.2,end:21};
 const mat=(c,r=.5,o={})=>new T3.MeshPhysicalMaterial({color:c,roughness:r,clearcoat:.4,clearcoatRoughness:.35,...o}),me=(geo,ma,x,y,z)=>{const q=new T3.Mesh(geo,ma);q.position.set(x,y,z);q.castShadow=q.receiveShadow=true;return q;};

@@ -1735,3 +1735,6 @@ Drei neue eigene Formate, alle in fünf Sprachen, ohne Stimme:
 02. wegtrick_2 · 03. blase_17 · 04. balken_17 · 06. goldjagd_17 (goldener Zyklop) · 08. land_italien (neues Motiv Pisa) · 09. lampen_8 · 12. zaehltrick_2 · 13. klangjagd_6 · 14. land_aegypten (neues Motiv Pyramiden) · 15. kinder_j · 17. folge_x39 · 19. echo_27 · 21. fangfeld_3 · 22. blase_18 · 23. balken_18 · 25. goldjagd_18 (goldener Kaktus) · 26. DE und 28. EN springerl_17 · 28. echo_28 · 30. lampen_9 · 31. klangjagd_7.
 Gelernt: goldjagd braucht bei neuer Welt einen Namen in NA (n: in PL), Ziel nicht in oberster Reihe und nicht in Spalte 1. springerl braucht je Nummer einen Eintrag in H. Portugiesisch: "De quantos cortes precisas" (land_portugal korrigiert).
 Erste Lücke im 5. Platz: 01.09.
+
+### 30.12.2026, 00:12 Uhr
+Vorratsbau angehalten: Der September 2027 bleibt frei, bis der Januar zeigt, welche Formate ziehen (eingeplant bleiben 02., 03., 04., 07., 16.09. im 5. Platz). Reserve: klangjagd_8, springerl_18. Neue Priorität: lange YouTube-Folgen für Knobelzeit, Ziel zwei pro Woche. Folge 2 wartet nur auf die Stimme (Sprecher-Auftrag 4, 39 Sätze), danach Freigabe durch Diyar.
