@@ -1716,3 +1716,8 @@ Regel (Diyar 27.12. 14:48): "5 Pruefungen" beginnt nie mit Bechern/Kugel verfolg
 - Messer-Video mit Ländern: Griechenland, Indien, Portugal, Marokko und neu Peru (Machu Picchu mit Lamas) gerendert, eingeplant am 07.07., je Sprache ein passendes Land.
 - Länderraten: alle Länder von 19 bis 37 fertig gerendert und angesehen.
 - Kommentarrunde 18:40 in allen fünf Sprachen beantwortet.
+
+### 29.12.2026, 21:20 Uhr
+- Neues eigenes Format „Wähl ein Feld, ich finde dich“ (fangfeld): neun Holzplatten mit Figuren, der Zuschauer sucht sich heimlich eine Zahl aus und geht so viele Schritte. Platten fallen, am Ende steht jeder auf demselben Feld. Ohne Stimme, wie das Vorbild aus dem eigenen Kanal (Versteck-Trick). Fassung 1 am 06.01. in allen fünf Sprachen, dafür Glas-Rätsel „Drei Fallen“ auf den 31.07. verschoben. Fassung 2 (Könige) als Reserve.
+- Lücken 12.03., 17.07. und 31.07. gefüllt: fünf Videos am Tag ohne Lücke bis 01.08.
+- Kommentarrunden 20:35 und 21:05 in allen fünf Sprachen.

@@ -21,3 +21,10 @@ FR YouTube 06.-12.01.: erst im Wochencheck 03.01. entscheiden (Wirkung EN-Test a
 wandel3_leine (Waescheleine: R1 gruenes T-Shirt->tuerkisgruen, R2 rosa Socke->pfirsich): ES/PT 15.01.; DE/EN/FR noch frei -> Sommer
 Lehre: Render ueberleben Pausen >2 min nach Antwortende NICHT (17:18 abgebrochen) -> innerhalb des Zugs warten oder q3.sh/q4.sh neu starten (ueberspringen Fertiges).
 land_peru neu (Machu Picchu), Motive bauen: node nachbau/laender_bild.mjs <land> (aus hq3d)
+"Nur einer ist echt" braucht neue Stimme (ca. 100 Zeichen je Durchgang, 5 Sprachen) -> nach 25.01. oder ueber Instinct; Titel/Beschreibung bei Tieren bis dahin eher "Eindringling" statt "lebt".
+Feb-Titelbilder Woche 2: im Wochencheck 03.01. (Vorsprung reicht bis 07.02.).
+errate 8 und 5 (Schweden, Suedkorea) nicht noetig (kein Publikumsland).
+29.12. 20:45 klangjagd-Beschreibungen DE geprueft (26.01., 19.04., 12.05.): alle sauber, nichts zu aendern.
+Feb Woche 2 (08.-14.02.): Titelbilder liegen fertig in cov/kal, Hochladen erst nach Wochencheck 03.01. (flache alte Clips wie Tank/Schokolava/Ente evtl. vorher gegen Gewinner tauschen).
+29.12. 21:03 Glas DreiFallen vom 06.01. auf 31.07. (5. Platz) verschoben, dafuer fangfeld_1 am 06.01. (neue Variante zum Versteck-Treffer ES 27.12.; Ende immer Feld 8). 31.07. damit voll, Juli-Luecke nur noch 17.07. EN/ES/PT/FR.
+29.12. 21:20 17.07. und 12.03. (DE/ES) gefuellt: 5 am Tag jetzt lueckenlos bis 01.08.

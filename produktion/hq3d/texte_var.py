@@ -1567,3 +1567,8 @@ _wdh('altkizi_x',[('In diesem Kinderzimmer tut sich was 🧸','Schau dich in Ruh
 ('Ça bouge dans cette chambre d’enfant 🧸','Regarde partout, tranquillement 🧸 Une seule chose change, et très lentement. Laquelle ? 👇','Tu as d’abord soupçonné l’étagère ? 😄')],
 [['suchspiel','veränderung'],['spotthechange','observation'],['observacion','retovisual'],['observação','desafiovisual'],['observation','testvisuel']])
 XV['land_peru']={l:_LT[1][k] for k,l in enumerate(('de','en','es','pt','fr'))}
+_wdh('fangfeld_1',[('Wähl ein Feld, ich finde dich 😏','Neun Felder, neun Figuren und du suchst dir heimlich eins aus 😏 Geh die Schritte mit. Am Ende weiß ich, wo du stehst. Mit welcher Zahl bist du gestartet? 👇','Hat es bei dir geklappt? Ja oder nein? 😏'),
+('Pick a square, I will find you 😏','Nine squares, nine characters, and you secretly pick one 😏 Follow the steps. In the end I know where you are. Which number did you start on? 👇','Did it work for you? Yes or no? 😏'),
+('Elige una casilla y te encuentro 😏','Nueve casillas, nueve personajes y tú eliges una en secreto 😏 Sigue los pasos. Al final sé dónde estás. ¿Con qué número empezaste? 👇','¿Te funcionó? ¿Sí o no? 😏'),
+('Escolhe uma casa e eu encontro-te 😏','Nove casas, nove personagens e tu escolhes uma em segredo 😏 Segue os passos. No fim sei onde estás. Com que número começaste? 👇','Resultou contigo? Sim ou não? 😏'),
+('Choisis une case, je te retrouve 😏','Neuf cases, neuf personnages, et tu en choisis une en secret 😏 Suis les pas. À la fin, je sais où tu es. Tu es parti de quel numéro ? 👇','Ça a marché chez toi ? Oui ou non ? 😏')],_W1)
