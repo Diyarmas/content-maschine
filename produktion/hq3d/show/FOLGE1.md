@@ -11,3 +11,9 @@ Runden:
 9 Zwei gleichzeitig (Split Brain, 16:9)             10 Was veraendert sich? SCHWER (30 Uhus)
 11 Gedaechtnis: Was stand auf meinem Pult?          12 Finale: 3 Dinge gleichzeitig im Blick
 Ende: Rang 0–4 Aufwaermer · 5–8 Knobler · 9–11 Meisterknobler · 12+ Brandt-Niveau. Frage: „Bei welcher Runde bist du gescheitert?“
+
+# Folge 3 (Entwurf 30.12.2026): „Wer hat die Ente gestohlen?“
+Krimi-Bogen statt Runden-Liste, Text in folge3_text.py (39 Sätze, Dateinamen de_f3_<key>.mp3 -> sh3_<key>.flac). 7 Verdächtige mit Hut/Brille/Fliege; Spuren nach Rätsel 3, 6, 9.
+Uhu = Brille ohne Hut ohne Fliege (falsche Fährte). Lösung: Herr Brandt selbst (Brille, kein Hut, rote Fliege). Kombination Brille+Fliege ohne Hut darf bei KEINEM Verdächtigen vorkommen.
+Pflicht im Bild: Ente ab Bild 1 klein oben auf dem Schrank hinter Brandt (jede Brandt-Szene) · Küchenuhr in Rätsel 1 durchgehend 10:10, NICHT erwähnen · Überwachungsbild nur Schatten ohne Hut · Teekanne ändert die Farbe langsam (nie verschwinden) · Schlüssel 4 passt eindeutig · Regal: Globus und Vase tauschen, Kaktus bleibt · grünes Seil zur Truhe · Würfelturm 9+5+2, verdeckte logisch erschließbar (nichts schwebt).
+Titelbild: leeres Podest mit Lichtkegel, Brandt erschrocken, sieben Schatten. Titel: „Wer hat die Ente gestohlen? 9 Rätsel, 7 Verdächtige“

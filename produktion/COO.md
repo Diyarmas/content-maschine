@@ -1738,3 +1738,4 @@ Erste Lücke im 5. Platz: 01.09.
 
 ### 30.12.2026, 00:12 Uhr
 Vorratsbau angehalten: Der September 2027 bleibt frei, bis der Januar zeigt, welche Formate ziehen (eingeplant bleiben 02., 03., 04., 07., 16.09. im 5. Platz). Reserve: klangjagd_8, springerl_18. Neue Priorität: lange YouTube-Folgen für Knobelzeit, Ziel zwei pro Woche. Folge 2 wartet nur auf die Stimme (Sprecher-Auftrag 4, 39 Sätze), danach Freigabe durch Diyar.
+- 30.12. 00:35: Stopp-Challenge auf 3–4 pro Woche (Diyar): stoppwas_montag 04.01., mixstopp_2 04.02., stoppwas_monster 13.02. getauscht. Brandt Folge 3 geschrieben (show/folge3_text.py), Sprecher-Auftrag Teil 4+5. September: kein Vorrat mehr bauen.
