@@ -1069,3 +1069,10 @@ XV['raeder_1']=dict(
  es=('¿Más puertas o más ruedas en el mundo? 🚪','Una pregunta y adiós al sueño 🚪 Hoteles, casas, sillas de oficina, autos: ¿de qué hay más? Escribe puertas o ruedas 👇','¿Puertas o ruedas? ¿Y qué más hay en tu lista? 🤔',['puertasoruedas','pensamientos']),
  pt=('Mais portas ou mais rodas no mundo? 🚪','Uma pergunta e lá se vai o sono 🚪 Hotéis, casas, cadeiras de escritório, carros: do que é que há mais? Escreve portas ou rodas 👇','Portas ou rodas? E que mais tens na tua lista? 🤔',['portasourodas','pensamentos']),
  fr=('Plus de portes ou plus de roues au monde ? 🚪','Une question, et adieu le sommeil 🚪 Hôtels, maisons, chaises de bureau, voitures : il y a plus de quoi ? Écris portes ou roues 👇','Portes ou roues ? Et tu ajoutes quoi à la liste ? 🤔',['portesouroues','pensees']))
+
+XV['kolosseum_1']=dict(
+ de=('Wie viele Menschen passen ums Kolosseum? 🏛️','Er rechnet laut, vergisst die Formel und legt trotzdem los 🏛️ Wie viele Menschen braucht man für einen Kreis ums Kolosseum? Schreib deine Zahl 👇','Deine Schätzung? Und welche Formel wäre richtig? 🤓',['schätzfrage','mathe']),
+ en=('How many people fit around the Colosseum? 🏛️','He does the math out loud, forgets the formula and goes for it anyway 🏛️ How many people to circle the Colosseum? Comment your number 👇','Your guess? And which formula is the right one? 🤓',['estimate','math']),
+ es=('¿Cuántas personas rodean el Coliseo? 🏛️','Calcula en voz alta, olvida la fórmula y sigue igual 🏛️ ¿Cuántas personas hacen falta para rodear el Coliseo? Escribe tu número 👇','¿Tu respuesta? ¿Y cuál es la fórmula correcta? 🤓',['adivina','matematicas']),
+ pt=('Quantas pessoas à volta do Coliseu? 🏛️','Faz as contas em voz alta, esquece a fórmula e continua na mesma 🏛️ Quantas pessoas para dar a volta ao Coliseu? Escreve o teu número 👇','O teu palpite? E qual é a fórmula certa? 🤓',['adivinha','matematica']),
+ fr=('Combien de personnes autour du Colisée ? 🏛️','Il calcule à voix haute, oublie la formule et continue quand même 🏛️ Combien de personnes pour entourer le Colisée ? Écris ton nombre 👇','Ton estimation ? Et c’est quoi, la bonne formule ? 🤓',['estimation','maths']))

@@ -451,6 +451,16 @@ def film(f,l):
         add(bell(1047,.6),Z(16)+1.1,.08);add(thud(48,.8),Z(17)-.04,1.6);add(np.sin(6.283*np.cumsum(220*np.exp(-.8*tt(.7)))/SR)*np.exp(-3*tt(.7)),Z(17)-.02,.16)
         for i in range(5): add(thud(105,.09),Z(17)+.6+i*.26,.45)
         pap(Z(20)+.05,.16);[add(bell(q,.9),Z(20)+.05+i*.07,.1) for i,q in enumerate((698,880,1047))]
+    if f=='kolosseum': # Auftrag 24: im Original nur die Stimme. Leise Stift- und Tastengeraeusche nur dort, wo man sie sieht, dezentes Zimmerrauschen
+        q=lambda k,u: A['ks'+k]+u*(E['ks'+k]-A['ks'+k])
+        add(nz(D-.02,60,700)*np.minimum(1,tt(D-.02)*4),0,.006)
+        def kratz(a,b,g=.05):
+            y=tt(max(.05,b-a));add(nz(max(.05,b-a),1400,6500)*(.55+.45*np.sin(6.283*7.5*y))*np.minimum(1,np.minimum(y*30,(y[-1]-y)*30)),a,g)
+        t3=A['ks03'];kratz(t3+.35,t3+.8);kratz(t3+.85,t3+1.65);kratz(t3+1.65,A['ks04']+.05);kratz(A['ks05']-.1,A['ks05']+.5);kratz(A['ks06']+.3,A['ks06']+.7)
+        for a,b in ((A['ks11']+.45,q('11',.45)),(q('11',.5),E['ks11']+.1),(E['ks11']+.2,A['ks12']+.75),(A['ks13']+.05,E['ks13']+.25),(q('14',.45),E['ks14']+.35),(A['ks15']+.1,E['ks15']-.1),(A['ks16']+.1,q('16',.36)),(q('16',.6),E['ks16']+.35),(q('17',.12),q('17',.36)),(q('17',.4),q('17',.62)),(q('17',.68),E['ks17']+.15)): kratz(a,b)
+        for t in [q('07',u) for u in (.6,.72,.86)]+[q('18',.4),A['ks19']+.1]+[q('20',u) for u in (.04,.1,.16,.3,.46,.56,.66,.9)]: add(nz(.018,1800,7000)*np.exp(-220*tt(.018)),t,.2);add(thud(210,.04),t,.18)
+        add(whoosh(.22,1200),q('01',.72)-.05,.12);[add(whoosh(.24,900),t-.1,.09) for t in (t3-.05,A['ks07']+.35,A['ks11']-.15,A['ks15']-.15,q('17',.02),E['ks17']+.1)]
+        e=E['ks21']+.15;[add(bell(700+900*i/18,.05),e+.45+i*.055,.045) for i in range(19)];[add(bell(z,.7),e+1.5+i*.06,.09) for i,z in enumerate((659,831,988))]
     # Musik/Geraeusche unter der Stimme absenken
     en=np.convolve(np.abs(st),np.ones(4410)/4410,'same');du=1-.5*np.clip(en/.05,0,1);du=np.convolve(du,np.ones(4410)/4410,'same');mu*=du;fx*=(.55+.45*du);mu*=np.clip((D-X)/(.8 if f!='klein' else .03),0,1)
     finish(f'{f}_1_{l}',st,mu*.62+fx*.6,D)
