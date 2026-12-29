@@ -59871,5 +59871,185 @@
 "net": "fity",
 "draft": false,
 "txt": "raus_mparty"
+},
+"-8614693357883929436": {
+"b": "7925556",
+"t": "2027-11-05T07:00",
+"id": 491252665,
+"n": "raus_herz",
+"net": "fity",
+"draft": false,
+"txt": "raus_herz"
+},
+"-8748527863339594006": {
+"b": "8100147",
+"t": "2027-11-05T02:00",
+"id": 491252694,
+"n": "raus_herz",
+"net": "fity",
+"draft": false,
+"txt": "raus_herz"
+},
+"-8109777872798593283": {
+"b": "8382915",
+"t": "2027-11-05T03:00",
+"id": 491252717,
+"n": "raus_herz",
+"net": "fity",
+"draft": false,
+"txt": "raus_herz"
+},
+"-6097297120424736132": {
+"b": "8586907",
+"t": "2027-11-05T07:30",
+"id": 491252772,
+"n": "raus_herz",
+"net": "fity",
+"draft": false,
+"txt": "raus_herz"
+},
+"7639459416393271018": {
+"b": "8441257",
+"t": "2027-11-05T08:00",
+"id": 491252746,
+"n": "raus_herz",
+"net": "fity",
+"draft": false,
+"txt": "raus_herz"
+},
+"-4519735934088560538": {
+"b": "7925556",
+"t": "2027-11-13T07:00",
+"id": 491262437,
+"n": "raus_auto",
+"net": "fity",
+"draft": false,
+"txt": "raus_auto"
+},
+"5155423012343467317": {
+"b": "8100147",
+"t": "2027-11-13T02:00",
+"id": 491262461,
+"n": "raus_auto",
+"net": "fity",
+"draft": false,
+"txt": "raus_auto"
+},
+"-5589579307279628039": {
+"b": "8382915",
+"t": "2027-11-13T03:00",
+"id": 491262487,
+"n": "raus_auto",
+"net": "fity",
+"draft": false,
+"txt": "raus_auto"
+},
+"-7952368758980456905": {
+"b": "8586907",
+"t": "2027-11-13T07:30",
+"id": 491262546,
+"n": "raus_auto",
+"net": "fity",
+"draft": false,
+"txt": "raus_auto"
+},
+"9047600718159234376": {
+"b": "8441257",
+"t": "2027-11-13T08:00",
+"id": 491262514,
+"n": "raus_auto",
+"net": "fity",
+"draft": false,
+"txt": "raus_auto"
+},
+"-2395947565457915527": {
+"b": "7925556",
+"t": "2027-11-21T20:00",
+"id": 491262585,
+"n": "raus_mschatz",
+"net": "fity",
+"draft": false,
+"txt": "raus_mschatz"
+},
+"3861625673559789524": {
+"b": "8100147",
+"t": "2027-11-21T13:00",
+"id": 491262618,
+"n": "raus_mschatz",
+"net": "fity",
+"draft": false,
+"txt": "raus_mschatz"
+},
+"9084645351738984850": {
+"b": "8382915",
+"t": "2027-11-21T20:00",
+"id": 491262649,
+"n": "raus_mschatz",
+"net": "fity",
+"draft": false,
+"txt": "raus_mschatz"
+},
+"-1427739983750214223": {
+"b": "8586907",
+"t": "2027-11-21T20:00",
+"id": 491262725,
+"n": "raus_mschatz",
+"net": "fity",
+"draft": false,
+"txt": "raus_mschatz"
+},
+"-5676517307882845834": {
+"b": "8441257",
+"t": "2027-11-21T20:00",
+"id": 491262697,
+"n": "raus_mschatz",
+"net": "fity",
+"draft": false,
+"txt": "raus_mschatz"
+},
+"-5603631020120126357": {
+"b": "7925556",
+"t": "2027-11-30T07:00",
+"id": 491264727,
+"n": "raus_mwinter",
+"net": "fity",
+"draft": false,
+"txt": "raus_mwinter"
+},
+"5737859754643180769": {
+"b": "8100147",
+"t": "2027-11-30T02:00",
+"id": 491264748,
+"n": "raus_mwinter",
+"net": "fity",
+"draft": false,
+"txt": "raus_mwinter"
+},
+"-1058634691602920466": {
+"b": "8382915",
+"t": "2027-11-30T03:00",
+"id": 491264773,
+"n": "raus_mwinter",
+"net": "fity",
+"draft": false,
+"txt": "raus_mwinter"
+},
+"-3279235468570508067": {
+"b": "8586907",
+"t": "2027-11-30T07:30",
+"id": 491264833,
+"n": "raus_mwinter",
+"net": "fity",
+"draft": false,
+"txt": "raus_mwinter"
+},
+"-3413278975659128747": {
+"b": "8441257",
+"t": "2027-11-30T08:00",
+"id": 491264800,
+"n": "raus_mwinter",
+"net": "fity",
+"draft": false,
+"txt": "raus_mwinter"
 }
 }
