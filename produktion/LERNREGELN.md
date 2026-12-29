@@ -1,0 +1,41 @@
+# LERNREGELN – das Gedächtnis der Rätselkanäle
+
+Zweck: Alles, was wir gelernt haben, steht hier als Regel mit Merkmal und Reparatur. Jede neue Regel gilt auch für schon
+eingeplante Videos: `plan/regelcheck.py` sucht im ganzen Jahresplan nach Verstößen, der Wochencheck (sonntags 3 Uhr) sieht
+die nächste Woche wirklich an. Keine Kanalzahlen hier hinein (Repo ist öffentlich).
+
+## Zuerst die Zuschauerfragen (vor jeder Technikprüfung)
+1. **Zwei Sekunden:** Weiß ich sofort, was ich tun soll?
+2. **Verrät es sich?** Kann ich die Lösung sehen, bevor sie aufgelöst wird? Dann ist das Video vorbei.
+3. **Warum bleibe ich?** Was erfahre ich erst am Ende?
+4. **Spule ich zurück?** Gibt es ein „Hä, wann war das denn?“
+5. **Würde ich kommentieren oder es jemandem schicken?**
+Fällt eine Antwort schwach aus: umbauen oder tauschen, nicht einplanen.
+
+## Regeln (Merkmal → Reparatur)
+| Seit | Regel | Merkmal im Plan | Reparatur |
+|---|---|---|---|
+| 29.12.2026 | Was verändert sich: nie etwas verschwinden oder durchsichtig werden lassen. Man sieht es sofort und wischt weg. | `*_gone`, `altweg` | gegen langsamen Farbwechsel tauschen |
+| 22.12.2026 | Farbwechsel klein, langsam, mindestens 15 s; kein greller Zielton | wandel*, alt*color | Zielfarbe näher an die Ausgangsfarbe |
+| 28.12.2026 | Veränderung nicht unlösbar: etwa 10 % leichter als im Dezember | wandel5 | größeres Objekt, gleicher Ton |
+| 27.12.2026 | Countdown höchstens 3 s, direkt nach der Frage | alte 10-s-Uhren | neu schneiden oder tauschen |
+| 27.12.2026 | Such dir einen aus: Einstieg „Merk dir schnell einen …“ | pick* | Einstieg neu |
+| 12.12.2026 | 5 Prüfungen: zuerst Emoji-Test, nie mit Bechern beginnen | pruef4* | Reihenfolge |
+| 29.12.2026 | Schachbrett gekippt, nie frontal (sieht für TikTok wie ein QR-Code aus) | springer_* | springerl_* |
+| 29.12.2026 | Kein Beitrag auf TikTok unter ~12 s oder mit fast stehendem Bild | kurze Schleifen | zweimal hintereinander |
+| 29.12.2026 | Hashtag gehirntest wird auf TikTok entfernt | `#gehirntest` | `#denksport` |
+| 29.12.2026 | Länder passend zum Publikum der Sprache | errate_*, land_* | Land je Sprache tauschen |
+| 28.12.2026 | Fahnen-Seilspiele nie auf YouTube | seil_* | YouTube entfernen |
+| 21.12.2026 | Weihnachtsmann-Rätsel nie auf TikTok | santa | TikTok entfernen |
+| 25.12.2026 | Keine flachen Comic-Zeichnungen, eine Handschrift | ältere 2D-Clips | im Kanal-Look neu |
+| 27.12.2026 | Nichts Wichtiges in den äußeren 60 Pixeln | Randtexte | einrücken |
+| 29.12.2026 | Bild darf nie lange stillstehen (Tafel, leeres Raster) | Quadrate-Tafel | gegen bewegtes Rätsel tauschen |
+| 29.12.2026 | Saison: Kürbis/Geister nur 15.9.–3.11., Schnee/Weihnacht nur im Winter | spuk, kuerbis, santa | verschieben |
+| 26.12.2026 | Titelbild und Text dürfen die Lösung nicht verraten | tb_* | neues Titelbild |
+| 27.12.2026 | Kein „nur 5 % schaffen das“ und keine unbelegten Behauptungen | Texte mit Prozent oder „die meisten“ | neu schreiben |
+
+## Offene Lernfragen (Ergebnis hier eintragen, dann im ganzen Plan anwenden)
+- Welcher erste Satz hält bei „Was verändert sich“ am längsten? (Einstiegstest)
+- 5 gegen 4 Videos am Tag: gleich viele Aufrufe je Video? (Ende Januar)
+- Farbwechsel: schwer gegen leicht; alter Stil gegen 3D.
+- Welche neuen Formate vom Januar ziehen in mindestens 3 Sprachen? (14.01. Zwischenstand, 31.01. Entscheidung)

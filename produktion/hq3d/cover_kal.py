@@ -35,7 +35,7 @@ else:
             M[u]=dict(l=l,b=LG and [a for a,b in LG.items() if b==l][0],z=p['publicationDate']['dateTime'],t=t,n=n,v=p['media'][0],k=k if k in('pruef','wandel','wer','pick','trick','finde','denk') else {'lebt':'finde'}.get(k,'denk'),r=r,f=fr,info={x:p[x] for x in('autoPublish','draft','firstCommentText','media','text','facebookData','instagramData','youtubeData','tiktokData') if x in p}|{'providers':[{'network':q['network']} for q in p['providers']],'publicationDate':p['publicationDate']},id=p['id']);us.append(u)
     us.sort(key=lambda u:(L.index(M[u]['l']),M[u]['z']))
     from concurrent.futures import ThreadPoolExecutor as T
-    with T(6) as e: J=list(e.map(bau,us))
+    with T(2) as e: J=list(e.map(bau,us))
 json.dump([j for j in J if j],open(K+'l.json','w'));print(sp.run(['node','cover.mjs',K+'l.json'],cwd='/home/claude/content-maschine/produktion/hq3d',capture_output=True,text=True).stderr[-300:]);json.dump(M,open(KJ,'w'),ensure_ascii=False)
 from PIL import Image,ImageDraw
 for a in range(0,len(us),40):

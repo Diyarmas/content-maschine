@@ -1512,3 +1512,16 @@ _LT=[[('Welches Land versteckt sich hier? 🔪','Das Messer schneidet, das Bild 
 ('Quantos cortes precisas para este país? 🌍','No início só umas cores, no fim um país inteiro 🌍 Aposta o mais cedo possível e não mudes! O teu país? 👇','Qual foi a tua primeira aposta? 👀',['adivinhaopais','geografia']),
 ('Il te faut combien de coupes pour ce pays ? 🌍','Au début quelques couleurs, à la fin tout un pays 🌍 Parie le plus tôt possible et ne change plus ! Ton pays ? 👇','C’était quoi ta toute première idée ? 👀',['devinelepays','géographie'])]]
 for _i,_n in enumerate('tuerkei mexiko frankreich brasilien uk griechenland indien portugal marokko'.split()): XV['land_'+_n]={l:_LT[_i//5][k] for k,l in enumerate(('de','en','es','pt','fr'))}
+
+_wdh('altcandy_x',[('Was verändert sich im Süßigkeitenladen? 🍬','Eine Sache in diesem Regal bleibt nicht, wie sie ist 🍬 Es passiert ganz langsam und direkt vor dir. Welche? Schreib Reihe und Platz 👇','Erst bei der Auflösung gesehen? Dann nochmal von vorn 👀'),
+('What is changing in this sweet shop? 🍬','One thing on these shelves does not stay the way it is 🍬 It happens slowly, right in front of you. Which one? Comment row and spot 👇','Only saw it at the reveal? Watch it again 👀'),
+('¿Qué cambia en esta dulcería? 🍬','Algo en estos estantes no se queda como está 🍬 Pasa muy despacio, justo delante de ti. ¿Qué es? Escribe la fila y el lugar 👇','¿Lo viste solo en la solución? Míralo otra vez 👀'),
+('O que muda nesta loja de doces? 🍬','Há uma coisa nestas prateleiras que não fica como está 🍬 Acontece muito devagar, mesmo à tua frente. Qual é? Escreve a fila e o lugar 👇','Só viste na solução? Vê outra vez 👀'),
+('Qu’est-ce qui change dans ce magasin de bonbons ? 🍬','Une chose sur ces étagères ne reste pas comme elle est 🍬 C’est très lent, juste sous tes yeux. Laquelle ? Écris la rangée et la place 👇','Vu seulement à la solution ? Regarde encore une fois 👀')],
+[['suchspiel','sehtest'],['spotthechange','eyetest'],['encuentraelcambio','retovisual'],['desafiovisual','charada'],['testvisuel','énigme']])
+_wdh('alttoy_x',[('Welches Spielzeug verändert sich? 🧸','20 Spielsachen, und eine davon bleibt nicht, wie sie ist 🧸 Ganz langsam, 15 Sekunden lang. Welche? 👇','Bei welcher Sekunde hast du es gemerkt? ⏱️'),
+('Which toy is changing? 🧸','20 toys, and one of them does not stay the way it is 🧸 Very slowly, for 15 seconds. Which one? Comment row and spot 👇','At which second did you notice? ⏱️'),
+('¿Qué juguete cambia? 🧸','20 juguetes, y uno de ellos no se queda como está 🧸 Muy despacio, durante 15 segundos. ¿Cuál es? 👇','¿En qué segundo lo notaste? ⏱️'),
+('Que brinquedo muda? 🧸','20 brinquedos, e um deles não fica como está 🧸 Muito devagar, durante 15 segundos. Qual é? 👇','Em que segundo reparaste? ⏱️'),
+('Quel jouet change ? 🧸','20 jouets, et l’un d’eux ne reste pas comme il est 🧸 Très lentement, pendant 15 secondes. Lequel ? 👇','Tu l’as remarqué à quelle seconde ? ⏱️')],
+[['suchspiel','sehtest'],['spotthechange','eyetest'],['encuentraelcambio','retovisual'],['desafiovisual','charada'],['testvisuel','énigme']])
