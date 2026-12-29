@@ -18,3 +18,8 @@ Jedes neue Video, auch 1:1-Vorlagen: Hintergrund Kanalblau (`grund()` in nb.js, 
 - Bekannte Formate jetzt auch im Kanal-Look: blase 9–11, balken 9–11, springer 8–10.
 - Doppelt belegte Uhrzeiten: vor jeder Buchung `planwacht.py` (vorher ledger.json sichern, danach zuruecksetzen).
 - Rendern: `skripte/bau/nb.sh <spur 1|2> <clip>=<bogen-sek>@<titelbild-sek[:x,y,w]> …`, hoechstens zwei Spuren.
+
+### 29.12. Mittag – Live-Abgleich 2027
+- **Ganzes Jahr 2027 live gegen das Logbuch geprüft** (Wochenansicht in Metricool je Marke, dazu `abgleich.py` über gespeicherte getScheduledPosts-Dateien): jeden Tag mindestens 4 Posts je Sprache, keine doppelte Uhrzeit mehr. Absichtliche Paare „fiy + t“ (Januar, 12.03.) sind in Ordnung.
+- Ursache der Doppelbelegungen: eine Reihe vom 28.12. (huepf_ei/donut/eis/pilz/kaefer, runde_go4) war angelegt, aber nur in einer Sprache eingetragen. 23 Posts nach Januar 2028 gelegt. **Regel: nach jeder Anlege-Runde alle fünf Sprachen eintragen und mit `abgleich.py` prüfen.**
+- **Gleicher Clip zweimal im Jahr:** 25 Clips gefunden (`produktion/skripte/plan/doppel_2027.json`, je uuid: Clip, Sprache, Zweittermin). Schon ersetzt: 24.02. echo_8, 16.03. blase_12, 20.03. vier_18, 25.03. balken_9, 01.09. vier_19, 13.09. echo_9, 17.09. vier_20, 24.09. echo_10. Offen: Herbsttermine 26.08.–19.11., nach und nach mit `ersetz.py alt=neu` durch neue 3D-Clips der Formate, die im Januar gewinnen (danach `--log`).

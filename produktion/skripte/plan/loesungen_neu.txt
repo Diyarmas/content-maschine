@@ -50,3 +50,49 @@ eins_*: keine Loesung (Meinung) · blind_*: unser Ranking = Meinung, kein Fakt (
 zweimal (Nummer): kater 6 (rosa Krone) · x07 3 · eule 4 · x12 5 · robo 3 · x20 4 · dino 6 · x31 2 · monster 2 · x03 3 · schnecke 3 · x16 4 · pilz 2 · x25 6 · tasse 2 · x35 4 · donut 6 · x09 3 · hut 3 · x28 4 · koffer 5 · x14 2 · rakete 2 · x38 6 · kaktus 3 · x22 4
 regen (Anzahl): donut 13 · kater 9 · rakete 13 · tasse 14 · dino 14 · pilz 12 · robo 13 · eis 11 · monster 9 · falter 13 · koffer 14 · eule 11 · planet 14 · kaktus 9 · schnecke 12 · ball 12 · hut 10 · haus 15 · auto 13 · trank 11
 fakt 2: blitz ~30.000:~5.500 °C · tokio ~37:~28 Mio · schlaf Katze 12-16:~9,6 h · hai ~450:~385 Mio J · berg Mauna Kea ~10.200:8.849 m · alt Groenlandhai 272+:~190 J · zaehne Schnecke bis 14.000:~300
+# 29.12. kiste_*/oder_*: keine Loesung (Zufall/Meinung). fehlt_* (wer fehlt) und folge_* (Nummer k = Buchstabe):
+kater fehlt kater/1
+eule fehlt eule/9
+robo fehlt robo/2
+dino fehlt dino/7
+monster fehlt monster/3
+schnecke fehlt schnecke/3
+pilz fehlt pilz/2
+tasse fehlt tasse/5
+donut fehlt donut/1
+hut fehlt hut/4
+koffer fehlt koffer/2
+x04 fehlt x04/2
+x08 fehlt x08/0
+x11 fehlt x11/7
+x17 fehlt x17/5
+x23 fehlt x23/7
+x29 fehlt x29/0
+x34 fehlt x34/4
+mtier fehlt mtier/3
+mparty fehlt mparty/3
+dino Nummer 3 = A dino/9 12.5
+kaktus Nummer 3 = A kaktus/2 12.5
+eis Nummer 3 = C eis/1 12.5
+falter Nummer 3 = B falter/2 12.5
+kaefer Nummer 5 = A kaefer/4 12.5
+planet Nummer 4 = C planet/5 12.5
+monster Nummer 3 = D monster/6 12.5
+schnecke Nummer 2 = B schnecke/0 12.5
+spuk Nummer 2 = B spuk/4 12.5
+haus Nummer 4 = A haus/1 12.5
+x02 Nummer 3 = A x02/5 12.5
+x06 Nummer 3 = C x06/9 12.5
+x10 Nummer 2 = B x10/7 12.5
+x15 Nummer 2 = A x15/4 12.5
+x19 Nummer 2 = D x19/4 12.5
+x24 Nummer 3 = C x24/3 12.5
+x30 Nummer 3 = C x30/4 12.5
+x36 Nummer 4 = B x36/2 12.5
+mwg Nummer 2 = C mwg/1 12.5
+mschatz Nummer 4 = A mschatz/5 12.5
+advent (Tuer: Loesung): 1 glocke · 2 9 · 3 C · 4 8 · 5 D stange · 6 tasse/5 · 7 10 · 8 D · 9 5 · 10 A mwinter/4 · 11 schnee/9 · 12 10 · 13 D · 14 12 · 15 A ku3 · 16 stange · 17 8 · 18 D · 19 7 · 20 A baum · 21 mwinter/9 · 22 10 · 23 A · 24 5
+regen NEU 29.12. 08:0x: monster/planet/ball neu gemischt (alte Zahlen ungueltig)
+echo_9: D · A · D · B
+echo_10: B · D · A · B
+blase_12: E4
