@@ -1,0 +1,2 @@
+# rs.sh <welt> … : raus-Clips rendern (vor28), pruefen, hochladen
+for w in "$@"; do c=raus_$w; bash /home/claude/b16/vor28.sh $c > /tmp/hx/rs_$w.txt 2>&1; cd /home/claude/hq/jahr; bash schau.sh $c 1 > /tmp/hx/schau_$c.txt 2>&1; for k in 1 2; do ( cd /home/claude/laden; bash auf.sh s-raus-$w /home/claude/voice/out "stm_${c}_{l}.mp4" ) >> /tmp/hx/schau_$c.txt 2>&1; tail -1 /tmp/hx/schau_$c.txt | grep -q "5 von 5" && break; sleep 20; done; echo "FERTIG $c $(date +%H:%M)"; done; echo RSENDE

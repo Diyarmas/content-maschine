@@ -1,0 +1,4 @@
+# altrand.sh <clip> … : alte Clips von GitHub holen, Sicherheitsrand, neu hochladen; Blatt mit Bild alle 2 s
+O=/home/claude/voice/out; for c in "$@"; do for l in de en es pt fr; do k=stm_${c}_$l.mp4; S=$(python3 -c "import json;print(json.load(open('/home/claude/voice/shas.json'))['$k'])"); curl -sS -o $O/$k https://raw.githubusercontent.com/Diyarmas/content-maschine/$S/$k; nice -n 5 bash /home/claude/content-maschine/produktion/skripte/rand/rand.sh $O/$k; done
+ffmpeg -nostdin -v error -y -i $O/stm_${c}_de.mp4 -vf "fps=1/2,scale=150:-1,tile=12x2" -frames:v 1 /tmp/hx/ar_$c.jpg; ffprobe -v error -show_entries format_tags=comment -of csv=p=0 $O/stm_${c}_fr.mp4
+for k in 1 2; do ( cd /home/claude/laden; bash auf.sh s-$(echo $c|tr _ -)-rand $O "stm_${c}_{l}.mp4" ) > /tmp/hx/ar_$c.txt 2>&1; tail -1 /tmp/hx/ar_$c.txt | grep -q "5 von 5" && break; sleep 20; done; echo "FERTIG $c $(date +%H:%M)"; done; echo ARENDE

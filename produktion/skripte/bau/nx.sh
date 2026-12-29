@@ -1,0 +1,2 @@
+# nx.sh <clip> : warten bis fertig, Blatt klein nach /tmp/hx/kl/s.jpg, Posts-Zeilen
+rm -f /tmp/hx/kl/s.jpg; for i in $(seq 1 57); do grep -q "FERTIG $1 " /home/claude/b16/stilq.log && break; sleep 10; done; grep -q "FERTIG $1 " /home/claude/b16/stilq.log || { echo NOCHNICHT; exit; }; grep -E "FERTIG|ABGEB|FEHLT" /home/claude/b16/stilq.log | tail -2; ffmpeg -nostdin -v error -y -i /tmp/hx/ss_$1.jpg -vf scale=900:-1 /tmp/hx/kl/s.jpg; bash /home/claude/b16/zeile.sh $1

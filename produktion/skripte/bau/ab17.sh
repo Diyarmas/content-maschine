@@ -1,0 +1,2 @@
+cd /home/claude/hq/jahr
+for c in katerw mglueckr koffers mallw kaktuss mspielr; do bash schau.sh wandel5_$c 3 > /tmp/hx/schau_wandel5_$c.txt 2>&1; for k in 1 2; do ( cd /home/claude/laden; bash auf.sh s-$(echo wandel5_$c|tr _ -) /home/claude/voice/out "stm_wandel5_${c}_{l}.mp4" ) >> /tmp/hx/schau_wandel5_$c.txt 2>&1; tail -1 /tmp/hx/schau_wandel5_$c.txt | grep -q "5 von 5" && break; sleep 20; done; echo "FERTIG wandel5_$c $(date +%H:%M)"; done; echo AB11ENDE

@@ -1,0 +1,2 @@
+cd /home/claude/content-maschine/produktion/hq3d
+for q in "sushi band" "riff riff"; do set -- $q; for l in de en es pt fr; do O=/home/claude/b16/pick/stm_pick_$1_$l.mp4; [ -s $O ] && continue; python3 nachbau/pick_audio.py $1 $l > /dev/null; node r2.mjs "nachbau/$2.html?l=$l&c=x" video /home/claude/b16/pick/teil_$1_$l.mp4 2>&1 | grep -v 404; mv /home/claude/b16/pick/teil_$1_$l.mp4 $O; echo fertig $1 $l $(date +%T); done; done; echo PICK2_FERTIG

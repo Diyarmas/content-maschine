@@ -5,11 +5,11 @@ from klang import Spur
 AUF,CD,SOL,N=1.15,6.2,8.45,354
 PR=['baum','glocke','stange','lebk','kerze','strumpf','stern'];KU=[f'ku{i}' for i in range(8)];PA=[f'pa{i}' for i in range(6)];W=lambda w,o=():[f'{w}/{i}' for i in range(10) if i not in o]
 MW=[f'mwinter/{i}' for i in(0,1,2,3,4,6,8,9)]
-T={1:('D',PR+['ku0','pa0','schnee/0','mwinter/3','tasse/0'],12),2:('Z','ku',['stern','lebk','baum']),3:('S',W('schnee')),4:('A','ku0',12,34),5:('M',PR+['ku1','pa1','mwinter/2']),
-6:('D',W('tasse'),9),7:('Z','stange',['strumpf','kerze','glocke']),8:('S',PR+['mwinter/3','mwinter/8','pa3']),9:('A','tasse/1',12,-30),10:('M',MW+['schnee/2']),
-11:('D',W('schnee'),9),12:('Z','pa',['baum','lebk','mwinter/0']),13:('S',W('eule')),14:('A','lebk',16,28),15:('M',KU),
-16:('D',KU+PR+['pa2','pa3'],12),17:('Z','stern',['glocke','ku4','tasse/2']),18:('S',W('dino')),19:('A','baum',16,-26),20:('M',PR+PA[:3]),
-21:('D',MW+PR+['pa4'],12),22:('Z','schnee',['mwinter/2','ku5','pa4']),23:('S',W('hut')),24:('A','pa0',16,-24)}
+T={1:('D',PR+['ku0','pa0','schnee/0','mwinter/3','tasse/0'],12),2:('Z','ku',['stern','lebk','baum']),3:('S',W('schnee')),4:('A','ku0',12,15),5:('M',PR+['ku1','pa1','mwinter/2']),
+6:('D',W('tasse'),9),7:('Z','stange',['strumpf','kerze','glocke']),8:('S',W('robo')),9:('A','tasse/1',12,-30),10:('M',MW+['schnee/2']),
+11:('D',W('schnee'),9),12:('Z','pa',['baum','lebk','mwinter/0']),13:('S',W('eule')),14:('A','lebk',16,20),15:('M',KU),
+16:('D',KU+PR+['pa2','pa3'],12),17:('Z','stern',['glocke','ku4','tasse/2']),18:('S',W('dino')),19:('A','baum',16,-20),20:('M',PR+PA[:3]),
+21:('D',MW+PR+['pa4'],12),22:('Z','schnee',['mwinter/2','ku5','pa4']),23:('S',W('hut')),24:('A','pa0',16,-16)}
 VER=[24,7,13,2, 10,18,5,21, 3,15,23,9, 17,1,12,19, 8,22,4,14, 20,11,16,6] # Lage der Nummern im Kalender (4x6)
 for a in sys.argv[1:]:
     n=int(a);c=T[n];rg=np.random.default_rng(9900+n*17);J=dict(nr=n,art=c[0],ver=VER,auf=AUF,cd=CD,sol=SOL,n=N)

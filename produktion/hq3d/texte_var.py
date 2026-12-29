@@ -1302,3 +1302,4 @@ for _n in range(1,25):
         if _a=='Z': _x=_AX[_j['x']][_i];_q=(f'Wie viele {_x}?',f'How many {_x}?',f'¿{_x}?',f'{_x}?',f'Combien {_x} ?')[_i]
         else: _q=_AT[_a][_i]
         XV[f'advent_{_n}'][_l]=(f'{_AN[_i]} {_n}{" :" if _l=="fr" else ":"} {_q} 🎄',_AO[_i][_n%4].format(n=_n)+' '+_AS[_a][_i],_AK[_a][_i],_AH[_i])
+XV['regen_schnecke']['fr']=tuple(x.replace('combien de escargots','combien d’escargots') if isinstance(x,str) else x for x in XV['regen_schnecke']['fr'])

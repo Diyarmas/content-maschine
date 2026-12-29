@@ -1,0 +1,3 @@
+# stilbild.sh <clip:v>… : je Clip 6 Standbilder (DE) -> /tmp/hx/stil/n_<clip>_i.jpg
+cd /home/claude/content-maschine/produktion/hq3d
+for q in "$@"; do c=${q%%:*}; v=${q##*:}; [ $v = $c ] && v=1; F=/home/claude/zeig/stm_${c}_1_de.mp4; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $F); T=$(python3 -c "print(*[round($d*p,2) for p in (.02,.2,.4,.6,.8,.97)])"); node /home/claude/b16/still.mjs "nachbau/$c.html?v=$v&l=de" /tmp/hx/stil/N$c $T 2>&1 | grep -v 404 | grep -v "^$" | head -3; for i in 0 1 2 3 4 5; do ffmpeg -nostdin -v error -y -i /tmp/hx/stil/N${c}_$i.jpg -i marke/de_96.png -filter_complex "[0][1]overlay=40:1796,scale=180:320" /tmp/hx/stil/n_${c}_$i.jpg; rm -f /tmp/hx/stil/N${c}_$i.jpg; done; done

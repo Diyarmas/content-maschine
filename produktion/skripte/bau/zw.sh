@@ -1,0 +1,2 @@
+O=/home/claude/voice/out;cd /home/claude/content-maschine/produktion/hq3d; OHNE_RAND=1 flock /tmp/r3.lock node r3.mjs "nachbau/zaehlweise.html?v=1" "$O/stm_zaehlweise_1_{l}.mp4" > /tmp/hx/zw.txt 2>&1
+c=zaehlweise_1; cd /home/claude/hq/jahr; bash schau.sh $c 1 @0.4:20,440,1040 > /tmp/hx/schau_$c.txt 2>&1; for k in 1 2; do ( cd /home/claude/laden; bash auf.sh s-zaehlweise $O "stm_${c}_{l}.mp4" ) >> /tmp/hx/schau_$c.txt 2>&1; tail -1 /tmp/hx/schau_$c.txt | grep -q "5 von 5" && break; done; echo ZWENDE $(date +%H:%M)

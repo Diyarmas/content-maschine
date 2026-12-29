@@ -1,0 +1,3 @@
+# rendert Briefing-Clips in 5 Sprachen nach /home/claude/b16/out (ueberspringt Fertiges)
+exec < /dev/null; cd /home/claude/content-maschine/produktion/hq3d; exec 9>/home/claude/b16/alle.lk; flock -n 9 || exit
+for j in "$@"; do IFS=, read -r s f v <<< "$j"; for l in de en es pt fr; do O=/home/claude/b16/out/neu_${f}_${v}_$l.mp4; [ -s $O ] && continue; CRF=21 nice -n 12 node r2.mjs "nachbau/$s.html?l=$l&v=$v" video /home/claude/b16/out/teil_${f}_${v}_$l.mp4 2>&1 | grep -v 404 && true; python3 /home/claude/b16/lang.py /home/claude/b16/out/teil_${f}_${v}_$l.mp4 && mv /home/claude/b16/out/teil_${f}_${v}_$l.mp4 $O; done; python3 /home/claude/b16/gleich.py $f $v; done; echo FERTIG

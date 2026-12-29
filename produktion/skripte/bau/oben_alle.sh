@@ -1,0 +1,5 @@
+D=/home/claude/hq/w/ob; mkdir -p $D; R=/home/claude/content-maschine/produktion/skripte/rand
+for c in jacke_x springt_frosch springt_hase springt_ente springt_fuchs springt_huhn jacke_frosch springt_panda jacke_hund jacke_ente springt_baer springt_katze springt_hund; do grep -q "^$c " /home/claude/b16/oben_ok.txt 2>/dev/null && continue
+ F=0; for l in de en es pt fr; do Z=$D/stm_${c}_$l.mp4; S=$(python3 -c "import json;s=json.load(open('/home/claude/voice/shas.json')).get('stm_${c}_$l.mp4');print(s or json.load(open('/home/claude/hq/jahr/sha.json'))['$c'][0])")
+  curl -sf --retry 3 -o $Z https://raw.githubusercontent.com/Diyarmas/content-maschine/$S/stm_${c}_$l.mp4 || { F=1; echo DL $c $l; break; }; $R/rand.sh $Z | grep FEHLER && F=1; $R/oben.sh $Z | grep FEHLER && F=1; done
+ [ $F = 0 ] && { ffmpeg -nostdin -v error -y -ss 14 -i $D/stm_${c}_es.mp4 -frames:v 1 -vf scale=270:-1 /tmp/hx/ob_$c.jpg; bash /home/claude/laden/auf.sh o-${c//_/-} $D "stm_${c}_{l}.mp4" | tail -1; echo "$c $(date +%H:%M)" >> /home/claude/b16/oben_ok.txt; }; rm -f $D/*; done; echo OBEN_FERTIG

@@ -1,0 +1,2 @@
+# 28.12.: neue Formate zuerst (5. Platz im Januar)
+bash /home/claude/b16/vor28.sh huepf_kater huepf_robo zahn_15 huepf_dino zahn_13 huepf_monster huepf_eule zahn_18 huepf_schnecke huepf_donut zahn_14 huepf_pilz huepf_kaefer zahn_16 huepf_kaktus huepf_tasse zahn_17 huepf_eis huepf_ei zahn_19 huepf_mwg huepf_mtier zahn_20 huepf_mgarten huepf_mbunt huepf_mparty huepf_mall huepf_ball huepf_mkoenig huepf_mlecker

@@ -1,0 +1,2 @@
+import fs from 'fs';import {start,open} from '/home/claude/content-maschine/produktion/hq3d/srv.mjs';const [s,p]=await start();
+for(const v of process.argv.slice(2)){const [b,g]=await open(`http://localhost:${p}/nachbau/memoflagge.html?v=${v}&l=de`);const R=await g.evaluate(()=>({L:LOES,Z:ZEIT.map(o=>[o.t0,o.ta,o.te])}));console.log(v,R.L);let i=0;for(const z of R.Z)fs.writeFileSync(`/tmp/hx/mf${v}_${i++}.jpg`,Buffer.from(await g.evaluate(t=>jpg(t,.9),z[2]-.2),'base64'));await b.close();}process.exit(0);
