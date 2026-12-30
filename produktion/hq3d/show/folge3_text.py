@@ -1,6 +1,6 @@
 # Brandts Rätselshow Folge 3 – „Wer hat die Ente gestohlen? 9 Rätsel, 7 Verdächtige“ (Krimi-Bogen statt Runden-Liste)
 # Faden: Jedes dritte Rätsel bringt eine Spur (Brille / kein Hut / Fliege). Nach Spur 2 bleibt scheinbar nur der Uhu, Spur 3 schließt auch ihn aus:
-# Es war Herr Brandt selbst (Brille, kein Hut, Fliege), geschlafwandelt. Die Ente sitzt von Sekunde 1 an sichtbar oben auf dem Schrank hinter ihm.
+# Es war Herr Brandt selbst (Brille, kein Hut, Fliege), geschlafwandelt. Die Ente sitzt von Sekunde 1 an sichtbar oben auf der Leinwand.
 T=dict(
 h0="Meine Ente ist weg! Gestern Abend stand sie noch genau hier!",
 h1="Neun Rätsel, sieben Verdächtige. Und jedes dritte Rätsel bringt uns eine Spur.",
@@ -26,7 +26,7 @@ s6="Zehn nach zehn! Hast du etwa nur auf die Teekanne geschaut?",
 c2="Und hier, die Überwachungskamera! Ein Schatten, ganz ohne Hut. Dann bleibt ja nur noch einer!",
 c3="Der Uhu! Brille, kein Hut. Der Fall ist gelöst! Oder etwa nicht?",
 r7="Eine Spur fehlt noch. Ab auf den Dachboden! Rätsel sieben. Welches Seil führt zur Truhe?",
-s7="Das grüne! Die anderen enden alle im Nichts.",
+s7="Die anderen enden alle im Nichts.",
 r8="Rätsel acht. Zwei Wächter, zwei Türen. Einer lügt immer, einer sagt immer die Wahrheit. Du hast nur eine Frage. Welche stellst du?",
 s8a="Du fragst: Welche Tür würde der andere mir empfehlen?",
 s8b="Beide zeigen dann auf die falsche Tür. Also nimmst du einfach die andere!",
@@ -37,7 +37,7 @@ c5="Moment mal. Der Uhu trägt doch gar keine Fliege. Dann war es keiner von den
 q10="Brille. Kein Hut. Und eine rote Fliege. Wer sieht denn hier so aus?",
 x1="Oh. Ähm. Das bin ja ich!",
 x2="Ich bin wohl wieder geschlafwandelt. Aber wo ist dann die Ente?",
-x3="Da oben, auf dem Schrank hinter mir! Und zwar seit der ersten Sekunde. Hast du sie gesehen?",
+x3="Da oben! Und zwar seit der ersten Sekunde. Hast du sie gesehen?",
 e0="Zähl zusammen! Neun Rätsel, und drei Extrapunkte, wenn du mich erwischt hast.",
 e1="Bis vier bist du ein Lehrling. Ab fünf ein Ermittler. Und ab zehn übernimmst du meinen Fall.",
 e2="Und jetzt ehrlich: Ab wann hattest du mich im Verdacht? Schreib es mir!")
