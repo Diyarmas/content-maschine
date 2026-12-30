@@ -1,0 +1,76 @@
+SPRECHER-AUFTRAG 6: DAS GROSSE RAKETENRENNEN (5 SPRACHEN)
+
+Stimme: dieselbe Milo-Stimme wie bei den bisherigen Aufträgen
+Aussprache: Deutsch Hochdeutsch, Englisch amerikanisch, Spanisch lateinamerikanisch, Portugiesisch aus Portugal, Französisch aus Frankreich
+
+REGELN
+- Eine Audiodatei pro Satz. Dateiname genau wie hinter der Nummer angegeben.
+- MP3 mit mindestens 128 kbit/s und 44,1 kHz, WAV geht auch.
+- Wortlaut genau wie angegeben: nichts ergänzen, kürzen oder übersetzen.
+- Nur die Stimme: keine Musik, kein Hall, kein nachträgliches Strecken oder Beschleunigen.
+- Alles zusammen als eine ZIP-Datei hier in den Chat.
+
+REGIE
+- Live-Kommentar wie bei einem Sportrennen im Fernsehen: schnell, mitgerissen, von Satz zu Satz lauter.
+- h ist der Einstieg: herausfordernd und verschmitzt, zügig gesprochen, am besten unter 4,5 Sekunden.
+- a1 bis a6 sind kurze Zwischenrufe. a4 überrascht und ungläubig, a5 trocken, a6 erschrocken und dann begeistert.
+- a7 ist der Höhepunkt: Die Stimme überschlägt sich fast, der Siegername wird gerufen.
+- e ist wieder ruhiger und persönlich, mit einem Lächeln, am besten unter 6,5 Sekunden.
+- Die Teamnamen Feuer, Wald, Eis und Blitz klar betonen.
+
+DEUTSCH
+01 | de_wf1_h.mp3 | Du errätst nie, wer gewinnt! Setz auf dein Team. Du hast drei Sekunden!
+02 | de_wf1_a1.mp3 | Und los! Feuer gibt Vollgas!
+03 | de_wf1_a2.mp3 | Eis holt sich die Krone und geht in Führung!
+04 | de_wf1_a3.mp3 | Autsch, eine Gewitterwolke erwischt Wald!
+05 | de_wf1_a4.mp3 | Moment, Blitz ist auf einmal Erster? Das hat keiner kommen sehen!
+06 | de_wf1_a5.mp3 | Und schon wieder Letzter.
+07 | de_wf1_a6.mp3 | Jetzt trifft es Eis! Feuer übernimmt!
+08 | de_wf1_a7.mp3 | Die Zielgerade! Feuer, Feuer, nein! Blitz! Blitz gewinnt!
+09 | de_wf1_e.mp3 | Hast du es gewusst? Sei ehrlich und schreib dein Team in die Kommentare, damit ich weiß, wem ich beim nächsten Rennen die Daumen drücke.
+
+ENGLISCH
+10 | en_wf1_h.mp3 | You will never guess who wins! Bet on your team. You have three seconds!
+11 | en_wf1_a1.mp3 | And they're off! Fire speeds up!
+12 | en_wf1_a2.mp3 | Ice grabs the crown and takes the lead!
+13 | en_wf1_a3.mp3 | Ouch, a storm cloud hits Forest!
+14 | en_wf1_a4.mp3 | Wait, Lightning is suddenly in first? Nobody saw that coming!
+15 | en_wf1_a5.mp3 | And right back to last.
+16 | en_wf1_a6.mp3 | Now Ice gets hit! Fire takes over!
+17 | en_wf1_a7.mp3 | The final stretch! Fire, Fire, no! Lightning! Lightning wins!
+18 | en_wf1_e.mp3 | Did you call it? Be honest and drop your team in the comments, so I know who to cheer for in the next race.
+
+SPANISCH
+19 | es_wf1_h.mp3 | ¡Nunca vas a adivinar quién gana! Apuesta por tu equipo. ¡Tienes tres segundos!
+20 | es_wf1_a1.mp3 | ¡Y arrancan! ¡Fuego acelera a fondo!
+21 | es_wf1_a2.mp3 | ¡Hielo se lleva la corona y toma la delantera!
+22 | es_wf1_a3.mp3 | ¡Uy, una nube de tormenta golpea a Bosque!
+23 | es_wf1_a4.mp3 | Un momento, ¿Rayo va primero? ¡Eso nadie lo vio venir!
+24 | es_wf1_a5.mp3 | Y otra vez último.
+25 | es_wf1_a6.mp3 | ¡Ahora le toca a Hielo! ¡Fuego toma el mando!
+26 | es_wf1_a7.mp3 | ¡Recta final! ¡Fuego, Fuego, no! ¡Rayo! ¡Gana Rayo!
+27 | es_wf1_e.mp3 | ¿Lo sabías? Sé honesto y escribe tu equipo en los comentarios, así sé a quién animar en la próxima carrera.
+
+PORTUGIESISCH
+28 | pt_wf1_h.mp3 | Nunca vais adivinar quem ganha! Aposta na tua equipa. Tens três segundos!
+29 | pt_wf1_a1.mp3 | E partiram! Fogo acelera a fundo!
+30 | pt_wf1_a2.mp3 | Gelo fica com a coroa e passa para a frente!
+31 | pt_wf1_a3.mp3 | Ai, uma nuvem de tempestade atinge Floresta!
+32 | pt_wf1_a4.mp3 | Espera, Raio está em primeiro? Ninguém estava à espera disso!
+33 | pt_wf1_a5.mp3 | E já está outra vez em último.
+34 | pt_wf1_a6.mp3 | Agora foi Gelo! Fogo assume a liderança!
+35 | pt_wf1_a7.mp3 | A reta final! Fogo, Fogo, não! Raio! Raio ganha!
+36 | pt_wf1_e.mp3 | Acertaste? Diz a verdade e escreve a tua equipa nos comentários, para eu saber por quem torcer na próxima corrida.
+
+FRANZÖSISCH
+37 | fr_wf1_h.mp3 | Tu ne devineras jamais qui gagne ! Mise sur ton équipe. Tu as trois secondes !
+38 | fr_wf1_a1.mp3 | Et c'est parti ! Feu accélère à fond !
+39 | fr_wf1_a2.mp3 | Glace prend la couronne et passe en tête !
+40 | fr_wf1_a3.mp3 | Aïe, un nuage d'orage touche Forêt !
+41 | fr_wf1_a4.mp3 | Attends, Foudre est en tête ? Personne ne l'a vu venir !
+42 | fr_wf1_a5.mp3 | Et le revoilà dernier.
+43 | fr_wf1_a6.mp3 | Glace est touchée ! Feu reprend la tête !
+44 | fr_wf1_a7.mp3 | Dernière ligne droite ! Feu, Feu, non ! Foudre ! Foudre gagne !
+45 | fr_wf1_e.mp3 | Tu l'avais deviné ? Sois honnête et écris ton équipe en commentaire, pour que je sache qui encourager à la prochaine course.
+
+Ende: 45 Sätze.
