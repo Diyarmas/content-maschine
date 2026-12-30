@@ -23,6 +23,7 @@ Fällt eine Antwort schwach aus: umbauen oder tauschen, nicht einplanen.
 | 12.12.2026 | 5 Prüfungen: zuerst Emoji-Test, nie mit Bechern beginnen | pruef4* | Reihenfolge |
 | 29.12.2026 | Schachbrett gekippt, nie frontal (sieht für TikTok wie ein QR-Code aus) | springer_* | springerl_* |
 | 29.12.2026 | Kein Beitrag auf TikTok unter ~12 s oder mit fast stehendem Bild | kurze Schleifen | zweimal hintereinander |
+| 30.12.2026 | „Was verändert sich?“: nur EIN Rätsel je Video (keine zweite Runde), Farbe deutlich genug (Menge 58°, große Figuren 44°), weiter langsam über ~20 s | wandel3_*, wandel4_*, wandel5_*, wandelflagge_a/b/c | Seite rendert seit 30.12. so; jede alte Folge vor dem Termin neu rendern und tauschen |
 | 30.12.2026 | TikTok: etwas muss sichtbar durchs Bild wandern (Licht, Figur, Kamera); Raster, in dem alles nur am Platz zappelt, gilt als „niedrige Qualität“ | huepf_* | ohne TikTok oder mit wanderndem Element neu rendern |
 | 29.12.2026 | Hashtag gehirntest wird auf TikTok entfernt | `#gehirntest` | `#denksport` |
 | 29.12.2026 | Länder passend zum Publikum der Sprache | errate_*, land_* | Land je Sprache tauschen |
