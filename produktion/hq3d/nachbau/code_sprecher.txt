@@ -1,0 +1,115 @@
+SPRECHER-AUFTRAG 7: KNACKST DU DEN CODE? (5 SPRACHEN)
+
+Stimme: dieselbe Milo-Stimme wie bei den bisherigen Aufträgen
+Aussprache: Deutsch Hochdeutsch, Englisch amerikanisch, Spanisch lateinamerikanisch, Portugiesisch aus Portugal, Französisch aus Frankreich
+
+REGELN
+- Eine Audiodatei pro Satz. Dateiname genau wie hinter der Nummer angegeben.
+- MP3 mit mindestens 128 kbit/s und 44,1 kHz, WAV geht auch.
+- Wortlaut genau wie angegeben: nichts ergänzen, kürzen oder übersetzen.
+- Nur die Stimme: keine Musik, kein Hall, kein nachträgliches Strecken oder Beschleunigen.
+- Alles zusammen als eine ZIP-Datei hier in den Chat.
+
+REGIE
+- Wie ein Spielshow-Ansager: schnell, selbstsicher, mit Druck.
+- code1_h ist der Einstieg: direkt und herausfordernd.
+- Bei den Hinweisen (c1 bis c5) die drei Ziffern einzeln und deutlich sprechen, danach zügig weiter. Jeder Hinweis am besten unter 4,4 Sekunden.
+- code1_q treibt an, code1_e ist knapp und endgültig.
+- code1_k und code2_k freundlich und mit einem Lächeln. code2_l ist die Auflösung: kurz spannend, dann triumphierend.
+
+DEUTSCH
+01 | de_code1_h.mp3 | Knackst du diesen Code?
+02 | de_code1_z.mp3 | Du hast dreißig Sekunden.
+03 | de_code1_c1.mp3 | Hinweis eins: sechs, null, neun. Eine Ziffer ist richtig und am richtigen Platz.
+04 | de_code1_c2.mp3 | Hinweis zwei: acht, sieben, zwei. Eine Ziffer ist richtig, aber am falschen Platz.
+05 | de_code1_c3.mp3 | Hinweis drei: sieben, acht, drei. Zwei Ziffern sind richtig, aber beide am falschen Platz.
+06 | de_code1_c4.mp3 | Hinweis vier: eins, fünf, sieben. Nichts ist richtig.
+07 | de_code1_c5.mp3 | Hinweis fünf: eins, neun, sechs. Eine Ziffer ist richtig, aber am falschen Platz.
+08 | de_code1_q.mp3 | Also, wie lautet der geheime Code? Deine Zeit läuft jetzt!
+09 | de_code1_e.mp3 | Die Zeit ist um.
+10 | de_code1_k.mp3 | Schreib deine Antwort in die Kommentare und markier jemanden, der es nicht schafft.
+11 | de_code2_c1.mp3 | Hinweis eins: acht, neun, drei. Eine Ziffer ist richtig, aber am falschen Platz.
+12 | de_code2_c2.mp3 | Hinweis zwei: zwei, eins, null. Eine Ziffer ist richtig und am richtigen Platz.
+13 | de_code2_c3.mp3 | Hinweis drei: acht, sechs, fünf. Nichts ist richtig.
+14 | de_code2_c4.mp3 | Hinweis vier: sieben, zwei, sechs. Zwei Ziffern sind richtig, aber beide am falschen Platz.
+15 | de_code2_c5.mp3 | Hinweis fünf: acht, eins, sieben. Eine Ziffer ist richtig, aber am falschen Platz.
+16 | de_code2_l.mp3 | Der Code ist zwei, sieben, neun! Hattest du ihn?
+17 | de_code2_k.mp3 | Schreib ehrlich in die Kommentare, ob du es geschafft hast, und markier jemanden, der es nicht schafft.
+
+ENGLISCH
+18 | en_code1_h.mp3 | Can you crack this code?
+19 | en_code1_z.mp3 | You've got thirty seconds.
+20 | en_code1_c1.mp3 | Clue one: six, zero, nine. One digit is correct and in the right place.
+21 | en_code1_c2.mp3 | Clue two: eight, seven, two. One digit is correct, but in the wrong place.
+22 | en_code1_c3.mp3 | Clue three: seven, eight, three. Two digits are correct, but both in the wrong place.
+23 | en_code1_c4.mp3 | Clue four: one, five, seven. Nothing is correct.
+24 | en_code1_c5.mp3 | Clue five: one, nine, six. One digit is correct, but in the wrong place.
+25 | en_code1_q.mp3 | So what's the secret code? Your time starts now!
+26 | en_code1_e.mp3 | Time's up.
+27 | en_code1_k.mp3 | Comment your answer below and tag a friend who can't solve it.
+28 | en_code2_c1.mp3 | Clue one: eight, nine, three. One digit is correct, but in the wrong place.
+29 | en_code2_c2.mp3 | Clue two: two, one, zero. One digit is correct and in the right place.
+30 | en_code2_c3.mp3 | Clue three: eight, six, five. Nothing is correct.
+31 | en_code2_c4.mp3 | Clue four: seven, two, six. Two digits are correct, but both in the wrong place.
+32 | en_code2_c5.mp3 | Clue five: eight, one, seven. One digit is correct, but in the wrong place.
+33 | en_code2_l.mp3 | The code is two, seven, nine! Did you get it?
+34 | en_code2_k.mp3 | Be honest in the comments: did you crack it? And tag a friend who can't solve it.
+
+SPANISCH
+35 | es_code1_h.mp3 | ¿Puedes descifrar este código?
+36 | es_code1_z.mp3 | Tienes treinta segundos.
+37 | es_code1_c1.mp3 | Pista uno: seis, cero, nueve. Una cifra es correcta y está en su lugar.
+38 | es_code1_c2.mp3 | Pista dos: ocho, siete, dos. Una cifra es correcta, pero está fuera de lugar.
+39 | es_code1_c3.mp3 | Pista tres: siete, ocho, tres. Dos cifras son correctas, pero las dos están fuera de lugar.
+40 | es_code1_c4.mp3 | Pista cuatro: uno, cinco, siete. Nada es correcto.
+41 | es_code1_c5.mp3 | Pista cinco: uno, nueve, seis. Una cifra es correcta, pero está fuera de lugar.
+42 | es_code1_q.mp3 | Entonces, ¿cuál es el código secreto? ¡Tu tiempo empieza ahora!
+43 | es_code1_e.mp3 | Se acabó el tiempo.
+44 | es_code1_k.mp3 | Escribe tu respuesta en los comentarios y etiqueta a alguien que no pueda resolverlo.
+45 | es_code2_c1.mp3 | Pista uno: ocho, nueve, tres. Una cifra es correcta, pero está fuera de lugar.
+46 | es_code2_c2.mp3 | Pista dos: dos, uno, cero. Una cifra es correcta y está en su lugar.
+47 | es_code2_c3.mp3 | Pista tres: ocho, seis, cinco. Nada es correcto.
+48 | es_code2_c4.mp3 | Pista cuatro: siete, dos, seis. Dos cifras son correctas, pero las dos están fuera de lugar.
+49 | es_code2_c5.mp3 | Pista cinco: ocho, uno, siete. Una cifra es correcta, pero está fuera de lugar.
+50 | es_code2_l.mp3 | ¡El código es dos, siete, nueve! ¿Lo tenías?
+51 | es_code2_k.mp3 | Escribe con honestidad en los comentarios si lo lograste, y etiqueta a alguien que no pueda resolverlo.
+
+PORTUGIESISCH
+52 | pt_code1_h.mp3 | Consegues decifrar este código?
+53 | pt_code1_z.mp3 | Tens trinta segundos.
+54 | pt_code1_c1.mp3 | Pista um: seis, zero, nove. Um dígito está certo e no lugar certo.
+55 | pt_code1_c2.mp3 | Pista dois: oito, sete, dois. Um dígito está certo, mas no lugar errado.
+56 | pt_code1_c3.mp3 | Pista três: sete, oito, três. Dois dígitos estão certos, mas ambos no lugar errado.
+57 | pt_code1_c4.mp3 | Pista quatro: um, cinco, sete. Nada está certo.
+58 | pt_code1_c5.mp3 | Pista cinco: um, nove, seis. Um dígito está certo, mas no lugar errado.
+59 | pt_code1_q.mp3 | Então, qual é o código secreto? O teu tempo começa agora!
+60 | pt_code1_e.mp3 | O tempo acabou.
+61 | pt_code1_k.mp3 | Escreve a tua resposta nos comentários e identifica alguém que não consegue resolver.
+62 | pt_code2_c1.mp3 | Pista um: oito, nove, três. Um dígito está certo, mas no lugar errado.
+63 | pt_code2_c2.mp3 | Pista dois: dois, um, zero. Um dígito está certo e no lugar certo.
+64 | pt_code2_c3.mp3 | Pista três: oito, seis, cinco. Nada está certo.
+65 | pt_code2_c4.mp3 | Pista quatro: sete, dois, seis. Dois dígitos estão certos, mas ambos no lugar errado.
+66 | pt_code2_c5.mp3 | Pista cinco: oito, um, sete. Um dígito está certo, mas no lugar errado.
+67 | pt_code2_l.mp3 | O código é dois, sete, nove! Acertaste?
+68 | pt_code2_k.mp3 | Diz a verdade nos comentários: conseguiste? E identifica alguém que não consegue resolver.
+
+FRANZÖSISCH
+69 | fr_code1_h.mp3 | Tu peux trouver ce code ?
+70 | fr_code1_z.mp3 | Tu as trente secondes.
+71 | fr_code1_c1.mp3 | Indice un: six, zéro, neuf. Un chiffre est correct et bien placé.
+72 | fr_code1_c2.mp3 | Indice deux: huit, sept, deux. Un chiffre est correct, mais mal placé.
+73 | fr_code1_c3.mp3 | Indice trois: sept, huit, trois. Deux chiffres sont corrects, mais tous les deux mal placés.
+74 | fr_code1_c4.mp3 | Indice quatre: un, cinq, sept. Rien n'est correct.
+75 | fr_code1_c5.mp3 | Indice cinq: un, neuf, six. Un chiffre est correct, mais mal placé.
+76 | fr_code1_q.mp3 | Alors, quel est le code secret ? Ton temps commence maintenant !
+77 | fr_code1_e.mp3 | Le temps est écoulé.
+78 | fr_code1_k.mp3 | Écris ta réponse en commentaire et tague un ami qui n'y arrive pas.
+79 | fr_code2_c1.mp3 | Indice un: huit, neuf, trois. Un chiffre est correct, mais mal placé.
+80 | fr_code2_c2.mp3 | Indice deux: deux, un, zéro. Un chiffre est correct et bien placé.
+81 | fr_code2_c3.mp3 | Indice trois: huit, six, cinq. Rien n'est correct.
+82 | fr_code2_c4.mp3 | Indice quatre: sept, deux, six. Deux chiffres sont corrects, mais tous les deux mal placés.
+83 | fr_code2_c5.mp3 | Indice cinq: huit, un, sept. Un chiffre est correct, mais mal placé.
+84 | fr_code2_l.mp3 | Le code est deux, sept, neuf ! Tu l'avais ?
+85 | fr_code2_k.mp3 | Sois honnête en commentaire : tu as trouvé ? Et tague un ami qui n'y arrive pas.
+
+Ende: 85 Sätze.

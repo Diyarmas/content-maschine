@@ -1661,3 +1661,15 @@ _V5('wettflug_1',[("Wer gewinnt das Raketenrennen? 🚀","Feuer, Wald, Eis oder 
 ("¿Quién gana la carrera de cohetes? 🚀","Fuego, Bosque, Hielo o Rayo: elige antes de que despeguen los cohetes 🚀 ¿Apostaste por el equipo correcto? Sé honesto 👇","¿Qué equipo elegiste? 🔥🌲❄️⚡"),
 ("Quem ganha a corrida de foguetões? 🚀","Fogo, Floresta, Gelo ou Raio: escolhe antes de os foguetões partirem 🚀 Apostaste na equipa certa? Diz a verdade 👇","Que equipa escolheste? 🔥🌲❄️⚡"),
 ("Qui gagne la course de fusées ? 🚀","Feu, Forêt, Glace ou Foudre : choisis avant le départ des fusées 🚀 Tu as misé sur la bonne équipe ? Sois honnête 👇","Tu avais pris quelle équipe ? 🔥🌲❄️⚡")],dict(de=['wettrennen','ratespiel'],en=['race','guessinggame'],es=['carrera','adivina'],pt=['corrida','adivinha'],fr=['course','devinette']))
+# 31.12. Vorlage 02:40: „Knackst du den Code?“ (code.html). v1 ohne Aufloesung (Original), v2 mit. Loesung nie im Text
+_CT=dict(de=['logikrätsel','codeknacken'],en=['logicpuzzle','crackthecode'],es=['logica','descifraelcodigo'],pt=['logica','decifraocodigo'],fr=['logique','casselecode'])
+_V5('code_1',[("Knackst du den 3-stelligen Code? 🔐","5 Hinweise, 3 Ziffern, eine einzige Lösung 🔐 Halte an, wenn du Zeit brauchst, und schreib deinen Code in die Kommentare 👇","Welcher Hinweis hat dir am meisten geholfen? 🔍"),
+("Can you crack the 3-digit code? 🔐","5 clues, 3 digits, only one solution 🔐 Pause if you need more time and drop your code in the comments 👇","Which clue helped you the most? 🔍"),
+("¿Puedes descifrar el código de 3 cifras? 🔐","5 pistas, 3 cifras y una sola solución 🔐 Pausa el video si necesitas tiempo y escribe tu código en los comentarios 👇","¿Qué pista te ayudó más? 🔍"),
+("Consegues decifrar o código de 3 dígitos? 🔐","5 pistas, 3 dígitos e uma única solução 🔐 Faz pausa se precisares de tempo e escreve o teu código nos comentários 👇","Que pista te ajudou mais? 🔍"),
+("Tu trouves le code à 3 chiffres ? 🔐","5 indices, 3 chiffres, une seule solution 🔐 Mets pause si tu as besoin de temps et écris ton code en commentaire 👇","Quel indice t’a le plus aidé ? 🔍")],_CT)
+_V5('code_2',[("Öffnest du das Schloss vor Ablauf der Zeit? 🔓","Nur ein Code passt zu allen 5 Hinweisen 🔓 Fang mit dem Hinweis an, bei dem nichts stimmt. Hattest du ihn vor der Auflösung? 👇","Wie viele Sekunden hast du gebraucht? ⏱️"),
+("Can you open the lock in time? 🔓","Only one code fits all 5 clues 🔓 Start with the clue where nothing is correct. Did you have it before the reveal? 👇","How many seconds did you need? ⏱️"),
+("¿Abres el candado a tiempo? 🔓","Solo un código encaja con las 5 pistas 🔓 Empieza por la pista donde nada es correcto. ¿Lo tenías antes de la solución? 👇","¿Cuántos segundos necesitaste? ⏱️"),
+("Abres o cadeado a tempo? 🔓","Só um código encaixa nas 5 pistas 🔓 Começa pela pista em que nada está certo. Já o tinhas antes da solução? 👇","De quantos segundos precisaste? ⏱️"),
+("Tu ouvres le cadenas à temps ? 🔓","Un seul code correspond aux 5 indices 🔓 Commence par celui où rien n’est correct. Tu l’avais avant la solution ? 👇","Il t’a fallu combien de secondes ? ⏱️")],_CT)

@@ -111,3 +111,4 @@ blase_18 D1 · balken_18 A7 · lampen_9 B7 · klangjagd_7 Nr. 3 · echo_28 A B C
 blase_19 E3 · balken_19 C8 · lampen_10 G5 · klangjagd_8 Nr. 7 · springerl_18 c2 · goldjagd_19 Pilz Nr. 23 · fangfeld_4 alle enden auf Feld 2 · kinder_k 4 (Löcher in den Buchstaben) · land_usa Golden Gate
 huepf_dinolicht: C4 (nur TikTok, 10.01. DE 10:00, EN 20:00)
 wettflug_1 (Raketenrennen): Blitz (gelb) gewinnt, Feuer 2.
+code_1: 638 · code_2: 279
