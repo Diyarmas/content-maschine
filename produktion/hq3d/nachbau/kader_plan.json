@@ -1,27 +1,510 @@
-{"pos":[["TW","GK","PO","GR","GB"],["AB","DF","DF","DF","DF"],["MF","MF","MC","MC","MC"],["FL","WG","EX","EX","AI"],["ST","ST","DC","PL","BU"]],
-"k":{
-"wand":[0,2,["DIE WAND","THE WALL","EL MURO","O MURO","LE MUR"],["Kein Ball kommt durch","Nothing gets through","No pasa nada","Não passa nada","Rien ne passe"]],
-"butter":[0,0,["BUTTERFINGER","BUTTERFINGERS","MANTEQUILLA","MÃOS DE MANTEIGA","MAINS DE BEURRE"],["Lässt alles fallen","Drops everything","Se le cae todo","Deixa cair tudo","Laisse tout tomber"]],
-"krake":[0,1,["DIE KRAKE","THE OCTOPUS","EL PULPO","O POLVO","LA PIEUVRE"],["Hat vier Hände","Has four hands","Tiene cuatro manos","Tem quatro mãos","A quatre mains"]],
-"oma":[0,3,["OMA GERDA","GRANNY ROSE","ABUELA ROSA","AVÓ ROSA","MAMIE ROSE"],["Hält jeden Elfmeter","Saves every penalty","Ataja todos los penales","Defende todos os penáltis","Arrête tous les penaltys"]],
-"gaehn":[0,0,["DER GÄHNER","THE YAWNER","EL DORMILÓN","O DORMINHOCO","LE DORMEUR"],["Schläft im Stehen","Sleeps standing up","Duerme de pie","Dorme em pé","Dort debout"]],
-"fels":[1,1,["DER FELS","THE BOULDER","LA ROCA","A ROCHA","LE ROC"],["Steht einfach nur da","Just stands there","Solo está ahí","Fica só ali parado","Reste juste là"]],
-"graet":[1,0,["DER GRÄTSCHER","THE SLIDER","EL BARREDOR","O CARRINHO","LE TACLEUR"],["Hose immer dreckig","Shorts always dirty","Short siempre sucio","Calções sempre sujos","Short toujours sale"]],
-"schat":[1,2,["DER SCHATTEN","THE SHADOW","LA SOMBRA","A SOMBRA","L’OMBRE"],["Steht hinter dir","Right behind you","Está detrás de ti","Está atrás de ti","Juste derrière toi"]],
-"onkel":[1,3,["ONKEL KLAUS","UNCLE BOB","TÍO BETO","TIO ZÉ","TONTON MARCEL"],["Grillt in der Halbzeit","Grills at half-time","Asa en el entretiempo","Grelha ao intervalo","Grille à la mi-temps"]],
-"dave":[1,4,["KUMPEL DAVE","YOUR MATE DAVE","TU AMIGO DAVE","O TEU AMIGO DAVE","TON POTE DAVE"],["Seine Knie beugen sich nicht","His knees don’t bend","No dobla las rodillas","Não dobra os joelhos","Ses genoux ne plient pas"]],
-"diri":[2,1,["DER DIRIGENT","THE CONDUCTOR","EL DIRECTOR","O MAESTRO","LE MAESTRO"],["Zeigt nur, läuft nie","Points, never runs","Señala, nunca corre","Aponta, nunca corre","Montre, ne court jamais"]],
-"motor":[2,0,["DER MOTOR","THE ENGINE","EL MOTOR","O MOTOR","LE MOTEUR"],["Läuft immer noch","Still running","Sigue corriendo","Ainda está a correr","Il court encore"]],
-"zaub":[2,2,["DER ZAUBERER","THE WIZARD","EL MAGO","O MÁGICO","LE MAGICIEN"],["Wo ist der Ball?","Where’s the ball?","¿Dónde está el balón?","Onde está a bola?","Où est le ballon ?"]],
-"post":[2,3,["DER POSTBOTE","THE MAILMAN","EL CARTERO","O CARTEIRO","LE FACTEUR"],["Jeder Pass kommt an","Every pass arrives","Todos los pases llegan","Todos os passes chegam","Chaque passe arrive"]],
-"blitz":[3,2,["DER BLITZ","THE LIGHTNING","EL RAYO","O RAIO","L’ÉCLAIR"],["War schon da","Already there","Ya había llegado","Já lá estava","Déjà arrivé"]],
-"stolp":[3,0,["DER STOLPERER","THE STUMBLER","EL TROPEZÓN","O TROPEÇÃO","LE MALADROIT"],["Fällt über den Ball","Trips over the ball","Se tropieza solo","Tropeça sozinho","Trébuche tout seul"]],
-"tanz":[3,1,["DER TÄNZER","THE DANCER","EL BAILARÍN","O DANÇARINO","LE DANSEUR"],["Tanzt, flankt nie","Dances, never crosses","Baila, nunca centra","Dança, nunca cruza","Danse, ne centre jamais"]],
-"opa":[3,1,["TURBO-OPA","TURBO GRANDPA","ABUELO TURBO","AVÔ TURBO","PAPY TURBO"],["Früher war er schneller","Used to be faster","Antes era más rápido","Antes era mais rápido","Avant, il était plus rapide"]],
-"knips":[4,1,["DER KNIPSER","THE FINISHER","EL GOLEADOR","O GOLEADOR","LE BUTEUR"],["Trifft im Schlaf","Scores in his sleep","Marca dormido","Marca a dormir","Marque en dormant"]],
-"abseit":[4,0,["ABSEITSKÖNIG","OFFSIDE KING","REY DEL OFFSIDE","REI DO FORA DE JOGO","ROI DU HORS-JEU"],["Steht seit 1998 dort","There since 1998","Ahí desde 1998","Ali desde 1998","Là depuis 1998"]],
-"rakete":[4,2,["DIE RAKETE","THE ROCKET","EL COHETE","O FOGUETÃO","LA FUSÉE"],["Schießt übers Stadion","Shoots over the stadium","Tira fuera del estadio","Remata para fora do estádio","Tire hors du stade"]],
-"unsich":[4,3,["DER UNSICHTBARE","THE INVISIBLE MAN","EL INVISIBLE","O INVISÍVEL","L’INVISIBLE"],["Keiner deckt ihn","Nobody marks him","Nadie lo marca","Ninguém o marca","Personne ne le marque"]]},
-"intro":["blitz","wand","knips","oma","rakete"],
-"rad":[["butter","krake","gaehn","butter","wand","gaehn","krake","butter","oma"],["graet","fels","dave","graet","schat","fels","dave","graet","onkel"],["motor","diri","motor","zaub","diri","motor","post"],["stolp","tanz","opa","stolp","tanz","stolp","blitz","opa"],["abseit","knips","abseit","rakete","knips","abseit","unsich"]],
-"d":[0.2,0.18,0.15,0.1,0.2],"p":[10,45,100,110,0]}
+{
+"pos": [
+[
+"TW",
+"GK",
+"PO",
+"GR",
+"GB"
+],
+[
+"AB",
+"DF",
+"DF",
+"DF",
+"DF"
+],
+[
+"MF",
+"MF",
+"MC",
+"MC",
+"MC"
+],
+[
+"FL",
+"WG",
+"EX",
+"EX",
+"AI"
+],
+[
+"ST",
+"ST",
+"DC",
+"PL",
+"BU"
+]
+],
+"k": {
+"sar": [
+0,
+1,
+[
+"VAN DER SAR",
+"VAN DER SAR",
+"VAN DER SAR",
+"VAN DER SAR",
+"VAN DER SAR"
+],
+[
+"Niederlande",
+"Netherlands",
+"Países Bajos",
+"Países Baixos",
+"Pays-Bas"
+]
+],
+"bono": [
+0,
+2,
+[
+"BONO",
+"BONO",
+"BONO",
+"BONO",
+"BONO"
+],
+[
+"Marokko",
+"Morocco",
+"Marruecos",
+"Marrocos",
+"Maroc"
+]
+],
+"navas": [
+0,
+1,
+[
+"KEYLOR NAVAS",
+"KEYLOR NAVAS",
+"KEYLOR NAVAS",
+"KEYLOR NAVAS",
+"KEYLOR NAVAS"
+],
+[
+"Costa Rica",
+"Costa Rica",
+"Costa Rica",
+"Costa Rica",
+"Costa Rica"
+]
+],
+"emi": [
+0,
+2,
+[
+"EMI MARTINEZ",
+"EMI MARTINEZ",
+"EMI MARTINEZ",
+"EMI MARTINEZ",
+"EMI MARTINEZ"
+],
+[
+"Argentinien",
+"Argentina",
+"Argentina",
+"Argentina",
+"Argentine"
+]
+],
+"taibi": [
+0,
+3,
+[
+"MASSIMO TAIBI",
+"MASSIMO TAIBI",
+"MASSIMO TAIBI",
+"MASSIMO TAIBI",
+"MASSIMO TAIBI"
+],
+[
+"Italien",
+"Italy",
+"Italia",
+"Itália",
+"Italie"
+]
+],
+"neuer": [
+0,
+0,
+[
+"NEUER",
+"NEUER",
+"NEUER",
+"NEUER",
+"NEUER"
+],
+[
+"Deutschland",
+"Germany",
+"Alemania",
+"Alemanha",
+"Allemagne"
+]
+],
+"komp": [
+1,
+1,
+[
+"KOMPANY",
+"KOMPANY",
+"KOMPANY",
+"KOMPANY",
+"KOMPANY"
+],
+[
+"Belgien",
+"Belgium",
+"Bélgica",
+"Bélgica",
+"Belgique"
+]
+],
+"puyol": [
+1,
+1,
+[
+"PUYOL",
+"PUYOL",
+"PUYOL",
+"PUYOL",
+"PUYOL"
+],
+[
+"Spanien",
+"Spain",
+"España",
+"Espanha",
+"Espagne"
+]
+],
+"ramos": [
+1,
+0,
+[
+"RAMOS",
+"RAMOS",
+"RAMOS",
+"RAMOS",
+"RAMOS"
+],
+[
+"Spanien",
+"Spain",
+"España",
+"Espanha",
+"Espagne"
+]
+],
+"mald": [
+1,
+2,
+[
+"MALDINI",
+"MALDINI",
+"MALDINI",
+"MALDINI",
+"MALDINI"
+],
+[
+"Italien",
+"Italy",
+"Italia",
+"Itália",
+"Italie"
+]
+],
+"bell": [
+2,
+0,
+[
+"BELLINGHAM",
+"BELLINGHAM",
+"BELLINGHAM",
+"BELLINGHAM",
+"BELLINGHAM"
+],
+[
+"England",
+"England",
+"Inglaterra",
+"Inglaterra",
+"Angleterre"
+]
+],
+"kaka": [
+2,
+2,
+[
+"KAKA",
+"KAKA",
+"KAKA",
+"KAKA",
+"KAKA"
+],
+[
+"Brasilien",
+"Brazil",
+"Brasil",
+"Brasil",
+"Brésil"
+]
+],
+"seed": [
+2,
+1,
+[
+"SEEDORF",
+"SEEDORF",
+"SEEDORF",
+"SEEDORF",
+"SEEDORF"
+],
+[
+"Niederlande",
+"Netherlands",
+"Países Bajos",
+"Países Baixos",
+"Pays-Bas"
+]
+],
+"giggs": [
+3,
+2,
+[
+"GIGGS",
+"GIGGS",
+"GIGGS",
+"GIGGS",
+"GIGGS"
+],
+[
+"Wales",
+"Wales",
+"Gales",
+"País de Gales",
+"Pays de Galles"
+]
+],
+"yamal": [
+3,
+1,
+[
+"YAMAL",
+"YAMAL",
+"YAMAL",
+"YAMAL",
+"YAMAL"
+],
+[
+"Spanien",
+"Spain",
+"España",
+"Espanha",
+"Espagne"
+]
+],
+"rib": [
+3,
+1,
+[
+"RIBERY",
+"RIBERY",
+"RIBERY",
+"RIBERY",
+"RIBERY"
+],
+[
+"Frankreich",
+"France",
+"Francia",
+"França",
+"France"
+]
+],
+"messi": [
+3,
+0,
+[
+"MESSI",
+"MESSI",
+"MESSI",
+"MESSI",
+"MESSI"
+],
+[
+"Argentinien",
+"Argentina",
+"Argentina",
+"Argentina",
+"Argentine"
+]
+],
+"kane": [
+4,
+0,
+[
+"HARRY KANE",
+"HARRY KANE",
+"HARRY KANE",
+"HARRY KANE",
+"HARRY KANE"
+],
+[
+"England",
+"England",
+"Inglaterra",
+"Inglaterra",
+"Angleterre"
+]
+],
+"henry": [
+4,
+0,
+[
+"HENRY",
+"HENRY",
+"HENRY",
+"HENRY",
+"HENRY"
+],
+[
+"Frankreich",
+"France",
+"Francia",
+"França",
+"France"
+]
+],
+"eto": [
+4,
+1,
+[
+"ETO’O",
+"ETO’O",
+"ETO’O",
+"ETO’O",
+"ETO’O"
+],
+[
+"Kamerun",
+"Cameroon",
+"Camerún",
+"Camarões",
+"Cameroun"
+]
+],
+"ibra": [
+4,
+2,
+[
+"IBRAHIMOVIC",
+"IBRAHIMOVIC",
+"IBRAHIMOVIC",
+"IBRAHIMOVIC",
+"IBRAHIMOVIC"
+],
+[
+"Schweden",
+"Sweden",
+"Suecia",
+"Suécia",
+"Suède"
+]
+],
+"dave": [
+1,
+4,
+[
+"KUMPEL DAVE",
+"YOUR MATE DAVE",
+"TU AMIGO DAVE",
+"O TEU AMIGO DAVE",
+"TON POTE DAVE"
+],
+[
+"Seine Knie beugen sich nicht",
+"His knees don’t bend",
+"No dobla las rodillas",
+"Não dobra os joelhos",
+"Ses genoux ne plient pas"
+]
+]
+},
+"intro": [
+"giggs",
+"bono",
+"kane",
+"sar",
+"messi"
+],
+"rad": [
+[
+"navas",
+"neuer",
+"emi",
+"neuer",
+"sar",
+"navas",
+"neuer",
+"bono",
+"sar",
+"taibi"
+],
+[
+"komp",
+"ramos",
+"dave",
+"puyol",
+"ramos",
+"mald",
+"komp",
+"dave",
+"ramos",
+"puyol"
+],
+[
+"bell",
+"seed",
+"bell",
+"kaka",
+"seed",
+"bell"
+],
+[
+"messi",
+"yamal",
+"rib",
+"messi",
+"yamal",
+"messi",
+"giggs",
+"rib"
+],
+[
+"kane",
+"henry",
+"eto",
+"kane",
+"ibra",
+"henry"
+]
+],
+"d": [
+0.2,
+0.18,
+0.15,
+0.1,
+0.2
+],
+"p": [
+10,
+45,
+100,
+110,
+0
+]
+}
