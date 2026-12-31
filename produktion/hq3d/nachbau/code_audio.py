@@ -7,18 +7,25 @@ def st(l,n):
     p=HN+f'/../../stimmen_bib/{l}/serie/{n}.flac'
     if not os.path.exists(p): return None
     r=subprocess.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout;return lev(trim(np.frombuffer(r,np.float32).astype(float).copy()))
+def pausen(x,mx):  # nur stille Luecken kuerzen, Sprache bleibt unveraendert
+    n=int(.01*SR);e=np.sqrt(np.convolve(x*x,np.ones(n*2)/(n*2),'same'));st=e<max(.012*np.abs(x).max(),.0022);out=[];i=0;N=len(x);k=int(mx*SR);f=int(.006*SR)
+    ch=np.flatnonzero(np.diff(np.r_[0,st.astype(int),0]));last=0
+    for b,c in zip(ch[::2],ch[1::2]):
+        if c-b>k and b>0 and c<N:
+            q=x[last:b+k//2].copy();q[-f:]*=np.linspace(1,0,f);out.append(q);r=x[c-k//2:c].copy();r[:f]*=np.linspace(0,1,f);out.append(r);last=c
+    return np.concatenate(out+[x[last:]])
 def nzb(d): return np.random.default_rng(3).normal(size=int(d*SR))
 def tief(x,k): return np.convolve(x,np.ones(k)/k,'same')
 for v in A[1].split(','):
-    KY=[k for k in SG if not(v=='1' and k=='l')];ST={l:{k:st(l,f"code{v if k[0] in 'cl' or (k=='k' and v=='2') else 1}_{k}") for k in KY} for l in LG}
+    KY=[k for k in SG if not(v=='1' and k=='l')];ST={l:{k:(lambda y:None if y is None else pausen(y,.13 if k[0]=='c' else .2))(st(l,f"code{v if k[0] in 'cl' or (k=='k' and v=='2') else 1}_{k}")) for k in KY} for l in LG}
     print('fehlende Sprecherdateien',sum(x is None for l in LG for x in ST[l].values()));M={k:max([len(ST[l][k])/SR for l in LG if ST[l][k] is not None] or [SG[k]]) for k in KY};r2=lambda x:round(float(x),3)
     T=dict(h=.15);T['z']=r2(max(2.9,.15+M['h']+.2));t=max(T['z']+1.9,T['z']+M['z']+.15);T['c']=[]
-    for i in range(1,6): T['c'].append(r2(t));t+=max(M[f'c{i}']+.25,3.9)
+    for i in range(1,6): T['c'].append(r2(t));t+=max(M[f'c{i}']+.14,3.9)
     T['q']=r2(t);t+=M['q']+.1;S=[1.15,1.1,1.05,1.,.92,.86,.8,.74,.68,.62] if v=='1' else [.8,.75,.7];T['cd']=[]
     for s in S: T['cd'].append(r2(t));t+=s
     T['e']=r2(t);t+=M['e']+.35
     if v=='2': T['l']=r2(t);t+=M['l']+1.0
-    T['k']=r2(t);T['dur']=round((t+M['k']+(3.0 if v=='1' else .9))*30)/30;json.dump(T,open(W+f'code_{v}.json','w'));print(T)
+    T['k']=r2(t);T['dur']=round((t+M['k']+(1.3 if v=='1' else .8))*30)/30;json.dump(T,open(W+f'code_{v}.json','w'));print(T)
     for l in LG:
         N=int(T['dur']*SR);vo=np.zeros(N);fx=np.zeros(N)
         def add(b,x,t,g=1.):
@@ -41,7 +48,7 @@ for v in A[1].split(','):
         for j in range(2): x=tt(.13);add(fx,np.sin(6.283*1320*x)*np.minimum(1,x*200)*np.minimum(1,(.13-x)*100),T['e']-.42+j*.2,.42)
         for a in (0.02,T['z']): add(fx,whoosh(.45,900),a,.4)
         x=tt(.35);add(fx,np.sin(6.283*np.cumsum(46+120*np.exp(-26*x))/SR)*np.exp(-9*x),T['z'],.6)
-        for i,a in enumerate(T['c']): add(fx,whoosh(.3,1500),a-.05,.3);[tick(a+.5+j*.16,.4,1000+j*160) for j in range(3)];add(fx,pluck((784,587,587,330,587)[i],.4),a+1.35,.3)
+        for i,a in enumerate(T['c']): add(fx,whoosh(.3,1500),a-.05,.3);[tick(a+.75+j*.36,.4,1000+j*160) for j in range(3)];add(fx,pluck((784,587,587,330,587)[i],.4),a+2.05,.3)
         add(fx,whoosh(.5,800),T['q']-.05,.45)
         if v=='2':
             for j in range(3): tick(T['l']+.35+j*.4,.6,1100+j*200);add(fx,pluck((659,784,1046)[j],.5),T['l']+.35+j*.4,.34)
