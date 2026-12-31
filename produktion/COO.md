@@ -1741,3 +1741,5 @@ Vorratsbau angehalten: Der September 2027 bleibt frei, bis der Januar zeigt, wel
 - 30.12. 00:35: Stopp-Challenge auf 3–4 pro Woche (Diyar): stoppwas_montag 04.01., mixstopp_2 04.02., stoppwas_monster 13.02. getauscht. Brandt Folge 3 geschrieben (show/folge3_text.py), Sprecher-Auftrag Teil 4+5. September: kein Vorrat mehr bauen.
 - 30.12. 02:10: Brandts Raetselshow Folge 2 und 3 gerendert (show/frender.sh <n>, f3_audio.py, folge3.html, sets3.html = 3D-Requisiten, krimi_bau.mjs = Verdaechtige). Warten auf Diyars OK.
 - 30.12. 08:55 Tagesrunde: EN bekommt Stopp-Videos zuerst (jahr27, vier_1 vorgezogen). DE-YouTube-Ausfaelle durch Tageslimit nachgeladen.
+
+- 31.12.2026 Tagesrunde: DE-YouTube scheitert morgens am Tageslimit; 01.-03.01. YouTube als eigener Post um 12:00, 06:00 nur FB/IG/TikTok. Hörrätsel klangjagd_1 DE 08.01. -> 03.01. 10:00, summe DE -> 08.01. 14:00. Regler-Folge vier_1 EN bleibt 02.01. 16:00.
