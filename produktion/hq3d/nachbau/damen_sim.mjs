@@ -1,0 +1,17 @@
+// 16 Damen gegen 1.000 Bauern: echte Partie. Eine Dame zieht, danach ein Bauer. Nur erlaubte Zuege (Dame gerade/schraeg bis zum ersten Stein, Bauer 1 vor, schlaegt schraeg).
+// Aufruf: node damen_sim.mjs            sucht Saaten ; node damen_sim.mjs <saat>  schreibt damen_plan.json
+import fs from 'fs';const CO=29,RO=54,DI=[[1,0],[-1,0],[0,1],[0,-1],[1,1],[1,-1],[-1,1],[-1,-1]];
+export const spiel=(seed,BL=.016)=>{let s=seed*7919+13;const R=()=>(s=(s*16807)%2147483647)/2147483647;for(let i=0;i<9;i++)R();
+ const G=[...Array(RO)].map(()=>new Int16Array(CO)),P=[],Q=[];for(let q=0;q<40;q++)for(let c=0;c<25;c++){P.push([c+2,q+13]);G[q+13][c+2]=P.length;}for(let i=0;i<16;i++){const c=1+Math.round((i%8)*26/7)+(i>7?1:0)-(i%8===7&&i>7?1:0),q=i>7?3:2;Q.push([c,q,0]);G[q][c]=-(i+1);}
+ const att=(c,q)=>q+1<RO&&((c>0&&G[q+1][c-1]>0)||(c<CO-1&&G[q+1][c+1]>0));const droh=(c,q)=>{let n=0;for(const a of[-1,1])if(c+a>=0&&c+a<CO&&q+2<RO&&G[q+1][c+a]===0&&G[q+2][c+a]>0)n++;return n;};const Z=[];let lebtP=1000,lebtQ=16,minq=99;
+ for(let n=1;n<2600;n++){ // Dame
+  const C=[],F=[];Q.forEach((d,i)=>{if(!d)return;const inG=att(d[0],d[1]);for(const [a,b] of DI){let x=d[0]+a,y=d[1]+b;while(x>=0&&x<CO&&y>=0&&y<RO){const v=G[y][x];if(v<0)break;const o=G[y][x];const sicher=(()=>{G[y][x]=0;const r=!att(x,y);G[y][x]=o;return r;})();const ruhe=Math.min(6,n-d[2])*.35;if(v>0){C.push([(sicher?4:0)+(inG?12:0)-(sicher?droh(x,y)*1.4:0)+ruhe+(y<9?(9-y)*3:0)+R()*3.2,i,x,y,sicher]);break;}if(sicher)F.push([(inG?14:0)-droh(x,y)*1.5+ruhe*.5+R(),i,x,y]);x+=a;y+=b;}}});
+  let m;const leicht=R()<BL*(lebtQ>5?1:1.5),S=C.filter(z=>z[4]);if(leicht&&C.some(z=>!z[4]))m=C.filter(z=>!z[4]).sort((a,b)=>b[0]-a[0])[0];else if(!leicht&&!S.some(z=>z[0]>9)&&F.some(z=>z[0]>8))m=F.sort((a,b)=>b[0]-a[0])[0];else if(S.length)m=S.sort((a,b)=>b[0]-a[0])[0];else{ // in Schlagnaehe ziehen
+   let b=null,bw=-1e9;for(const z of F){let h=0;for(const [a,e] of DI){let x=z[2]+a,y=z[3]+e;while(x>=0&&x<CO&&y>=0&&y<RO){const v=G[y][x];if(v<0)break;if(v>0){G[y][x]=0;h+=att(x,y)?.2:1+(y<9?1:0);G[y][x]=v;break;}x+=a;y+=e;}}const w=h*1.5+z[0];if(w>bw){bw=w;b=z;}}m=b;}
+  if(!m)return null;const [,i,x,y]=m,d=Q[i],v=G[y][x];G[d[1]][d[0]]=0;G[y][x]=-(i+1);Q[i]=[x,y,n];if(v>0){P[v-1]=0;lebtP--;}const e=[i,x,y,v>0?v:0,0,0,0,0];Z.push(e);if(!lebtP)return {Z,Q,lebtQ,minq};
+  // Bauer
+  const A=[],V=[];P.forEach((p,j)=>{if(!p)return;const [c,q]=p;for(const a of[-1,1])if(c+a>=0&&c+a<CO&&G[q-1][c+a]<0)A.push([j,c+a,q-1]);if(G[q-1][c]===0)V.push([j,c,q-1]);});
+  let b;if(A.length)b=A[R()*A.length|0];else if(V.length){V.sort((a,b)=>a[2]-b[2]);b=V[R()<.45?R()*Math.min(5,V.length)|0:R()*V.length|0];}if(b){const [j,c,q]=b,o=P[j],w=G[q][c];G[o[1]][o[0]]=0;G[q][c]=j+1;P[j]=[c,q];e[4]=j+1;e[5]=c;e[6]=q;if(w<0){Q[-w-1]=null;lebtQ--;e[7]=-w;}minq=Math.min(minq,q);if(q===0||!lebtQ)return {Z,Q,lebtQ,verloren:1,minq};}
+ }return null;};
+const a=process.argv[2];if(a){const r=spiel(+a);fs.writeFileSync(new URL('damen_plan.json',import.meta.url),JSON.stringify(r.Z));console.log(r.Z.length,r.lebtQ,r.minq);}
+else{let w=0,N=0,A=[];for(let k=1;k<=400;k++){const r=spiel(k);if(!r)continue;N++;if(r.verloren)continue;w++;const L=r.Z.map((z,i)=>z[7]?i+1:0).filter(x=>x);A.push([k,r.Z.length,r.lebtQ,r.minq,L.join(',')]);}console.log('Siege',w,'von',N);const H={};A.forEach(x=>H[x[2]]=(H[x[2]]||0)+1);console.log(H);console.log(A.filter(x=>x[2]>1&&x[2]<5).slice(0,40).map(x=>x.join(' | ')).join('\n'));}
