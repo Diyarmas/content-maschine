@@ -1752,3 +1752,9 @@ Vorratsbau angehalten: Der September 2027 bleibt frei, bis der Januar zeigt, wel
 - zahlblitz_1 „Errätst du die Zahl?“ (8 s): Herr Brandt mit Klappkarte, Zahl genau ein Einzelbild offen (3,2 s / 6,1 s), mittlere Ziffer bei 1,2 / 4,7 / 6,7 s. Lösung C 971. „Nur 1 %“ ersetzt durch „Fast alle verpassen sie.“
 - vorfahrt_1 „Wer fährt zuerst?“ (9 s): eigene 3D-Straße, A Auto und B Straßenbahn biegen rechts ab, C Rad geradeaus. Keine Auflösung. Blaues Geradeaus-Schild weggelassen (passt nicht zum Abbiegen). Antworten in Kommentaren vorsichtig: Regel je Land verschieden.
 - Beide unter 12 s -> nicht auf TikTok. Nach Freigabe: Texte, Cover, Tausch.
+
+## 01.01.2027 – Tagesrunde 08:47
+- Bericht gelesen. „Wer gewinnt“ hat die Testphase bestanden (behalten, vor allem Instagram). Spaetere Sprachfassungen werden auf Instagram in FR/PT/ES oft kaum ausgespielt -> FR und PT oefter zuerst posten; A/B-Test mit sichtbar anderem Bild fuer spaetere Fassungen im Review 02.01. festlegen.
+- Getauscht 03.01.: Kaktus (lebt3_kaktus9) EN+FR jetzt auch auf Facebook, Wuerfel „summe“ EN+FR dort raus.
+- Review 02.01.: PT Split Brain Level 5 (05.01. 01:00) als erster Kandidat zum Verschieben.
+- Kommentarrunde, WICHTIG: Im Metricool-Posteingang verdecken viele YouTube-/Facebook-Kommentare die Instagram-Kommentare. Darum je Kanal zusaetzlich YouTube bzw. Facebook oben im Filter ausschalten und die Liste durchgehen. So kamen heute 15 (DE), 12 (PT) und 7 (EN) liegen gebliebene Kommentare ans Licht.
