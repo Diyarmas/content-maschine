@@ -1745,3 +1745,4 @@ Vorratsbau angehalten: Der September 2027 bleibt frei, bis der Januar zeigt, wel
 - 31.12.2026 Tagesrunde: DE-YouTube scheitert morgens am Tageslimit; 01.-03.01. YouTube als eigener Post um 12:00, 06:00 nur FB/IG/TikTok. Hörrätsel klangjagd_1 DE 08.01. -> 03.01. 10:00, summe DE -> 08.01. 14:00. Regler-Folge vier_1 EN bleibt 02.01. 16:00.
 - 31.12. 12:45 Brandts Raetselshow eingeplant (OK Diyar 11:54): Folge 2 am 01.01. 18:00, Folge 3 am 06.01. 18:00, nur YouTube Deutsch.
 - 01.01.2027 Vorlage Pause-Spiel mit Spielerkarten nachgebaut (kader_1, Pixel-Stadion, 22 eigene Figuren), Entwurf ohne Stimme, Sprecher-Auftrag 8.
+- 01.01.2027 01:20 Aus dem Pause-Spiel wurde „Stell dein Team auf“ (kader_1): Trikots auf Sammelkarten, fünfmal anhalten, Team kommentieren. Lehre: Vorlage erst auf EINE klare Aufgabe prüfen, Nebenspiele weglassen.

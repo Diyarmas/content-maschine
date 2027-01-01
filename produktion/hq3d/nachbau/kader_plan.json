@@ -37,96 +37,6 @@
 ]
 ],
 "k": {
-"sar": [
-0,
-1,
-[
-"VAN DER SAR",
-"VAN DER SAR",
-"VAN DER SAR",
-"VAN DER SAR",
-"VAN DER SAR"
-],
-[
-"Niederlande",
-"Netherlands",
-"Países Bajos",
-"Países Baixos",
-"Pays-Bas"
-]
-],
-"bono": [
-0,
-2,
-[
-"BONO",
-"BONO",
-"BONO",
-"BONO",
-"BONO"
-],
-[
-"Marokko",
-"Morocco",
-"Marruecos",
-"Marrocos",
-"Maroc"
-]
-],
-"navas": [
-0,
-1,
-[
-"KEYLOR NAVAS",
-"KEYLOR NAVAS",
-"KEYLOR NAVAS",
-"KEYLOR NAVAS",
-"KEYLOR NAVAS"
-],
-[
-"Costa Rica",
-"Costa Rica",
-"Costa Rica",
-"Costa Rica",
-"Costa Rica"
-]
-],
-"emi": [
-0,
-2,
-[
-"EMI MARTINEZ",
-"EMI MARTINEZ",
-"EMI MARTINEZ",
-"EMI MARTINEZ",
-"EMI MARTINEZ"
-],
-[
-"Argentinien",
-"Argentina",
-"Argentina",
-"Argentina",
-"Argentine"
-]
-],
-"taibi": [
-0,
-3,
-[
-"MASSIMO TAIBI",
-"MASSIMO TAIBI",
-"MASSIMO TAIBI",
-"MASSIMO TAIBI",
-"MASSIMO TAIBI"
-],
-[
-"Italien",
-"Italy",
-"Italia",
-"Itália",
-"Italie"
-]
-],
 "neuer": [
 0,
 0,
@@ -143,35 +53,18 @@
 "Alemania",
 "Alemanha",
 "Allemagne"
-]
 ],
-"komp": [
-1,
+1
+],
+"casi": [
+0,
 1,
 [
-"KOMPANY",
-"KOMPANY",
-"KOMPANY",
-"KOMPANY",
-"KOMPANY"
-],
-[
-"Belgien",
-"Belgium",
-"Bélgica",
-"Bélgica",
-"Belgique"
-]
-],
-"puyol": [
-1,
-1,
-[
-"PUYOL",
-"PUYOL",
-"PUYOL",
-"PUYOL",
-"PUYOL"
+"CASILLAS",
+"CASILLAS",
+"CASILLAS",
+"CASILLAS",
+"CASILLAS"
 ],
 [
 "Spanien",
@@ -179,7 +72,46 @@
 "España",
 "Espanha",
 "Espagne"
-]
+],
+1
+],
+"kahn": [
+0,
+1,
+[
+"KAHN",
+"KAHN",
+"KAHN",
+"KAHN",
+"KAHN"
+],
+[
+"Deutschland",
+"Germany",
+"Alemania",
+"Alemanha",
+"Allemagne"
+],
+1
+],
+"buff": [
+0,
+2,
+[
+"BUFFON",
+"BUFFON",
+"BUFFON",
+"BUFFON",
+"BUFFON"
+],
+[
+"Italien",
+"Italy",
+"Italia",
+"Itália",
+"Italie"
+],
+1
 ],
 "ramos": [
 1,
@@ -197,7 +129,46 @@
 "España",
 "Espanha",
 "Espagne"
-]
+],
+15
+],
+"puyol": [
+1,
+1,
+[
+"PUYOL",
+"PUYOL",
+"PUYOL",
+"PUYOL",
+"PUYOL"
+],
+[
+"Spanien",
+"Spain",
+"España",
+"Espanha",
+"Espagne"
+],
+5
+],
+"rcar": [
+1,
+1,
+[
+"ROBERTO CARLOS",
+"ROBERTO CARLOS",
+"ROBERTO CARLOS",
+"ROBERTO CARLOS",
+"ROBERTO CARLOS"
+],
+[
+"Brasilien",
+"Brazil",
+"Brasil",
+"Brasil",
+"Brésil"
+],
+6
 ],
 "mald": [
 1,
@@ -215,89 +186,18 @@
 "Italia",
 "Itália",
 "Italie"
-]
 ],
-"bell": [
+3
+],
+"inie": [
 2,
 0,
 [
-"BELLINGHAM",
-"BELLINGHAM",
-"BELLINGHAM",
-"BELLINGHAM",
-"BELLINGHAM"
-],
-[
-"England",
-"England",
-"Inglaterra",
-"Inglaterra",
-"Angleterre"
-]
-],
-"kaka": [
-2,
-2,
-[
-"KAKA",
-"KAKA",
-"KAKA",
-"KAKA",
-"KAKA"
-],
-[
-"Brasilien",
-"Brazil",
-"Brasil",
-"Brasil",
-"Brésil"
-]
-],
-"seed": [
-2,
-1,
-[
-"SEEDORF",
-"SEEDORF",
-"SEEDORF",
-"SEEDORF",
-"SEEDORF"
-],
-[
-"Niederlande",
-"Netherlands",
-"Países Bajos",
-"Países Baixos",
-"Pays-Bas"
-]
-],
-"giggs": [
-3,
-2,
-[
-"GIGGS",
-"GIGGS",
-"GIGGS",
-"GIGGS",
-"GIGGS"
-],
-[
-"Wales",
-"Wales",
-"Gales",
-"País de Gales",
-"Pays de Galles"
-]
-],
-"yamal": [
-3,
-1,
-[
-"YAMAL",
-"YAMAL",
-"YAMAL",
-"YAMAL",
-"YAMAL"
+"INIESTA",
+"INIESTA",
+"INIESTA",
+"INIESTA",
+"INIESTA"
 ],
 [
 "Spanien",
@@ -305,17 +205,56 @@
 "España",
 "Espanha",
 "Espagne"
-]
 ],
-"rib": [
-3,
+6
+],
+"pirlo": [
+2,
 1,
 [
-"RIBERY",
-"RIBERY",
-"RIBERY",
-"RIBERY",
-"RIBERY"
+"PIRLO",
+"PIRLO",
+"PIRLO",
+"PIRLO",
+"PIRLO"
+],
+[
+"Italien",
+"Italy",
+"Italia",
+"Itália",
+"Italie"
+],
+21
+],
+"kaka": [
+2,
+1,
+[
+"KAKÁ",
+"KAKÁ",
+"KAKÁ",
+"KAKÁ",
+"KAKÁ"
+],
+[
+"Brasilien",
+"Brazil",
+"Brasil",
+"Brasil",
+"Brésil"
+],
+10
+],
+"zid": [
+2,
+2,
+[
+"ZIDANE",
+"ZIDANE",
+"ZIDANE",
+"ZIDANE",
+"ZIDANE"
 ],
 [
 "Frankreich",
@@ -323,7 +262,27 @@
 "Francia",
 "França",
 "France"
-]
+],
+10
+],
+"mara": [
+2,
+3,
+[
+"MARADONA",
+"MARADONA",
+"MARADONA",
+"MARADONA",
+"MARADONA"
+],
+[
+"Argentinien",
+"Argentina",
+"Argentina",
+"Argentina",
+"Argentine"
+],
+10
 ],
 "messi": [
 3,
@@ -341,17 +300,56 @@
 "Argentina",
 "Argentina",
 "Argentine"
-]
 ],
-"kane": [
-4,
+10
+],
+"cr": [
+3,
 0,
 [
-"HARRY KANE",
-"HARRY KANE",
-"HARRY KANE",
-"HARRY KANE",
-"HARRY KANE"
+"CRISTIANO RONALDO",
+"CRISTIANO RONALDO",
+"CRISTIANO RONALDO",
+"CRISTIANO RONALDO",
+"CRISTIANO RONALDO"
+],
+[
+"Portugal",
+"Portugal",
+"Portugal",
+"Portugal",
+"Portugal"
+],
+7
+],
+"robb": [
+3,
+1,
+[
+"ROBBEN",
+"ROBBEN",
+"ROBBEN",
+"ROBBEN",
+"ROBBEN"
+],
+[
+"Niederlande",
+"Netherlands",
+"Países Bajos",
+"Países Baixos",
+"Pays-Bas"
+],
+11
+],
+"beck": [
+3,
+1,
+[
+"BECKHAM",
+"BECKHAM",
+"BECKHAM",
+"BECKHAM",
+"BECKHAM"
 ],
 [
 "England",
@@ -359,7 +357,27 @@
 "Inglaterra",
 "Inglaterra",
 "Angleterre"
-]
+],
+7
+],
+"dinho": [
+3,
+2,
+[
+"RONALDINHO",
+"RONALDINHO",
+"RONALDINHO",
+"RONALDINHO",
+"RONALDINHO"
+],
+[
+"Brasilien",
+"Brazil",
+"Brasil",
+"Brasil",
+"Brésil"
+],
+10
 ],
 "henry": [
 4,
@@ -377,35 +395,18 @@
 "Francia",
 "França",
 "France"
-]
 ],
-"eto": [
-4,
-1,
-[
-"ETO’O",
-"ETO’O",
-"ETO’O",
-"ETO’O",
-"ETO’O"
-],
-[
-"Kamerun",
-"Cameroon",
-"Camerún",
-"Camarões",
-"Cameroun"
-]
+12
 ],
 "ibra": [
 4,
-2,
+1,
 [
-"IBRAHIMOVIC",
-"IBRAHIMOVIC",
-"IBRAHIMOVIC",
-"IBRAHIMOVIC",
-"IBRAHIMOVIC"
+"IBRAHIMOVIĆ",
+"IBRAHIMOVIĆ",
+"IBRAHIMOVIĆ",
+"IBRAHIMOVIĆ",
+"IBRAHIMOVIĆ"
 ],
 [
 "Schweden",
@@ -413,98 +414,187 @@
 "Suecia",
 "Suécia",
 "Suède"
-]
 ],
-"dave": [
-1,
+10
+],
+"drog": [
 4,
+1,
 [
-"KUMPEL DAVE",
-"YOUR MATE DAVE",
-"TU AMIGO DAVE",
-"O TEU AMIGO DAVE",
-"TON POTE DAVE"
+"DROGBA",
+"DROGBA",
+"DROGBA",
+"DROGBA",
+"DROGBA"
 ],
 [
-"Seine Knie beugen sich nicht",
-"His knees don’t bend",
-"No dobla las rodillas",
-"Não dobra os joelhos",
-"Ses genoux ne plient pas"
-]
+"Elfenbeinküste",
+"Ivory Coast",
+"Costa de Marfil",
+"Costa do Marfim",
+"Côte d’Ivoire"
+],
+11
+],
+"r9": [
+4,
+2,
+[
+"RONALDO",
+"RONALDO",
+"RONALDO",
+"RONALDO",
+"RONALDO"
+],
+[
+"Brasilien",
+"Brazil",
+"Brasil",
+"Brasil",
+"Brésil"
+],
+9
+],
+"sar": [
+0,
+0,
+[
+"VAN DER SAR",
+"VAN DER SAR",
+"VAN DER SAR",
+"VAN DER SAR",
+"VAN DER SAR"
+],
+[
+"Niederlande",
+"Netherlands",
+"Países Bajos",
+"Países Baixos",
+"Pays-Bas"
+],
+1
+],
+"lahm": [
+1,
+0,
+[
+"LAHM",
+"LAHM",
+"LAHM",
+"LAHM",
+"LAHM"
+],
+[
+"Deutschland",
+"Germany",
+"Alemania",
+"Alemanha",
+"Allemagne"
+],
+16
+],
+"xavi": [
+2,
+0,
+[
+"XAVI",
+"XAVI",
+"XAVI",
+"XAVI",
+"XAVI"
+],
+[
+"Spanien",
+"Spain",
+"España",
+"Espanha",
+"Espagne"
+],
+8
+],
+"rib": [
+3,
+0,
+[
+"RIBÉRY",
+"RIBÉRY",
+"RIBÉRY",
+"RIBÉRY",
+"RIBÉRY"
+],
+[
+"Frankreich",
+"France",
+"Francia",
+"França",
+"France"
+],
+7
+],
+"klose": [
+4,
+0,
+[
+"KLOSE",
+"KLOSE",
+"KLOSE",
+"KLOSE",
+"KLOSE"
+],
+[
+"Deutschland",
+"Germany",
+"Alemania",
+"Alemanha",
+"Allemagne"
+],
+11
 ]
 },
 "intro": [
-"giggs",
-"bono",
-"kane",
-"sar",
-"messi"
+"dinho",
+"buff",
+"zid",
+"messi",
+"mara"
 ],
 "rad": [
 [
-"navas",
+"buff",
+"kahn",
+"casi",
 "neuer",
-"emi",
-"neuer",
-"sar",
-"navas",
-"neuer",
-"bono",
-"sar",
-"taibi"
+"sar"
 ],
 [
-"komp",
-"ramos",
-"dave",
-"puyol",
-"ramos",
 "mald",
-"komp",
-"dave",
+"puyol",
+"rcar",
 "ramos",
-"puyol"
+"lahm"
 ],
 [
-"bell",
-"seed",
-"bell",
+"zid",
+"inie",
+"mara",
+"pirlo",
 "kaka",
-"seed",
-"bell"
+"xavi"
 ],
 [
 "messi",
-"yamal",
-"rib",
-"messi",
-"yamal",
-"messi",
-"giggs",
+"dinho",
+"cr",
+"beck",
+"robb",
 "rib"
 ],
 [
-"kane",
+"r9",
 "henry",
-"eto",
-"kane",
 "ibra",
-"henry"
+"drog",
+"klose"
 ]
-],
-"d": [
-0.2,
-0.18,
-0.15,
-0.1,
-0.2
-],
-"p": [
-10,
-45,
-100,
-110,
-0
 ]
 }

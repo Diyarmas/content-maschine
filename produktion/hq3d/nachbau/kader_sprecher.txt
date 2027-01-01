@@ -1,4 +1,5 @@
-SPRECHER-AUFTRAG 8: PAUSE-SPIEL MIT SPIELERKARTEN (5 SPRACHEN)
+SPRECHER-AUFTRAG 8: PAUSE-SPIEL MIT FUSSBALL-LEGENDEN (5 SPRACHEN)
+Fassung vom 01.01., 01:10 Uhr. Gegenüber der ersten Fassung sind nur kader_d und kader_x neu (Maradona statt Dave).
 
 Stimme: dieselbe Milo-Stimme wie bei den bisherigen Aufträgen
 Aussprache: Deutsch Hochdeutsch, Englisch britisch oder amerikanisch wie bisher, Spanisch lateinamerikanisch, Portugiesisch aus Portugal, Französisch aus Frankreich
@@ -14,7 +15,7 @@ REGIE
 - Wie ein Stadionsprecher in einem Werbespot: sehr energiegeladen, schnell, mit Grinsen.
 - kader_h ist ein Ausruf, unter 1 Sekunde.
 - kader_g, _v, _m, _s: Position rufen, dann sofort „Halt an!“. Höchstens 1,6 Sekunden, kader_s höchstens 2,5.
-- kader_d wie eine heimliche Warnung unter Freunden. kader_x trocken und mitleidig, das ist der Witz.
+- kader_d geheimnisvoll, wie ein Tipp unter Freunden. kader_x anerkennend und begeistert.
 - Die übrigen Sätze zügig: kader_i, _r, _w, _t höchstens 3 Sekunden, kader_k höchstens 3,8.
 - kader_e ist der Abschluss: freundlich und einladend, höchstens 6 Sekunden.
 
@@ -23,14 +24,14 @@ DEUTSCH
 02 | de_kader_i.mp3 | Halte fünfmal an und stell dein Team auf.
 03 | de_kader_r.mp3 | Je seltener der Spieler, desto mehr Punkte.
 04 | de_kader_g.mp3 | Torwart! Halt an!
-05 | de_kader_d.mp3 | Vorsicht, dein Kumpel Dave ist auch dabei.
+05 | de_kader_d.mp3 | Und irgendwo versteckt sich Maradona.
 06 | de_kader_v.mp3 | Verteidiger! Halt an!
 07 | de_kader_m.mp3 | Mittelfeld! Halt an!
 08 | de_kader_w.mp3 | Flügel! Hier versteckt sich einer mit hundert Punkten.
 09 | de_kader_s.mp3 | Und der letzte: Stürmer! Halt an!
 10 | de_kader_t.mp3 | Und, wer ist in deinem Team?
 11 | de_kader_k.mp3 | Schreib alle fünf in die Kommentare und zähl deine Punkte zusammen.
-12 | de_kader_x.mp3 | Und wenn du Dave hast: tut mir leid.
+12 | de_kader_x.mp3 | Und wenn du Maradona hast: Respekt!
 13 | de_kader_e.mp3 | Jeden Tag neue Rätsel, jeden Tag kostenlos. Folge Knobelzeit und knobel mit!
 
 ENGLISCH
@@ -38,14 +39,14 @@ ENGLISCH
 15 | en_kader_i.mp3 | Pause five times and build your team.
 16 | en_kader_r.mp3 | The rarer the player, the more points you get.
 17 | en_kader_g.mp3 | Goalkeeper! Pause it!
-18 | en_kader_d.mp3 | Careful, your mate Dave is in there too.
+18 | en_kader_d.mp3 | And Maradona is hiding in there somewhere.
 19 | en_kader_v.mp3 | Defender! Pause!
 20 | en_kader_m.mp3 | Midfielder! Pause!
 21 | en_kader_w.mp3 | Winger! There's a hundred-pointer hiding in here.
 22 | en_kader_s.mp3 | Last one: striker! Pause!
 23 | en_kader_t.mp3 | So, who's in your team?
 24 | en_kader_k.mp3 | Comment all five and add up your points.
-25 | en_kader_x.mp3 | And if you got Dave: sorry.
+25 | en_kader_x.mp3 | And if you got Maradona: respect!
 26 | en_kader_e.mp3 | New riddles every day, free every day. Follow Riddle Time and play along!
 
 SPANISCH
@@ -53,14 +54,14 @@ SPANISCH
 28 | es_kader_i.mp3 | Pausa cinco veces y arma tu equipo.
 29 | es_kader_r.mp3 | Cuanto más raro el jugador, más puntos.
 30 | es_kader_g.mp3 | ¡Portero! ¡Pausa!
-31 | es_kader_d.mp3 | Cuidado, tu amigo Dave también está ahí.
+31 | es_kader_d.mp3 | Y en algún lugar se esconde Maradona.
 32 | es_kader_v.mp3 | ¡Defensa! ¡Pausa!
 33 | es_kader_m.mp3 | ¡Mediocampo! ¡Pausa!
 34 | es_kader_w.mp3 | ¡Extremo! Aquí se esconde uno de cien puntos.
 35 | es_kader_s.mp3 | Y el último: ¡delantero! ¡Pausa!
 36 | es_kader_t.mp3 | Y bien, ¿quién está en tu equipo?
 37 | es_kader_k.mp3 | Escribe los cinco en los comentarios y suma tus puntos.
-38 | es_kader_x.mp3 | Y si te tocó Dave: lo siento.
+38 | es_kader_x.mp3 | Y si te tocó Maradona: ¡respeto!
 39 | es_kader_e.mp3 | Acertijos nuevos cada día, gratis cada día. ¡Sigue a Hora de Acertijos y juega!
 
 PORTUGIESISCH
@@ -68,14 +69,14 @@ PORTUGIESISCH
 41 | pt_kader_i.mp3 | Pausa cinco vezes e faz a tua equipa.
 42 | pt_kader_r.mp3 | Quanto mais raro o jogador, mais pontos.
 43 | pt_kader_g.mp3 | Guarda-redes! Pausa!
-44 | pt_kader_d.mp3 | Cuidado, o teu amigo Dave também está lá.
+44 | pt_kader_d.mp3 | E algures esconde-se o Maradona.
 45 | pt_kader_v.mp3 | Defesa! Pausa!
 46 | pt_kader_m.mp3 | Médio! Pausa!
 47 | pt_kader_w.mp3 | Extremo! Aqui esconde-se um de cem pontos.
 48 | pt_kader_s.mp3 | E o último: avançado! Pausa!
 49 | pt_kader_t.mp3 | Então, quem está na tua equipa?
 50 | pt_kader_k.mp3 | Escreve os cinco nos comentários e soma os teus pontos.
-51 | pt_kader_x.mp3 | E se te calhou o Dave: desculpa.
+51 | pt_kader_x.mp3 | E se te calhou o Maradona: respeito!
 52 | pt_kader_e.mp3 | Charadas novas todos os dias, sempre grátis. Segue a Hora da Charada e joga!
 
 FRANZÖSISCH
@@ -83,12 +84,12 @@ FRANZÖSISCH
 54 | fr_kader_i.mp3 | Mets cinq fois sur pause et crée ton équipe.
 55 | fr_kader_r.mp3 | Plus le joueur est rare, plus tu gagnes de points.
 56 | fr_kader_g.mp3 | Gardien ! Pause !
-57 | fr_kader_d.mp3 | Attention, ton pote Dave est là aussi.
+57 | fr_kader_d.mp3 | Et quelque part se cache Maradona.
 58 | fr_kader_v.mp3 | Défenseur ! Pause !
 59 | fr_kader_m.mp3 | Milieu ! Pause !
 60 | fr_kader_w.mp3 | Ailier ! Il y en a un à cent points qui se cache ici.
 61 | fr_kader_s.mp3 | Et le dernier : buteur ! Pause !
 62 | fr_kader_t.mp3 | Alors, qui est dans ton équipe ?
 63 | fr_kader_k.mp3 | Écris les cinq en commentaire et additionne tes points.
-64 | fr_kader_x.mp3 | Et si tu as Dave : désolé.
+64 | fr_kader_x.mp3 | Et si tu as Maradona : respect !
 65 | fr_kader_e.mp3 | De nouvelles énigmes chaque jour, toujours gratuites. Abonne-toi à L'Heure des Énigmes et joue !

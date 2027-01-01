@@ -1,18 +1,16 @@
-# „Pause-Spiel mit Spielerkarten“ (Vorlage 01.01.2027 00:38, 42,4 s): Stadion in Pixel-Art, fuenfmal anhalten, Punkte zaehlen. python3 kader_audio.py
+# „Stell dein Team auf“ (vereinfacht 01.01. 01:04: nur anhalten + Team kommentieren; frueher „Pause-Spiel mit Spielerkarten“) (Vorlage 01.01.2027 00:38, 42,4 s): Stadion in Pixel-Art, fuenfmal anhalten, Punkte zaehlen. python3 kader_audio.py
 # Sprecher stimmen_bib/<l>/serie/kader_<key>.flac ; fehlt eine Datei, bleibt sie stumm und der Takt bleibt wie im Original
 import os,sys;HN=os.path.dirname(os.path.abspath(__file__));_s=open(HN+'/code_audio.py').read().split("for v in A[1].split(',')")[0].replace("LG='de","A=A+['1'];LG='de");exec(_s.replace('SG=dict(','SGX=dict('))
-KY='h i r g d v m w s t k x e'.split();ST={l:{k:(lambda y:None if y is None else pausen(y,.2))(st(l,'kader_'+k)) for k in KY} for l in LG};M={k:max([len(ST[l][k])/SR for l in LG if ST[l][k] is not None] or [0]) for k in KY}
-print('fehlende Sprecherdateien',sum(x is None for l in LG for x in ST[l].values()))
-PH=[('stop',1,0),('p5',1,0),('team',1,M['h']+M['i']+.1-2),('rar',2,0),('myst',2,M['r']+.1-2),('gR',1,M['g']*.6),('g',3,1+M['d']+.1),('vR',1,M['v']*.6),('v',3,0),('mR',1,M['m']*.6),('m',3,0),('w',4,M['w']+1),('sR',2,M['s']*.7),('s',2,0),('who',2,M['t']+.1),('com',2,M['k']+.1),('dave',1,0),('sorry',1,M['x']-1+.15)]
+KY='h i g v m w s t k'.split();ST={l:{k:(lambda y:None if y is None else pausen(y,.2))(st(l,'kader_'+k)) for k in KY} for l in LG};M={k:max([len(ST[l][k])/SR for l in LG if ST[l][k] is not None] or [0]) for k in KY}
+print('fehlende Sprecherdateien',sum(x is None for l in LG for x in ST[l].values()),{k:round(x,2) for k,x in M.items()})
 T={};t=0
-for n,b,mi in PH: T[n]=round(t,3);t+=max(b,mi)
-T['end']=round(t,3);T['dur']=round(max(42.4,t+M['e']+1.2)*30)/30
-P=json.load(open(HN+'/kader_plan.json'));seq=[];EN=dict(g='vR',v='mR',m='w',w='sR',s='who')
+for n,b,mi in [('stop',2.2,M['h']+.15),('p5',1.9,M['i']+.2)]+[q for x in 'gvmws' for q in((x+'R',1.0,M[x]*.9),(x,3.0,0))]+[('com',6.0,M['t']+M['k']+1.5)]: T[n]=round(t,3);t=round((t+max(b,mi))*30)/30
+T['dur']=t;P=json.load(open(HN+'/kader_plan.json'));seq=[]
 for i,n in enumerate('gvmws'):
-    a=T[n];b=T[EN[n]];j=0
-    while a<b-.02: k=P['rad'][i][j%len(P['rad'][i])];d=P['d'][P['k'][k][1]];seq.append([round(a,3),k]);a+=round(d*30)/30;j+=1
+    b=T[('v','m','w','s','com')[i]+('R' if i<4 else '')];a_=T[n];j=0
+    while a_<b-.02: seq.append([round(a_,3),P['rad'][i][j%len(P['rad'][i])]]);a_+=.2;j+=1
 T['seq']=seq;json.dump(T,open(W+'kader_1.json','w'));print({k:v for k,v in T.items() if k!='seq'},len(seq),'Karten')
-VT=dict(h=.08,i=.08+M['h']+.12,r=T['rar']+.05,g=T['gR'],d=T['g']+1,v=T['vR'],m=T['mR'],w=T['w'],s=T['sR'],t=T['who']+.05,k=T['com']+.05,x=T['dave']+.05,e=T['end']+.3)
+VT=dict(h=.08,i=T['p5']+.03,t=T['com']+.1,k=T['com']+.1+M['t']+.12,**{x:T[x+'R']+.03 for x in 'gvmws'})
 for l in LG:
     N=int(T['dur']*SR);vo=np.zeros(N);fx=np.zeros(N)
     def add(b,x,t,g=1.):
@@ -27,11 +25,10 @@ for l in LG:
         add(fx,nzb(.05)*np.exp(-70*tt(.05)),tm+B/2,.05);k+=1;tm+=B
     def pfiff(t,d=.34): x=tt(d);f=2350+70*np.sign(np.sin(6.283*34*x));add(fx,(np.sin(6.283*np.cumsum(f)/SR)+.25*nzb(d)[:len(x)]*.4)*np.minimum(1,x*120)*np.minimum(1,(d-x)*40),t,.3)
     for n in 'gvmws': pfiff(T[n]-.02);add(fx,whoosh(.35,1200),T[n]-.2,.5)
-    pfiff(.02,.5);[add(fx,whoosh(.3,1500),T[n]-.08,.35) for n in('p5','team','rar','myst','gR','vR','mR','sR','who','com','dave','end')]
+    pfiff(.02,.5);[add(fx,whoosh(.3,1500),T[n]-.08,.35) for n in('p5','gR','vR','mR','wR','sR','com')]
     for a,_ in T['seq']: x=tt(.03);add(fx,np.sin(6.283*1700*x)*np.exp(-140*x),a,.22)
-    for j,f in enumerate((392,330,262,196)): add(fx,pluck(f,.5),T['dave']+j*.16,.3)
-    jub=tief(nzb(3.2),9);x=tt(3.2);[add(fx,jub[:len(x)]*np.minimum(1,x*3)*np.minimum(1,(3.2-x)*1.2)*(1+.3*np.sin(6.283*5*x)),a,.5) for a in(T['who'],T['end'])]
-    [add(fx,pluck(f,.7),T['end']+.05+j*.08,.28) for j,f in enumerate((523,659,784,1046))]
+    jub=tief(nzb(3.2),9);x=tt(3.2);[add(fx,jub[:len(x)]*np.minimum(1,x*3)*np.minimum(1,(3.2-x)*1.2)*(1+.3*np.sin(6.283*5*x)),a,.5) for a in(T['com'],)]
+    [add(fx,pluck(f,.7),T['com']+.05+j*.08,.28) for j,f in enumerate((523,659,784,1046))]
     S=np.abs(vo);du=1.
     if S.max()>0: e=np.convolve(S,np.ones(2205)/2205,'same');du=1-.55*np.clip(e/(e.max()+1e-9)*4,0,1)
     m=vo+fx*.55*du if S.max()>0 else fx*.8;m=np.tanh(m*1.05);m[-2400:]*=np.linspace(1,0,2400);sf.write(W+f'kader_1_{l}.wav',m/max(1e-9,np.abs(m).max())*.89,SR)
