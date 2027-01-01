@@ -1747,3 +1747,8 @@ Vorratsbau angehalten: Der September 2027 bleibt frei, bis der Januar zeigt, wel
 - 01.01.2027 Vorlage Pause-Spiel mit Spielerkarten nachgebaut (kader_1, Pixel-Stadion, 22 eigene Figuren), Entwurf ohne Stimme, Sprecher-Auftrag 8.
 - 01.01.2027 01:20 Aus dem Pause-Spiel wurde „Stell dein Team auf“ (kader_1): Trikots auf Sammelkarten, fünfmal anhalten, Team kommentieren. Lehre: Vorlage erst auf EINE klare Aufgabe prüfen, Nebenspiele weglassen.
 - 01.01.2027 01:28 kader_1 in 5 Sprachen für 03.01. eingeplant (getauscht gegen Becher-Kugel).
+
+## 01.01.2027 – zwei Vorlagen ohne Stimme gebaut (Entwurf, noch nicht eingeplant)
+- zahlblitz_1 „Errätst du die Zahl?“ (8 s): Herr Brandt mit Klappkarte, Zahl genau ein Einzelbild offen (3,2 s / 6,1 s), mittlere Ziffer bei 1,2 / 4,7 / 6,7 s. Lösung C 971. „Nur 1 %“ ersetzt durch „Fast alle verpassen sie.“
+- vorfahrt_1 „Wer fährt zuerst?“ (9 s): eigene 3D-Straße, A Auto und B Straßenbahn biegen rechts ab, C Rad geradeaus. Keine Auflösung. Blaues Geradeaus-Schild weggelassen (passt nicht zum Abbiegen). Antworten in Kommentaren vorsichtig: Regel je Land verschieden.
+- Beide unter 12 s -> nicht auf TikTok. Nach Freigabe: Texte, Cover, Tausch.
