@@ -1678,3 +1678,11 @@ _V5('kader_1',[("Stell dein Traumteam auf! ⚽ Wen erwischst du?","Halte das Vid
 ("¡Arma tu equipo soñado! ⚽ ¿Quién te toca?","Pausa el video 5 veces y arma tu equipo ⚽ Portero, defensa, mediocampo, extremo y delantero: ¿quién te tocó? 👇","Escribe tu equipo aquí ⚽ ¿Quién tiene el mejor?"),
 ("Faz a tua equipa de sonho! ⚽ Quem te calha?","Pausa o vídeo 5 vezes e faz a tua equipa ⚽ Guarda-redes, defesa, médio, extremo e avançado: quem te calhou? 👇","Escreve aqui a tua equipa ⚽ Quem tem a melhor?"),
 ("Crée ton équipe de rêve ! ⚽ Qui vas-tu avoir ?","Mets 5 fois sur pause et crée ton équipe ⚽ Gardien, défenseur, milieu, ailier, buteur : qui as-tu eu ? 👇","Écris ton équipe ici ⚽ Qui a la meilleure ?")],dict(de=['fußball','traumteam'],en=['football','dreamteam'],es=['futbol','equiposoñado'],pt=['futebol','equipadesonho'],fr=['football','equipedereve']))
+
+_V5('damen_1',[
+ ('16 Damen gegen 1.000 Bauern: Wer gewinnt? ♛','Ein Bauer auf der roten Linie, und die Damen haben verloren ♛ Eine echte Partie, Zug um Zug. Leg dich vorher fest: Damen oder Bauern? 👇','Wer soll als Nächstes gegen 1.000 Bauern ran? ♟️'),
+ ('16 queens vs 1,000 pawns: who wins? ♛','One pawn on the red line and the queens have lost ♛ A real game, move by move. Pick a side before it starts: queens or pawns? 👇','Who should fight 1,000 pawns next? ♟️'),
+ ('16 reinas contra 1000 peones: ¿quién gana? ♛','Un solo peón en la línea roja y las reinas pierden ♛ Una partida real, jugada a jugada. Elige antes de empezar: ¿reinas o peones? 👇','¿Quién debería luchar ahora contra 1000 peones? ♟️'),
+ ('16 rainhas contra 1000 peões: quem ganha? ♛','Um só peão na linha vermelha e as rainhas perdem ♛ Uma partida a sério, lance a lance. Escolhe antes de começar: rainhas ou peões? 👇','Quem deve enfrentar 1000 peões a seguir? ♟️'),
+ ('16 reines contre 1 000 pions : qui gagne ? ♛','Un seul pion sur la ligne rouge et les reines ont perdu ♛ Une vraie partie, coup par coup. Choisis ton camp avant : reines ou pions ? 👇','Qui doit affronter 1 000 pions ensuite ? ♟️')],
+ dict(de=['schach','simulation'],en=['chess','simulation'],es=['ajedrez','simulacion'],pt=['xadrez','simulação'],fr=['échecs','simulation']))

@@ -1759,7 +1759,7 @@ Vorratsbau angehalten: Der September 2027 bleibt frei, bis der Januar zeigt, wel
 - Review 02.01.: PT Split Brain Level 5 (05.01. 01:00) als erster Kandidat zum Verschieben.
 - Kommentarrunde, WICHTIG: Im Metricool-Posteingang verdecken viele YouTube-/Facebook-Kommentare die Instagram-Kommentare. Darum je Kanal zusaetzlich YouTube bzw. Facebook oben im Filter ausschalten und die Liste durchgehen. So kamen heute 15 (DE), 12 (PT) und 7 (EN) liegen gebliebene Kommentare ans Licht.
 
-## 01.01.2027 – damen_1 „16 Damen gegen 1.000 Bauern“ gebaut (Entwurf, nicht eingeplant)
+## 01.01.2027 – damen_1 „16 Damen gegen 1.000 Bauern“ gebaut (eingeplant 30.01.2027, statt wandel_riff3)
 - Vorlage von 14:15, 58,5 s, ohne Sprecher. Echte Partie aus damen_sim.mjs (Saat 130): Dame zieht, Bauer zieht, 1.121 Zuege, 3 von 16 Damen uebrig. Unabhaengig geprueft: 0 Regelfehler.
 - Technik: laufende Zahlen direkt zeichnen (nicht U.satz), sonst entsteht je Bild und Sprache ein Textbild und die Platte laeuft voll. Steigender Pegel: Ton nach dem Rendern mit festem Gain neu einsetzen (loudnorm buegelt ihn flach).
 - Gleiche Reihe: springerei_1 (50 Springer, 23.02.), springerei_2 (30 Tuerme, 01.06.). Abstand halten.
