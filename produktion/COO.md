@@ -1746,3 +1746,4 @@ Vorratsbau angehalten: Der September 2027 bleibt frei, bis der Januar zeigt, wel
 - 31.12. 12:45 Brandts Raetselshow eingeplant (OK Diyar 11:54): Folge 2 am 01.01. 18:00, Folge 3 am 06.01. 18:00, nur YouTube Deutsch.
 - 01.01.2027 Vorlage Pause-Spiel mit Spielerkarten nachgebaut (kader_1, Pixel-Stadion, 22 eigene Figuren), Entwurf ohne Stimme, Sprecher-Auftrag 8.
 - 01.01.2027 01:20 Aus dem Pause-Spiel wurde „Stell dein Team auf“ (kader_1): Trikots auf Sammelkarten, fünfmal anhalten, Team kommentieren. Lehre: Vorlage erst auf EINE klare Aufgabe prüfen, Nebenspiele weglassen.
+- 01.01.2027 01:28 kader_1 in 5 Sprachen für 03.01. eingeplant (getauscht gegen Becher-Kugel).
