@@ -12,6 +12,13 @@ Auftrag Diyar 26.12.2026: täglich Metricool auslesen, Historie ergänzen (nie �
 3. `python3 intel.py laden <Ergebnisordner> --seit <Startzeit>` → `python3 intel.py pruefen`. Jede fehlende Marke/Plattform und jeder Fehler gehört in den Bericht. Nichts schönreden.
 4. **Trends**: 2–3 Websuchen, höchstens 2 neue Funde mit `notiz.py trend` (belegt/vermutung, Quelle). Keine Wiederholungen (`notiz.py liste`).
 5. `python3 analyse.py`. Offene Empfehlungen, deren Ergebnis messbar ist, mit `notiz.py ergebnis` abschließen; neue nur bei klarer Datenlage. Danach analyse.py nochmal.
+5b. **Lernschritt (Diyar, 02.01.2027: die Analyse muss uns jeden Tag besser machen, ohne dass er fragt)**: `python3 lernen.py /home/claude/intel/intel.db zuordnung.json` (zuordnung.json = Feld zuordnung aus dem Dokument formate/zuordnung, nach dem Zuordnen neuer Videos). Dann das juengste Dokument der Sammlung `lernen` lesen und ein neues `lernen/<JJJJ-MM-TT>` mit Feld text schreiben, hoechstens 25 Zeilen:
+   - REGELN: was HAELT, was WACKELT, was seit gestern gekippt ist (Zahlen dazu). Nur HAELT darf den Plan aendern.
+   - NEU GELERNT: mindestens eine Frage untersuchen, die noch in keinem frueheren Dokument steht (z. B. erstes Wort, Anfangsbild, Emoji, Abstand zum gleichen Format, Uhrzeit je Sprache, Stimme gegen ohne Stimme, Thema, Titel). Auch „kein Unterschied“ ist ein Ergebnis. Zusammenhang nicht als Beweis verkaufen.
+   - AENDERN: 1–3 konkrete Auftraege fuer schon geplante, fertige Videos (Datum, Sprache, Video, was genau: Einstieg, Titel, Tag, Plattform, Tausch) mit Grund.
+   - GEPRUEFT: Auftraege frueherer Tage, deren Videos inzwischen gewertet sind: besser, gleich oder schlechter als der Normalwert des Formats? Was nichts bringt, zuruecknehmen.
+   - Die zwei wichtigsten Saetze daraus auch an den Anfang des Berichts.
+   Umgesetzt wird vom COO-Chat in der Tagesrunde; dieser Lauf aendert im Plan nichts.
 6. **Sichern und Dashboard**: `python3 intel.py packen /home/claude/intel/sicherung_b64.json`. upload_asset analyse.json + sicherung_b64.json. db_get/db_write: `datasets/intel` (update: source.url, updated.at/by) und `sync/letzter` (set: b64_id, videos, messpunkte, stand, fehler). Zur Probe die neue Sicherung einmal mit read_asset lesen und mit INTEL_DIR=<leerer Ordner> `holen` testen.
 7. **Bericht** (kurz, Deutsch): Stand, Konten 5, Plattformen 4, neue Videos, aktualisierte Werte, Lücken/Fehler; größte Veränderungen; beste/schwächste neue Videos (Beiträge ab 24 h, über alle Plattformen); geänderte Hypothesen; junge Ausbrecher; 1–3 konkrete Handlungen.
 

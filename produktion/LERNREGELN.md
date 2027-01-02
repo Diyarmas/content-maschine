@@ -46,9 +46,10 @@ Fällt eine Antwort schwach aus: umbauen oder tauschen, nicht einplanen.
 - 31.12.2026 Katzen-Video (blick_x): Lösung C5, D1 leuchtet nur vom Glühwürmchen. Kein Lösungsbild im Video, Erstkommentar sprach trotzdem von „Auflösung“. Künftig: Text darf eine Auflösung nur versprechen, wenn sie im Video vorkommt.
 
 ## Auswertung 02.01.2027 (1.444 gewertete Posts seit 01.12., Hit = mindestens 5-fach normal; ohne Kanalzahlen)
-- Einstieg entscheidet: Auf Instagram hat das Viertel mit der niedrigsten Skip-Rate rund 6-mal so oft einen Hit wie das Viertel mit der hoechsten. Ziel: Skip-Rate unter 36 %. Jede Aenderung am Einstieg daran messen.
+- Einstieg entscheidet: Auf Instagram zaehlt die Skip-Rate nur im Vergleich zum selben Format: seltener weggewischt als fuer das Format ueblich = gut doppelt so viele Hits. Stopp-Challenges werden immer oft weggewischt und laufen trotzdem. Jede Aenderung am Einstieg daran messen.
 - Mitmach-Einstieg („Waehle dein …“) schlaegt die direkte Frage fast 4 zu 1.
-- Laenge 30–45 s am staerksten (Zusammenhang, kein Beweis: viele „Such dir einen aus“ liegen dort).
-- Sonntag ueber Erwartung, Donnerstag darunter, auch wenn man Format und Plattform herausrechnet. Nur 4 Sonntage -> als Test pruefen: staerkstes Format der Woche auf Sonntag.
+- Laenge: Der Vorteil von 30–45 s haelt der Gegenprobe (zwei Zeithaelften) NICHT stand. Nur 15–25 s ist verlaesslich schwaecher.
+- Sonntag ueber Erwartung, Donnerstag darunter, auch wenn man Format und Plattform herausrechnet. Haelt in beiden Zeithaelften seit 17.11.: staerkstes Format der Woche auf Sonntag.
 - Follower je Aufruf: Facebook und TikTok ES am besten, Instagram am schlechtesten. Viele Aufrufe heisst nicht viele Follower.
 - Fruehsignal Instagram: nach 3–14 h schon mindestens 2-fach normal -> meist Hit. Dann am naechsten Tag in andere Sprachen.
+- Taegliche Pflicht: lernen/<Datum> im Dashboard lesen, mindestens einen Auftrag an fertigen, geplanten Videos umsetzen oder begruenden, warum nicht. Vorproduziert heisst nicht fertig.
