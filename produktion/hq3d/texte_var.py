@@ -1716,3 +1716,10 @@ _V5('ballon_1',[
 ("Acabas sempre neste balão 🎈","Põe o dedo num balão qualquer e segue as três cores 🎈 Eu já sei onde vais parar. Com que cor começaste? 👇","Resultou contigo? Sim ou não? 🎈"),
 ("Tu finis toujours sur ce ballon 🎈","Pose ton doigt sur n’importe quel ballon et suis les trois couleurs 🎈 Je sais déjà où tu vas finir. Tu as commencé par quelle couleur ? 👇","Ça a marché pour toi ? Oui ou non ? 🎈")],
 dict(de=['zaubertrick','gedankenlesen'],en=['magictrick','mindreader'],es=['trucodemagia','leermentes'],pt=['truquedemagia','lermentes'],fr=['tourdemagie','lirelespensees']))
+# golf (Vorlage 02.01.2027: 10 Baelle, einer faellt ins Loch, von welcher Fahne?)
+XV['golf_1']={
+'de':('Von welcher Fahne kam der Golfball? ⛳','Zehn Bälle rollen los, aber nur einer fällt ins Loch ⛳ Hast du gesehen, wo er gestartet ist? Schreib die Nummer 👇','Beim ersten Mal gesehen oder zurückgespult? 👀',['konzentration','sehtest']),
+'en':('Which flag did the golf ball come from? ⛳','Ten balls start rolling, but only one drops into the hole ⛳ Did you see where it started? Comment the number 👇','Did you get it the first time or did you rewind? 👀',['focustest','brainteaser']),
+'es':('¿De qué bandera salió la pelota? ⛳','Diez pelotas empiezan a rodar, pero solo una cae en el hoyo ⛳ ¿Viste de dónde salió? Escribe el número 👇','¿Lo viste a la primera o tuviste que regresar el video? 👀',['concentracion','retovisual']),
+'pt':('De que bandeira veio a bola? ⛳','Dez bolas começam a rolar, mas só uma cai no buraco ⛳ Viste de onde ela partiu? Escreve o número 👇','Viste à primeira ou voltaste atrás? 👀',['concentracao','desafiovisual']),
+'fr':('De quel drapeau venait la balle ? ⛳','Dix balles se mettent à rouler, mais une seule tombe dans le trou ⛳ Tu as vu d’où elle est partie ? Écris le numéro 👇','Vu du premier coup ou tu es revenu en arrière ? 👀',['concentration','testvisuel'])}
