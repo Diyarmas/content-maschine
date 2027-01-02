@@ -1702,3 +1702,17 @@ _V5('vorfahrt_1',[
  ('Quem passa primeiro? 🚗🚋🚴','O carro e o elétrico querem virar à direita, a bicicleta segue em frente 🚦 Quem passa primeiro? Escreve A, B ou C 👇','Sê sincero: há quanto tempo fizeste o exame de condução? 😄'),
  ('Qui passe en premier ? 🚗🚋🚴','La voiture et le tram veulent tourner à droite, le vélo va tout droit 🚦 Qui passe en premier ? Écris A, B ou C 👇','Sois honnête : ton permis, c’était il y a combien de temps ? 😄')],
  dict(de=['verkehrsquiz','führerschein'],en=['drivingtest','quiz'],es=['quiz','conducir'],pt=['quiz','condução'],fr=['quiz','permis']))
+_V5('handyspion_1',[
+("Wer hat mein Handy durchsucht? 📱","Vier Verdächtige, zwei Spuren, und die siehst du nur mit perfektem Timing 📱 Pausiere genau, wenn das Handy passt. Wer war es? Schreib die Nummer 👇","Hast du beide Spuren erwischt? 🔍"),
+("Who searched my phone? 📱","Four suspects, two clues, and you only see them with perfect timing 📱 Pause exactly when the phone fits. Who was it? Comment the number 👇","Did you catch both clues? 🔍"),
+("¿Quién revisó mi celular? 📱","Cuatro sospechosos, dos pistas, y solo las ves si pausas en el momento exacto 📱 ¿Quién fue? Escribe el número 👇","¿Lograste ver las dos pistas? 🔍"),
+("Quem mexeu no meu telemóvel? 📱","Quatro suspeitos, duas pistas, e só as vês se pausares no momento certo 📱 Quem foi? Escreve o número 👇","Apanhaste as duas pistas? 🔍"),
+("Qui a fouillé mon téléphone ? 📱","Quatre suspects, deux indices, et tu ne les vois qu’en mettant pause au bon moment 📱 C’est qui ? Écris le numéro 👇","Tu as eu les deux indices ? 🔍")],
+dict(de=['stoppchallenge','werwares'],en=['pausechallenge','whodunit'],es=['retopausa','quienfue'],pt=['desafiopausa','quemfoi'],fr=['defipause','quiestcoupable']))
+_V5('ballon_1',[
+("Du landest immer auf diesem Ballon 🎈","Leg den Finger auf irgendeinen Ballon und folge den drei Farben 🎈 Ich weiß jetzt schon, wo du landest. Mit welcher Farbe hast du angefangen? 👇","Hat es bei dir geklappt? Ja oder nein? 🎈"),
+("You always end up on this balloon 🎈","Put your finger on any balloon and follow the three colors 🎈 I already know where you will end up. Which color did you start on? 👇","Did it work for you? Yes or no? 🎈"),
+("Siempre terminas en este globo 🎈","Pon el dedo en cualquier globo y sigue los tres colores 🎈 Yo ya sé dónde vas a terminar. ¿Con qué color empezaste? 👇","¿Te funcionó? ¿Sí o no? 🎈"),
+("Acabas sempre neste balão 🎈","Põe o dedo num balão qualquer e segue as três cores 🎈 Eu já sei onde vais parar. Com que cor começaste? 👇","Resultou contigo? Sim ou não? 🎈"),
+("Tu finis toujours sur ce ballon 🎈","Pose ton doigt sur n’importe quel ballon et suis les trois couleurs 🎈 Je sais déjà où tu vas finir. Tu as commencé par quelle couleur ? 👇","Ça a marché pour toi ? Oui ou non ? 🎈")],
+dict(de=['zaubertrick','gedankenlesen'],en=['magictrick','mindreader'],es=['trucodemagia','leermentes'],pt=['truquedemagia','lermentes'],fr=['tourdemagie','lirelespensees']))
