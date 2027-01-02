@@ -116,3 +116,4 @@ damen_1: Damen gewinnen, 1.121 Zuege, 3 von 16 uebrig, echte Partie
 Geburtsmonat-Truhen (01.01. 16/17/20 Uhr): 1 Feb, 2 Apr, 3 Okt, 4 Sep, 5 Mrz, 6 Jan, 7 Aug, 8 Dez, 9 Nov, 10 Jul, 11 Jun, 12 Mai
 zahlblitz_1: C 971 · vorfahrt_1 (keine Loesung im Video): in Deutschland C Rad zuerst (geradeaus), dann B Bahn, dann A Auto; in anderen Laendern hat die Bahn oft Vorrang, dort vorsichtig antworten
  · handyspion_1 Nr. 3 (Chips + runde Brille) · ballon_1 roter Ballon Reihe 3 Platz 2- golf_1: Fahne 8 (Ball von Fahne 8 faellt ins Loch; im Video nicht aufgeloest)
+orbit_1 4/4 nur bei 7,7-7,9 s · murmelloch_1 alle im Loch bei 1,9 und 5,1 s · einfrier_1 Mitte ca. alle 0,7 s · taxi_1 Nummer 9
