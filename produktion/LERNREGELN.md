@@ -53,3 +53,11 @@ Fällt eine Antwort schwach aus: umbauen oder tauschen, nicht einplanen.
 - Follower je Aufruf: Facebook und TikTok ES am besten, Instagram am schlechtesten. Viele Aufrufe heisst nicht viele Follower.
 - Fruehsignal Instagram: nach 3–14 h schon mindestens 2-fach normal -> meist Hit. Dann am naechsten Tag in andere Sprachen.
 - Taegliche Pflicht: lernen/<Datum> im Dashboard lesen, mindestens einen Auftrag an fertigen, geplanten Videos umsetzen oder begruenden, warum nicht. Vorproduziert heisst nicht fertig.
+
+### Muster 02.01.2027 (gegen dasselbe Format auf derselben Plattform geprueft)
+- Gleiches Format im selben Kanal nie an aufeinanderfolgenden Tagen, 2-3 Tage Abstand laufen klar besser. Erkennen: Abstand unter 2 Tagen im Plan. Reparatur: tauschen.
+- Nach einem Hit laeuft oft auch der naechste Post: innerhalb von 2 Tagen ein starkes, ANDERES Format nachlegen, nichts Schwaches.
+- Starke Formate auf Sonntag, schwache auf Donnerstag.
+- Beschreibung eher mit Aufforderung als mit Frage beginnen (Zusammenhang, noch kein Beweis, Test laeuft an).
+- Laender und Namen nach den echten Zuschauern waehlen (Dashboard, Sammlung zuschauer).
+- Jede Tagesrunde setzt mindestens einen Auftrag aus lernen/<Datum> an schon geplanten Videos um und berichtet ihn ungefragt.

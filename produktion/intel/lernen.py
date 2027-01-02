@@ -44,6 +44,39 @@ for w in range(7):
     q=collections.defaultdict(lambda:[[],[]])
     for v in B:q[v['f'],v['n']][v['t'].weekday()==w].append(v['r']>=5)
     P=[(a,b) for a,b in q.values() if a and b];print(W[w],sum(sum(b) for _,b in P),'/',round(sum(len(b)*sum(a)/len(a) for a,b in P),1))
+# Muster, jeweils gegen dasselbe Format auf derselben Plattform gerechnet (beobachtet / erwartet, auch je Zeithaelfte)
+import re
+C=re.compile(r'(Wähl|Such|Merk|Stopp|Find|Tipp|Zähl|Pick|Stop|Tap|Choose|Count|Elige|Busca|Para|Pausa|Cuenta|Escolhe|Pára|Conta|Choisis|Arrête|Mets|Trouve|Compte|Encuentra|Encontra)')
+K=collections.defaultdict(list);ab={};nh={};N=collections.defaultdict(list)
+for L in G.values():
+    for v in L:K[v['n'],v['s'],v['f']].append(v)
+for L in K.values():
+    L.sort(key=lambda v:v['t'])
+    for a,b in zip(L,L[1:]):ab[b['id']]=(b['t']-a['t']).total_seconds()/86400
+for v in B:N[v['n'],v['s']].append(v)
+for L in N.values():
+    for a,b in zip(L,L[1:]):nh[b['id']]=a['r']>=5 and (b['t']-a['t']).days<2
+def ber(name,ja,S=None,mn=20):
+    Z=[]
+    for T in(S or B,[v for v in S or B if v['t']<mi],[v for v in S or B if v['t']>=mi]):
+        q=collections.defaultdict(lambda:[[],[]])
+        for v in T:
+            k=ja(v)
+            if k is not None:q[v['f'],v['n']][bool(k)].append(v['r']>=5)
+        P=[(a,b) for a,b in q.values() if a and b];Z.append((sum(len(b) for _,b in P),sum(sum(b) for _,b in P),sum(len(b)*sum(a)/len(a) for a,b in P)))
+    if Z[0][0]<mn:return
+    u='HAELT' if (Z[1][1]-Z[1][2])*(Z[2][1]-Z[2][2])>0 and abs(Z[0][1]-Z[0][2])>=max(4,1.5*Z[0][2]**.5) else 'unklar'
+    print(f'{name:42} n={Z[0][0]:4} {Z[0][1]:3} / {Z[0][2]:5.1f}   ({Z[1][1]}/{Z[1][2]:.1f} ; {Z[2][1]}/{Z[2][2]:.1f})  {u}')
+print('\n## MUSTER bereinigt (Hits beobachtet / erwartet)')
+ber('Text beginnt mit Aufforderung',lambda v:bool(C.match(v['x'])))
+ber('Frage im ersten Satz',lambda v:'?' in re.split(r'(?<=[.!?])',v['x'])[0])
+ber('Text ab 150 Zeichen',lambda v:len(v['x'])>=150)
+ber('Zahl in den ersten 40 Zeichen',lambda v:bool(re.search(r'\d',v['x'][:40])))
+ber('gleiches Format vor hoechstens 1 Tag',lambda v:ab[v['id']]<1.5 if v['id'] in ab else None)
+ber('gleiches Format vor 2-3 Tagen',lambda v:1.5<=ab[v['id']]<3.5 if v['id'] in ab else None)
+ber('direkt nach einem Hit im selben Konto',lambda v:nh.get(v['id']))
+for s in('de','en','es','pt','fr'):
+    for lab,a,b in(('00-04',0,5),('05-08',5,9),('09-12',9,13),('13-16',13,17),('17-20',17,21)):ber(f'{s} {lab} Uhr (ohne YouTube)',lambda v:a<=v['t'].hour<b,[v for v in B if v['s']==s and v['n']!='YT'])
 # Wegwischen nur innerhalb desselben Formats vergleichen (Formate haben sehr verschiedene Normalwerte)
 I=[v for v in B if v['n']=='IG' and v['sk'] is not None];q=collections.defaultdict(list)
 for v in I:q[v['f'],v['s']].append(v)
