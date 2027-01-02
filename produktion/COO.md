@@ -1763,3 +1763,4 @@ Vorratsbau angehalten: Der September 2027 bleibt frei, bis der Januar zeigt, wel
 - Vorlage von 14:15, 58,5 s, ohne Sprecher. Echte Partie aus damen_sim.mjs (Saat 130): Dame zieht, Bauer zieht, 1.121 Zuege, 3 von 16 Damen uebrig. Unabhaengig geprueft: 0 Regelfehler.
 - Technik: laufende Zahlen direkt zeichnen (nicht U.satz), sonst entsteht je Bild und Sprache ein Textbild und die Platte laeuft voll. Steigender Pegel: Ton nach dem Rendern mit festem Gain neu einsetzen (loudnorm buegelt ihn flach).
 - Gleiche Reihe: springerei_1 (50 Springer, 23.02.), springerei_2 (30 Tuerme, 01.06.). Abstand halten.
+- 02.01.2027 Kommentarrunde 01:35-02:47 in allen fuenf Sprachen beantwortet.
