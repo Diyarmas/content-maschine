@@ -1764,3 +1764,4 @@ Vorratsbau angehalten: Der September 2027 bleibt frei, bis der Januar zeigt, wel
 - Technik: laufende Zahlen direkt zeichnen (nicht U.satz), sonst entsteht je Bild und Sprache ein Textbild und die Platte laeuft voll. Steigender Pegel: Ton nach dem Rendern mit festem Gain neu einsetzen (loudnorm buegelt ihn flach).
 - Gleiche Reihe: springerei_1 (50 Springer, 23.02.), springerei_2 (30 Tuerme, 01.06.). Abstand halten.
 - 02.01.2027 Kommentarrunde 01:35-02:47 in allen fuenf Sprachen beantwortet.
+- 02.01.2027 Tagesrunde: PT Links/rechts auf 05.01. vorgezogen (Split Brain 5 auf 11.01.), EN Roboter auf Facebook 03.01. nachgepostet. Regler-Runde 3 laeuft 04.01. statt Montags-Spiel. Luecke 30.01. abends noch zu fuellen.
