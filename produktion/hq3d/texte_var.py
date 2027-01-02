@@ -1686,3 +1686,19 @@ _V5('damen_1',[
  ('16 rainhas contra 1000 peões: quem ganha? ♛','Um só peão na linha vermelha e as rainhas perdem ♛ Uma partida a sério, lance a lance. Escolhe antes de começar: rainhas ou peões? 👇','Quem deve enfrentar 1000 peões a seguir? ♟️'),
  ('16 reines contre 1 000 pions : qui gagne ? ♛','Un seul pion sur la ligne rouge et les reines ont perdu ♛ Une vraie partie, coup par coup. Choisis ton camp avant : reines ou pions ? 👇','Qui doit affronter 1 000 pions ensuite ? ♟️')],
  dict(de=['schach','simulation'],en=['chess','simulation'],es=['ajedrez','simulacion'],pt=['xadrez','simulação'],fr=['échecs','simulation']))
+
+_V5('zahlblitz_1',[
+ ('Errätst du die Zahl? 🔢👀','Herr Brandt zeigt dir die Zahl nur für einen winzigen Augenblick 👀 Hast du sie gesehen? Schreib A, B oder C in die Kommentare 👇','A, B oder C? Und beim wievielten Mal hast du sie gesehen? 👇'),
+ ('Can you guess the number? 🔢👀','Mr. Brandt shows you the number for just a tiny moment 👀 Did you catch it? Comment A, B or C 👇','A, B or C? And how many loops did it take you? 👇'),
+ ('¿Adivinas el número? 🔢👀','El señor Brandt te enseña el número solo un instante 👀 ¿Lo viste? Escribe A, B o C en los comentarios 👇','¿A, B o C? ¿Y a la cuántas lo viste? 👇'),
+ ('Adivinas o número? 🔢👀','O senhor Brandt mostra-te o número só por um instante 👀 Conseguiste vê-lo? Escreve A, B ou C nos comentários 👇','A, B ou C? E quantas vezes precisaste de ver? 👇'),
+ ('Tu devines le nombre ? 🔢👀','Monsieur Brandt te montre le nombre un tout petit instant 👀 Tu l’as vu ? Écris A, B ou C en commentaire 👇','A, B ou C ? Et au bout de combien de fois tu l’as vu ? 👇')],
+ dict(de=['aufmerksamkeit','denksport'],en=['attentiontest','guessthenumber'],es=['retovisual','concentracion'],pt=['desafio','concentração'],fr=['testvisuel','défi']))
+
+_V5('vorfahrt_1',[
+ ('Wer fährt zuerst? 🚗🚋🚴','Auto und Straßenbahn wollen rechts abbiegen, das Fahrrad fährt geradeaus 🚦 Wer darf zuerst? Schreib A, B oder C 👇','Ehrlich: Wie lange ist deine Führerscheinprüfung her? 😄'),
+ ('Who goes first? 🚗🚋🚴','The car and the tram want to turn right, the bike goes straight 🚦 Who goes first? Comment A, B or C 👇','Be honest: how long ago was your driving test? 😄'),
+ ('¿Quién pasa primero? 🚗🚋🚴','El auto y el tranvía quieren girar a la derecha, la bici sigue recto 🚦 ¿Quién pasa primero? Escribe A, B o C 👇','Sé sincero: ¿hace cuánto hiciste el examen de conducir? 😄'),
+ ('Quem passa primeiro? 🚗🚋🚴','O carro e o elétrico querem virar à direita, a bicicleta segue em frente 🚦 Quem passa primeiro? Escreve A, B ou C 👇','Sê sincero: há quanto tempo fizeste o exame de condução? 😄'),
+ ('Qui passe en premier ? 🚗🚋🚴','La voiture et le tram veulent tourner à droite, le vélo va tout droit 🚦 Qui passe en premier ? Écris A, B ou C 👇','Sois honnête : ton permis, c’était il y a combien de temps ? 😄')],
+ dict(de=['verkehrsquiz','führerschein'],en=['drivingtest','quiz'],es=['quiz','conducir'],pt=['quiz','condução'],fr=['quiz','permis']))

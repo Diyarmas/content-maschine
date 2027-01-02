@@ -44,3 +44,11 @@ Fällt eine Antwort schwach aus: umbauen oder tauschen, nicht einplanen.
 - Beobachtung 29.12. (Umbau braucht neue Stimme, ab 25.01.): Bei „Nur einer lebt“ mit Katzenköpfen lasen zwei französische Zuschauer „die anderen sind tot“ und fanden es unheimlich. Bei Tieren deshalb testen: „Nur einer ist echt“ statt „Nur einer lebt“, dazu ganze Figuren statt nur Köpfe.
 - Beobachtung 29.12.: Der Zaubertrick „Versteck dich, ich finde dich“ hielt auf Spanisch mit Abstand am längsten (Zuschauer machen selbst mit, Schritt für Schritt). Folge: neue Fassung „Wähl ein Feld“ mit fallenden Holzplatten in allen Sprachen am 06.01., Schlussfrage nach der Startzahl statt nach dem Trick (leichter zu beantworten). Läuft sie wieder: Fassung 2 (Könige, Einstieg „Wetten, ich finde dich?“) nachlegen, Mindestabstand etwa 25 Tage.
 - 31.12.2026 Katzen-Video (blick_x): Lösung C5, D1 leuchtet nur vom Glühwürmchen. Kein Lösungsbild im Video, Erstkommentar sprach trotzdem von „Auflösung“. Künftig: Text darf eine Auflösung nur versprechen, wenn sie im Video vorkommt.
+
+## Auswertung 02.01.2027 (1.444 gewertete Posts seit 01.12., Hit = mindestens 5-fach normal; ohne Kanalzahlen)
+- Einstieg entscheidet: Auf Instagram hat das Viertel mit der niedrigsten Skip-Rate rund 6-mal so oft einen Hit wie das Viertel mit der hoechsten. Ziel: Skip-Rate unter 36 %. Jede Aenderung am Einstieg daran messen.
+- Mitmach-Einstieg („Waehle dein …“) schlaegt die direkte Frage fast 4 zu 1.
+- Laenge 30–45 s am staerksten (Zusammenhang, kein Beweis: viele „Such dir einen aus“ liegen dort).
+- Sonntag ueber Erwartung, Donnerstag darunter, auch wenn man Format und Plattform herausrechnet. Nur 4 Sonntage -> als Test pruefen: staerkstes Format der Woche auf Sonntag.
+- Follower je Aufruf: Facebook und TikTok ES am besten, Instagram am schlechtesten. Viele Aufrufe heisst nicht viele Follower.
+- Fruehsignal Instagram: nach 3–14 h schon mindestens 2-fach normal -> meist Hit. Dann am naechsten Tag in andere Sprachen.
